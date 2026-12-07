@@ -1,0 +1,16 @@
+---
+import Layout from '../layouts/Base.astro';
+import { site } from '../data/site';
+---
+
+<Layout title="Halaman tidak ditemukan (404)" description="Halaman yang Anda cari tidak ditemukan atau sudah dipindahkan. Jelajahi katalog 88+ alat uji teknik sipil atau hubungi tim kami via WhatsApp." path="/404/" noindex>
+  <div class="mx-auto max-w-6xl px-4 py-24 text-center">
+    <p class="font-display font-extrabold text-7xl text-merah-600">404</p>
+    <h1 class="font-heading font-bold text-2xl mt-4">Halaman tidak ditemukan</h1>
+    <p class="text-muted mt-2">Coba kembali ke beranda atau jelajahi katalog {site.brand}.</p>
+    <div class="mt-6 flex justify-center gap-3">
+      <a href="/" class="border-2 border-ink/15 rounded-pill px-5 py-2.5 font-bold hover:border-merah-600 hover:text-merah-600">Beranda</a>
+      <a href="/katalog/" class="bg-merah-600 text-white rounded-pill px-5 py-2.5 font-bold hover:bg-merah-700">Katalog Alat</a>
+    </div>
+  </div>
+</Layout>

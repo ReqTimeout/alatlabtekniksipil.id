@@ -1,0 +1,46 @@
+---
+import Layout from '../../layouts/Base.astro';
+import { site } from '../../data/site';
+import { byCategory } from '../../lib/products';
+import { BookOpen, ArrowRight } from '@lucide/astro';
+
+const guides = [
+  { t: 'Panduan memilih alat uji tanah untuk lab baru', p: '/panduan/' },
+  { t: 'Perbedaan Standard vs Modified Proctor', p: '/panduan/' },
+  { t: 'Kalibrasi alat uji: jadwal & standarnya', p: '/panduan/' },
+];
+---
+
+<Layout
+  title="Artikel & Panduan Alat Uji Teknik Sipil"
+  description={`Belum ada artikel. ${site.brand} akan menerbitkan panduan rutin: metode uji tanah, aspal, beton, kalibrasi alat, dan setup laboratorium — berdasarkan standar ASTM/AASHTO/SNI.`}
+  path="/blog/"
+>
+  <div class="bg-ink text-white">
+    <div class="mx-auto max-w-6xl px-4 py-12">
+      <p class="font-mono text-[12px] uppercase tracking-widest text-kuning-400 mb-2">Edukasi</p>
+      <h1 class="font-display font-extrabold text-3xl md:text-5xl tracking-tight text-white">Artikel & Panduan</h1>
+      <p class="mt-3 text-slate-300 max-w-2xl">Panduan teknis seputar alat uji dan metode pengujian laboratorium teknik sipil. Pustaka artikel kami bangun bertahap — setiap minggu terbit panduan baru.</p>
+    </div>
+    <div class="hazard-stripe"></div>
+  </div>
+
+  <div class="mx-auto max-w-6xl px-4 py-14">
+    <div class="rounded-xl border-2 border-dashed border-border p-10 text-center mb-12">
+      <BookOpen size={34} class="mx-auto text-muted mb-3" />
+      <h2 class="font-heading font-bold text-xl">Pustaka artikel sedang kami susun</h2>
+      <p class="text-muted text-[14px] mt-2 max-w-md mx-auto">Sementara itu, jelajahi {byCategory('soil').length + byCategory('asphalt').length + byCategory('concrete').length}+ produk di katalog atau tanyakan langsung ke tim teknis kami.</p>
+      <a href="/katalog/" class="inline-flex items-center gap-2 mt-5 bg-merah-600 text-white font-bold rounded-pill px-6 py-3 hover:bg-merah-700 transition-colors">Buka Katalog <ArrowRight size={16} /></a>
+    </div>
+
+    <h2 class="font-heading font-bold text-2xl mb-5">Rencana seri panduan</h2>
+    <div class="grid md:grid-cols-3 gap-5">
+      {guides.map((g) => (
+        <div class="rounded-xl border border-border p-5">
+          <h3 class="font-heading font-bold text-[15px] leading-snug">{g.t}</h3>
+          <p class="text-[12px] text-muted mt-2">Segera terbit</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</Layout>

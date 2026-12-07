@@ -1,0 +1,236 @@
+unconfined compression machine
+alat uji kuat tekan tanah tanpa tekanan lateral (unconfined).
+astm d-2166 unconfined compression machine
+aashto t-208 unconfined compression machine
+versi mekanik hand-operated untuk uji uc tanah kohesif.
+tva penemometer
+penetrometer lapangan untuk estimasi kuat geser tanah lunak.
+triaxial test set, digital reading pore pressure
+set uji triaxial dengan pembacaan digital tekanan pori.
+standard penetration test
+alat spt untuk identifikasi lapisan & kepadatan tanah.
+astm d-1586 standard penetration test
+aashto t-206 standard penetration test
+speedy moisture tester
+uji kadar air cepat di lapangan dengan metode kalsium karbit.
+aashto t-217 for determining the moisture content of soil by means of calcium carbide gas pressure meter. speedy moisture tester
+specific gravity (vacuum method)
+set penentuan berat jenis agregat halus metode vakum.
+astm d-854 specific gravity (vacuum method)
+aashto t-100 specific gravity (vacuum method)
+varian set sg vakum untuk agregat dengan kapasitas berbeda.
+specific gravity (heating method)
+uji berat jenis agregat dengan metode rebus (boiling).
+astm d-854 specific gravity (heating method)
+aashto t-100 specific gravity (heating method)
+sondir hydraulic 10 ton
+sondir/borcone hydraulic 10 ton untuk cpt lapangan.
+sand cone test set
+uji kepadatan tanah lapangan dengan metode sand cone.
+astm d-1556 sand cone test set
+aashto t-191 sand cone test set
+sample extruder
+extruder untuk mengeluarkan sampel tabung tanpa gangguan.
+varian extruder manual untuk diameter tabung berbeda.
+proving ring penemometer
+penemometer dengan proving ring untuk pembacaan gaya.
+liquid limit test set
+set lengkap penentuan batas cair tanah (casagrande).
+astm d-4318 liquid limit test set
+aashto t-89 liquid limit test set
+liquid limit device
+alat liquid limit mekanik dengan penghitung ketukan.
+astm d-4318 liquid limit device
+aashto t-89 liquid limit device
+varian alat liquid limit dengan motor listrik.
+laboratory cbr test set
+uji cbr laboratorium untuk desain perkerasan jalan.
+astm d-1883 laboratory cbr test set
+aashto t-193 laboratory cbr test set
+set cbr lengkap dengan bak rendam dan aksesoris.
+hand bor
+bor tangan untuk penyelidikan tanah dangkal.
+dutch cone penetrometer
+cone penetrometer mekanik untuk profil tanah lapangan.
+astm d-3441 for determining cone resistance and friction resistance of soil layers. dutch cone penetrometer
+varian cone penetrometer dengan pembacaan digital.
+direct shear test set
+uji kuat geser langsung (direct shear) tanah.
+astm d-3080 direct shear test set
+aashto t-236 direct shear test set
+consolidation test set
+uji konsolidasi untuk prediksi penurunan tanah.
+astm d-2435 consolidation test set
+aashto t-216 consolidation test set
+compaction test set
+set uji pemadatan proctor untuk kontrol timbunan.
+astm d-698 / d-1557 compaction test set
+aashto t-99 / t-180 compaction test set
+wooden sieve
+ayakan kayu untuk gradasi tanah & agregat halus.
+specific gravity & absorption of coarse aggregate test set
+uji berat jenis & penyerapan agregat kasar.
+astm c-127 specific gravity & absorption of coarse aggregate test set
+aashto t-85 specific gravity & absorption of coarse aggregate test set
+sieve shaker
+mesin pengayak agregat mekanik.
+varian sieve shaker kapasitas lebih besar.
+sand equivalent test set
+uji kesetaraan pasir untuk mutu fine aggregate.
+astm d-2419 sand equivalent test set
+aashto t-176 sand equivalent test set
+sample splitter
+pembagi sampel agregat (riffle) untuk benda uji representatif.
+precission sample splitter
+splitter presisi untuk pembagian sampel yang akurat.
+organic impurities test set
+uji kadar bahan organik pasir untuk beton.
+astm c-40 organic impurities test set
+aashto t-21 organic impurities test set
+los angeles abrassion machine
+mesin los angeles untuk keausan agregat.
+astm c-131 los angeles abrassion machine
+aashto t-96 los angeles abrassion machine
+length gauge
+alat ukur panjang/stabilisasi beton.
+brass round sieve
+ayakan kuningan standar untuk analisis gradasi.
+aggregate impact test
+uji kepecahan agregat (impact value).
+bs-812 for determining the aggregate impact value and resistance of aggregate to sudden shock or impact. aggregate impact test
+water content in petroleum products
+uji kadar air produk minyak/aspal.
+astm d-95 water content in petroleum products
+aashto t-55 water content in petroleum products
+specific gravity of semi-solid bituminous materials
+berat jenis material bitumin semi-solid.
+astm d-70 specific gravity of semi-solid bituminous materials
+aashto t-228 specific gravity of semi-solid bituminous materials
+softening point test set
+uji titik lembek aspal (ring & ball).
+astm d-36 softening point test set
+aashto t-53 softening point test set
+saybolt viscosimeter
+viskosimeter saybolt untuk aspal cair.
+astm d-88 saybolt viscosimeter
+aashto t-72 saybolt viscosimeter
+reflux extractor test set
+ekstraksi aspal dari campuran dengan pelarut.
+astm d-2172 reflux extractor test set
+aashto t-164 reflux extractor test set
+marshall test set
+set uji marshall untuk desain & qc campuran aspal.
+astm d-1559 marshall test set
+aashto t-245 marshall test set
+loss on heating/thin-film test
+uji kehilangan berat aspal (rtfo/thin film).
+astm d-6/d-1754 loss on heating/thin-film test
+aashto t-47/t-179 loss on heating/thin-film test
+flash and fire point by clevelend open cup
+uji titik nyala & bakar aspal cleveland.
+astm d-92 flash and fire point by clevelend open cup
+aashto t-48 flash and fire point by clevelend open cup
+varian cleveland oc dengan pemanas listrik.
+ductility of bituminous materials test set
+uji kekenyalan (ductility) aspal.
+astm d-113 ductility of bituminous materials test set
+aashto t-51 ductility of bituminous materials test set
+distilation of cutback asphalts
+distilasi aspal cutback.
+astm d-70 distilation of cutback asphalts
+aashto t-228 distilation of cutback asphalts
+core drilling test set
+core drill pengambilan benda uji perkerasan.
+centrifuge extractor test set
+ekstraktor sentrifugal kadar aspal.
+astm d-2172 centrifuge extractor test set
+aashto t-164 centrifuge extractor test set
+benkleman beam
+benkelman beam defleksi perkerasan.
+vertical cylinder capping set
+capping silinder beton sebelum uji tekan.
+astm c-617 equipment for forming caps on ends of 15 cm diameter concrete cylinder to provide uniform loading surface for compression test. vertical cylinder capping set
+slump test set
+uji slump beton segar di lab & lapangan.
+astm c-143 slump test set
+aashto t-119 slump test set
+laboratory concrete mixer
+mixer beton laboratorium kapasitas kecil.
+hydraulic concrete beam testing machine
+mesin uji tekan beton hidraulik.
+astm c-78 for determining the flexural strength of concrete beam by using a simple beam with third point loading. 100 kn cap., hidraulic hand pump, manometer reading, sample size 15 x 15 60 cm, welded steel construction hydraulic concrete beam testing machine
+concrete test hammer
+hammer uji kuat tekan beton non-destruktif.
+astm � � � c-805 for rapid quality control of concrete works, with built in pointer scale and graph for various angle concrete test hammer
+concrete cylinder mold
+cetakan silinder beton standar.
+concrete cube mold
+cetakan kubus beton 15 cm.
+concrete beam mold
+cetakan balok uji lentur beton.
+compression machine
+mesin tekan beton hidraulik kapasitas besar.
+astm c-39 for determining compressive strength of concrete cube 15 x 15 x15 cm or concrete cylinder 15 cm dia. x 30 cn height compression machine
+varian mesin tekan dengan gauge digital.
+air content of fresh mixed concrete
+uji kadar udara beton segar (pressure method).
+astm c-231 air content of fresh mixed concrete
+aashto t-152 air content of fresh mixed concrete
+time of setting of hydraulic cement by vicat needle
+alat vicat waktu ikat semen.
+astm c-187/c-191 time of setting of hydraulic cement by vicat needle
+aashto t-129/t-133 time of setting of hydraulic cement by vicat needle
+specific gravity of hydraulic cement test
+berat jenis semen (le chatelier flask).
+astm c-188 specific gravity of hydraulic cement test
+aashto t-133 specific gravity of hydraulic cement test
+compressive strength of hydraulic cement mortar
+uji kuat tekan mortar semen.
+astm c-109 compressive strength of hydraulic cement mortar
+aashto t-106 compressive strength of hydraulic cement mortar
+mesin tekan kecil untuk mortar semen.
+astm c-109 compression machine
+wire saw, ge-8805 chissel, straight edge, ruler, gardener’s type trowel
+wire saw + set alat potong & perata lab.
+thermometer, dial thermometer, pocket dial thermometer, astm thermometer (specific gravity / loss on heating / saybolt viscosimeter / softening point / open flash)
+set termometer lab (0–110°c).
+stop watch, vernier caliper, levels
+stopwatch, jangka sorong & waterpass.
+square pan, rectangular pan, round pan, mixing bowl, sample can, thin box
+nampan pencampur berbagai bentuk.
+separatory funnel, filter funnel
+corong pisah & corong saring kaca.
+rubber mallet, hammer, steel wire brush, brass wire brush, soft brush, tamping rod
+palu karet, sikat baja & alat pembersih.
+rubber gloves, leather gloves, asbestos gloves, quatering canvas
+apd sarung tangan lab.
+round scoop, flat scoop, scoop pan, aggregate scoop
+sekop lab berbagai bentuk.
+proving ring , dial indicator
+proving ring + dial gauge kalibrasi gaya.
+open end wrench, ring spanner, allen key, pipe wrench, strap wrench, adjustable wrench
+set perkakas bengkel lab.
+manometer, vacuum manometer, vacuum pump
+manometer & pompa vakum lab.
+hydraulic cylinder, hydraulic hand pump, hydraulic electric pump, hydraulic hose
+silinder & pompa hidraulik.
+graduated cylinder, graduated cylinder, volumetric flask, breaker glass, rectangular pan, round pan, mixing bowl, sample can, thin box
+gelas ukur berbagai kapasitas.
+funnel, burrete, evaporating dish, mortar and pestle, wash bottle, pipette, crucibles
+set alat gelas & porselin lab.
+enlenmeyer flask, vacuum flask, density bottle
+labu erlenmeyer, vakum & density bottle.
+drying oven, hot plate, water bath
+oven pengering & penangas lab.
+dessicator
+desikator pendingin kering.
+cooling system, butae field heater, bunsen burner, statif, tripod stand, asbestos wire gauze
+sistem pemanas & pendingin lab.
+cent o-gram balance
+timbangan cent-o-gram untuk kadar air cepat.
+tensile testing machine
+mesin uji tarik beton (splitting tension).
+rain gauge
+ombrometer pengukur curah hujan.
+dibble (tugal)
+tugal/dibble untuk lubang sampel tanah.

@@ -1,0 +1,30 @@
+---
+import Layout from '../layouts/Base.astro';
+import { site } from '../data/site';
+
+const title = Astro.props.title as string;
+const path = Astro.props.path as string;
+---
+
+<Layout {title} description={`${title} dari ${site.brand} (${site.legalName}) — supplier alat uji teknik sipil sejak ${site.since}. Pelajari bagaimana kami memproses data, penawaran, dan pemesanan alat laboratorium Anda.`} path={path}>
+  <div class="mx-auto max-w-3xl px-4 py-14">
+    <h1 class="font-display font-extrabold text-3xl md:text-4xl tracking-tight mb-6">{title}</h1>
+    <div class="prose-copilot space-y-4 text-[14px] leading-relaxed text-ink-700">
+      <p>{site.legalName} ("{site.brand}", beralamat di {site.address.street}, {site.address.district}, {site.address.city}) menghargai privasi dan komitmen terhadap perlindungan data pelanggan.</p>
+      <h2 class="font-heading font-bold text-lg text-ink mt-6">Informasi yang Kami Kumpulkan</h2>
+      <p>Saat Anda menghubungi kami melalui WhatsApp, telepon, atau formulir di situs ini, kami mengumpulkan nama, instansi, lokasi, dan detail kebutuhan alat Anda — semata-mata untuk keperluan penawaran, pemesanan, dan pengiriman.</p>
+      <h2 class="font-heading font-bold text-lg text-ink mt-6">Penggunaan Data</h2>
+      <p>Data digunakan hanya untuk: (1) memproses permintaan harga dan pemesanan; (2) koordinasi pengiriman; (3) layanan purna jual. Kami tidak menjual data kepada pihak ketiga.</p>
+      <h2 class="font-heading font-bold text-lg text-ink mt-6">Cookie & Analitik</h2>
+      <p>Situs ini dapat menggunakan cookie analitik untuk mengukur performa halaman. Anda dapat menonaktifkan cookie melalui pengaturan browser.</p>
+      <h2 class="font-heading font-bold text-lg text-ink mt-6">Kontak</h2>
+      <p>Permintaan terkait data pribadi dapat dikirim ke {site.phone[0]} (WhatsApp/telepon) atau alamat kantor pusat di atas.</p>
+      {path === '/syarat-ketentuan/' && (
+        <>
+          <h2 class="font-heading font-bold text-lg text-ink mt-6">Ketentuan Pemesanan</h2>
+          <p>Semua harga yang disepakati melalui penawaran tertulis (termasuk via WhatsApp) mengikat setelah down payment. Spesifikasi teknis mengikuti standar ASTM/AASHTO/SNI yang berlaku pada setiap alat. Klaim kerusakan pengiriman wajib dilaporkan maksimal 3×24 jam dengan dokumentasi.</p>
+        </>
+      )}
+    </div>
+  </div>
+</Layout>

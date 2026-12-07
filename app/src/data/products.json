@@ -1,0 +1,4413 @@
+[
+ {
+  "slug": "unconfined-compression-machine",
+  "name": "Unconfined Compression Machine",
+  "code": "SO-500",
+  "category": "soil",
+  "standards": [
+   "ASTM D-2166",
+   "AASHTO T-208"
+  ],
+  "purpose": "For determining stress strain relationship of cohesive soil without confining pressure.",
+  "specs": {
+   "Dimension (l x w x h)": "80 x 40 x 40 cm",
+   "Gross Weight": "50 kg"
+  },
+  "components": [
+   {
+    "code": "SO-501",
+    "name": "Unconfined Compression Machine",
+    "desc": "Cast alumunium, gear box, adjustable height of top platen, hand operated 200 kg capacity",
+    "qty": "1 Set"
+   },
+   {
+    "code": "SO-505",
+    "name": "Trimmer",
+    "desc": "Steel frame, 3 tubes size",
+    "qty": "1 Set"
+   },
+   {
+    "code": "GE-137",
+    "name": "Dial Indicator",
+    "desc": "Range 30 mm x 0.01 mm",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-390",
+    "name": "Thin Box",
+    "desc": "Alumunium, 60 gr capacity",
+    "qty": "12 Pcs"
+   },
+   {
+    "code": "GE-840",
+    "name": "Wire Saw",
+    "desc": "10 cm length approx.",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "SO-500 Dimension (l x w x h) : 80 x 40 x 40 cm Gross Weight : 50 kg ASTM D-2166 AASHTO T-208 For determining stress strain relationship of cohesive soil without confining pressure. SO-501 Unconfined Compression Machine Cast alumunium, gear box, adjustable height of top platen, hand operated 200 kg capacity 1 Set SO-502 Sample Tubes Consist of : SO-502.1 Sample Tubes 35.0 mm x 70 mm height 1 Pc SO-502.2 Sample Tubes 47.5 mm x 95 mm height 1 Pc SO-502.3 Sample Tubes 70.0 mm x 140 mm height 1 Pc SO-503 Split Sample Tubes Consist of : SO-503.1 Split Sample Tubes 35.0 mm x 70 mm height 1 Pc SO-503.2 Split Sample Tubes 47.5 mm x 95 mm height 1 Pc SO-503.3 Split Sample Tubes 70.0 mm x 140 mm height 1 Pc SO-504 Extruder Consist of : SO-504.1 Extruder 34.5 mm x 71 mm height 1 Pc SO-504.2 Extruder 47.0 mm x 96 mm height 1 Pc SO-504.3 Extruder 69.5 mm x 141 mm height 1 Pc SO-505 Trimmer Steel frame, 3 tubes size 1 Set GE-101.1 Proving Ring 100 kg capacity 1 Set GE-137 Dial Indicator Range 30 mm x 0.01 mm 1 Pc GE-390 Thin Box Alumunium, 60 gr capacity 12 Pcs GE-840 Wire Saw 10 cm length approx. 1 Pc Also required, but not part of this set: SO-450 Moisture Content Test Set GE-700 Stop Watch",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Unconfined-Compression-Machine.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/unconfined-compression-machine/"
+ },
+ {
+  "slug": "unconfined-compression-machine-2",
+  "name": "Unconfined Compression Machine",
+  "code": "SO-500 A",
+  "category": "soil",
+  "standards": [
+   "ASTM D-2166",
+   "AASHTO T-208"
+  ],
+  "purpose": "For determining stress strain relationship of cohesive soil without confining pressure.",
+  "specs": {
+   "Dimension (l x w x h)": "80 x 70 x 100 cm",
+   "Gross Weight": "60 kg"
+  },
+  "components": [
+   {
+    "code": "SO-501A",
+    "name": "Unconfined Compression Machine",
+    "desc": "Electric, 220 V-AC, 200 W, variable speed, adjustable height",
+    "qty": "1 Set"
+   },
+   {
+    "code": "SO-505",
+    "name": "Trimmer",
+    "desc": "Steel frame, 3 tubes size",
+    "qty": "1 Set"
+   },
+   {
+    "code": "GE-137",
+    "name": "Dial Indicator",
+    "desc": "Range 30 mm x 0.01 mm",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-390",
+    "name": "Thin Box",
+    "desc": "Alumunium, 60 gr capacity",
+    "qty": "12 Pcs"
+   },
+   {
+    "code": "GE-840",
+    "name": "Wire Saw",
+    "desc": "10 cm length approx.",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "SO-500A Dimension (l x w x h) : 80 x 70 x 100 cm Gross Weight : 60 kg ASTM D-2166 AASHTO T-208 For determining stress strain relationship of cohesive soil without confining pressure. SO-501A Unconfined Compression Machine Electric, 220 V-AC, 200 W, variable speed, adjustable height 1 Set SO-502 Sample Tubes Consist of : SO-502.1 Sample Tubes 35.0 mm x 70 mm height 1 Pc SO-502.2 Sample Tubes 47.5 mm x 95 mm height 1 Pc SO-502.3 Sample Tubes 70.0 mm x 140 mm height 1 Pc SO-503 Split Sample Tubes Consist of : SO-503.1 Split Sample Tubes 35.0 mm x 70 mm height 1 Pc SO-503.2 Split Sample Tubes 47.5 mm x 95 mm height 1 Pc SO-503.3 Split Sample Tubes 70.0 mm x 140 mm height 1 Pc SO-504 Extruder Consist of : SO-504.1 Extruder 34.5 mm x 71 mm height 1 Pc SO-504.2 Extruder 47.0 mm x 96 mm height 1 Pc SO-504.3 Extruder 69.5 mm x 141 mm height 1 Pc SO-505 Trimmer Steel frame, 3 tubes size 1 Set GE-101.1 Proving Ring 100 kg capacity 1 Set GE-137 Dial Indicator Range 30 mm x 0.01 mm 1 Pc GE-390 Thin Box Alumunium, 60 gr capacity 12 Pcs GE-840 Wire Saw 10 cm length approx. 1 Pc Also required, but not part of this set: SO-450 Moisture Content Test Set GE-700 Stop Watch",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Unconfined-Compression-Machine-so-500a.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/unconfined-compression-machine-2/"
+ },
+ {
+  "slug": "tva-penemometer",
+  "name": "TVA Penemometer",
+  "code": "SO-280",
+  "category": "soil",
+  "standards": [],
+  "purpose": "",
+  "specs": {},
+  "components": [
+   {
+    "code": "SO-281",
+    "name": "Penetration Rod and Chamber",
+    "desc": "Steel pipe, 65 cm length with hydraulic chamber",
+    "qty": ""
+   },
+   {
+    "code": "SO-282",
+    "name": "Penetration Needle",
+    "desc": "Machine steel, hardened, tip 0.5, 1.0, 2.0, 3.0, sq. cm. Cross section area",
+    "qty": "1 Set"
+   },
+   {
+    "code": "SO-283",
+    "name": "Holder",
+    "desc": "Alumunium handle",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-284",
+    "name": "TVA Manometer",
+    "desc": "100 kg capacity",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-285",
+    "name": "Carrying Case",
+    "desc": "Wooden case",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-730A",
+    "name": "Open End Wrench",
+    "desc": "Vanadium steel",
+    "qty": "2 Pcs"
+   }
+  ],
+  "descRaw": "Widely used in analyzing soil surface. SO-281 Penetration Rod and Chamber Steel pipe, 65 cm length with hydraulic chamber Consist of : SO-281.1 Penetration Rod Round bar, 40 cm length 2 Pcs SO-281.2 Hiydraulic Chamber Machine steel, 100 kg cap. 1 Pc SO-282 Penetration Needle Machine steel, hardened, tip 0.5, 1.0, 2.0, 3.0, sq. cm. Cross section area 1 Set SO-283 Holder Alumunium handle 1 Pc SO-284 TVA Manometer 100 kg capacity 1 Pc SO-285 Carrying Case Wooden case 1 Pc GE-730A Open End Wrench Vanadium steel 2 Pcs Also required, but not part of this set: GE-965 Hudraulic Oil",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/TVA-Penemometer.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/tva-penemometer/"
+ },
+ {
+  "slug": "triaxial-test-set-digital-reading-pore-pressure",
+  "name": "TRIAXIAL TEST SET, Digital reading pore pressure",
+  "code": "SO-600",
+  "category": "soil",
+  "standards": [],
+  "purpose": "",
+  "specs": {},
+  "components": [],
+  "descRaw": "SO-600 TRIAXIAL TEST SET, ASTM D-2850 Consist of : SO-600.1 Triaxial Compression machine (1 set) CD or UU & CU, capacity 300 kgf, loading speed 0.00 to 3.00 mm per minute, cell (speciment) size 35mm and 50mm maximum, Control power on-off switch, fast advanced selector swith. Variable speed, hand-operated and motorized operated with electric consumption 220V AC/ 200 W",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/TRIAXIAL-TEST-SET-Digital-reading-pore-pressure.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/triaxial-test-set-digital-reading-pore-pressure/"
+ },
+ {
+  "slug": "standard-penetration-test",
+  "name": "Standard Penetration Test",
+  "code": "SO-130A",
+  "category": "soil",
+  "standards": [
+   "ASTM D-1586",
+   "AASHTO T-206"
+  ],
+  "purpose": "For driving a split barrel sampler to obtain a representative soil sample and measure the soil resistance to penetration.",
+  "specs": {},
+  "components": [
+   {
+    "code": "SO-131",
+    "name": "Split Barrel Sampler",
+    "desc": "Herdened machined steel, 1 3/8″ i.d., 18″ length",
+    "qty": "1 Set"
+   },
+   {
+    "code": "SO-132",
+    "name": "Sampling Rod",
+    "desc": "Steel pipe, 1.5 m length",
+    "qty": "20 Pcs"
+   },
+   {
+    "code": "SO-137",
+    "name": "Vertical Guide",
+    "desc": "Machined Steel",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-739",
+    "name": "Pipe Wrench",
+    "desc": "24″ length",
+    "qty": "2 Pcs"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h): 330 x 60 x 60 cm Gross Weight: 445 kg ASTM D-1586 AASHTO T-206 For driving a split barrel sampler to obtain a representative soil sample and measure the soil resistance to penetration. SO-131 Split Barrel Sampler Herdened machined steel, 1 3/8″ i.d., 18″ length 1 Set SO-132 Sampling Rod Steel pipe, 1.5 m length 20 Pcs SO-133 Drive Weight Assembly Consist of SO-133.1 Hammer Steel, 63.5 kg weight 1 Pc SO-133.2 Anvil Machined Steel 1 Pc SO-133.3 Guide Rod Steel, 76.2 cm drop height 1 Pc SO-134 Tripod Assembly Consist of SO-134.1 Tripod Stand Steel pipe 1 Pc SO-134.2 Pulley 20 cm dia 1 Pc SO-134.3 Rope 3/4″ dia x 15 mtr 1 Rol SO-137 Vertical Guide Machined Steel 1 Pc GE-739 Pipe Wrench 24″ length 2 Pcs Also required, but not part of this set: GE-755 Plastic Bag",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Standard-Penetration-Test.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/standard-penetration-test/"
+ },
+ {
+  "slug": "speedy-moisture-tester",
+  "name": "Speedy Moisture Tester",
+  "code": "SO-430",
+  "category": "soil",
+  "standards": [
+   "AASHTO T-217 For determining the moisture content of soil by means of calcium carbide gas pressure meter."
+  ],
+  "purpose": "",
+  "specs": {
+   "Dimension (l x w x h)": "45 x 45 x 30 cm",
+   "Gross Weight": "15 kg"
+  },
+  "components": [
+   {
+    "code": "SO-432",
+    "name": "Speedy Gauge",
+    "desc": "M/C range 0-20 %, sens.: 0.2%, smple weight 20 gr",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-434",
+    "name": "Brass beam, Cast alumunikum frame, 10 gr counter balance",
+    "desc": "Seamless metal, turning stoper, 6 1/2″ dia. bottom, 1/2″ neck dia.",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-435",
+    "name": "Calcium Carbide",
+    "desc": "Calcium Carbide",
+    "qty": "1 Can"
+   },
+   {
+    "code": "SO-436",
+    "name": "Measuring Spoon",
+    "desc": "Cast alumunium",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-437",
+    "name": "Crushing Ball",
+    "desc": "Steel ball",
+    "qty": "2 Pcs"
+   },
+   {
+    "code": "SO-438",
+    "name": "Cleaning Brush",
+    "desc": "Wooden / plastic holder",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-439",
+    "name": "Carrying Case",
+    "desc": "Wooden Case with handle",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 45 x 45 x 30 cm Gross Weight : 15 kg AASHTO T-217 For determining the moisture content of soil by means of calcium carbide gas pressure meter. SO-432 Speedy Gauge M/C range 0-20 %, sens.: 0.2%, smple weight 20 gr 1 Pc SO-434 Brass beam, Cast alumunikum frame, 10 gr counter balance Seamless metal, turning stoper, 6 1/2″ dia. bottom, 1/2″ neck dia. 1 Pc SO-435 Calcium Carbide Calcium Carbide 1 Can SO-436 Measuring Spoon Cast alumunium 1 Pc SO-437 Crushing Ball Steel ball 2 Pcs SO-438 Cleaning Brush Wooden / plastic holder 1 Pc SO-439 Carrying Case Wooden Case with handle 1 Pc",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Speedy-Moisture-Tester.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/speedy-moisture-tester/"
+ },
+ {
+  "slug": "specific-gravity-vacuum-method",
+  "name": "Specific Gravity (Vacuum Method)",
+  "code": "SO-340 B",
+  "category": "soil",
+  "standards": [
+   "ASTM D-854",
+   "AASHTO T-100"
+  ],
+  "purpose": "For determining specific gravity of soil/aggregate sample.",
+  "specs": {
+   "Dimension (l x w x h)": "60 x 60 x 60 cm",
+   "Gross Weight": "40 kg"
+  },
+  "components": [
+   {
+    "code": "SO-341",
+    "name": "Vacuum Stand",
+    "desc": "Plastic hose with rubber bung, 1 valve",
+    "qty": "1 Set"
+   },
+   {
+    "code": "GE-363",
+    "name": "Mixing Bowl",
+    "desc": "Stainless steel, 250 mm dia.",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-404",
+    "name": "Graduated Cylinder",
+    "desc": "500 ml capacity",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-412A",
+    "name": "Volumetric Flask",
+    "desc": "500 ml capacity, vacuum",
+    "qty": "2 Pcs"
+   },
+   {
+    "code": "GE-473",
+    "name": "Funnel",
+    "desc": "Glass, wide mouth",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-521",
+    "name": "Wash Bottle",
+    "desc": "250 ml capacity",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-530",
+    "name": "Pipette",
+    "desc": "Glass, 5 ml capacity",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-600",
+    "name": "Thermometer",
+    "desc": "Range 0 – 50 o C",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-679",
+    "name": "Vacuum Manometer",
+    "desc": "4″ dia., 0-76 cn HG",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-680",
+    "name": "Vacuum Pump",
+    "desc": "Rotary pump",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 60 x 60 x 60 cm Gross Weight : 40 kg ASTM D-854 AASHTO T-100 For determining specific gravity of soil/aggregate sample. SO-341 Vacuum Stand Plastic hose with rubber bung, 1 valve 1 Set GE-363 Mixing Bowl Stainless steel, 250 mm dia. 1 Pc GE-404 Graduated Cylinder 500 ml capacity 1 Pc GE-412A Volumetric Flask 500 ml capacity, vacuum 2 Pcs GE-473 Funnel Glass, wide mouth 1 Pc GE-521 Wash Bottle 250 ml capacity 1 Pc GE-530 Pipette Glass, 5 ml capacity 1 Pc GE-600 Thermometer Range 0 – 50oC 1 Pc GE-679 Vacuum Manometer 4″ dia., 0-76 cn HG 1 Pc GE-680 Vacuum Pump Rotary pump 1 Pc Also required, but not part of this set: AG-218A Sieve No. 4 AG-250 Pan & Cover GE-150 Cent O-Gram Balance GE-174 Drying Oven",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Specific-Gravity-Vacuum-Method.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/specific-gravity-vacuum-method/"
+ },
+ {
+  "slug": "specific-gravity-vacuum-method-2",
+  "name": "Specific Gravity (Vacuum Method)",
+  "code": "SO-340A",
+  "category": "soil",
+  "standards": [
+   "ASTM D-854",
+   "AASHTO T-100"
+  ],
+  "purpose": "For determining specific gravity of soil sample.",
+  "specs": {
+   "Dimension (l x w x h)": "70 x 70 x 70 cm",
+   "Gross Weight": "45 kg"
+  },
+  "components": [
+   {
+    "code": "SO-341",
+    "name": "Vacuum Stand",
+    "desc": "Wooden base, steel pipe column, 2 valves",
+    "qty": "1 Set"
+   },
+   {
+    "code": "GE-363",
+    "name": "Mixing Bowl",
+    "desc": "Stainless steel, 250 mm dia.",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-404",
+    "name": "Graduated Cylinder",
+    "desc": "500 ml capacity",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-412A",
+    "name": "Volumetric Flask",
+    "desc": "500 ml capacity, vacuum",
+    "qty": "2 Pcs"
+   },
+   {
+    "code": "GE-473",
+    "name": "Funnel",
+    "desc": "Glass, wide mouth",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-521",
+    "name": "Wash Bottle",
+    "desc": "250 ml capacity",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-530",
+    "name": "Pipette",
+    "desc": "Glass, 5 ml capacity",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-600",
+    "name": "Thermometer",
+    "desc": "Range 0 – 50 o C",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-679",
+    "name": "Vacuum Manometer",
+    "desc": "4″ dia., 0-76 cn HG",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-680",
+    "name": "Vacuum Pump",
+    "desc": "Rotary pump",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "SO-340A Dimension (l x w x h) : 70 x 70 x 70 cm Gross Weight : 45 kg ASTM D-854 AASHTO T-100 For determining specific gravity of soil sample. SO-341 Vacuum Stand Wooden base, steel pipe column, 2 valves 1 Set GE-363 Mixing Bowl Stainless steel, 250 mm dia. 1 Pc GE-404 Graduated Cylinder 500 ml capacity 1 Pc GE-412A Volumetric Flask 500 ml capacity, vacuum 2 Pcs GE-473 Funnel Glass, wide mouth 1 Pc GE-521 Wash Bottle 250 ml capacity 1 Pc GE-530 Pipette Glass, 5 ml capacity 1 Pc GE-600 Thermometer Range 0 – 50oC 1 Pc GE-679 Vacuum Manometer 4″ dia., 0-76 cn HG 1 Pc GE-680 Vacuum Pump Rotary pump 1 Pc Also required, but not part of this set: AG-218A Sieve No. 4 AG-250 Pan & Cover GE-150 Cent O-Gram Balance GE-174 Drying Oven",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Specific-Gravity-Vacuum-Method-SO-340A.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/specific-gravity-vacuum-method-2/"
+ },
+ {
+  "slug": "specific-gravity-heating-method",
+  "name": "Specific Gravity (Heating Method)",
+  "code": "SO-340",
+  "category": "soil",
+  "standards": [
+   "ASTM D-854",
+   "AASHTO T-100"
+  ],
+  "purpose": "For determining specific gravity of soil sample.",
+  "specs": {
+   "Dimension (l x w x h)": "40 x 40 x 40 cm",
+   "Gross Weight": "10 kg"
+  },
+  "components": [
+   {
+    "code": "GE-191",
+    "name": "Hot Plate",
+    "desc": "Electric, 220 V",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-237",
+    "name": "Asbestos Wire Gauze",
+    "desc": "15 cm x 15 cm",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-363",
+    "name": "Mixing Bowl",
+    "desc": "Stainless steel, 250 mm dia.",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-441",
+    "name": "Density Bottle",
+    "desc": "100 ml capacity",
+    "qty": "3 Pcs"
+   },
+   {
+    "code": "GE-473",
+    "name": "Funnel",
+    "desc": "Glass",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-521",
+    "name": "Wash Bottle",
+    "desc": "250 ml capacity",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 40 x 40 x 40 cm Gross Weight : 10 kg ASTM D-854 AASHTO T-100 For determining specific gravity of soil sample. GE-191 Hot Plate Electric, 220 V 1 Pc GE-237 Asbestos Wire Gauze 15 cm x 15 cm 1 Pc GE-363 Mixing Bowl Stainless steel, 250 mm dia. 1 Pc GE-441 Density Bottle 100 ml capacity 3 Pcs GE-473 Funnel Glass 1 Pc GE-521 Wash Bottle 250 ml capacity 1 Pc Also required, but not part of this set: AG-218A Sieve No. 4 AG-250 Pan & Cover GE-150 Cent O-Gram Balance GE-174 Drying Oven GE-452 Dessicator GE-749 Asbestos Gloves",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Specific-Gravity-Heating-Method.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/specific-gravity-heating-method/"
+ },
+ {
+  "slug": "sondir-hydraulic-10-ton",
+  "name": "SONDIR HYDRAULIC 10 TON",
+  "code": "SO-340A",
+  "category": "soil",
+  "standards": [],
+  "purpose": "",
+  "specs": {},
+  "components": [],
+  "descRaw": "SONDIR HYDRAULIC 10 TON The penetrometer can also be supplied in trailer mounted version or for installation in a sounding truck. The penetrometer 100 kN-TW, having a separate driving appliance and power unit, botj on a moveable frame for easy transport on the site, ensure a very convenient operation for a wide range of insitu investigation test. Characteristics : Max. driving capacity : 100 kN Max. pulling capacity : 140 kN Stroke of cylinder : 1175 mm Sounding speed : 2 cm/sec. Unloaded speeds : Upward : 12,5 cm/sec. Downwards : 12,5 cm/sec. Consist of : Hydraulic Driving Appliance 1 unit Engine/pump 8 kw petrol engine 1 unit Flexible hoses 1 set Control unit 1 set Anchoring tickets 4 pcs Sounding tubes 36/16 mm dia x 1000 mm, including pressure rod 25 pcs Tool box containing : Pressure gauges 0-16 x 100N 2 pcs Pressure gauges 0-120 x 100N 2 pcs Automatic safety valve 1 pc Jacket cones 2 pcs Friction jacket cones 2 pcs Friction reducer 1 pc Spares for petrol engine 1 pc Spares for hydraulic engine 1 pc Set of service tools 1 pc",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/SONDIR-HYDRAULIC-10-TON.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/sondir-hydraulic-10-ton/"
+ },
+ {
+  "slug": "sand-cone-test-set",
+  "name": "Sand Cone Test Set",
+  "code": "SO-400",
+  "category": "soil",
+  "standards": [
+   "ASTM D-1556",
+   "AASHTO T-191"
+  ],
+  "purpose": "For determining the density of compacted soil in place.",
+  "specs": {
+   "Dimension (l x w x h)": "70 x 70 x 50 cm",
+   "Gross Weight": "50 kg"
+  },
+  "components": [
+   {
+    "code": "SO-401",
+    "name": "Sand Cone Bottle",
+    "desc": "Plastic, 4 ltr cap. approx.",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-402",
+    "name": "Sand Cone Funnel",
+    "desc": "Seamless metal, turning stoper, 6 1/2″ dia. bottom, 1/2″ neck dia.",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-403",
+    "name": "Base Plate",
+    "desc": "Cast alumunium, 12″ x 12″",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-404",
+    "name": "Graduated Sand",
+    "desc": "Uncemented sand, passing # 10, retained # 60, 25 kg capacity",
+    "qty": "1 Zak"
+   },
+   {
+    "code": "GE-380",
+    "name": "Sample Can",
+    "desc": "Round can, tinned metal",
+    "qty": "6 Pcs"
+   },
+   {
+    "code": "GE-801",
+    "name": "Round Scoop",
+    "desc": "Cast alumunium",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-861",
+    "name": "Spoon",
+    "desc": "Stainless steel",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-871",
+    "name": "Trowel",
+    "desc": "Pointed type",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-880",
+    "name": "Chisel",
+    "desc": "Hardened type",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-900",
+    "name": "Rubber Mallet",
+    "desc": "Wooden handle",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 70 x 70 x 50 cm Gross Weight : 50 kg ASTM D-1556 AASHTO T-191 For determining the density of compacted soil in place. SO-401 Sand Cone Bottle Plastic, 4 ltr cap. approx. 1 Pc SO-402 Sand Cone Funnel Seamless metal, turning stoper, 6 1/2″ dia. bottom, 1/2″ neck dia. 1 Pc SO-403 Base Plate Cast alumunium, 12″ x 12″ 1 Pc SO-404 Graduated Sand Uncemented sand, passing # 10, retained # 60, 25 kg capacity 1 Zak GE-380 Sample Can Round can, tinned metal 6 Pcs GE-801 Round Scoop Cast alumunium 1 Pc GE-861 Spoon Stainless steel 1 Pc GE-871 Trowel Pointed type 1 Pc GE-880 Chisel Hardened type 1 Pc GE-900 Rubber Mallet Wooden handle 1 Pc Also required, but not part of this set: SO-450 Moisture Content Test Set GE-157 Heavy Duty Solution Balance GE-396 Glass Plate",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Sand-Cone-Test-Set.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/sand-cone-test-set/"
+ },
+ {
+  "slug": "sample-extruder",
+  "name": "Sample Extruder",
+  "code": "SO-140",
+  "category": "soil",
+  "standards": [],
+  "purpose": "For extruding soil speciment from 68 mm sampling tube, welded steel, screw type. Supplied without sampling tube.",
+  "specs": {},
+  "components": [],
+  "descRaw": "For extruding soil speciment from 68 mm sampling tube, welded steel, screw type. Supplied without sampling tube. Dimension (l x w x h): 125 x 15 x 25 cm Gross Weight: 45 kg Also required, but not part of this set: GE-380 Sample Can GE-840 Wire Saw",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Sample-Extruder.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/sample-extruder/"
+ },
+ {
+  "slug": "sample-extruder-2",
+  "name": "Sample Extruder",
+  "code": "SO-145",
+  "category": "soil",
+  "standards": [],
+  "purpose": "For extruding soil speciment from 68 mm sampling tube, welded steel, electric, 220 Volt, 750 Watt, 1 phase, Supplied without sampling tube.",
+  "specs": {},
+  "components": [],
+  "descRaw": "Dimension (l x w x h): 40 x 50 x 130 cm Gross Weight: 60 kg For extruding soil speciment from 68 mm sampling tube, welded steel, electric, 220 Volt, 750 Watt, 1 phase, Supplied without sampling tube. Also required, but not part of this set: GE-380 Sample Can GE-840 Wire Saw",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Sample-Extruder-so-145.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/sample-extruder-2/"
+ },
+ {
+  "slug": "proving-ring-penemometer",
+  "name": "Proving Ring Penemometer",
+  "code": "SO-270",
+  "category": "soil",
+  "standards": [],
+  "purpose": "For determining penetration resistance of soil layers.",
+  "specs": {
+   "Dimension (l x w x h)": "65 x 35 x 20 cm",
+   "Gross Weight": "10 kg"
+  },
+  "components": [
+   {
+    "code": "SO-271",
+    "name": "Penetration Rod",
+    "desc": "Round bar, 3/4″ dia., 51.5 cm/49 cm length with 5 cm increment lines.",
+    "qty": "2 Pcs"
+   },
+   {
+    "code": "SO-272",
+    "name": "Penetration Cone",
+    "desc": "Machined steel, hardened, plated, 1 sq. in cross section area, 30 o angle",
+    "qty": "2 Pcs"
+   },
+   {
+    "code": "SO-273",
+    "name": "Holder",
+    "desc": "Alumunium handle",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-274",
+    "name": "Carrying Case",
+    "desc": "Wooden case",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-730A",
+    "name": "Open End Wrench",
+    "desc": "Vanadium steel",
+    "qty": "2 Pcs"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 65 x 35 x 20 cm Gross Weight : 10 kg For determining penetration resistance of soil layers. SO-271 Penetration Rod Round bar, 3/4″ dia., 51.5 cm/49 cm length with 5 cm increment lines. 2 Pcs SO-272 Penetration Cone Machined steel, hardened, plated, 1 sq. in cross section area, 30oangle 2 Pcs SO-273 Holder Alumunium handle 1 Pc SO-274 Carrying Case Wooden case 1 Pc GE-101.1 Proving Ring 100 kg capacity 1 Set GE-730A Open End Wrench Vanadium steel 2 Pcs Also required, but not part of this set: SO-450 Moisture Content Test Set GE-390 Thin Box GE-965 Hudraulic Oil",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Proving-Ring-Penemometer.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/proving-ring-penemometer/"
+ },
+ {
+  "slug": "liquid-limit-test-set",
+  "name": "Liquid Limit Test Set",
+  "code": "SO-310",
+  "category": "soil",
+  "standards": [
+   "ASTM D-4318",
+   "AASHTO T-89"
+  ],
+  "purpose": "For determining liquit limit of soil sample.",
+  "specs": {
+   "Dimension (l x w x h)": "40 x 40 x 40 cm",
+   "Gross Weight": "7 kg"
+  },
+  "components": [
+   {
+    "code": "SO-311",
+    "name": "Liquid Limit Device",
+    "desc": "Hand operated, brass cup, hard rubber base",
+    "qty": "1 Set"
+   },
+   {
+    "code": "SO-312",
+    "name": "ASTM Grooving Tool",
+    "desc": "Machined steel, head gauge",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-313",
+    "name": "Cassagrande Grooving Tool",
+    "desc": "Brass plate",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-390",
+    "name": "Thin Box",
+    "desc": "Alumunium, 60 gr capacity",
+    "qty": "12 Pcs"
+   },
+   {
+    "code": "GE-396",
+    "name": "Glass Plate",
+    "desc": "Galss, 10 mm thick, 30 x 30 cm",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-402",
+    "name": "Graduated Cylinder",
+    "desc": "100 ml capacity",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-501",
+    "name": "Porcelain Dish",
+    "desc": "12 cm dia., 250 ml capacity",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-820",
+    "name": "Spatula",
+    "desc": "150 mm blade",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-825",
+    "name": "Scraper",
+    "desc": "100 mm blade",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 40 x 40 x 40 cm Gross Weight : 7 kg ASTM D-4318 AASHTO T-89 For determining liquit limit of soil sample. SO-311 Liquid Limit Device Hand operated, brass cup, hard rubber base 1 Set SO-312 ASTM Grooving Tool Machined steel, head gauge 1 Pc SO-313 Cassagrande Grooving Tool Brass plate 1 Pc GE-390 Thin Box Alumunium, 60 gr capacity 12 Pcs GE-396 Glass Plate Galss, 10 mm thick, 30 x 30 cm 1 Pc GE-402 Graduated Cylinder 100 ml capacity 1 Pc GE-501 Porcelain Dish 12 cm dia., 250 ml capacity 1 Pc GE-820 Spatula 150 mm blade 1 Pc GE-825 Scraper 100 mm blade 1 Pc Also required, but not part of this set: SO-450 Moisture Content Test Set AG-232A Sieve No. 40 AG-250 Pan & Cover GE-511 Mortar and Pastle GE-521 Wash Bottle",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Liquid-Limit-Test-Set.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/liquid-limit-test-set/"
+ },
+ {
+  "slug": "liquid-limit-device",
+  "name": "Liquid Limit Device",
+  "code": "SO-311B",
+  "category": "soil",
+  "standards": [
+   "ASTM D-4318",
+   "AASHTO T-89"
+  ],
+  "purpose": "",
+  "specs": {
+   "Dimension (l x w x h)": "40 x 40 x 40 cm",
+   "Gross Weight": "7 kg"
+  },
+  "components": [],
+  "descRaw": "Dimension (l x w x h) : 40 x 40 x 40 cm Gross Weight : 7 kg ASTM D-4318 AASHTO T-89 Electric, 220 V-AC, brass cup, hard rubber base, provided with counter.",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Liquid-Limit-Device.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/liquid-limit-device/"
+ },
+ {
+  "slug": "liquid-limit-device-2",
+  "name": "Liquid Limit Device",
+  "code": "SO-311A",
+  "category": "soil",
+  "standards": [
+   "ASTM D-4318",
+   "AASHTO T-89"
+  ],
+  "purpose": "",
+  "specs": {
+   "Dimension (l x w x h)": "40 x 40 x 40 cm",
+   "Gross Weight": "7 kg"
+  },
+  "components": [],
+  "descRaw": "Dimension (l x w x h) : 40 x 40 x 40 cm Gross Weight : 7 kg ASTM D-4318 AASHTO T-89 Hand operated, brass cup, hard rubber base, provided with counter.",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Liquid-Limit-Device-so-311a.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/liquid-limit-device-2/"
+ },
+ {
+  "slug": "laboratory-cbr-test-set",
+  "name": "Laboratory CBR Test Set",
+  "code": "SO-360 A",
+  "category": "soil",
+  "standards": [
+   "ASTM D-1883",
+   "AASHTO T-193"
+  ],
+  "purpose": "For determining the bearing ratio of soil.",
+  "specs": {
+   "Dimension (l x w x h)": "110 x 70 x 120 cm",
+   "Gross Weight": "200 kg"
+  },
+  "components": [
+   {
+    "code": "SO-361A",
+    "name": "Electrical Loading Machine",
+    "desc": "Electric, 220 V-AC, 1/2 HP, 1 Phase, speed 0.05″/min reversing switch, 10.000 lbs capacity",
+    "qty": "1 Set"
+   },
+   {
+    "code": "SO-362",
+    "name": "CBR Mold",
+    "desc": "Machined steel, 6″ i.d, 7″ weight, 2″ height of collar",
+    "qty": "3 Pcs"
+   },
+   {
+    "code": "SO-363",
+    "name": "Spacer Dish",
+    "desc": "Machined steel, 5 15/16″ dia., 2.416″ height",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-364",
+    "name": "Cutting Edge",
+    "desc": "Machined steel, sharp edge",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-365",
+    "name": "Circular Surcharge Weight",
+    "desc": "Machined steel, 5 7/8″ o.d., 2 1/8″ i.d, 5 lbs weight",
+    "qty": "3 Pcs"
+   },
+   {
+    "code": "SO-366",
+    "name": "Slotted Surcharge Weight",
+    "desc": "Machined steel, 5 7/8″ o.d., 2 1/8″ slotted width, 5 lbs weight",
+    "qty": "3 Pcs"
+   },
+   {
+    "code": "SO-354",
+    "name": "Modified Proctor Hammer",
+    "desc": "Machined steel, galvanized, 2″ dia., 18″ drop height, 10 lbs weight",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-369",
+    "name": "Filter Paper",
+    "desc": "6″ dia., 100 sheet/box",
+    "qty": "1 Box"
+   },
+   {
+    "code": "GE-131",
+    "name": "Dial Indicator",
+    "desc": "Range 0.01″ x 1″",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-303",
+    "name": "Square Pan",
+    "desc": "Galvanized steel, 65 x 65 x 7.5 cm",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-390",
+    "name": "Thin Box",
+    "desc": "Alumunium, 60 gr capacity",
+    "qty": "12 Pcs"
+   },
+   {
+    "code": "GE-405A",
+    "name": "Graduated Cylinder",
+    "desc": "Plastic, 1000 ml capacity",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-801",
+    "name": "Scoop",
+    "desc": "Cast Alumunium",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-871",
+    "name": "Trowel",
+    "desc": "Pointed Type",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-890",
+    "name": "Straight Edge",
+    "desc": "300 mm length",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 110 x 70 x 120 cm Gross Weight : 200 kg ASTM D-1883 AASHTO T-193 For determining the bearing ratio of soil. SO-361A Electrical Loading Machine Electric, 220 V-AC, 1/2 HP, 1 Phase, speed 0.05″/min reversing switch, 10.000 lbs capacity 1 Set SO-362 CBR Mold Machined steel, 6″ i.d, 7″ weight, 2″ height of collar 3 Pcs SO-363 Spacer Dish Machined steel, 5 15/16″ dia., 2.416″ height 1 Pc SO-364 Cutting Edge Machined steel, sharp edge 1 Pc SO-365 Circular Surcharge Weight Machined steel, 5 7/8″ o.d., 2 1/8″ i.d, 5 lbs weight 3 Pcs SO-366 Slotted Surcharge Weight Machined steel, 5 7/8″ o.d., 2 1/8″ slotted width, 5 lbs weight 3 Pcs SO-354 Modified Proctor Hammer Machined steel, galvanized, 2″ dia., 18″ drop height, 10 lbs weight 1 Pc SO-369 Filter Paper 6″ dia., 100 sheet/box 1 Box GE-101.6 Proving Ring 6.000 lbs capacity 1 Set GE-131 Dial Indicator Range 0.01″ x 1″ 1 Pc GE-303 Square Pan Galvanized steel, 65 x 65 x 7.5 cm 1 Pc GE-390 Thin Box Alumunium, 60 gr capacity 12 Pcs GE-405A Graduated Cylinder Plastic, 1000 ml capacity 1 Pc GE-801 Scoop Cast Alumunium 1 Pc GE-871 Trowel Pointed Type 1 Pc GE-890 Straight Edge 300 mm length 1 Pc Also required, but not part of this set: SO-355 Extruder SO-367 Swell Plate SO-368 Swell Tripod SO-450 Moisture Content Test Set AG-218A Sieve No. 4 GE-136 Dial Indicator GE-157 Heavy Duty Solution Balance GE-323 Rectangular Pan",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Laboratory-CBR-Test-Set.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/laboratory-cbr-test-set/"
+ },
+ {
+  "slug": "laboratory-cbr-test-set-2",
+  "name": "Laboratory CBR Test Set",
+  "code": "SO-360 B",
+  "category": "soil",
+  "standards": [
+   "ASTM D-1883",
+   "AASHTO T-193"
+  ],
+  "purpose": "For determining the bearing ratio of soil.",
+  "specs": {
+   "Dimension (l x w x h)": "110 x 70 x 70 cm",
+   "Gross Weight": "200 kg"
+  },
+  "components": [
+   {
+    "code": "SO-361B",
+    "name": "Mechanical Loading Machine",
+    "desc": "Steel frame, hand operated, two speeds, 10.000 lbs cap., 1.954″ piston dia.",
+    "qty": "1 Set"
+   },
+   {
+    "code": "SO-362",
+    "name": "CBR Mold",
+    "desc": "Machined steel, 6″ i.d, 7″ weight, 2″ height of collar",
+    "qty": "3 Pcs"
+   },
+   {
+    "code": "SO-363",
+    "name": "Spacer Dish",
+    "desc": "Machined steel, 5 15/16″ dia., 2.416″ height",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-364",
+    "name": "Cutting Edge",
+    "desc": "Machined steel, sharp edge",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-365",
+    "name": "Circular Surcharge Weight",
+    "desc": "Machined steel, 5 7/8″ o.d., 2 1/8″ i.d, 5 lbs weight",
+    "qty": "3 Pcs"
+   },
+   {
+    "code": "SO-366",
+    "name": "Slotted Surcharge Weight",
+    "desc": "Machined steel, 5 7/8″ o.d., 2 1/8″ slotted width, 5 lbs weight",
+    "qty": "3 Pcs"
+   },
+   {
+    "code": "SO-354",
+    "name": "Modified Proctor Hammer",
+    "desc": "Machined steel, galvanized, 2″ dia., 18″ drop height, 10 lbs weight",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-369",
+    "name": "Filter Paper",
+    "desc": "6″ dia., 100 sheet/box",
+    "qty": "1 Box"
+   },
+   {
+    "code": "GE-131",
+    "name": "Dial Indicator",
+    "desc": "Range 0.01″ x 1″",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-303",
+    "name": "Square Pan",
+    "desc": "Galvanized steel, 65 x 65 x 7.5 cm",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-390",
+    "name": "Thin Box",
+    "desc": "Alumunium, 60 gr capacity",
+    "qty": "12 Pcs"
+   },
+   {
+    "code": "GE-405A",
+    "name": "Graduated Cylinder",
+    "desc": "Plastic, 1000 ml capacity",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-801",
+    "name": "Scoop",
+    "desc": "Cast Alumunium",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-871",
+    "name": "Trowel",
+    "desc": "Pointed Type",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-890",
+    "name": "Straight Edge",
+    "desc": "300 mm length",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 110 x 70 x 70 cm Gross Weight : 200 kg ASTM D-1883 AASHTO T-193 For determining the bearing ratio of soil. SO-361B Mechanical Loading Machine Steel frame, hand operated, two speeds, 10.000 lbs cap., 1.954″ piston dia. 1 Set SO-362 CBR Mold Machined steel, 6″ i.d, 7″ weight, 2″ height of collar 3 Pcs SO-363 Spacer Dish Machined steel, 5 15/16″ dia., 2.416″ height 1 Pc SO-364 Cutting Edge Machined steel, sharp edge 1 Pc SO-365 Circular Surcharge Weight Machined steel, 5 7/8″ o.d., 2 1/8″ i.d, 5 lbs weight 3 Pcs SO-366 Slotted Surcharge Weight Machined steel, 5 7/8″ o.d., 2 1/8″ slotted width, 5 lbs weight 3 Pcs SO-354 Modified Proctor Hammer Machined steel, galvanized, 2″ dia., 18″ drop height, 10 lbs weight 1 Pc SO-369 Filter Paper 6″ dia., 100 sheet/box 1 Box GE-101.6 Proving Ring 6.000 lbs capacity 1 Set GE-131 Dial Indicator Range 0.01″ x 1″ 1 Pc GE-303 Square Pan Galvanized steel, 65 x 65 x 7.5 cm 1 Pc GE-390 Thin Box Alumunium, 60 gr capacity 12 Pcs GE-405A Graduated Cylinder Plastic, 1000 ml capacity 1 Pc GE-801 Scoop Cast Alumunium 1 Pc GE-871 Trowel Pointed Type 1 Pc GE-890 Straight Edge 300 mm length 1 Pc Also required, but not part of this set: SO-355 Extruder SO-367 Swell Plate SO-368 Swell Tripod SO-450 Moisture Content Test Set AG-218A Sieve No. 4 GE-136 Dial Indicator GE-157 Heavy Duty Solution Balance GE-323 Rectangular Pan",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Laboratory-CBR-Test-Set-so-360b.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/laboratory-cbr-test-set-2/"
+ },
+ {
+  "slug": "hand-bor",
+  "name": "Hand Bor",
+  "code": "SO-110A",
+  "category": "soil",
+  "standards": [],
+  "purpose": "",
+  "specs": {},
+  "components": [
+   {
+    "code": "SO-111",
+    "name": "Drilling Rod",
+    "desc": "Solid bar, 1mtr length, 1 1/4″ dia",
+    "qty": "10 Pcs"
+   },
+   {
+    "code": "SO-112",
+    "name": "Iwan Type Auger",
+    "desc": "Welded steel, two radial blades, 4″ dia",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-113",
+    "name": "Straight Chopping Auger",
+    "desc": "Steel bar, hardened tip, 45 mm width",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-114",
+    "name": "T-Piece",
+    "desc": "Welded steel",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-115",
+    "name": "Tube Adaptor",
+    "desc": "Machined steel, with 3 clamping bolts",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-116",
+    "name": "Turning Rod",
+    "desc": "Machined steel, 1 1/4″ dia, 60 cm length",
+    "qty": "2 Pcs"
+   },
+   {
+    "code": "SO-117",
+    "name": "Sampling Tube",
+    "desc": "68 mm dia, 40 cm length with 3 bolt holes",
+    "qty": "10 Pcs"
+   },
+   {
+    "code": "SO-118",
+    "name": "Rod Head",
+    "desc": "Hardened, machined steel, 2 1/2″ dia",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-119",
+    "name": "Parafin",
+    "desc": "�",
+    "qty": "2 Kg"
+   },
+   {
+    "code": "SO-120",
+    "name": "Vertical Guide",
+    "desc": "Machined Steel",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-735A",
+    "name": "Allen Key",
+    "desc": "Hardened Steel, 1/4″",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-739",
+    "name": "Pipe Wrench",
+    "desc": "24″ length",
+    "qty": "2 Pcs"
+   },
+   {
+    "code": "GE-902",
+    "name": "Hammer",
+    "desc": "5 kg weight",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-920",
+    "name": "Steel Wire Brush",
+    "desc": "Wooden Handle",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h): 105 x 60 x 60 cm Gross Weight: 130 kg Drilling for soil sampling preparation. SO-111 Drilling Rod Solid bar, 1mtr length, 1 1/4″ dia 10 Pcs SO-112 Iwan Type Auger Welded steel, two radial blades, 4″ dia 1 Pc SO-113 Straight Chopping Auger Steel bar, hardened tip, 45 mm width 1 Pc SO-114 T-Piece Welded steel 1 Pc SO-115 Tube Adaptor Machined steel, with 3 clamping bolts 1 Pc SO-116 Turning Rod Machined steel, 1 1/4″ dia, 60 cm length 2 Pcs SO-117 Sampling Tube 68 mm dia, 40 cm length with 3 bolt holes 10 Pcs SO-118 Rod Head Hardened, machined steel, 2 1/2″ dia 1 Pc SO-119 Parafin � 2 Kg SO-120 Vertical Guide Machined Steel 1 Pc GE-735A Allen Key Hardened Steel, 1/4″ 1 Pc GE-739 Pipe Wrench 24″ length 2 Pcs GE-902 Hammer 5 kg weight 1 Pc GE-920 Steel Wire Brush Wooden Handle 1 Pc Also Required, but not part of this set: SO-140 Sample Extruder CO-473 Ladle GE-222 Butane Field Heater GE-363 Mixing Bowl",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Hand-Bor.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/hand-bor/"
+ },
+ {
+  "slug": "dutch-cone-penetrometer",
+  "name": "Dutch Cone Penetrometer",
+  "code": "SO-210",
+  "category": "soil",
+  "standards": [
+   "ASTM D-3441 For determining cone resistance and friction resistance of soil layers."
+  ],
+  "purpose": "",
+  "specs": {
+   "Dimension (l x w x h)": "220 x 120 x 80 cm",
+   "Gross Weight": "500 kg"
+  },
+  "components": [
+   {
+    "code": "SO-211",
+    "name": "Press-in Apparatus",
+    "desc": "Steel construction, manually operated 5 tons capacity.",
+    "qty": "1 Set"
+   },
+   {
+    "code": "SO-202A",
+    "name": "Sounding Rod",
+    "desc": "Machined steel, 36 mm o.d., 1 mtr effective length, tappered thread",
+    "qty": "20 Pcs"
+   },
+   {
+    "code": "SO-203",
+    "name": "Plunger Rod",
+    "desc": "Round bar, 15 mm dia, 1 mtr length.",
+    "qty": "20 Pcs"
+   },
+   {
+    "code": "SO-204",
+    "name": "Adaptor",
+    "desc": "�",
+    "qty": "�"
+   },
+   {
+    "code": "SO-205",
+    "name": "Spiral Anchor",
+    "desc": "�",
+    "qty": "�"
+   },
+   {
+    "code": "SO-206A",
+    "name": "Mantel cone",
+    "desc": "Precision machined steel, hardened, tappered thread, 60 o angle, 35.7 mm dia.",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-207A",
+    "name": "Friction cone",
+    "desc": "Precision machined steel, hardened, with friction jacket, tappered thread, 60 o angle, 35.7 mm dia.",
+    "qty": "�"
+   },
+   {
+    "code": "SO-208",
+    "name": "Wrenches Set",
+    "desc": "Pile wrench (2), adjustable wrench (1), spanner wrench (1), allen key (1), screw driver (1), oil can (1), steel brush (1), piston wrench (1), seals tape (2), oil seals (2), steel box (1)",
+    "qty": "1 Set"
+   },
+   {
+    "code": "SO-219",
+    "name": "Fasten Press",
+    "desc": "Beam Cannal",
+    "qty": "�"
+   },
+   {
+    "code": "GE-671",
+    "name": "Manometer",
+    "desc": "60 kg/cm 2 capacity",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-675",
+    "name": "Manometer",
+    "desc": "500 kg/cm 2 capacity",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 220 x 120 x 80 cm Gross Weight : 500 kg ASTM D-3441 For determining cone resistance and friction resistance of soil layers. SO-211 Press-in Apparatus Steel construction, manually operated 5 tons capacity. 1 Set SO-202A Sounding Rod Machined steel, 36 mm o.d., 1 mtr effective length, tappered thread 20 Pcs SO-203 Plunger Rod Round bar, 15 mm dia, 1 mtr length. 20 Pcs SO-204 Adaptor � � Consist of SO-204.1 Push Adaptor Machined steel 1 Pc SO-204.2 Pull Adaptor Machined steel 1 Pc SO-205 Spiral Anchor � � Consist of SO-205.1 Spiral Anchor Machined steel, elded 1.5 mtr length 4 Pcs SO-205.2 Handle and T-piece Machined steel, welded 1 Set SO-206A Mantel cone Precision machined steel, hardened, tappered thread, 60o angle, 35.7 mm dia. 1 Pc SO-207A Friction cone Precision machined steel, hardened, with friction jacket, tappered thread, 60o angle, 35.7 mm dia. � SO-208 Wrenches Set Pile wrench (2), adjustable wrench (1), spanner wrench (1), allen key (1), screw driver (1), oil can (1), steel brush (1), piston wrench (1), seals tape (2), oil seals (2), steel box (1) 1 Set SO-219 Fasten Press Beam Cannal � Consist of SO-209.1 Long Fasten Press 1.8 mtr length, 12 cm width 2 Pcs SO-209.2 Short Fasten Press 1.2 mtr length, 15 cm width 2 Pcs GE-671 Manometer 60 kg/cm2 capacity 1 Pc GE-675 Manometer 500 kg/cm2 capacity 1 Pc Also required, but not part of this set: GE-721 Levels GE-748 Leather Gloves GE-897 Roll Meter GE-965 Hydraulic Oil",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Dutch-Cone-Penetrometer.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/dutch-cone-penetrometer/"
+ },
+ {
+  "slug": "dutch-cone-penetrometer-2",
+  "name": "Dutch Cone Penetrometer",
+  "code": "SO-200",
+  "category": "soil",
+  "standards": [
+   "ASTM D-3441 For determining cone resistance and friction resistance of soil layers."
+  ],
+  "purpose": "",
+  "specs": {},
+  "components": [
+   {
+    "code": "SO-201",
+    "name": "Press-in Apparatus",
+    "desc": "Steel construction, manually operated 2,5 tons capacity",
+    "qty": "1 Set"
+   },
+   {
+    "code": "SO-202A",
+    "name": "Sounding Rod",
+    "desc": "Machined steel, 36 mm o.d., 1 mtr effective length, tappered thread",
+    "qty": "20 Pcs"
+   },
+   {
+    "code": "SO-203",
+    "name": "Plunger Rod",
+    "desc": "Round bar, 15 mm dia, 1 mtr length",
+    "qty": "20 Pcs"
+   },
+   {
+    "code": "SO-206A",
+    "name": "Mantel cone",
+    "desc": "Precision machined steel, hardened, tappered thread, 60 o angle, 35.7 mm dia.",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-207A",
+    "name": "Friction cone",
+    "desc": "Precision machined steel, hardened, with friction jacket, tappered thread, 60 o angle, 35.7 mm dia.",
+    "qty": "�"
+   },
+   {
+    "code": "SO-208",
+    "name": "Wrenches Set",
+    "desc": "Pile wrench (2), adjustable wrench (1), spanner wrench (1), allen key (1), screw driver (1), oil can (1), steel brush (1), piston wrench (1), seals tape (2), oil seals (2), steel box (1)",
+    "qty": "1 Set"
+   },
+   {
+    "code": "SO-209",
+    "name": "Fasten Press",
+    "desc": "Beam Cannal",
+    "qty": "�"
+   },
+   {
+    "code": "GE-671",
+    "name": "Manometer",
+    "desc": "60 kg/cm 2 capacity",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-673",
+    "name": "Manometer",
+    "desc": "250 kg/cm 2 capacity",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h): 220 x 120 x 80 cm Gross Weight: 460 kg ASTM D-3441 For determining cone resistance and friction resistance of soil layers. SO-201 Press-in Apparatus Steel construction, manually operated 2,5 tons capacity 1 Set SO-202A Sounding Rod Machined steel, 36 mm o.d., 1 mtr effective length, tappered thread 20 Pcs SO-203 Plunger Rod Round bar, 15 mm dia, 1 mtr length 20 Pcs SO-204 Adaptor Consist of SO-204.1 Push Adaptor Machined steel 1 Pc SO-204.2 Pull Adaptor Machined steel 1 Pc SO-205 Spiral Anchor Consist of SO-205.1 Spiral Anchor Machined steel, elded 1.5 mtr length 4 Pcs SO-205.2 Handle and T-piece Machined steel, welded 1 Set SO-206A Mantel cone Precision machined steel, hardened, tappered thread, 60o angle, 35.7 mm dia. 1 Pc SO-207A Friction cone Precision machined steel, hardened, with friction jacket, tappered thread, 60o angle, 35.7 mm dia. � SO-208 Wrenches Set Pile wrench (2), adjustable wrench (1), spanner wrench (1), allen key (1), screw driver (1), oil can (1), steel brush (1), piston wrench (1), seals tape (2), oil seals (2), steel box (1) 1 Set SO-209 Fasten Press Beam Cannal � Consist of SO-209.1 Long Fasten Press 1.5 mtr length, 8 cm width 2 Pcs SO-209.2 Short Fasten Press 1 mtr length, 12 cm width 2 Pcs GE-671 Manometer 60 kg/cm2 capacity 1 Pc GE-673 Manometer 250 kg/cm2 capacity 1 Pc Also required, but not part of this set: GE-721 Levels GE-748 Leather Gloves GE-897 Roll Meter GE-965 Hydraulic Oil",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Dutch-Cone-Penetrometer-so-200.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/dutch-cone-penetrometer-2/"
+ },
+ {
+  "slug": "direct-shear-test-set",
+  "name": "Direct Shear Test Set",
+  "code": "SO-525",
+  "category": "soil",
+  "standards": [
+   "ASTM D-3080",
+   "AASHTO T-236"
+  ],
+  "purpose": "For determining shearing resistance of soil sample.",
+  "specs": {
+   "Dimension (l x w x h)": "130 x 50 x 130 cm",
+   "Gross Weight": "125 kg"
+  },
+  "components": [
+   {
+    "code": "SO-527",
+    "name": "Shear Box",
+    "desc": "Cast alumunium box, 63.5 mm sample dia., porous stone, loading cap.",
+    "qty": "1 Set"
+   },
+   {
+    "code": "SO-523",
+    "name": "Loads",
+    "desc": "Slotted, machined steel, galvanized",
+    "qty": ""
+   },
+   {
+    "code": "SO-524",
+    "name": "Sample Tube",
+    "desc": "Machine steel, 63.5 mm dia., galvanized, with extruder",
+    "qty": "1 Set"
+   },
+   {
+    "code": "GE-135",
+    "name": "Dial Indicator",
+    "desc": "Range 10.0 mm x 0.01 mm",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-136",
+    "name": "Dial Indicator",
+    "desc": "Range 20.0 mm x 0.01 mm",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-840",
+    "name": "Wire Saw",
+    "desc": "10 cm length approx.",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 130 x 50 x 130 cm Gross Weight : 125 kg ASTM D-3080 AASHTO T-236 For determining shearing resistance of soil sample. SO-526 Loading MAchine Consist of : SO-526.1 Frame Welded steel frame hand operated 1 Pc SO-526.2 Loading Hanger Machined steel, galvanized, supplied without load 2 Pc SO-527 Shear Box Cast alumunium box, 63.5 mm sample dia., porous stone, loading cap. 1 Set SO-523 Loads Slotted, machined steel, galvanized Consist of : SO-523.1 Load 3167 gr weight 2 Pcs SO-523.2 Load 6334 gr weight 1 Pc SO-524 Sample Tube Machine steel, 63.5 mm dia., galvanized, with extruder 1 Set GE-101.1 Proving Ring 100 kg capacity 1 Pc GE-135 Dial Indicator Range 10.0 mm x 0.01 mm 1 Pc GE-136 Dial Indicator Range 20.0 mm x 0.01 mm 1 Pc GE-840 Wire Saw 10 cm length approx. 1 Pc Also required, but not part of this set: SO-450Moisture Content Test Set GE-521 Wash Bottle GE-700 Stop Watch GE-710 Vernier Caliper GE-820 Spatula",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Direct-Shear-Test-Set.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/direct-shear-test-set/"
+ },
+ {
+  "slug": "consolidation-test-set",
+  "name": "Consolidation Test Set",
+  "code": "SO-515",
+  "category": "soil",
+  "standards": [
+   "ASTM D-2435",
+   "AASHTO T-216"
+  ],
+  "purpose": "For determining the rate and magnitude of consolidation of soil when it is restrained laterally, loadded and drain axially.",
+  "specs": {
+   "Dimension (l x w x h)": "80 x 80 x 150 cm",
+   "Gross Weight": "130 kg"
+  },
+  "components": [
+   {
+    "code": "SO-517",
+    "name": "Consolidometer",
+    "desc": "Brass, 50.5 mm sample dia., porous stone, loading cap.",
+    "qty": "2 Set"
+   },
+   {
+    "code": "SO-518",
+    "name": "Loads",
+    "desc": "Slotted, machined steel",
+    "qty": ""
+   },
+   {
+    "code": "SO-519",
+    "name": "Sample Tubes",
+    "desc": "Machine steel, 50.5 mm dia., galvanized, with extruder",
+    "qty": "1 Set"
+   },
+   {
+    "code": "GE-135",
+    "name": "Dial Indicator",
+    "desc": "Range 10.0 mm x 0.01 mm",
+    "qty": "2 Pcs"
+   },
+   {
+    "code": "GE-840",
+    "name": "Wire Saw",
+    "desc": "10 cm length approx.",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 80 x 80 x 150 cm Gross Weight : 130 kg ASTM D-2435 AASHTO T-216 For determining the rate and magnitude of consolidation of soil when it is restrained laterally, loadded and drain axially. SO-516 Consolidation Frame Consist of : SO-516.1 Frame Cast alumunium, two test unit 1 Set SO-516.2 Loading Set Three alternative lever arm 1:9, 1:10, 1:11 2 Set SO-517 Consolidometer Brass, 50.5 mm sample dia., porous stone, loading cap. 2 Set SO-518 Loads Slotted, machined steel Consist of : SO-518.1 Load 500 gr 4 Pcs SO-518.2 Load 1000 gr 2 Pcs SO-518.3 Load 2000 gr 2 Pcs SO-518.4 Load 4000 gr 2 Pcs SO-518.5 Load 8000 gr 2 Pcs SO-519 Sample Tubes Machine steel, 50.5 mm dia., galvanized, with extruder 1 Set GE-135 Dial Indicator Range 10.0 mm x 0.01 mm 2 Pcs GE-840 Wire Saw 10 cm length approx. 1 Pc Also required, but not part of this set: SO-450 Moisture Content Test Set GE-521 Wash Bottle GE-700 Stop Watch GE-710 Vernier Caliper GE-820 Spatula",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Consolidation-Test-Set.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/consolidation-test-set/"
+ },
+ {
+  "slug": "compaction-test-set",
+  "name": "Compaction Test Set",
+  "code": "SO-350",
+  "category": "soil",
+  "standards": [
+   "ASTM D-698 / D-1557",
+   "AASHTO T-99 / T-180"
+  ],
+  "purpose": "For determining moisture – dnesity relationship.",
+  "specs": {
+   "Dimension (l x w x h)": "62 x 62 x 40 cm",
+   "Gross Weight": "120 kg"
+  },
+  "components": [
+   {
+    "code": "SO-351",
+    "name": "Standard Proctor Mold",
+    "desc": "Machined steel, galvanized, 4″ i.d., 4.584″ height, 2″ height of collar",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-352",
+    "name": "Standard Proctor Mold",
+    "desc": "Machined steel, galvanized, 6″ i.d., 4.584″ height, 2″ height of collar",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-353",
+    "name": "Standard Proctor Hammer",
+    "desc": "Machined steel, galvanized, 2″ i.d., 12″ drop height, 5,5 lbs weight",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-354",
+    "name": "Standard Proctor Hammer",
+    "desc": "Machined steel, galvanized, 2″ i.d., 18″ drop height, 10 lbs weight",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "SO-355",
+    "name": "Extruder",
+    "desc": "Steel frame, hydraulic jack",
+    "qty": "1 Set"
+   },
+   {
+    "code": "GE-303",
+    "name": "Square Pan",
+    "desc": "Galvanized steel, l 65 x 65 x 7.5 cm",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-390",
+    "name": "Thin Box",
+    "desc": "Alumunium, 60 gr capacity",
+    "qty": "12 Pcs"
+   },
+   {
+    "code": "GE-405A",
+    "name": "Graduated Cylinder",
+    "desc": "Plastic, 1.000 ml capacity",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-801",
+    "name": "Scoop",
+    "desc": "Cast Alumunium",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-871",
+    "name": "Trowel",
+    "desc": "Pointed type",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-890",
+    "name": "Straight Edge",
+    "desc": "30 cm length",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-900",
+    "name": "Rubber Mallet",
+    "desc": "Wooden handle",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-920",
+    "name": "Steel Wiire Brush",
+    "desc": "Wooden handle",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 62 x 62 x 40 cm Gross Weight : 120 kg ASTM D-698 / D-1557 AASHTO T-99 / T-180 For determining moisture – dnesity relationship. SO-351 Standard Proctor Mold Machined steel, galvanized, 4″ i.d., 4.584″ height, 2″ height of collar 1 Pc SO-352 Standard Proctor Mold Machined steel, galvanized, 6″ i.d., 4.584″ height, 2″ height of collar 1 Pc SO-353 Standard Proctor Hammer Machined steel, galvanized, 2″ i.d., 12″ drop height, 5,5 lbs weight 1 Pc SO-354 Standard Proctor Hammer Machined steel, galvanized, 2″ i.d., 18″ drop height, 10 lbs weight 1 Pc SO-355 Extruder Steel frame, hydraulic jack 1 Set GE-303 Square Pan Galvanized steel, l 65 x 65 x 7.5 cm 1 Pc GE-390 Thin Box Alumunium, 60 gr capacity 12 Pcs GE-405A Graduated Cylinder Plastic, 1.000 ml capacity 1 Pc GE-801 Scoop Cast Alumunium 1 Pc GE-871 Trowel Pointed type 1 Pc GE-890 Straight Edge 30 cm length 1 Pc GE-900 Rubber Mallet Wooden handle 1 Pc GE-920 Steel Wiire Brush Wooden handle 1 Pc",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Compaction-Test-Set.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/compaction-test-set/"
+ },
+ {
+  "slug": "wooden-sieve",
+  "name": "Wooden Sieve",
+  "code": "AG-404 / AG-492",
+  "category": "aggregate",
+  "standards": [],
+  "purpose": "For determining grain size distribution of soil particles or sand / gravel. Stainless steel frame 8″ dia.",
+  "specs": {
+   "Dimension (l x w x h)": "22 x 22 x 6.5 cm",
+   "Gross Weight": "0.75 kg"
+  },
+  "components": [],
+  "descRaw": "Dimension (l x w x h) : 22 x 22 x 6.5 cm Gross Weight : 0.75 kg For determining grain size distribution of soil particles or sand / gravel. Stainless steel frame 8″ dia. AG-400 A Wooden Sieve 4″ Mesh 101.6 opening AG-401 A Wooden Sieve 3 1/2″ Mesh 88.9 mm opening AG-402 A Wooden Sieve 3″ Mesh 76.2 mm opening AG-403 A Wooden Sieve 2 1/2″ Mesh 62.5 mm opening AG-404 A Wooden Sieve 2″ Mesh 50.8 mm opening AG-405 A Wooden Sieve 1 3/4″ Mesh 44.4 mm opening AG-406 A Wooden Sieve 1 1/2″ Mesh 38.1 mm opening AG-407 A Wooden Sieve 1 1/4″ Mesh 31.7 mm opening AG-408 A Wooden Sieve 1″ Mesh 25.4 mm opening AG-409 A Wooden Sieve 7/8″ Mesh 22.2 mm opening AG-410 A Wooden Sieve 3/4″ Mesh 19.0 mm opening AG-411 A Wooden Sieve 5/8″ Mesh 15.8 mm opening AG-412 A Wooden Sieve 1/2″ Mesh 12.7 mm opening AG-413 A Wooden Sieve 7/16″ Mesh 11.1 mm opening AG-414 A Wooden Sieve 3/8″ Mesh 9.5 mm opening AG-415 A Wooden Sieve 5/16″ Mesh 7.9 mm opening AG-416 A Wooden Sieve 1/4″ Mesh 6.3 mm opening AG-418 A Wooden Sieve # 4 Mesh 4.75 mm opening",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Wooden-Sieve.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/wooden-sieve/"
+ },
+ {
+  "slug": "specific-gravity-absorption-of-coarse-aggregate-test-set",
+  "name": "Specific Gravity & Absorption of Coarse Aggregate Test Set",
+  "code": "AG-825",
+  "category": "aggregate",
+  "standards": [
+   "ASTM C-127",
+   "AASHTO T-85"
+  ],
+  "purpose": "For determining specific gravity and water absorption of coarse aggregate.",
+  "specs": {
+   "Dimension (l x w x h)": "85 x 50 x 130 cm",
+   "Gross Weight": "60 kg"
+  },
+  "components": [
+   {
+    "code": "GE-157",
+    "name": "Heavy Duty Solution Balance",
+    "desc": "20 kg capacity, 1 gr sensitivity supplied complete with weights.",
+    "qty": "1 Set"
+   },
+   {
+    "code": "AG-822",
+    "name": "Sample Basket",
+    "desc": "# 8 mesh, 200 mm dia., 200 mm height.",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 85 x 50 x 130 cm Gross Weight : 60 kg ASTM C-127 AASHTO T-85 For determining specific gravity and water absorption of coarse aggregate. AG-825 Dunagan Balance Consist of : AG-826.1 Mounting Table Welded steel table, elevated container support. 1 Set AG-826.2 Water Container Galvanized container, 20 ltr capacity. 1 Pc GE-157 Heavy Duty Solution Balance 20 kg capacity, 1 gr sensitivity supplied complete with weights. 1 Set AG-822 Sample Basket # 8 mesh, 200 mm dia., 200 mm height. 1 Pc Also required, but not part of this set : AG-105 Sample Splitter GE-174 Drying Oven GE-303 Square Pan GE-750 Quartering Canvas GE-801 Scoop",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Specific-Gravity-Absorption-of-Coarse-Aggregate-Test-Set.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/specific-gravity-absorption-of-coarse-aggregate-test-set/"
+ },
+ {
+  "slug": "sieve-shaker",
+  "name": "Sieve Shaker",
+  "code": "AG-510",
+  "category": "aggregate",
+  "standards": [],
+  "purpose": "",
+  "specs": {
+   "Dimension (l x w x h)": "50 x 50 x 100 cm",
+   "Gross Weight": "50 kg"
+  },
+  "components": [],
+  "descRaw": "Dimension (l x w x h) : 50 x 50 x 100 cm Gross Weight : 50 kg Hand operated, steel box, cast alumunium pulley, 8″ sieve dia., 8 sieve capacity, supplied without sieve/pan & cover.",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Sieve-Shaker.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/sieve-shaker/"
+ },
+ {
+  "slug": "sieve-shaker-2",
+  "name": "Sieve Shaker",
+  "code": "AG-515 / AG-250 / AG-XXX",
+  "category": "aggregate",
+  "standards": [],
+  "purpose": "",
+  "specs": {
+   "Dimension (l x w x h)": "50 x 50 x 100 cm",
+   "Gross Weight": "55 kg"
+  },
+  "components": [],
+  "descRaw": "Dimension (l x w x h) : 50 x 50 x 100 cm Gross Weight : 55 kg Electric, 220 V-AC, 200 Watt, steel base, cast alumunium pulley, 8″ sieve dia., 8 sieve capacity, supplied without sieve/pan & cover.",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Sieve-Shaker-ag-515.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/sieve-shaker-2/"
+ },
+ {
+  "slug": "sand-equivalent-test-set",
+  "name": "Sand Equivalent Test Set",
+  "code": "AG-600",
+  "category": "aggregate",
+  "standards": [
+   "ASTM D-2419",
+   "AASHTO T-176"
+  ],
+  "purpose": "For indicating relative proportion of clay like material and fine dust in granular soil or graded aggregate.",
+  "specs": {
+   "Dimension (l x w x h)": "70 x 50 x 20 cm",
+   "Gross Weight": "20 kg"
+  },
+  "components": [
+   {
+    "code": "AG-601",
+    "name": "Graduated Cylinder",
+    "desc": "Transparent fibre glass, 1 1/4″ i.d, 1 1/2″ o.d 17″ height, with scale.",
+    "qty": "2 Pcs"
+   },
+   {
+    "code": "AG-602",
+    "name": "Stoper Assembly",
+    "desc": "Rubber Stoper, irrigation tube, hose, sypon.",
+    "qty": "1 Set"
+   },
+   {
+    "code": "AG-603",
+    "name": "Weight Foot Assembly",
+    "desc": "Machine steel, galvanized, 1000 gr weight, sand reading indicator.",
+    "qty": "1 Set"
+   },
+   {
+    "code": "AG-604",
+    "name": "Stock Solution",
+    "desc": "Calcium cloride, glyserin and formaldehyde solution. Supplied in a plastic container (1 ltr).",
+    "qty": "1 Btl"
+   },
+   {
+    "code": "AG-605",
+    "name": "Carrying Case",
+    "desc": "Wooden case with handle",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-390",
+    "name": "Thin Box",
+    "desc": "Alumunium 60 gr capacity",
+    "qty": "2 Pcs"
+   },
+   {
+    "code": "GE-470",
+    "name": "Funnel",
+    "desc": "Plastic, narrow mouth",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 70 x 50 x 20 cm Gross Weight : 20 kg ASTM D-2419 AASHTO T-176 For indicating relative proportion of clay like material and fine dust in granular soil or graded aggregate. AG-601 Graduated Cylinder Transparent fibre glass, 1 1/4″ i.d, 1 1/2″ o.d 17″ height, with scale. 2 Pcs AG-602 Stoper Assembly Rubber Stoper, irrigation tube, hose, sypon. 1 Set AG-603 Weight Foot Assembly Machine steel, galvanized, 1000 gr weight, sand reading indicator. 1 Set AG-604 Stock Solution Calcium cloride, glyserin and formaldehyde solution. Supplied in a plastic container (1 ltr). 1 Btl AG-605 Carrying Case Wooden case with handle 1 Pc GE-390 Thin Box Alumunium 60 gr capacity 2 Pcs GE-470 Funnel Plastic, narrow mouth 1 Pc Also required, but not part of this set : AG-218A Sieve No. 4 AG-250 Pan & Cover GE-747Rubber Gloves",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Sand-Equivalent-Test-Set.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/sand-equivalent-test-set/"
+ },
+ {
+  "slug": "sample-splitter",
+  "name": "Sample Splitter",
+  "code": "AG-104",
+  "category": "aggregate",
+  "standards": [],
+  "purpose": "For deviding dry material such as gravel and sand.",
+  "specs": {},
+  "components": [
+   {
+    "code": "AG-100",
+    "name": "Sample Splitter",
+    "desc": "Stainless steel, chute width 1/2″, 12 holes, supplied complete with scoop and pans.",
+    "qty": ""
+   },
+   {
+    "code": "AG-101",
+    "name": "Sample Splitter",
+    "desc": "Stainless steel, chute width 3/2″, 12 holes, supplied complete with scoop and pans.",
+    "qty": ""
+   },
+   {
+    "code": "AG-102",
+    "name": "Sample Splitter",
+    "desc": "Stainless steel, chute width 1″, 12 holes, supplied complete with scoop and pans.",
+    "qty": ""
+   },
+   {
+    "code": "AG-103",
+    "name": "Sample Splitter",
+    "desc": "Stainless steel, chute width 1-1/2″, 8 holes, supplied complete with scoop and pans.",
+    "qty": ""
+   },
+   {
+    "code": "AG-104",
+    "name": "Sample Splitter",
+    "desc": "Stainless steel, chute width 2″, 8 holes, supplied complete with scoop and pans.",
+    "qty": ""
+   },
+   {
+    "code": "AG-105",
+    "name": "Sample Splitter",
+    "desc": "Stainless steel, chute width 2-1/2″, 8 holes, supplied complete with scoop and pans.",
+    "qty": ""
+   },
+   {
+    "code": "AG-106",
+    "name": "Sample Splitter",
+    "desc": "Stainless steel, chute width 3″, 8 holes, supplied complete with scoop and pans.",
+    "qty": ""
+   }
+  ],
+  "descRaw": "For deviding dry material such as gravel and sand. AG-100 Sample Splitter Stainless steel, chute width 1/2″, 12 holes, supplied complete with scoop and pans. AG-101 Sample Splitter Stainless steel, chute width 3/2″, 12 holes, supplied complete with scoop and pans. AG-102 Sample Splitter Stainless steel, chute width 1″, 12 holes, supplied complete with scoop and pans. AG-103 Sample Splitter Stainless steel, chute width 1-1/2″, 8 holes, supplied complete with scoop and pans. AG-104 Sample Splitter Stainless steel, chute width 2″, 8 holes, supplied complete with scoop and pans. AG-105 Sample Splitter Stainless steel, chute width 2-1/2″, 8 holes, supplied complete with scoop and pans. AG-106 Sample Splitter Stainless steel, chute width 3″, 8 holes, supplied complete with scoop and pans.",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Sample-Splitter.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/sample-splitter/"
+ },
+ {
+  "slug": "precission-sample-splitter",
+  "name": "Precission Sample Splitter",
+  "code": "AG-122",
+  "category": "aggregate",
+  "standards": [],
+  "purpose": "",
+  "specs": {
+   "Dimension (l x w x h)": "50 x 50 x 50 cm",
+   "Gross Weight": "10 kg"
+  },
+  "components": [],
+  "descRaw": "Dimension (l x w x h) : 50 x 50 x 50 cm Gross Weight : 10 kg Stainless steel, chute width 1/4″ x 32 holes, supplied complete with scoop and pans.",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Precission-Sample-Splitter.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/precission-sample-splitter/"
+ },
+ {
+  "slug": "organic-impurities-test-set",
+  "name": "Organic Impurities Test Set",
+  "code": "AG-910",
+  "category": "aggregate",
+  "standards": [
+   "ASTM C-40",
+   "AASHTO T-21"
+  ],
+  "purpose": "For an approximate determination of organic compound in sand.",
+  "specs": {
+   "Dimension (l x w x h)": "25 x 25 x 25 cm",
+   "Gross Weight": "8 kg"
+  },
+  "components": [
+   {
+    "code": "AG-911",
+    "name": "Glass Bottle",
+    "desc": "350 ml cap., graduated glass with stoper",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "AG-912",
+    "name": "Stock Solution",
+    "desc": "Sodium hydroxide solution (NaOH), 1 litre",
+    "qty": "1 Btl"
+   },
+   {
+    "code": "AG-913",
+    "name": "Standard Colour Chart",
+    "desc": "5 Standard colour",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 25 x 25 x 25 cm Gross Weight : 8 kg ASTM C-40 AASHTO T-21 For an approximate determination of organic compound in sand. AG-911 Glass Bottle 350 ml cap., graduated glass with stoper 1 Pc AG-912 Stock Solution Sodium hydroxide solution (NaOH), 1 litre 1 Btl AG-913 Standard Colour Chart 5 Standard colour 1 Pc Also required, but not part of this set : AG-100 Sample Splitter GE-750 Quartering Canvas",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Organic-Impurities-Test-Set.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/organic-impurities-test-set/"
+ },
+ {
+  "slug": "los-angeles-abrassion-machine",
+  "name": "Los Angeles Abrassion Machine",
+  "code": "AG-700",
+  "category": "aggregate",
+  "standards": [
+   "ASTM C-131",
+   "AASHTO T-96"
+  ],
+  "purpose": "For measuring degradation of mineral aggregates from abrassion, impact and grinding.",
+  "specs": {
+   "Dimension (l x w x h)": "120 x 100 x 150 cm",
+   "Gross Weight": "450 kg",
+   "Automatic Counter": "Digital, module system for easy maintenance Panel button: ON-OFF-RUN-STOP-JOG-RESET-500-1000"
+  },
+  "components": [
+   {
+    "code": "AG-701",
+    "name": "Los Angeles Abrassion Machine",
+    "desc": "1 Set",
+    "qty": ""
+   },
+   {
+    "code": "AG-702",
+    "name": "Steel Ball",
+    "desc": "Steel 1 7/8″ diameter",
+    "qty": "12 Pcs"
+   },
+   {
+    "code": "AG-703",
+    "name": "Catching Pan",
+    "desc": "Galvanized steel",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 120 x 100 x 150 cm Gross Weight : 450 kg ASTM C-131 AASHTO T-96 For measuring degradation of mineral aggregates from abrassion, impact and grinding. AG-701 Los Angeles Abrassion Machine 1 Set Frame Welded steel frame, 8 and 12 cm (steel profile) Drum 1/2″ thick steel plate 28″ inner diameter 20″ inner width Automatic Counter Digital, module system for easy maintenance Panel button: ON-OFF-RUN-STOP-JOG-RESET-500-1000 Power Electromotor, dual voltage 110-220 V, 750 Watt, 1 Phase, Heavy duty speed reducer. Drum Speed 30-33 RPM AG-702 Steel Ball Steel 1 7/8″ diameter 12 Pcs AG-703 Catching Pan Galvanized steel 1 Pc Also required, but not part of this set : AG-224ASieve No. 12 GE-157 Heavy Duty Solution Balance GE-174 Drying Oven GE-363 Mixing Bowl GE-801 Round Scoop",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Los-Angeles-Abrassion-Machine.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/los-angeles-abrassion-machine/"
+ },
+ {
+  "slug": "length-gauge",
+  "name": "Length Gauge",
+  "code": "AG-170",
+  "category": "aggregate",
+  "standards": [],
+  "purpose": "",
+  "specs": {},
+  "components": [],
+  "descRaw": "BS-812 For rapid measuring the length of aggregates. Hard wood base, steel base plate, distance: 89.0, 62.86, 39.9, 28.5, 20.1, 14.2 mm",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Length-Gauge.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/length-gauge/"
+ },
+ {
+  "slug": "brass-round-sieve",
+  "name": "Brass Round Sieve",
+  "code": "AG-208A / AG-250",
+  "category": "aggregate",
+  "standards": [],
+  "purpose": "For determining grain size distribution of soil particles or sand / gravel. Brass frame 8″ dia.",
+  "specs": {
+   "Dimension (l x w x h)": "22 x 22 x 6.5 cm",
+   "Gross Weight": "0.75 kg"
+  },
+  "components": [
+   {
+    "code": "AG-250",
+    "name": "Pand & Cover",
+    "desc": "",
+    "qty": ""
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 22 x 22 x 6.5 cm Gross Weight : 0.75 kg For determining grain size distribution of soil particles or sand / gravel. Brass frame 8″ dia. AG-200 A Sieve 4″ Mesh 101.6 opening AG-201 A Sieve 3 1/2″ Mesh 88.9 mm opening AG-202 A Sieve 3″ Mesh 76.2 mm opening AG-203 A Sieve 2 1/2″ Mesh 62.5 mm opening AG-204 A Sieve 2″ Mesh 50.8 mm opening AG-205 A Sieve 1 3/4″ Mesh 44.4 mm opening AG-206 A Sieve 1 1/2″ Mesh 38.1 mm opening AG-207 A Sieve 1 1/4″ Mesh 31.7 mm opening AG-208 A Sieve 1″ Mesh 25.4 mm opening AG-209 A Sieve 7/8″ Mesh 22.2 mm opening AG-210 A Sieve 3/4″ Mesh 19.0 mm opening AG-211 A Sieve 5/8″ Mesh 15.8 mm opening AG-212 A Sieve 1/2″ Mesh 12.7 mm opening AG-213 A Sieve 7/16″ Mesh 11.1 mm opening AG-214 A Sieve 3/8″ Mesh 9.5 mm opening AG-215 A Sieve 5/16″ Mesh 7.9 mm opening AG-216 A Sieve 1/4″ Mesh 6.3 mm opening AG-218 A Sieve # 4 Mesh 4.75 mm opening AG-222 A Sieve # 8 Mesh 2.36 mm opening AG-223 A Sieve # 10 Mesh 2.00 mm opening AG-224 A Sieve # 12 Mesh 1.70 mm opening AG-226 A Sieve # 16 Mesh 1.18 mm opening AG-228 A Sieve # 20 Mesh 0.850 mm opening AG-230 A Sieve # 30 Mesh 0.600 mm opening AG-232 A Sieve # 40 Mesh 0.425 mm opening AG-234 A Sieve # 50 Mesh 0.300 mm opening AG-235 A Sieve # 60 Mesh 0.250 mm opening AG-236 A Sieve # 70 Mesh 0.212 mm opening AG-237 A Sieve # 80 Mesh 0.180 mm opening AG-238 A Sieve # 100 Mesh 0.150 mm opening AG-239 A Sieve # 120 Mesh 0.125 mm opening AG-240 A Sieve # 140 Mesh 0.106 mm opening AG-241 A Sieve # 1",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Brass-Round-Sieve.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/brass-round-sieve/"
+ },
+ {
+  "slug": "aggregate-impact-test",
+  "name": "Aggregate Impact Test",
+  "code": "AG-111",
+  "category": "aggregate",
+  "standards": [
+   "BS-812 For determining the aggregate impact value and resistance of aggregate to sudden shock or impact."
+  ],
+  "purpose": "",
+  "specs": {
+   "Dimension (l x w x h)": "50 x 30 x 90 cm",
+   "Gross Weight": "80 kg"
+  },
+  "components": [
+   {
+    "code": "AG-751",
+    "name": "Impact Machine",
+    "desc": "Heavy duty construction, safety locking bar, built in counter",
+    "qty": "1 Set"
+   },
+   {
+    "code": "AG-752",
+    "name": "Cylindrical Measure",
+    "desc": "Machine steel, 75 mm dia., 50 mm deep.",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "AG-753",
+    "name": "Tamping Rod",
+    "desc": "Galvanized steel, 3/8″ dia., 8″ length",
+    "qty": "2 Pcs"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 50 x 30 x 90 cm Gross Weight : 80 kg BS-812 For determining the aggregate impact value and resistance of aggregate to sudden shock or impact. AG-751 Impact Machine Heavy duty construction, safety locking bar, built in counter 1 Set AG-752 Cylindrical Measure Machine steel, 75 mm dia., 50 mm deep. 1 Pc AG-753 Tamping Rod Galvanized steel, 3/8″ dia., 8″ length 2 Pcs Also required, but not part of this set : AG-212A Sieve 1/2″ AG-214A Sieve 3/8″ AG-222A Sieve No. 8 AG-250 Pan & Cover GE-152 Triple Beam Balance GE-174 Oven GE-363 Mixing Bowl GE-922 Soft Brush",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Aggregate-Impact-Test.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/aggregate-impact-test/"
+ },
+ {
+  "slug": "water-content-in-petroleum-products",
+  "name": "Water Content In Petroleum Products",
+  "code": "BI-120",
+  "category": "asphalt",
+  "standards": [
+   "ASTM D-95",
+   "AASHTO T-55"
+  ],
+  "purpose": "For determining water in crude petroleum, tars and products derived from these materials",
+  "specs": {
+   "Dimension (l x w x h)": "25 x 25 x 60 cm",
+   "Gross Weight": "10 kg"
+  },
+  "components": [
+   {
+    "code": "BI-121",
+    "name": "Flask",
+    "desc": "Heat resistance glass, 500 ml capacity",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "BI-122",
+    "name": "Water Trap",
+    "desc": "Glass for receiving distilated water",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "BI-123",
+    "name": "Condenser",
+    "desc": "Glass, jacketed",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "BI-124",
+    "name": "Support Assembly",
+    "desc": "For holding apparatus assembly",
+    "qty": "1 Set"
+   },
+   {
+    "code": "BI-125",
+    "name": "Flask Support",
+    "desc": "Variable height adjustment",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-230",
+    "name": "Bunsen Burner",
+    "desc": "Heat resource",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-237",
+    "name": "Asbestos Wire Gauze",
+    "desc": "15 x 15 cm",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 25 x 25 x 60 cm Gross Weight : 10 kg ASTM D-95 AASHTO T-55 For determining water in crude petroleum, tars and products derived from these materials BI-121 Flask Heat resistance glass, 500 ml capacity 1 Pc BI-122 Water Trap Glass for receiving distilated water 1 Pc BI-123 Condenser Glass, jacketed 1 Pc BI-124 Support Assembly For holding apparatus assembly 1 Set BI-125 Flask Support Variable height adjustment 1 Pc GE-230 Bunsen Burner Heat resource 1 Pc GE-237 Asbestos Wire Gauze 15 x 15 cm 1 Pc Also required, but not part of this set : GE-152 Triple Beam Balance GE-203 Cooling System GE-222 Butane Field Heater GE-473 Glass Funnel GE-748 Leather Gloves",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Water-Content-In-Petroleum-Products.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/water-content-in-petroleum-products/"
+ },
+ {
+  "slug": "specific-gravity-of-semi-solid-bituminous-materials",
+  "name": "Specific Gravity of Semi-Solid Bituminous Materials",
+  "code": "BI-100A",
+  "category": "asphalt",
+  "standards": [
+   "ASTM D-70",
+   "AASHTO T-228"
+  ],
+  "purpose": "For determining the specific gravity of semi-solid bituminous materials, asphalt cement, and soft tar pitches by use of a picnometer",
+  "specs": {
+   "Dimension (l x w x h)": "20 x 20 x 20 cm",
+   "Gross Weight": "3 kg"
+  },
+  "components": [
+   {
+    "code": "BI-101",
+    "name": "Picnometer",
+    "desc": "Hubbart type, 24 ml capacity",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "BI-102",
+    "name": "Picnometer",
+    "desc": "Hubbart type, 25 ml capacity",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-642",
+    "name": "Thermometer",
+    "desc": "ASTM � � 63 C, 8-32 o C",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 20 x 20 x 20 cm Gross Weight : 3 kg ASTM D-70 AASHTO T-228 For determining the specific gravity of semi-solid bituminous materials, asphalt cement, and soft tar pitches by use of a picnometer BI-101 Picnometer Hubbart type, 24 ml capacity 1 Pc BI-102 Picnometer Hubbart type, 25 ml capacity 1 Pc GE-642 Thermometer ASTM � � 63 C, 8-32oC 1 Pc Also required, but not part of this set : GE-191 Hot Plate GE-363 Mixing Bowl GE-473 Funnel",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Specific-Gravity-of-Semi-Solid-Bituminous-Materials.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/specific-gravity-of-semi-solid-bituminous-materials/"
+ },
+ {
+  "slug": "softening-point-test-set",
+  "name": "Softening Point Test Set",
+  "code": "BI-210A",
+  "category": "asphalt",
+  "standards": [
+   "ASTM D-36",
+   "AASHTO T-53"
+  ],
+  "purpose": "For determining softening point of asphalt and tar using the ring and ball method",
+  "specs": {
+   "Dimension (l x w x h)": "90 x 30 x 30 cm",
+   "Gross Weight": "10 kg"
+  },
+  "components": [
+   {
+    "code": "BI-211",
+    "name": "Shouldered Ring Assembly",
+    "desc": "Machined brass, height adjusment",
+    "qty": "1 Set"
+   },
+   {
+    "code": "BI-212",
+    "name": "Standard Ball",
+    "desc": "Steel ball, 9.52 mm dia.",
+    "qty": "2 Pcs"
+   },
+   {
+    "code": "BI-213",
+    "name": "Flash Support",
+    "desc": "Mesh wire gauze variable height adjustment",
+    "qty": "1 Set"
+   },
+   {
+    "code": "BI-214",
+    "name": "Support Assembly",
+    "desc": "Metal, provided with thermometer holder",
+    "qty": "1 Set"
+   },
+   {
+    "code": "GE-230",
+    "name": "Bunsen Burner",
+    "desc": "Heat resources",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-237",
+    "name": "Asbestos Wire Gauze",
+    "desc": "15 x 15 cm",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-424",
+    "name": "Beaker Glass",
+    "desc": "1000 ml capacity",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 90 x 30 x 30 cm Gross Weight : 10 kg ASTM D-36 AASHTO T-53 For determining softening point of asphalt and tar using the ring and ball method BI-211 Shouldered Ring Assembly Machined brass, height adjusment 1 Set BI-212 Standard Ball Steel ball, 9.52 mm dia. 2 Pcs BI-213 Flash Support Mesh wire gauze variable height adjustment 1 Set BI-214 Support Assembly Metal, provided with thermometer holder 1 Set GE-230 Bunsen Burner Heat resources 1 Pc GE-237 Asbestos Wire Gauze 15 x 15 cm 1 Pc GE-424 Beaker Glass 1000 ml capacity 1 Pc GE-646.1 Thermometer ASTM � � 15 C, 2 to 80oC 1 Pc Also required, but not part of this set : CO-473 Ladle GE-222 Butane Field Heater GE-363 Mixing Bowl GE-700 Stop Watch GE-820 Spatula",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Softening-Point-Test-Set.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/softening-point-test-set/"
+ },
+ {
+  "slug": "saybolt-viscosimeter",
+  "name": "Saybolt Viscosimeter",
+  "code": "BI-150A",
+  "category": "asphalt",
+  "standards": [
+   "ASTM D-88",
+   "AASHTO T-72"
+  ],
+  "purpose": "For determining saybolt viscosity of petroleum products at specified temperature between 21.1 and 98.8 C.",
+  "specs": {
+   "Dimension (l x w x h)": "70 x 70 x 70 cm",
+   "Gross Weight": "25 kg"
+  },
+  "components": [
+   {
+    "code": "BI-151",
+    "name": "Viscosimeter",
+    "desc": "Stainless steel bath, motor stirer, 220 V-AC, Thermostat control panel, 2 tubes capacity",
+    "qty": "1 Set"
+   },
+   {
+    "code": "BI-154",
+    "name": "Viscosimeter Tube",
+    "desc": "Brass, seamless, provided with tips and tip wrench",
+    "qty": "2 Pcs"
+   },
+   {
+    "code": "BI-155",
+    "name": "Tube Wrench",
+    "desc": "T-wrench",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "BI-156",
+    "name": "Pipet",
+    "desc": "Brass with rubber bulb",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "BI-157",
+    "name": "Thermometer Support",
+    "desc": "Alumunium plate",
+    "qty": "2 Pcs"
+   },
+   {
+    "code": "BI-158",
+    "name": "Flask",
+    "desc": "60 ml capacity",
+    "qty": "2 Pcs"
+   },
+   {
+    "code": "BI-159",
+    "name": "Funnel",
+    "desc": "Brass, 60 o angle, complete with mesh 100 / mesh 200",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 70 x 70 x 70 cm Gross Weight : 25 kg ASTM D-88 AASHTO T-72 For determining saybolt viscosity of petroleum products at specified temperature between 21.1 and 98.8 C. BI-151 Viscosimeter Stainless steel bath, motor stirer, 220 V-AC, Thermostat control panel, 2 tubes capacity 1 Set BI-154 Viscosimeter Tube Brass, seamless, provided with tips and tip wrench 2 Pcs BI-155 Tube Wrench T-wrench 1 Pc BI-156 Pipet Brass with rubber bulb 1 Pc BI-157 Thermometer Support Alumunium plate 2 Pcs BI-158 Flask 60 ml capacity 2 Pcs BI-159 Funnel Brass, 60oangle, complete with mesh 100 / mesh 200 1 Pc GE-644.1 Thermometer ASTM � � 17 C, 19 to 27oC 2 Pcs GE-644.2 Thermometer ASTM � � 18 C, 34 to 42oC 2 Pc GE-644.3 Thermometer ASTM � � 19 C, 49 to 57oC 2 Pcs GE-644.4 Thermometer ASTM � � 20 C, 57 to 65oC 2 Pc GE-644.5 Thermometer ASTM � � 21 C, 79 to 87oC 2 Pcs GE-644.6 Thermometer ASTM � � 22 C, 95 to 103oC 2 Pc Also required, but not part of this set : GE-700 Stop Watch",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Saybolt-Viscosimeter.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/saybolt-viscosimeter/"
+ },
+ {
+  "slug": "reflux-extractor-test-set",
+  "name": "Reflux Extractor Test Set",
+  "code": "BI-310",
+  "category": "asphalt",
+  "standards": [
+   "ASTM D-2172",
+   "AASHTO T-164"
+  ],
+  "purpose": "For determining bitument content in hot mixed paving mixture and pavement sample",
+  "specs": {
+   "Dimension (l x w x h)": "90 x 50 x 50 cm",
+   "Gross Weight": "15 kg"
+  },
+  "components": [
+   {
+    "code": "BI-312",
+    "name": "Hot Plate",
+    "desc": "220 V-AC, 1000/1500 Watt",
+    "qty": "1 Set"
+   },
+   {
+    "code": "BI-313",
+    "name": "Filter Paper",
+    "desc": "Low ash filter paper",
+    "qty": "1 Box"
+   },
+   {
+    "code": "GE-216",
+    "name": "Asbestos Wire Gauze",
+    "desc": "15 cm x 15 cm",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 90 x 50 x 50 cm Gross Weight : 15 kg ASTM D-2172 AASHTO T-164 For determining bitument content in hot mixed paving mixture and pavement sample BI-311 Reflux Extractor Consist of : BI-311.1 Glass Jar Pyrex 6″ i.d approx. 1 Pc BI-311.2 Funnel Two wire mesh screen cone 1 Pc BI-311.3 Condensor Brass/copper 1 Pc BI-312 Hot Plate 220 V-AC, 1000/1500 Watt 1 Set BI-313 Filter Paper Low ash filter paper 1 Box GE-216 Asbestos Wire Gauze 15 cm x 15 cm 1 Pc Also required, but not part of this set : BI-304 Solvent (CCL4) GE-152 Triple Beam Balance GE-174 Drying Oven GE-203 Cooling System",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Reflux-Extractor-Test-Set.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/reflux-extractor-test-set/"
+ },
+ {
+  "slug": "marshall-test-set",
+  "name": "Marshall Test Set",
+  "code": "BI-320",
+  "category": "asphalt",
+  "standards": [
+   "ASTM D-1559",
+   "AASHTO T-245"
+  ],
+  "purpose": "For determining the resistance to plastic flow of cylinder specimen of bituminous paving mixture loaded on the lateral surface by means of the marshall apparatus.",
+  "specs": {
+   "Dimension (l x w x h)": "67 x 50 x 100 cm",
+   "Gross Weight": "200 kg"
+  },
+  "components": [
+   {
+    "code": "BI-321",
+    "name": "Compression Machine",
+    "desc": "Steel frame, electric, 220 V-AC, 1/2 HP, 1 Phase, speed:2″ per minute",
+    "qty": "1 Set"
+   },
+   {
+    "code": "BI-322",
+    "name": "Compaction Mold",
+    "desc": "Machined steel, galvanized, 4″ dia., 3″ height, with collar and base plate",
+    "qty": "1 Set"
+   },
+   {
+    "code": "BI-323",
+    "name": "Stability Mold",
+    "desc": "Cast alumunium, split type 4″ i.d., 4″ wide",
+    "qty": "1 Set"
+   },
+   {
+    "code": "BI-324",
+    "name": "Compaction Hammer",
+    "desc": "Machined steel, galvanized, 10 lbs, hammer weight, 18″ drop height",
+    "qty": "1 Set"
+   },
+   {
+    "code": "BI-326",
+    "name": "Compaction Pedestal",
+    "desc": "Wooden base with steel platen",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "BI-327",
+    "name": "Compaction Mold Holder",
+    "desc": "Machined steel, quick clamping system",
+    "qty": "1 Set"
+   },
+   {
+    "code": "BI-328",
+    "name": "Extruder",
+    "desc": "Steel frame, hydraulic system",
+    "qty": "1 Set"
+   },
+   {
+    "code": "BI-329",
+    "name": "Flow Meter",
+    "desc": "Cast alumunium, clamping bolt, with dial indicator 30 x 0.01 mm",
+    "qty": "1 Set"
+   },
+   {
+    "code": "GE-200",
+    "name": "Water Bath",
+    "desc": "Stainless steel, water heater 220 V-AC, thermostat 30-85 o C",
+    "qty": "1 Set"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 67 x 50 x 100 cm Gross Weight : 200 kg ASTM D-1559 AASHTO T-245 For determining the resistance to plastic flow of cylinder specimen of bituminous paving mixture loaded on the lateral surface by means of the marshall apparatus. BI-321 Compression Machine Steel frame, electric, 220 V-AC, 1/2 HP, 1 Phase, speed:2″ per minute 1 Set BI-322 Compaction Mold Machined steel, galvanized, 4″ dia., 3″ height, with collar and base plate 1 Set BI-323 Stability Mold Cast alumunium, split type 4″ i.d., 4″ wide 1 Set BI-324 Compaction Hammer Machined steel, galvanized, 10 lbs, hammer weight, 18″ drop height 1 Set BI-326 Compaction Pedestal Wooden base with steel platen 1 Pc BI-327 Compaction Mold Holder Machined steel, quick clamping system 1 Set BI-328 Extruder Steel frame, hydraulic system 1 Set BI-329 Flow Meter Cast alumunium, clamping bolt, with dial indicator 30 x 0.01 mm 1 Set GE-200 Water Bath Stainless steel, water heater 220 V-AC, thermostat 30-85oC 1 Set GE-101.6 Proving Ring 6000 lbs capacity 1 Set Also required, but not part of this set : GE-161 Digital Balance GE-222 Butane Field Heater GE-363 Mixing Bowl GE-622 Dial Thermometer",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Marshall-Test-Set.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/marshall-test-set/"
+ },
+ {
+  "slug": "loss-on-heating-thin-film-test",
+  "name": "Loss on Heating/Thin-Film Test",
+  "code": "BI-220A",
+  "category": "asphalt",
+  "standards": [
+   "ASTM D-6/D-1754",
+   "AASHTO T-47/T-179"
+  ],
+  "purpose": "For determining the loss in mass (exclusive of water) of asphaltic compounds after heating",
+  "specs": {
+   "Dimension (l x w x h)": "100 x 100 x 100 cm",
+   "Gross Weight": "45 kg"
+  },
+  "components": [
+   {
+    "code": "BI-221",
+    "name": "Resolving Shelf Oven",
+    "desc": "Variable temperature oven, cas alumunium rotating shelf, 5-6 RPM, external electromotor drive, 220 V-AC, 1400 Watt.",
+    "qty": "1 Set"
+   },
+   {
+    "code": "GE-390",
+    "name": "Thin Box",
+    "desc": "55 mm i.d. approx. alumunium sheet, seamless",
+    "qty": "12 Pcs"
+   },
+   {
+    "code": "GE-643",
+    "name": "Thermometer",
+    "desc": "ASTM � � 13 C, 155 to 170 o C",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 100 x 100 x 100 cm Gross Weight : 45 kg ASTM D-6/D-1754 AASHTO T-47/T-179 For determining the loss in mass (exclusive of water) of asphaltic compounds after heating BI-221 Resolving Shelf Oven Variable temperature oven, cas alumunium rotating shelf, 5-6 RPM, external electromotor drive, 220 V-AC, 1400 Watt. 1 Set GE-390 Thin Box 55 mm i.d. approx. alumunium sheet, seamless 12 Pcs GE-643 Thermometer ASTM � � 13 C, 155 to 170oC 1 Pc Also required, but not part of this set : CO-473 Ladle GE-150 Cent O-Gram Balance GE-222 Butane Field Heater GE-363 Mixing Bowl GE-748 Leather Gloves",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Loss-on-Heating-Thin-Film-Test.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/loss-on-heating-thin-film-test/"
+ },
+ {
+  "slug": "flash-and-fire-point-by-clevelend-open-cup",
+  "name": "Flash and Fire Point by Clevelend Open Cup",
+  "code": "BI-200",
+  "category": "asphalt",
+  "standards": [
+   "ASTM D-92",
+   "AASHTO T-48"
+  ],
+  "purpose": "For determining flash and fire point by cleveland open cup for petroleum product and other liquids, expect fuel oils and materials having an open flash point below 79 C (173 F) as determined by cleveland open cup tester",
+  "specs": {
+   "Dimension (l x w x h)": "150 x 30 x 30 cm",
+   "Gross Weight": "8 kg"
+  },
+  "components": [
+   {
+    "code": "BI-201",
+    "name": "Flash Cup",
+    "desc": "Brass, insulation handle",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "BI-203",
+    "name": "Y-Connector",
+    "desc": "Brass, provided with gas hose",
+    "qty": "1 Set"
+   },
+   {
+    "code": "GE-230",
+    "name": "Bunsen Burner",
+    "desc": "Heat resources",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-648",
+    "name": "Thermometer",
+    "desc": "ASTM � � 11 C, 6 to 400 o C",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 150 x 30 x 30 cm Gross Weight : 8 kg ASTM D-92 AASHTO T-48 For determining flash and fire point by cleveland open cup for petroleum product and other liquids, expect fuel oils and materials having an open flash point below 79 C (173 F) as determined by cleveland open cup tester BI-201 Flash Cup Brass, insulation handle 1 Pc BI-202 Cleveland Gas Consist of : BI-202.1 Burning Pipe Brass pipe, insulation handle 1 Pc BI-202.2 Flash Cup Plate Steel Plate 1 Pc BI-202.3 Support Adjustable height metal, thermometer holder 1 Pc BI-203 Y-Connector Brass, provided with gas hose 1 Set GE-230 Bunsen Burner Heat resources 1 Pc GE-648 Thermometer ASTM � � 11 C, 6 to 400oC 1 Pc Also required, but not part of this set : GE-222 Butane Field Heater GE-363 Mixing Bowl",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Flash-and-Fire-Point-by-Clevelend-Open-Cup.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/flash-and-fire-point-by-clevelend-open-cup/"
+ },
+ {
+  "slug": "flash-and-fire-point-by-clevelend-open-cup-2",
+  "name": "Flash and Fire Point by Clevelend Open Cup",
+  "code": "BI-200A",
+  "category": "asphalt",
+  "standards": [
+   "ASTM D-92",
+   "AASHTO T-48"
+  ],
+  "purpose": "For determining flash and fire point by cleveland open cup for petroleum product and other liquids, expect fuel oils and materials having an open flash point below 79 C (173 F) as determined by cleveland open cup tester",
+  "specs": {
+   "Dimension (l x w x h)": "100 x 50 x 50 cm",
+   "Gross Weight": "20 kg"
+  },
+  "components": [
+   {
+    "code": "BI-201",
+    "name": "Flash Cup",
+    "desc": "Brass, insulation handle",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "BI-202A",
+    "name": "Cleveland Electric",
+    "desc": "Electric, 220 V-AC, heating speed control",
+    "qty": "1 Set"
+   },
+   {
+    "code": "GE-648",
+    "name": "Thermometer",
+    "desc": "ASTM � � 11 C, 6 to 400 o C",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 100 x 50 x 50 cm Gross Weight : 20 kg ASTM D-92 AASHTO T-48 For determining flash and fire point by cleveland open cup for petroleum product and other liquids, expect fuel oils and materials having an open flash point below 79 C (173 F) as determined by cleveland open cup tester BI-201 Flash Cup Brass, insulation handle 1 Pc BI-202A Cleveland Electric Electric, 220 V-AC, heating speed control 1 Set GE-648 Thermometer ASTM � � 11 C, 6 to 400oC 1 Pc Also required, but not part of this set : GE-363 Mixing Bowl",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Flash-and-Fire-Point-by-Clevelend-Open-Cup-bi-200a.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/flash-and-fire-point-by-clevelend-open-cup-2/"
+ },
+ {
+  "slug": "ductility-of-bituminous-materials-test-set",
+  "name": "Ductility of Bituminous Materials Test Set",
+  "code": "BI-250",
+  "category": "asphalt",
+  "standards": [
+   "ASTM D-113",
+   "AASHTO T-51"
+  ],
+  "purpose": "For determining ductility of formed asphalt/cement or semi solid bitument by measuring distance of elongation before breaking point when two end of briquet are pulled a part at a apecific speed and temperature/",
+  "specs": {
+   "Dimension (l x w x h)": "244 x 80 x 80 cm",
+   "Gross Weight": "150 kg"
+  },
+  "components": [
+   {
+    "code": "BI-251",
+    "name": "Ductility Mold",
+    "desc": "Form sample shape and hold end during test, made of brass, provided with base",
+    "qty": "1 Set"
+   },
+   {
+    "code": "BI-253",
+    "name": "Ductility Machine",
+    "desc": "Electric 220 V-AC, stainless steel bath, provided with temperature control. Pulling speed: 5 cm/min Travel range: 150 cm",
+    "qty": "1 Set"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 244 x 80 x 80 cm Gross Weight : 150 kg ASTM D-113 AASHTO T-51 For determining ductility of formed asphalt/cement or semi solid bitument by measuring distance of elongation before breaking point when two end of briquet are pulled a part at a apecific speed and temperature/ BI-251 Ductility Mold Form sample shape and hold end during test, made of brass, provided with base 1 Set BI-253 Ductility Machine Electric 220 V-AC, stainless steel bath, provided with temperature control. Pulling speed: 5 cm/min Travel range: 150 cm 1 Set Also required, but not part of this set : BI-254 Glyserin BI-255 Talk GE-222 Butane Field Heater GE-363 Mixing Bowl GE-600 Thermometer GE-820 Spatula",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Ductility-of-Bituminous-Materials-Test-Set.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/ductility-of-bituminous-materials-test-set/"
+ },
+ {
+  "slug": "distilation-of-cutback-asphalts",
+  "name": "Distilation Of Cutback Asphalts",
+  "code": "BI-110A",
+  "category": "asphalt",
+  "standards": [
+   "ASTM D-70",
+   "AASHTO T-228"
+  ],
+  "purpose": "For determining the specific gravity of semi-solid bituminous materials, asphalt cement, and soft tar pitches by use of a picnometer",
+  "specs": {
+   "Dimension (l x w x h)": "20 x 20 x 20 cm",
+   "Gross Weight": "3 kg"
+  },
+  "components": [
+   {
+    "code": "BI-101",
+    "name": "Picnometer",
+    "desc": "Hubbart type, 24 ml capacity",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "BI-102",
+    "name": "Picnometer",
+    "desc": "Hubbart type, 25 ml capacity",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-642",
+    "name": "Thermometer",
+    "desc": "ASTM � � 63 C, 8-32 o C",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 20 x 20 x 20 cm Gross Weight : 3 kg ASTM D-70 AASHTO T-228 For determining the specific gravity of semi-solid bituminous materials, asphalt cement, and soft tar pitches by use of a picnometer BI-101 Picnometer Hubbart type, 24 ml capacity 1 Pc BI-102 Picnometer Hubbart type, 25 ml capacity 1 Pc GE-642 Thermometer ASTM � � 63 C, 8-32oC 1 Pc Also required, but not part of this set : GE-191 Hot Plate GE-363 Mixing Bowl GE-473 Funnel",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Distilation-Of-Cutback-Asphalts.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/distilation-of-cutback-asphalts/"
+ },
+ {
+  "slug": "core-drilling-test-set",
+  "name": "Core Drilling Test Set",
+  "code": "BI-400A",
+  "category": "asphalt",
+  "standards": [],
+  "purpose": "For cutting core samples from asphalt, concrete and other material on the road, run ways and structures.",
+  "specs": {
+   "Dimension (l x w x h)": "97 x 57 x 150 cm",
+   "Gross Weight": "145 kg"
+  },
+  "components": [
+   {
+    "code": "BI-401",
+    "name": "Core Drilling Machine",
+    "desc": "Cast alumunium frame, gasoline engine 7 HP, 4 cycle vertical drilling position: rubber caster, up to 4″ dia. bit",
+    "qty": "1 Set"
+   },
+   {
+    "code": "BI-406",
+    "name": "Diamond Bit",
+    "desc": "4″ inner dia.",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "BI-407",
+    "name": "Sample Tong",
+    "desc": "4″ dia.",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "BI-408",
+    "name": "Breaking Strip",
+    "desc": "Galvanized steel",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "BI-409",
+    "name": "Spanner",
+    "desc": "Steel 42 mm and 32 mm",
+    "qty": "2 Pcs"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 97 x 57 x 150 cm Gross Weight : 145 kg For cutting core samples from asphalt, concrete and other material on the road, run ways and structures. BI-401 Core Drilling Machine Cast alumunium frame, gasoline engine 7 HP, 4 cycle vertical drilling position: rubber caster, up to 4″ dia. bit 1 Set BI-406 Diamond Bit 4″ inner dia. 1 Pc BI-407 Sample Tong 4″ dia. 1 Pc BI-408 Breaking Strip Galvanized steel 1 Pc BI-409 Spanner Steel 42 mm and 32 mm 2 Pcs",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Core-Drilling-Test-Set.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/core-drilling-test-set/"
+ },
+ {
+  "slug": "centrifuge-extractor-test-set",
+  "name": "Centrifuge Extractor Test Set",
+  "code": "BI-300A",
+  "category": "asphalt",
+  "standards": [
+   "ASTM D-2172",
+   "AASHTO T-164"
+  ],
+  "purpose": "For determining bitument content in hot mixed paving mixture and pavement sample",
+  "specs": {
+   "Dimension (l x w x h)": "60 x 40 x 60 cm",
+   "Gross Weight": "50 kg"
+  },
+  "components": [
+   {
+    "code": "BI-305",
+    "name": "Centrifuge Extractor",
+    "desc": "Electric, 220 V-AC, variable speed DC motor up to 3600 rpm, alumunium housing, removable cover and bowl, 1500 gram capacity.",
+    "qty": "1 Set"
+   },
+   {
+    "code": "BI-303",
+    "name": "Filter Paper",
+    "desc": "Low ash filter paper",
+    "qty": "1 Box"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 60 x 40 x 60 cm Gross Weight : 50 kg ASTM D-2172 AASHTO T-164 For determining bitument content in hot mixed paving mixture and pavement sample BI-305 Centrifuge Extractor Electric, 220 V-AC, variable speed DC motor up to 3600 rpm, alumunium housing, removable cover and bowl, 1500 gram capacity. 1 Set BI-303 Filter Paper Low ash filter paper 1 Box Also required, but not part of this set : BI-304 Solvent (CCL4) GE-152 Triple Beam Balance GE-174 Drying Oven GE-363 Mixing Bowl GE-403 Graduated Cylinder GE-748 Leather Gloves",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Centrifuge-Extractor-Test-Set.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/centrifuge-extractor-test-set/"
+ },
+ {
+  "slug": "benkleman-beam",
+  "name": "Benkleman Beam",
+  "code": "BI-450",
+  "category": "asphalt",
+  "standards": [],
+  "purpose": "For measuring the deflection of flexible pavement under the action of moving wheel loads.",
+  "specs": {
+   "Dimension (l x w x h)": "244 x 50 x 50 cm",
+   "Gross Weight": "45 kg"
+  },
+  "components": [
+   {
+    "code": "BI-451",
+    "name": "Fixed Beam",
+    "desc": "Alumunium profile frame, 3 points adjuster, with vibrator and dial holder. Alumunium strip arm, 1: 2 lever ratio",
+    "qty": "1 Set"
+   },
+   {
+    "code": "BI-455",
+    "name": "Tire Gauge",
+    "desc": "120 psi capacity",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "BI-456",
+    "name": "Surface Thermometer",
+    "desc": "Range 30 x 0.01 mm",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 244 x 50 x 50 cm Gross Weight : 45 kg For measuring the deflection of flexible pavement under the action of moving wheel loads. BI-451 Fixed Beam Alumunium profile frame, 3 points adjuster, with vibrator and dial holder. Alumunium strip arm, 1: 2 lever ratio 1 Set BI-455 Tire Gauge 120 psi capacity 1 Pc BI-456 Surface Thermometer Range 30 x 0.01 mm 1 Pc",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Benkleman-Beam.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/benkleman-beam/"
+ },
+ {
+  "slug": "vertical-cylinder-capping-set",
+  "name": "Vertical Cylinder Capping Set",
+  "code": "CO-470",
+  "category": "concrete",
+  "standards": [
+   "ASTM C-617 Equipment for forming caps on ends of 15 cm diameter concrete cylinder to provide uniform loading surface for compression test."
+  ],
+  "purpose": "",
+  "specs": {
+   "Dimension (l x w x h)": "100 x 60 x 60 cm",
+   "Gross Weight": "35 kg"
+  },
+  "components": [
+   {
+    "code": "CO-471",
+    "name": "Vertical Cylinder Capper",
+    "desc": "Cast alumunium frame, rotating ground table, for 150 mm dia. concrete cylinder",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "CO-472",
+    "name": "Capping Compound Warmer",
+    "desc": "Approx. 3 ltr cap, heating temperature up to 200 O C, 220 V-AC",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "CO-473",
+    "name": "Capping Ladle",
+    "desc": "Stainless steel ladle, Wooden handle",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "CO-474",
+    "name": "Cylinder Carrier",
+    "desc": "Double handle, snap clamp, for 150 mm dia., concrete cylinder",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "CO-475",
+    "name": "Capping Compound",
+    "desc": "Powder, approx. 115 O C Pouring temperature",
+    "qty": "25 kg"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 100 x 60 x 60 cm Gross Weight : 35 kg ASTM C-617 Equipment for forming caps on ends of 15 cm diameter concrete cylinder to provide uniform loading surface for compression test. CO-471 Vertical Cylinder Capper Cast alumunium frame, rotating ground table, for 150 mm dia. concrete cylinder 1 Pc CO-472 Capping Compound Warmer Approx. 3 ltr cap, heating temperature up to 200OC, 220 V-AC 1 Pc CO-473 Capping Ladle Stainless steel ladle, Wooden handle 1 Pc CO-474 Cylinder Carrier Double handle, snap clamp, for 150 mm dia., concrete cylinder 1 Pc CO-475 Capping Compound Powder, approx. 115OC Pouring temperature 25 kg",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Vertical-Cylinder-Capping-Set.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/vertical-cylinder-capping-set/"
+ },
+ {
+  "slug": "slump-test-set",
+  "name": "Slump Test Set",
+  "code": "CO-370",
+  "category": "concrete",
+  "standards": [
+   "ASTM C-143",
+   "AASHTO T-119"
+  ],
+  "purpose": "For determining slump/workability of concrete both in the laboratory and in the field",
+  "specs": {
+   "Dimension (l x w x h)": "70 x 70 x 50 cm",
+   "Gross Weight": "30 kg"
+  },
+  "components": [
+   {
+    "code": "CO-371",
+    "name": "Slump Cone",
+    "desc": "Heavy gauge sheet steel, 4″ top dia., 8″ bottom dia., 12″ height",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "CO-372",
+    "name": "Inspection Scale",
+    "desc": "Machine steel, 0-10 cm slump measurement, 1 cm increment",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "CO-375",
+    "name": "Base Plate",
+    "desc": "Steel sheet, carryng handle, 600 x 600 x 5 mm",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-801",
+    "name": "Scoop",
+    "desc": "Cast alumunium",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-871",
+    "name": "Trowel",
+    "desc": "Pointed type",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-920",
+    "name": "Brush",
+    "desc": "Steel wire",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-930",
+    "name": "Tamping Rod",
+    "desc": "Machine steel, galvanized 16 mm dia., 600 mm length",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 70 x 70 x 50 cm Gross Weight : 30 kg ASTM C-143 AASHTO T-119 For determining slump/workability of concrete both in the laboratory and in the field CO-371 Slump Cone Heavy gauge sheet steel, 4″ top dia., 8″ bottom dia., 12″ height 1 Pc CO-372 Inspection Scale Machine steel, 0-10 cm slump measurement, 1 cm increment 1 Pc CO-375 Base Plate Steel sheet, carryng handle, 600 x 600 x 5 mm 1 Pc GE-801 Scoop Cast alumunium 1 Pc GE-871 Trowel Pointed type 1 Pc GE-920 Brush Steel wire 1 Pc GE-930 Tamping Rod Machine steel, galvanized 16 mm dia., 600 mm length 1 Pc",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Slump-Test-Set.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/slump-test-set/"
+ },
+ {
+  "slug": "laboratory-concrete-mixer",
+  "name": "Laboratory Concrete Mixer",
+  "code": "CO-610",
+  "category": "concrete",
+  "standards": [],
+  "purpose": "For mixing trial bathes of concrete for mix design. Approx. 70 ltr cap., 4 mixing blades, welded steel frame, 2 wheels for easy movement, electromotor 1/3 HP, 220 V-AC, 1 Phase.",
+  "specs": {
+   "Dimension (l x w x h)": "20 x 20 x 30 cm",
+   "Gross Weight": "30 kg"
+  },
+  "components": [],
+  "descRaw": "Dimension (l x w x h) : 20 x 20 x 30 cm Gross Weight : 30 kg For mixing trial bathes of concrete for mix design. Approx. 70 ltr cap., 4 mixing blades, welded steel frame, 2 wheels for easy movement, electromotor 1/3 HP, 220 V-AC, 1 Phase. Also required, but not part of this set : CE-159 Platform Scale GE-303 Square Pan GE-405A Plastic Graduated Cylinder GE-871 Trowel",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Laboratory-Concrete-Mixer.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/laboratory-concrete-mixer/"
+ },
+ {
+  "slug": "hydraulic-concrete-beam-testing-machine",
+  "name": "Hydraulic Concrete Beam Testing Machine",
+  "code": "CO-330 Hydraulic",
+  "category": "concrete",
+  "standards": [
+   "ASTM C-78 For determining the flexural strength of concrete beam by using a simple beam with third point loading. 100 kN cap., hidraulic hand pump, manometer reading, sample size 15 x 15 60 cm, welded steel construction"
+  ],
+  "purpose": "",
+  "specs": {
+   "Dimension (l x w x h)": "100 x 50 x 100 cm",
+   "Gross Weight": "110 kg"
+  },
+  "components": [],
+  "descRaw": "Dimension (l x w x h) : 100 x 50 x 100 cm Gross Weight : 110 kg ASTM C-78 For determining the flexural strength of concrete beam by using a simple beam with third point loading. 100 kN cap., hidraulic hand pump, manometer reading, sample size 15 x 15 60 cm, welded steel construction",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Hydraulic-Concrete-Beam-Testing-Machine.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/hydraulic-concrete-beam-testing-machine/"
+ },
+ {
+  "slug": "concrete-test-hammer",
+  "name": "Concrete Test Hammer",
+  "code": "CO-550",
+  "category": "concrete",
+  "standards": [
+   "ASTM � � � C-805 For rapid quality control of concrete works, with built in pointer scale and graph for various angle"
+  ],
+  "purpose": "",
+  "specs": {
+   "Dimension (l x w x h)": "15 x 15 x 40 cm",
+   "Gross Weight": "2 kg"
+  },
+  "components": [],
+  "descRaw": "Dimension (l x w x h) : 15 x 15 x 40 cm Gross Weight : 2 kg ASTM � � � C-805 For rapid quality control of concrete works, with built in pointer scale and graph for various angle",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Concrete-Test-Hammer.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/concrete-test-hammer/"
+ },
+ {
+  "slug": "concrete-cylinder-mold",
+  "name": "Concrete Cylinder Mold",
+  "code": "CO-301",
+  "category": "concrete",
+  "standards": [],
+  "purpose": "",
+  "specs": {
+   "Dimension (l x w x h)": "15 x 15 x 25 cm / 20 x 20 x 35 cm",
+   "Gross Weight": "12 kg / 17 kg"
+  },
+  "components": [
+   {
+    "code": "CE-300",
+    "name": "Concrete Cylinder Mold",
+    "desc": "10 cm dia x 20 cm height",
+    "qty": ""
+   },
+   {
+    "code": "CE-301",
+    "name": "Concrete Cylinder Mold",
+    "desc": "15 cm dia x 30 cm height",
+    "qty": ""
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 15 x 15 x 25 cm / 20 x 20 x 35 cm Gross Weight : 12 kg / 17 kg Cast iron, for forming concrete cylinder sample CE-300 Concrete Cylinder Mold 10 cm dia x 20 cm height CE-301 Concrete Cylinder Mold 15 cm dia x 30 cm height",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Concrete-Cylinder-Mold.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/concrete-cylinder-mold/"
+ },
+ {
+  "slug": "concrete-cube-mold",
+  "name": "Concrete Cube Mold",
+  "code": "CO-312",
+  "category": "concrete",
+  "standards": [],
+  "purpose": "",
+  "specs": {
+   "Dimension (l x w x h)": "20 x 20 x 15 cm / 25 x 25 x 20 cm",
+   "Gross Weight": "14 kg / 19 kg"
+  },
+  "components": [
+   {
+    "code": "CE-311",
+    "name": "Concrete Cube Mold",
+    "desc": "10 x 10 x 10 cm",
+    "qty": ""
+   },
+   {
+    "code": "CE-312",
+    "name": "Concrete Cube Mold",
+    "desc": "15 x 15 x 15 cm",
+    "qty": ""
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 20 x 20 x 15 cm / 25 x 25 x 20 cm Gross Weight : 14 kg / 19 kg Cast iron, for forming concrete cube sample CE-311 Concrete Cube Mold 10 x 10 x 10 cm CE-312 Concrete Cube Mold 15 x 15 x 15 cm",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Concrete-Cube-Mold.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/concrete-cube-mold/"
+ },
+ {
+  "slug": "concrete-beam-mold",
+  "name": "Concrete Beam Mold",
+  "code": "CO-317A",
+  "category": "concrete",
+  "standards": [],
+  "purpose": "",
+  "specs": {
+   "Dimension (l x w x h)": "20 x 70 x 20 cm / 25 x 90 x 25 cm",
+   "Gross Weight": "40 kg / 60 kg"
+  },
+  "components": [
+   {
+    "code": "CE-317A",
+    "name": "Concrete Beam Mold",
+    "desc": "15 x 15 x 60 cm",
+    "qty": ""
+   },
+   {
+    "code": "CE-319A",
+    "name": "Concrete Beam Mold",
+    "desc": "20 x 20 x 80 cm",
+    "qty": ""
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 20 x 70 x 20 cm / 25 x 90 x 25 cm Gross Weight : 40 kg / 60 kg Cast iron, for forming concrete beam sample CE-317A Concrete Beam Mold 15 x 15 x 60 cm CE-319A Concrete Beam Mold 20 x 20 x 80 cm",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Concrete-Beam-Mold.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/concrete-beam-mold/"
+ },
+ {
+  "slug": "compression-machine",
+  "name": "Compression Machine",
+  "code": "CO-325",
+  "category": "concrete",
+  "standards": [
+   "ASTM C-39 For determining compressive strength of concrete cube 15 x 15 x15 cm or concrete cylinder 15 cm dia. x 30 cn height"
+  ],
+  "purpose": "",
+  "specs": {
+   "Compressive Platen": "Upper : 180 x 180 mm, ball seating Lower : 250 mm diameter",
+   "Clearance": "Horizontal: 290 mm Vertikal : 310 mm"
+  },
+  "components": [],
+  "descRaw": "Alternative model of compression machine : CO-XXX.X-D As specified above, with digital read out ASTM C-39 For determining compressive strength of concrete cube 15 x 15 x15 cm or concrete cylinder 15 cm dia. x 30 cn height Frame Heavy-duty welded steel construction 30 cm (profile steel columns 10 thick botttom and upper plate) Hydraulic System For 1500 kN Cap. Cast iron cylinder, Hard-chromed piston, 230 mm diameter Maximum working pressure 50.000 kPa Overall dimension 280 mm dia. x 320 mm height Single action, gravity return Hydraulic System For 2000 kN Cap. Cast iron cylinder, Hard-chromed piston, 230 mm diameter Maximum working pressure 50.000 kPa Overall dimension 300 mm dia. x 320 mm height Single action, gravity return Hydraulic System For 3000 kN Cap. Cast iron cylinder, Hard-chromed piston, 250 mm diameter Maximum working pressure 50.000 kPa Overall dimension 330 mm dia. x 320 mm height Single action, gravity return Hydraulic Pump Electric, 220 V AC, 50-60 HZ, 1000 Watt, 1 Phase Single action, variable speed 6.000 ml reservoir capacity Maximum working pressure 50.000 kPa Single action, gravity return Force Gauge Bourdon tube manometer, 280 mm dial diameter With maximum load pointer. Steel box housing. Calibrated by JNK Compressive Platen Upper : 180 x 180 mm, ball seating Lower : 250 mm diameter Clearance Horizontal: 290 mm Vertikal : 310 mm Dimension 760 x 320 x 1400 mm (l x w x h) approx. Weight 500 kg CO-325.3 Compression Machine 1500 kN capacity, 10 kN increments C",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Compression-Machine-2.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/compression-machine/"
+ },
+ {
+  "slug": "compression-machine-2",
+  "name": "Compression Machine",
+  "code": "CO-321",
+  "category": "concrete",
+  "standards": [
+   "ASTM C-39 For determining compressive strength of concrete cube 15 x 15 x15 cm or concrete cylinder 15 cm dia. x 30 cn height"
+  ],
+  "purpose": "",
+  "specs": {
+   "Compressive Platen": "Upper : 180 x 180 mm, ball seating Lower : 250 mm diameter",
+   "Clearance": "Horizontal: 290 mm Vertikal : 310 mm"
+  },
+  "components": [],
+  "descRaw": "ASTM C-39 For determining compressive strength of concrete cube 15 x 15 x15 cm or concrete cylinder 15 cm dia. x 30 cn height Frame Heavy-duty welded steel construction 30 cm (profile steel columns 10 thick botttom and upper plate) Hydraulic System For 1500 kN Cap. Cast iron cylinder, Hard-chromed piston, 230 mm diameter Maximum working pressure 50.000 kPa Overall dimension 280 mm dia. x 320 mm height Single action, gravity return Hydraulic System For 2000 kN Cap. Mild-Steel cylinder, Hard-chromed piston, 230 mm diameter Maximum working pressure 50.000 kPa Overall dimension 300 mm dia. x 320 mm height Single action, gravity return Hydraulic System For 3000 kN Cap. Mild-Steel cylinder, Hard-chromed piston, 250 mm diameter Maximum working pressure 50.000 kPa Overall dimension 330 mm dia. x 320 mm height Single action, gravity return Hydraulic Pump Hand operated, single action 6.000 ml reservoir capacity Maximum working pressure 50.000 kPa Single action, gravity return Force Gauge Bourdon tube manometer, 280 mm dial diameter With maximum load pointer. Steel box housing. Calibrated by JNK Compressive Platen Upper : 180 x 180 mm, ball seating Lower : 250 mm diameter Clearance Horizontal: 290 mm Vertikal : 310 mm Dimension 660 x 600 x 1400 mm (l x w x h) approx. Weight 500 kg CO-321.3 Compression Machine 1500 kN capacity, 10 kN increments CO-321.4 Compression Machine 2000 kN capacity, 10 kN increments CO-321.5 Compression Machine 3000 kN capacity, 20 kN increments",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Compression-Machine-co-321.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/compression-machine-2/"
+ },
+ {
+  "slug": "air-content-of-fresh-mixed-concrete",
+  "name": "Air Content of Fresh Mixed Concrete",
+  "code": "CO-400",
+  "category": "concrete",
+  "standards": [
+   "ASTM C-231",
+   "AASHTO T-152"
+  ],
+  "purpose": "For determining the air content of freshly mixed concrete from observation of the change in volume of concrete with a change in pressure.",
+  "specs": {
+   "Dimension (l x w x h)": "40 x 40 x 100 cm",
+   "Gross Weight": "20 kg"
+  },
+  "components": [
+   {
+    "code": "CO-401",
+    "name": "Air Entrainment Meter",
+    "desc": "5 ltr capacity, 3″ maximum agregate size, direct reading 0-10%, manometer, hand pump",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "CO-402",
+    "name": "Carryng Case",
+    "desc": "Wooden box",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-801",
+    "name": "Scoop",
+    "desc": "Cast alumunium",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-871",
+    "name": "Trowel",
+    "desc": "Pointed type",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-891",
+    "name": "Straight Edge",
+    "desc": "40 cm length",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-900",
+    "name": "Rubber Mallet",
+    "desc": "Rubber head, wooden handle",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-920",
+    "name": "Brush",
+    "desc": "Steel wire",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-930",
+    "name": "Tamping Rod",
+    "desc": "Machine steel, galvanized 16 mm dia., 600 mm length",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 40 x 40 x 100 cm Gross Weight : 20 kg ASTM C-231 AASHTO T-152 For determining the air content of freshly mixed concrete from observation of the change in volume of concrete with a change in pressure. CO-401 Air Entrainment Meter 5 ltr capacity, 3″ maximum agregate size, direct reading 0-10%, manometer, hand pump 1 Pc CO-402 Carryng Case Wooden box 1 Pc GE-801 Scoop Cast alumunium 1 Pc GE-871 Trowel Pointed type 1 Pc GE-891 Straight Edge 40 cm length 1 Pc GE-900 Rubber Mallet Rubber head, wooden handle 1 Pc GE-920 Brush Steel wire 1 Pc GE-930 Tamping Rod Machine steel, galvanized 16 mm dia., 600 mm length 1 Pc",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Air-Content-of-Fresh-Mixed-Concrete.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/air-content-of-fresh-mixed-concrete/"
+ },
+ {
+  "slug": "time-of-setting-of-hydraulic-cement-by-vicat-needle",
+  "name": "Time of Setting of Hydraulic Cement by Vicat Needle",
+  "code": "CE-120",
+  "category": "cement",
+  "standards": [
+   "ASTM C-187/C-191",
+   "AASHTO T-129/T-133"
+  ],
+  "purpose": "For determining normal consistency and time of setting of hydraulic cement",
+  "specs": {
+   "Dimension (l x w x h)": "60 x 30 x 30 cm",
+   "Gross Weight": "8 kg"
+  },
+  "components": [
+   {
+    "code": "CE-121",
+    "name": "Vicat Apparatus",
+    "desc": "Cast alumunium frame, stainless steel rod 10 mm dia., 300 gr. weight with needle, 0-50 mm scale",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "CE-123",
+    "name": "Initial Needle",
+    "desc": "Steel needle, 1 mm dia., with footing, brass thread",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "CE-124",
+    "name": "Final Needle",
+    "desc": "Steel needle, 1 mm dia., brass thread",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "CE-125",
+    "name": "Conical Ring Mold",
+    "desc": "70 mm base dia., 60 mm top dia., 40 mm height",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "CE-126",
+    "name": "Glass Plate",
+    "desc": "Glass, 10 mm thich, 12 x 12 cm",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 60 x 30 x 30 cm Gross Weight : 8 kg ASTM C-187/C-191 AASHTO T-129/T-133 For determining normal consistency and time of setting of hydraulic cement CE-121 Vicat Apparatus Cast alumunium frame, stainless steel rod 10 mm dia., 300 gr. weight with needle, 0-50 mm scale 1 Pc CE-123 Initial Needle Steel needle, 1 mm dia., with footing, brass thread 1 Pc CE-124 Final Needle Steel needle, 1 mm dia., brass thread 1 Pc CE-125 Conical Ring Mold 70 mm base dia., 60 mm top dia., 40 mm height 1 Pc CE-126 Glass Plate Glass, 10 mm thich, 12 x 12 cm 1 Pc Also required, but not part of this set : GE-152 Triple Beam Balance GE-360 Mixing Bowl GE-396 Glass Plate GE-403 Graduated Cylinder GE-700 Stop Watch GE-747 Rubber Gloves GE-825 Scapper GE-950 Mortar Mixer",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Time-of-Setting-of-Hydraulic-Cement-by-Vicat-Needle-1.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/time-of-setting-of-hydraulic-cement-by-vicat-needle/"
+ },
+ {
+  "slug": "specific-gravity-of-hydraulic-cement-test",
+  "name": "Specific Gravity of Hydraulic Cement Test",
+  "code": "CE-110",
+  "category": "cement",
+  "standards": [
+   "ASTM C-188",
+   "AASHTO T-133"
+  ],
+  "purpose": "For determining specific gravity of hydraulic cement",
+  "specs": {
+   "Dimension (l x w x h)": "20 x 20 x 30 cm",
+   "Gross Weight": "8 kg"
+  },
+  "components": [
+   {
+    "code": "CE-111",
+    "name": "Le Chatelier Flask",
+    "desc": "250 ml cap., the neck graduated 0-1 ml and 15-24 ml",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "CE-112",
+    "name": "Kerosene",
+    "desc": "Deaired kerosene",
+    "qty": "1 Ltr"
+   },
+   {
+    "code": "GE-473",
+    "name": "Funnel",
+    "desc": "Glass, narrow mouth",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-521",
+    "name": "Wash Bottle",
+    "desc": "Plastic, 250 ml capacity",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-530",
+    "name": "Pipette",
+    "desc": "Glass, 5 ml capacity",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-600",
+    "name": "Thermometer",
+    "desc": "Glass, 0-50 O C",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-820",
+    "name": "Spatula",
+    "desc": "150 mm blade length",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-922",
+    "name": "Soft Brush",
+    "desc": "Round type",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 20 x 20 x 30 cm Gross Weight : 8 kg ASTM C-188 AASHTO T-133 For determining specific gravity of hydraulic cement CE-111 Le Chatelier Flask 250 ml cap., the neck graduated 0-1 ml and 15-24 ml 1 Pc CE-112 Kerosene Deaired kerosene 1 Ltr GE-473 Funnel Glass, narrow mouth 1 Pc GE-521 Wash Bottle Plastic, 250 ml capacity 1 Pc GE-530 Pipette Glass, 5 ml capacity 1 Pc GE-600 Thermometer Glass, 0-50OC 1 Pc GE-820 Spatula 150 mm blade length 1 Pc GE-922 Soft Brush Round type 1 Pc Also required, but not part of this set : GE-150 Cent o-gram balance",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Specific-Gravity-of-Hydraulic-Cement-Test-1.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/specific-gravity-of-hydraulic-cement-test/"
+ },
+ {
+  "slug": "compressive-strength-of-hydraulic-cement-mortar",
+  "name": "Compressive Strength of Hydraulic Cement Mortar",
+  "code": "CE-160",
+  "category": "cement",
+  "standards": [
+   "ASTM C-109",
+   "AASHTO T-106"
+  ],
+  "purpose": "For determining compressive strength of hydraulic cement mortar by using 2″ cube speciment",
+  "specs": {
+   "Dimension (l x w x h)": "60 x 60 x 60 cm",
+   "Gross Weight": "50 kg"
+  },
+  "components": [
+   {
+    "code": "CE-161",
+    "name": "Cement Cube Mold",
+    "desc": "Cast iron, 3 gang, 2″ x 2″",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "CE-162",
+    "name": "Flow Table",
+    "desc": "Hand Operated",
+    "qty": ""
+   },
+   {
+    "code": "GE-713",
+    "name": "Vernier Caliper",
+    "desc": "300 mm capacity",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "CE-168",
+    "name": "Tamper",
+    "desc": "Plastic, 1/2″ x 1″ face, 6″ strength",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-396",
+    "name": "Glass Plate",
+    "desc": "Glass, 10 mm thick, 30 x 30 cm",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-403",
+    "name": "Graduated Cylinder",
+    "desc": "250 ml capacity",
+    "qty": "1 Pc"
+   },
+   {
+    "code": "GE-825",
+    "name": "Scraper",
+    "desc": "Plastic handle",
+    "qty": "1 Pc"
+   }
+  ],
+  "descRaw": "Dimension (l x w x h) : 60 x 60 x 60 cm Gross Weight : 50 kg ASTM C-109 AASHTO T-106 For determining compressive strength of hydraulic cement mortar by using 2″ cube speciment CE-161 Cement Cube Mold Cast iron, 3 gang, 2″ x 2″ 1 Pc CE-162 Flow Table Hand Operated Consist of: CE-162.1 Frame Welded steel, brass table, 10″ dia., 0.3″ thick, 1/2″ drop 1 Pc CE-162.2 Flow Mold Brass, base 101.6 mm dia., top 69.85 mm dia., top 69.85 mm dia., height 50.8 mm 1 Pc GE-713 Vernier Caliper 300 mm capacity 1 Pc CE-168 Tamper Plastic, 1/2″ x 1″ face, 6″ strength 1 Pc GE-396 Glass Plate Glass, 10 mm thick, 30 x 30 cm 1 Pc GE-403 Graduated Cylinder 250 ml capacity 1 Pc GE-825 Scraper Plastic handle 1 Pc Also required, but not part of this set : CE-169 Standard Sand (# 20; # 30) GE-170 Compression Machine GE-152 Triple Beam Balance GE-363 Mixing Bowl GE-700< Stop Watch GE-747 Rubber Gloves GE-950 Mortar Mixer",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Compressive-Strength-of-Hydraulic-Cement-Mortar-1.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/compressive-strength-of-hydraulic-cement-mortar/"
+ },
+ {
+  "slug": "compression-machine-3",
+  "name": "Compression Machine",
+  "code": "CE-175",
+  "category": "cement",
+  "standards": [
+   "ASTM C-109"
+  ],
+  "purpose": "For determining compressive strength of cement mortar For sample size 2″ x 2″ x 2″ cube or 2″ dia. x 4″ height cylinder. Steel frame, 12″ dia. force gauge (calibrated). Hand operated hydraulic pump, 250 kN capacity.",
+  "specs": {
+   "Dimension (l x w x h)": "50 x 50 x 80 cm",
+   "Gross Weight": "150 kg"
+  },
+  "components": [],
+  "descRaw": "Dimension (l x w x h) : 50 x 50 x 80 cm Gross Weight : 150 kg ASTM C-109 For determining compressive strength of cement mortar For sample size 2″ x 2″ x 2″ cube or 2″ dia. x 4″ height cylinder. Steel frame, 12″ dia. force gauge (calibrated). Hand operated hydraulic pump, 250 kN capacity.",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Compression-Machine-1.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/compression-machine-3/"
+ },
+ {
+  "slug": "wire-saw-ge-8805-chissel-straight-edge-ruler-gardeners-type-trowel",
+  "name": "Wire Saw, GE-8805 Chissel, Straight Edge, Ruler, Gardener’s Type Trowel",
+  "code": "GE-820 / GE-825 / GE-861",
+  "category": "general",
+  "standards": [],
+  "purpose": "",
+  "specs": {},
+  "components": [
+   {
+    "code": "GE-890",
+    "name": "Straight Edge",
+    "desc": "30 cm length",
+    "qty": ""
+   },
+   {
+    "code": "GE-891",
+    "name": "Straight Edge",
+    "desc": "40 cm length",
+    "qty": ""
+   },
+   {
+    "code": "GE-895",
+    "name": "Ruler",
+    "desc": "30 cm length",
+    "qty": ""
+   },
+   {
+    "code": "GE-896",
+    "name": "Ruler",
+    "desc": "100 cm length",
+    "qty": ""
+   }
+  ],
+  "descRaw": "GE-820 Wire Saw For preparing soil sample. GE-8805 Chissel Hard steel, for compact material, 30 cm length approx. Straight Edge Galvanized steel, for leveling samples in molds. GE-890 Straight Edge 30 cm length GE-891 Straight Edge 40 cm length Ruler Stainless steel, double scale. GE-895 Ruler 30 cm length GE-896 Ruler 100 cm length GE-875 Gardener’s Type Trowel Wooden / plastic handle.",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Wire-Saw-GE-8805-Chissel-Straight-Edge-Ruler-Gardeners-Type-Trowel.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/wire-saw-ge-8805-chissel-straight-edge-ruler-gardeners-type-trowel/"
+ },
+ {
+  "slug": "thermometer-dial-thermometer-pocket-dial-thermometer-astm-thermometer-specific-gravity-loss-on-heating-saybolt-viscosimeter-softening-point-open-flash",
+  "name": "Thermometer, Dial Thermometer, Pocket Dial Thermometer, ASTM Thermometer (Specific Gravity / Loss on Heating / Saybolt Viscosimeter / Softening Point / Open Flash)",
+  "code": "GE-601 / GE-612 / GE-620",
+  "category": "general",
+  "standards": [],
+  "purpose": "",
+  "specs": {},
+  "components": [
+   {
+    "code": "GE-600",
+    "name": "Thermometer",
+    "desc": "Range 0 – 50 o C",
+    "qty": ""
+   },
+   {
+    "code": "GE-601",
+    "name": "Thermometer",
+    "desc": "Range 0 – 100 o C",
+    "qty": ""
+   },
+   {
+    "code": "GE-602",
+    "name": "Thermometer",
+    "desc": "Range 0 – 150 o C",
+    "qty": ""
+   },
+   {
+    "code": "GE-603",
+    "name": "Thermometer",
+    "desc": "Range 0 – 200 o C",
+    "qty": ""
+   },
+   {
+    "code": "GE-604",
+    "name": "Thermometer",
+    "desc": "Range 0 – 300 o C",
+    "qty": ""
+   },
+   {
+    "code": "GE-605",
+    "name": "Thermometer",
+    "desc": "Range 0 – 360 o C",
+    "qty": ""
+   },
+   {
+    "code": "GE-610",
+    "name": "Pocket Dial Thermometer",
+    "desc": "Range 0 – 100 o C",
+    "qty": ""
+   },
+   {
+    "code": "GE-611",
+    "name": "Pocket Dial Thermometer",
+    "desc": "Range 0 – 200 o C",
+    "qty": ""
+   },
+   {
+    "code": "GE-612",
+    "name": "Pocket Dial Thermometer",
+    "desc": "Range 0 – 250 o C",
+    "qty": ""
+   },
+   {
+    "code": "GE-620",
+    "name": "Dial Thermometer",
+    "desc": "Range 0 – 100 o C",
+    "qty": ""
+   },
+   {
+    "code": "GE-621",
+    "name": "Dial Thermometer",
+    "desc": "Range 0 – 200 o C",
+    "qty": ""
+   },
+   {
+    "code": "GE-622",
+    "name": "Dial Thermometer",
+    "desc": "Range 0 – 250 o C",
+    "qty": ""
+   },
+   {
+    "code": "GE-641",
+    "name": "Thermometer",
+    "desc": "12 C, 20 to 102 o C",
+    "qty": ""
+   },
+   {
+    "code": "GE-642",
+    "name": "Thermometer",
+    "desc": "63 C, 8 to 32 o C",
+    "qty": ""
+   },
+   {
+    "code": "GE-643",
+    "name": "Thermometer",
+    "desc": "13 C, 155 to 170 o C",
+    "qty": ""
+   },
+   {
+    "code": "GE-648",
+    "name": "Thermometer",
+    "desc": "11 C, 6 to 400 o C",
+    "qty": ""
+   }
+  ],
+  "descRaw": "Thermometer Glass, alcohol indicator, 30 cm length. GE-600 Thermometer Range 0 – 50oC GE-601 Thermometer Range 0 – 100oC GE-602 Thermometer Range 0 – 150oC GE-603 Thermometer Range 0 – 200oC GE-604 Thermometer Range 0 – 300oC GE-605 Thermometer Range 0 – 360oC Pocket Dial Thermometer GE-610 Pocket Dial Thermometer Range 0 – 100oC GE-611 Pocket Dial Thermometer Range 0 – 200oC GE-612 Pocket Dial Thermometer Range 0 – 250oC Dial Thermometer Stainless steel sterm and housing. GE-620 Dial Thermometer Range 0 – 100oC GE-621 Dial Thermometer Range 0 – 200oC GE-622 Dial Thermometer Range 0 – 250oC GE-641 ASTM Thermometer (Specific Gravity) GE-641 Thermometer 12 C, 20 to 102oC GE-642 ASTM Thermometer GE-642 Thermometer 63 C, 8 to 32oC GE-643 ASTM Thermometer (Loss on Heating) GE-643 Thermometer 13 C, 155 to 170oC GE-644 ASTM Thermometer (Saybolt Viscosimeter) GE-644.1 Thermometer 17 C, 19 to 27oC GE-644.2 Thermometer 18 C, 34 to 42oC GE-644.3 Thermometer 19 C, 49 to 57oC GE-644.4 Thermometer 20 C, 57 to 65oC GE-644.5 Thermometer 21 C, 79 to 87oC GE-644.6 Thermometer 22 C, 95 to 103oC GE-646 ASTM Thermometer (Softening Point) GE-646.1 Thermometer 15 C, 2 to 80oC GE-646.2 Thermometer 16 C, 30 to 200oC GE-648 ASTM Thermometer (Open Flash) GE-648 Thermometer 11 C, 6 to 400oC GE-649 ASTM Thermometer (Distilation) GE-649.1 Thermometer 7 C, 2 to 300oC GE-649.2 Thermometer 8 C, 2 to 400oC",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Thermometer-Dial-Thermometer-Pocket-Dial-Thermometer-ASTM-Thermometer-Specific-Gravity.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/thermometer-dial-thermometer-pocket-dial-thermometer-astm-thermometer-specific-gravity-loss-on-heating-saybolt-viscosimeter-softening-point-open-flash/"
+ },
+ {
+  "slug": "stop-watch-vernier-caliper-levels",
+  "name": "Stop Watch, Vernier Caliper, Levels",
+  "code": "GE-700 / GE-713 / GE-720",
+  "category": "general",
+  "standards": [],
+  "purpose": "",
+  "specs": {},
+  "components": [
+   {
+    "code": "GE-700",
+    "name": "Stop Watch",
+    "desc": "60 sec sweep x 30 min",
+    "qty": ""
+   },
+   {
+    "code": "GE-701",
+    "name": "Stop Watch",
+    "desc": "30 sec sweep x 10 min",
+    "qty": ""
+   },
+   {
+    "code": "GE-710",
+    "name": "Vernier Caliper",
+    "desc": "6″ (150 mm) capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-711",
+    "name": "Vernier Caliper",
+    "desc": "8″ (200 mm) capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-712",
+    "name": "Vernier Caliper",
+    "desc": "10″ (250 mm) capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-713",
+    "name": "Vernier Caliper",
+    "desc": "12″ (300 mm) capacity",
+    "qty": ""
+   }
+  ],
+  "descRaw": "Stop Watch Precision timer, plastic body. GE-700 Stop Watch 60 sec sweep x 30 min GE-701 Stop Watch 30 sec sweep x 10 min Vernier Caliper stainless steel, double scale, for measuring inner and outer diameter GE-710 Vernier Caliper 6″ (150 mm) capacity GE-711 Vernier Caliper 8″ (200 mm) capacity GE-712 Vernier Caliper 10″ (250 mm) capacity GE-713 Vernier Caliper 12″ (300 mm) capacity GE-720 Levels For checking the level of an apparatus / instrument, round type. GE-721 Levels For checking the level of an apparatus / instrument, straight type.",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Stop-Watch-Vernier-Caliper-Levels.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/stop-watch-vernier-caliper-levels/"
+ },
+ {
+  "slug": "square-pan-rectangular-pan-round-pan-mixing-bowl-sample-can-thin-box",
+  "name": "Square Pan, Rectangular Pan, Round Pan, Mixing Bowl, Sample Can, Thin Box",
+  "code": "GE-303 / GE-320 / GE-352",
+  "category": "general",
+  "standards": [],
+  "purpose": "",
+  "specs": {},
+  "components": [
+   {
+    "code": "GE-300",
+    "name": "Square Pan",
+    "desc": "25 x 25 x 5 cm",
+    "qty": ""
+   },
+   {
+    "code": "GE-301",
+    "name": "Square Pan",
+    "desc": "40 x 40 x 5 cm",
+    "qty": ""
+   },
+   {
+    "code": "GE-302",
+    "name": "Square Pan",
+    "desc": "50 x 50 x 7.5 cm",
+    "qty": ""
+   },
+   {
+    "code": "GE-303",
+    "name": "Square Pan",
+    "desc": "65 x 65 x 7.5 cm",
+    "qty": ""
+   },
+   {
+    "code": "GE-320",
+    "name": "Rectangular Pan",
+    "desc": "30 x 20 x 10 cm",
+    "qty": ""
+   },
+   {
+    "code": "GE-321",
+    "name": "Rectangular Pan",
+    "desc": "45 x 30 x 15 cm",
+    "qty": ""
+   },
+   {
+    "code": "GE-322",
+    "name": "Rectangular Pan",
+    "desc": "60 x 40 x 25 cm",
+    "qty": ""
+   },
+   {
+    "code": "GE-323",
+    "name": "Rectangular Pan",
+    "desc": "90 x 60 x 40 cm",
+    "qty": ""
+   },
+   {
+    "code": "GE-360",
+    "name": "Mixing Bowl",
+    "desc": "10 cm diameter approx.",
+    "qty": ""
+   },
+   {
+    "code": "GE-361",
+    "name": "Mixing Bowl",
+    "desc": "14 cm diameter approx.",
+    "qty": ""
+   },
+   {
+    "code": "GE-362",
+    "name": "Mixing Bowl",
+    "desc": "20 cm diameter approx.",
+    "qty": ""
+   },
+   {
+    "code": "GE-363",
+    "name": "Mixing Bowl",
+    "desc": "24 cm diameter approx.",
+    "qty": ""
+   },
+   {
+    "code": "GE-390",
+    "name": "Thin Box",
+    "desc": "60 gram capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-391",
+    "name": "Thin Box",
+    "desc": "120 gram capacity",
+    "qty": ""
+   }
+  ],
+  "descRaw": "Square Pan Galvanized steel provided with handles on both sides. GE-300 Square Pan 25 x 25 x 5 cm GE-301 Square Pan 40 x 40 x 5 cm GE-302 Square Pan 50 x 50 x 7.5 cm GE-303 Square Pan 65 x 65 x 7.5 cm Rectangular Pan Galvanized steel provided with handles on both sides. GE-320 Rectangular Pan 30 x 20 x 10 cm GE-321 Rectangular Pan 45 x 30 x 15 cm GE-322 Rectangular Pan 60 x 40 x 25 cm GE-323 Rectangular Pan 90 x 60 x 40 cm GE-352 Round Pan Alumunium sheet, without handle, 25 cm dia. approx. Mixing Bowl Stainless steel, round type GE-360 Mixing Bowl 10 cm diameter approx. GE-361 Mixing Bowl 14 cm diameter approx. GE-362 Mixing Bowl 20 cm diameter approx. GE-363 Mixing Bowl 24 cm diameter approx. GE-380 Sample Can Thinned metal, provided with cap, 3 ltr capacity, 20 cm dia. approx. Thin Box Alumunium sheet, provided with cap. GE-390 Thin Box 60 gram capacity GE-391 Thin Box 120 gram capacity GE-396 Glass Plate Glass, 10 cm thick, 30 x 30 cm",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Square-Pan-Rectangular-Pan-Round-Pan-Mixing-Bowl-Sample-Can-Thin-Box.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/square-pan-rectangular-pan-round-pan-mixing-bowl-sample-can-thin-box/"
+ },
+ {
+  "slug": "separatory-funnel-filter-funnel",
+  "name": "Separatory Funnel, Filter Funnel",
+  "code": "GE-445 / GE-448",
+  "category": "general",
+  "standards": [],
+  "purpose": "",
+  "specs": {},
+  "components": [
+   {
+    "code": "GE-445",
+    "name": "Separatory Funnel",
+    "desc": "Glass, 250 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-446",
+    "name": "Separatory Funnel",
+    "desc": "Glass, 500 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-448",
+    "name": "Filter Funnel",
+    "desc": "125 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-449",
+    "name": "Filter Funnel",
+    "desc": "500 ml capacity",
+    "qty": ""
+   }
+  ],
+  "descRaw": "Separatory Funnel Glass with stoppet and cap. GE-445 Separatory Funnel Glass, 250 ml capacity GE-446 Separatory Funnel Glass, 500 ml capacity Filter Funnel Porcelain with perforated base for filtering purpose. GE-448 Filter Funnel 125 ml capacity GE-449 Filter Funnel 500 ml capacity",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Separatory-Funnel-Filter-Funnel.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/separatory-funnel-filter-funnel/"
+ },
+ {
+  "slug": "rubber-mallet-hammer-steel-wire-brush-brass-wire-brush-soft-brush-tamping-rod",
+  "name": "Rubber Mallet, Hammer, Steel Wire Brush, Brass Wire Brush, Soft Brush, Tamping Rod",
+  "code": "GE-900 / GE-901 / GE-920",
+  "category": "general",
+  "standards": [],
+  "purpose": "",
+  "specs": {},
+  "components": [
+   {
+    "code": "GE-901",
+    "name": "Hammer",
+    "desc": "Steel, 1 kg weight",
+    "qty": ""
+   },
+   {
+    "code": "GE-902",
+    "name": "Hammer",
+    "desc": "Steel, 5 kg weight",
+    "qty": ""
+   },
+   {
+    "code": "GE-930",
+    "name": "Tamping Rod",
+    "desc": "16 mm dia., 60 cm length",
+    "qty": ""
+   },
+   {
+    "code": "GE-931",
+    "name": "Tamping Rod",
+    "desc": "20 mm dia., 60 cm length",
+    "qty": ""
+   }
+  ],
+  "descRaw": "GE-900 Rubber Mallet Rubber head, wooden / steel handle, 0.5 kg weight. Hammer GE-901 Hammer Steel, 1 kg weight GE-902 Hammer Steel, 5 kg weight GE-920 Steel Wire Brush For cleaning laboratory / field apparatus. GE-921 Brass Wire Brush For cleaning laboratory / field apparatus. GE-922 Soft Brush Black hair, round type. Tamping Rod Machined steel, galvanized, for consolidating concrete and other materials. GE-930 Tamping Rod 16 mm dia., 60 cm length GE-931 Tamping Rod 20 mm dia., 60 cm length",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Rubber-Mallet-Hammer-Steel-Wire-Brush-Brass-Wire-Brush-Soft-Brush-Tamping-Rod.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/rubber-mallet-hammer-steel-wire-brush-brass-wire-brush-soft-brush-tamping-rod/"
+ },
+ {
+  "slug": "rubber-gloves-leather-gloves-asbestos-gloves-quatering-canvas",
+  "name": "Rubber Gloves, Leather Gloves, Asbestos Gloves, Quatering Canvas",
+  "code": "GE-747 / GE-748 / GE-749",
+  "category": "general",
+  "standards": [],
+  "purpose": "",
+  "specs": {},
+  "components": [],
+  "descRaw": "GE-747 Rubber Gloves Rubber materials, water proof, for chemical purposes. GE-748 Leather Gloves Leather materials, for general purposes. GE-749 Asbestos Gloves Asbestos materials, for heat resistance purpose. GE-750 Quatering Canvas Heavy duty canvas for field and laboratory use 100 cm x 100 cm..",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Rubber-Gloves-Leather-Gloves-Asbestos-Gloves-Quatering-Canvas.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/rubber-gloves-leather-gloves-asbestos-gloves-quatering-canvas/"
+ },
+ {
+  "slug": "round-scoop-flat-scoop-scoop-pan-aggregate-scoop",
+  "name": "Round Scoop, Flat Scoop, Scoop Pan, Aggregate Scoop",
+  "code": "GE-801 / GE-806 / GE-810",
+  "category": "general",
+  "standards": [],
+  "purpose": "",
+  "specs": {},
+  "components": [
+   {
+    "code": "GE-800",
+    "name": "Scoop",
+    "desc": "Round bottom, small size",
+    "qty": ""
+   },
+   {
+    "code": "GE-801",
+    "name": "Scoop",
+    "desc": "Round bottom, large size",
+    "qty": ""
+   },
+   {
+    "code": "GE-805",
+    "name": "Scoop",
+    "desc": "Flat bottom, small size",
+    "qty": ""
+   },
+   {
+    "code": "GE-806",
+    "name": "Scoop",
+    "desc": "Flat bottom, large size",
+    "qty": ""
+   }
+  ],
+  "descRaw": "Round Scoop Cast alumunium materials, general purpose. GE-800 Scoop Round bottom, small size GE-801 Scoop Round bottom, large size Flat Scoop Cast alumunium materials, general purpose. GE-805 Scoop Flat bottom, small size GE-806 Scoop Flat bottom, large size GE-810 Scoop Pan Galvanized metal flat bottom, with handle. GE-815 Aggregate Scoop Wooden handle, metal blade, 1 meter length approx.",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Round-Scoop-Flat-Scoop-Scoop-Pan-Aggregate-Scoop.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/round-scoop-flat-scoop-scoop-pan-aggregate-scoop/"
+ },
+ {
+  "slug": "proving-ring-dial-indicator",
+  "name": "Proving Ring , Dial Indicator",
+  "code": "GE-101",
+  "category": "general",
+  "standards": [],
+  "purpose": "",
+  "specs": {},
+  "components": [
+   {
+    "code": "GE-130",
+    "name": "Dial Indicator",
+    "desc": "0.2 in.",
+    "qty": "x"
+   },
+   {
+    "code": "GE-131",
+    "name": "Dial Indicator",
+    "desc": "1.0 in.",
+    "qty": "x"
+   },
+   {
+    "code": "GE-135",
+    "name": "Dial Indicator",
+    "desc": "10 mm",
+    "qty": "x"
+   },
+   {
+    "code": "GE-136",
+    "name": "Dial Indicator",
+    "desc": "20 mm",
+    "qty": "x"
+   },
+   {
+    "code": "GE-137",
+    "name": "Dial Indicator",
+    "desc": "30 mm",
+    "qty": "x"
+   },
+   {
+    "code": "GE-138",
+    "name": "Dial Indicator",
+    "desc": "50 mm",
+    "qty": "x"
+   }
+  ],
+  "descRaw": "Proving Ring Precision measuring device, high grade steel with plated finishing 3/4″ tapped hole at both end. Supplied complete with dial and calibration chart. GE-101.1 Proving Ring 100 kg capacity GE-101.2 Proving Ring 250 lbs capacity GE-101.3 Proving Ring 500 lbs capacity GE-101.4 Proving Ring 1.000 lbs capacity GE-101.5 Proving Ring 2.000 lbs capacity GE-101.6 Proving Ring 6.000 lbs capacity GE-101.7 Proving Ring 10.000 lbs capacity Dial Indicator GE-130 Dial Indicator 0.2 in. x 0.0001 in. GE-131 Dial Indicator 1.0 in. x 0.0100 in. GE-135 Dial Indicator 10 mm x 0.01 mm GE-136 Dial Indicator 20 mm x 0.01 mm GE-137 Dial Indicator 30 mm x 0.01 mm GE-138 Dial Indicator 50 mm x 0.01 mm GE-140 dial Holder Chrome plated shaft with simple clamping device. Powerful magnet with on-off switch. Precision ground surface.",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Proving-Ring-Dial-Indicator.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/proving-ring-dial-indicator/"
+ },
+ {
+  "slug": "open-end-wrench-ring-spanner-allen-key-pipe-wrench-strap-wrench-adjustable-wrench",
+  "name": "Open End Wrench, Ring Spanner, Allen Key, Pipe Wrench, Strap Wrench, Adjustable Wrench",
+  "code": "GE-730 / GE-732 / GE-734",
+  "category": "general",
+  "standards": [],
+  "purpose": "",
+  "specs": {},
+  "components": [
+   {
+    "code": "GE-730",
+    "name": "Open End Wrench",
+    "desc": "Metric unit, 8 pcs",
+    "qty": ""
+   },
+   {
+    "code": "GE-731",
+    "name": "Open End Wrench",
+    "desc": "Imperial unit, 8 pcs",
+    "qty": ""
+   },
+   {
+    "code": "GE-732",
+    "name": "Ring Spanner",
+    "desc": "Metric unit, 8 pcs",
+    "qty": ""
+   },
+   {
+    "code": "GE-733",
+    "name": "Ring Spanner",
+    "desc": "Imperial unit, 8 pcs",
+    "qty": ""
+   },
+   {
+    "code": "GE-734",
+    "name": "Allen Key",
+    "desc": "Metric unit, 8 pcs",
+    "qty": ""
+   },
+   {
+    "code": "GE-735",
+    "name": "Allen Key",
+    "desc": "Imperial unit, 8 pcs",
+    "qty": ""
+   },
+   {
+    "code": "GE-736",
+    "name": "Pipe Wrench",
+    "desc": "8″ length",
+    "qty": ""
+   },
+   {
+    "code": "GE-737",
+    "name": "Pipe Wrench",
+    "desc": "12″ length",
+    "qty": ""
+   },
+   {
+    "code": "GE-738",
+    "name": "Pipe Wrench",
+    "desc": "18″ length",
+    "qty": ""
+   },
+   {
+    "code": "GE-739",
+    "name": "Pipe Wrench",
+    "desc": "24″ length",
+    "qty": ""
+   },
+   {
+    "code": "GE-740",
+    "name": "Strap Wrench",
+    "desc": "4″ capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-741",
+    "name": "Strap Wrench",
+    "desc": "6″ capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-742",
+    "name": "Adjustable Wrench",
+    "desc": "6″ length",
+    "qty": ""
+   },
+   {
+    "code": "GE-743",
+    "name": "Adjustable Wrench",
+    "desc": "8″ length",
+    "qty": ""
+   },
+   {
+    "code": "GE-744",
+    "name": "Adjustable Wrench",
+    "desc": "10″ length",
+    "qty": ""
+   },
+   {
+    "code": "GE-745",
+    "name": "Adjustable Wrench",
+    "desc": "12″ length",
+    "qty": ""
+   }
+  ],
+  "descRaw": "Open End Wrench GE-730 Open End Wrench Metric unit, 8 pcs GE-731 Open End Wrench Imperial unit, 8 pcs Ring Spanner GE-732 Ring Spanner Metric unit, 8 pcs GE-733 Ring Spanner Imperial unit, 8 pcs Allen Key GE-734 Allen Key Metric unit, 8 pcs GE-735 Allen Key Imperial unit, 8 pcs Pipe Wrench GE-736 Pipe Wrench 8″ length GE-737 Pipe Wrench 12″ length GE-738 Pipe Wrench 18″ length GE-739 Pipe Wrench 24″ length Strap Wrench GE-740 Strap Wrench 4″ capacity GE-741 Strap Wrench 6″ capacity Adjustable Wrench GE-742 Adjustable Wrench 6″ length GE-743 Adjustable Wrench 8″ length GE-744 Adjustable Wrench 10″ length GE-745 Adjustable Wrench 12″ length",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Open-End-Wrench-Ring-Spanner-Allen-Key-Pipe-Wrench-Strap-Wrench-Adjustable-Wrench.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/open-end-wrench-ring-spanner-allen-key-pipe-wrench-strap-wrench-adjustable-wrench/"
+ },
+ {
+  "slug": "manometer-vacuum-manometer-vacuum-pump",
+  "name": "Manometer, Vacuum Manometer, Vacuum Pump",
+  "code": "GE-676 / GE-679 / GE-680",
+  "category": "general",
+  "standards": [],
+  "purpose": "",
+  "specs": {},
+  "components": [
+   {
+    "code": "GE-670",
+    "name": "Manometer",
+    "desc": "25 kg/cm 2 capacity, 6″ dia.",
+    "qty": ""
+   },
+   {
+    "code": "GE-671",
+    "name": "Manometer",
+    "desc": "60 kg/cm 2 capacity, 6″ dia.",
+    "qty": ""
+   },
+   {
+    "code": "GE-672",
+    "name": "Manometer",
+    "desc": "150 kg/cm 2 capacity, 6″ dia.",
+    "qty": ""
+   },
+   {
+    "code": "GE-673",
+    "name": "Manometer",
+    "desc": "250 kg/cm 2 capacity, 6″ dia.",
+    "qty": ""
+   },
+   {
+    "code": "GE-674",
+    "name": "Manometer",
+    "desc": "300 kg/cm 2 capacity, 6″ dia.",
+    "qty": ""
+   },
+   {
+    "code": "GE-675",
+    "name": "Manometer",
+    "desc": "500 kg/cm 2 capacity, 6″ dia.",
+    "qty": ""
+   },
+   {
+    "code": "GE-676",
+    "name": "Manometer",
+    "desc": "700 kg/cm 2 capacity, 6″ dia.",
+    "qty": ""
+   },
+   {
+    "code": "GE-677",
+    "name": "Manometer",
+    "desc": "100 kg/cm 2 capacity, 6″ dia.",
+    "qty": ""
+   }
+  ],
+  "descRaw": "Manometer For measuring pressure, single pointer GE-670 Manometer 25 kg/cm2 capacity, 6″ dia. GE-671 Manometer 60 kg/cm2 capacity, 6″ dia. GE-672 Manometer 150 kg/cm2 capacity, 6″ dia. GE-673 Manometer 250 kg/cm2 capacity, 6″ dia. GE-674 Manometer 300 kg/cm2 capacity, 6″ dia. GE-675 Manometer 500 kg/cm2 capacity, 6″ dia. GE-676 Manometer 700 kg/cm2 capacity, 6″ dia. GE-677 Manometer 100 kg/cm2 capacity, 6″ dia. GE-679 Vacuum Manometer For measuring vacuum condition, 4″ dia. 0-76 cm HG. GE-680 Vacuum Pump Rotary type, 220 V-AC, 1/4 HP, 1 Phase, for creating vacuum air.",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Manometer-Vacuum-Manometer-Vacuum-Pump.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/manometer-vacuum-manometer-vacuum-pump/"
+ },
+ {
+  "slug": "hydraulic-cylinder-hydraulic-hand-pump-hydraulic-electric-pump-hydraulic-hose",
+  "name": "Hydraulic Cylinder, Hydraulic Hand Pump, Hydraulic Electric Pump, Hydraulic Hose",
+  "code": "GE-681 / GE-691 / GE-695",
+  "category": "general",
+  "standards": [],
+  "purpose": "",
+  "specs": {},
+  "components": [
+   {
+    "code": "GE-681",
+    "name": "Hydraulic Cylinder",
+    "desc": "30 capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-682",
+    "name": "Hydraulic Cylinder",
+    "desc": "50 capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-683",
+    "name": "Hydraulic Cylinder",
+    "desc": "100 capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-684",
+    "name": "Hydraulic Cylinder",
+    "desc": "150 capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-685",
+    "name": "Hydraulic Cylinder",
+    "desc": "200 capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-690",
+    "name": "Hand Pump",
+    "desc": "10.000 psi, single acting",
+    "qty": ""
+   },
+   {
+    "code": "GE-691",
+    "name": "Hand Pump",
+    "desc": "10.000 psi, double acting",
+    "qty": ""
+   },
+   {
+    "code": "GE-694",
+    "name": "Electric Pump",
+    "desc": "10.000 psi, single acting",
+    "qty": ""
+   },
+   {
+    "code": "GE-695",
+    "name": "Electric Pump",
+    "desc": "10.000 psi, double acting",
+    "qty": ""
+   },
+   {
+    "code": "GE-697",
+    "name": "Hydraulic Hose",
+    "desc": "60 cm length, 10.000 psi",
+    "qty": ""
+   },
+   {
+    "code": "GE-698",
+    "name": "Hydraulic Hose",
+    "desc": "120 cm length, 10.000 psi",
+    "qty": ""
+   },
+   {
+    "code": "GE-699",
+    "name": "Hydraulic Hose",
+    "desc": "180 cm length, 10.000 psi",
+    "qty": ""
+   }
+  ],
+  "descRaw": "Hydraulic Cylinder GE-681 Hydraulic Cylinder 30 capacity GE-682 Hydraulic Cylinder 50 capacity GE-683 Hydraulic Cylinder 100 capacity GE-684 Hydraulic Cylinder 150 capacity GE-685 Hydraulic Cylinder 200 capacity Hydraulic Hand Pump GE-690 Hand Pump 10.000 psi, single acting GE-691 Hand Pump 10.000 psi, double acting Hydraulic Electric Pump Electric, 220 V-AC, 750 Watt, 1 Phase. GE-694 Electric Pump 10.000 psi, single acting GE-695 Electric Pump 10.000 psi, double acting Hydraulic Hose GE-697 Hydraulic Hose 60 cm length, 10.000 psi GE-698 Hydraulic Hose 120 cm length, 10.000 psi GE-699 Hydraulic Hose 180 cm length, 10.000 psi",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Hydraulic-Cylinder-Hydraulic-Hand-Pump-Hydraulic-Electric-Pump-Hydraulic-Hose.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/hydraulic-cylinder-hydraulic-hand-pump-hydraulic-electric-pump-hydraulic-hose/"
+ },
+ {
+  "slug": "graduated-cylinder-graduated-cylinder-volumetric-flask-breaker-glass-rectangular-pan-round-pan-mixing-bowl-sample-can-thin-box",
+  "name": "Graduated Cylinder, Graduated Cylinder, Volumetric Flask, Breaker Glass, Rectangular Pan, Round Pan, Mixing Bowl, Sample Can, Thin Box",
+  "code": "GE-404 / GE-404A / GE-412",
+  "category": "general",
+  "standards": [],
+  "purpose": "",
+  "specs": {},
+  "components": [
+   {
+    "code": "GE-400",
+    "name": "Graduated Cylinder",
+    "desc": "25 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-401",
+    "name": "Graduated Cylinder",
+    "desc": "50 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-402",
+    "name": "Graduated Cylinder",
+    "desc": "100 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-403",
+    "name": "Graduated Cylinder",
+    "desc": "250 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-404",
+    "name": "Graduated Cylinder",
+    "desc": "500 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-405",
+    "name": "Graduated Cylinder",
+    "desc": "1000 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-400A",
+    "name": "Graduated Cylinder",
+    "desc": "25 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-401A",
+    "name": "Graduated Cylinder",
+    "desc": "50 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-402A",
+    "name": "Graduated Cylinder",
+    "desc": "100 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-403A",
+    "name": "Graduated Cylinder",
+    "desc": "250 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-404A",
+    "name": "Graduated Cylinder",
+    "desc": "500 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-405A",
+    "name": "Graduated Cylinder",
+    "desc": "1000 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-410",
+    "name": "Volumetric Flask",
+    "desc": "100 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-411",
+    "name": "Volumetric Flask",
+    "desc": "250 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-412",
+    "name": "Volumetric Flask",
+    "desc": "500 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-413",
+    "name": "Volumetric Flask",
+    "desc": "1000 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-420",
+    "name": "Breaker Glass",
+    "desc": "100 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-421",
+    "name": "Breaker Glass",
+    "desc": "250 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-422",
+    "name": "Breaker Glass",
+    "desc": "600 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-423",
+    "name": "Breaker Glass",
+    "desc": "800 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-424",
+    "name": "Breaker Glass",
+    "desc": "1000 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-320",
+    "name": "Rectangular Pan",
+    "desc": "30 x 20 x 10 cm",
+    "qty": ""
+   },
+   {
+    "code": "GE-321",
+    "name": "Rectangular Pan",
+    "desc": "45 x 30 x 15 cm",
+    "qty": ""
+   },
+   {
+    "code": "GE-322",
+    "name": "Rectangular Pan",
+    "desc": "60 x 40 x 25 cm",
+    "qty": ""
+   },
+   {
+    "code": "GE-323",
+    "name": "Rectangular Pan",
+    "desc": "90 x 60 x 40 cm",
+    "qty": ""
+   },
+   {
+    "code": "GE-360",
+    "name": "Mixing Bowl",
+    "desc": "10 cm diameter approx.",
+    "qty": ""
+   },
+   {
+    "code": "GE-361",
+    "name": "Mixing Bowl",
+    "desc": "14 cm diameter approx.",
+    "qty": ""
+   },
+   {
+    "code": "GE-362",
+    "name": "Mixing Bowl",
+    "desc": "20 cm diameter approx.",
+    "qty": ""
+   },
+   {
+    "code": "GE-363",
+    "name": "Mixing Bowl",
+    "desc": "24 cm diameter approx.",
+    "qty": ""
+   },
+   {
+    "code": "GE-390",
+    "name": "Thin Box",
+    "desc": "60 gram capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-391",
+    "name": "Thin Box",
+    "desc": "120 gram capacity",
+    "qty": ""
+   }
+  ],
+  "descRaw": "Graduated Cylinder Glass made, single numbering GE-400 Graduated Cylinder 25 ml capacity GE-401 Graduated Cylinder 50 ml capacity GE-402 Graduated Cylinder 100 ml capacity GE-403 Graduated Cylinder 250 ml capacity GE-404 Graduated Cylinder 500 ml capacity GE-405 Graduated Cylinder 1000 ml capacity Graduated Cylinder Plastic made, single numbering GE-400A Graduated Cylinder 25 ml capacity GE-401A Graduated Cylinder 50 ml capacity GE-402A Graduated Cylinder 100 ml capacity GE-403A Graduated Cylinder 250 ml capacity GE-404A Graduated Cylinder 500 ml capacity GE-405A Graduated Cylinder 1000 ml capacity Volumetric Flask Heat resistance glass GE-410 Volumetric Flask 100 ml capacity GE-411 Volumetric Flask 250 ml capacity GE-412 Volumetric Flask 500 ml capacity GE-413 Volumetric Flask 1000 ml capacity Breaker Glass Glass made, with spout GE-420 Breaker Glass 100 ml capacity GE-421 Breaker Glass 250 ml capacity GE-422 Breaker Glass 600 ml capacity GE-423 Breaker Glass 800 ml capacity GE-424 Breaker Glass 1000 ml capacity Rectangular Pan Galvanized steel provided with handles on both sides. GE-320 Rectangular Pan 30 x 20 x 10 cm GE-321 Rectangular Pan 45 x 30 x 15 cm GE-322 Rectangular Pan 60 x 40 x 25 cm GE-323 Rectangular Pan 90 x 60 x 40 cm GE-352 Round Pan Alumunium sheet, without handle, 25 cm dia. approx. Mixing Bowl Stainless steel, round type GE-360 Mixing Bowl 10 cm diameter approx. GE-361 Mixing Bowl 14 cm diameter approx. GE-362 Mixing Bowl 20 cm diameter approx. GE-363 Mix",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Graduated-Cylinder-Graduated-Cylinder-Volumetric-Flask-Breaker-Glass-Rectangular-Pan-Round-Pan-Mixing-Bowl-Sample-Can-Thin-Box.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/graduated-cylinder-graduated-cylinder-volumetric-flask-breaker-glass-rectangular-pan-round-pan-mixing-bowl-sample-can-thin-box/"
+ },
+ {
+  "slug": "funnel-burrete-evaporating-dish-mortar-and-pestle-wash-bottle-pipette-crucibles",
+  "name": "Funnel, Burrete, Evaporating Dish, Mortar and Pestle, Wash Bottle, Pipette, Crucibles",
+  "code": "GE-470 / GE-472 / GE-482",
+  "category": "general",
+  "standards": [],
+  "purpose": "",
+  "specs": {},
+  "components": [
+   {
+    "code": "GE-470",
+    "name": "Funnel",
+    "desc": "Plastic, narrow mouth",
+    "qty": ""
+   },
+   {
+    "code": "GE-471",
+    "name": "Funnel",
+    "desc": "Plastic, wide mouth",
+    "qty": ""
+   },
+   {
+    "code": "GE-472",
+    "name": "Funnel",
+    "desc": "Glass, narrow mouth",
+    "qty": ""
+   },
+   {
+    "code": "GE-473",
+    "name": "Funnel",
+    "desc": "Glass, wide mouth",
+    "qty": ""
+   },
+   {
+    "code": "GE-480",
+    "name": "Burrete",
+    "desc": "21 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-481",
+    "name": "Burrete",
+    "desc": "25 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-482",
+    "name": "Burrete",
+    "desc": "50 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-483",
+    "name": "Burrete",
+    "desc": "100 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-500",
+    "name": "Evaporating Dish",
+    "desc": "9 cm dia., 100 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-501",
+    "name": "Evaporating Dish",
+    "desc": "12 cm dia., 250 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-502",
+    "name": "Evaporating Dish",
+    "desc": "15 cm dia., 350 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-503",
+    "name": "Evaporating Dish",
+    "desc": "17 cm dia., 500 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-510",
+    "name": "Mortar and Pestle",
+    "desc": "12 cm diameter approx.",
+    "qty": ""
+   },
+   {
+    "code": "GE-511",
+    "name": "Mortar and Pestle",
+    "desc": "15 cm diameter approx.",
+    "qty": ""
+   },
+   {
+    "code": "GE-512",
+    "name": "Mortar and Pestle",
+    "desc": "18 cm diameter approx.",
+    "qty": ""
+   },
+   {
+    "code": "GE-521",
+    "name": "Wash Bottle",
+    "desc": "250 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-522",
+    "name": "Wash Bottle",
+    "desc": "500 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-523",
+    "name": "Wash Bottle",
+    "desc": "1000 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-530",
+    "name": "Pipette",
+    "desc": "5 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-531",
+    "name": "Pipette",
+    "desc": "10 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-532",
+    "name": "Pipette",
+    "desc": "15 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-540",
+    "name": "Crucible",
+    "desc": "13ml capacity approx.",
+    "qty": ""
+   },
+   {
+    "code": "GE-541",
+    "name": "Crucible",
+    "desc": "18ml capacity approx.",
+    "qty": ""
+   },
+   {
+    "code": "GE-542",
+    "name": "Crucible",
+    "desc": "25ml capacity approx.",
+    "qty": ""
+   },
+   {
+    "code": "GE-543",
+    "name": "Crucible",
+    "desc": "40ml capacity approx.",
+    "qty": ""
+   }
+  ],
+  "descRaw": "Funnel GE-470 Funnel Plastic, narrow mouth GE-471 Funnel Plastic, wide mouth GE-472 Funnel Glass, narrow mouth GE-473 Funnel Glass, wide mouth Burrete Graduated glass, with stopper. GE-480 Burrete 21 ml capacity GE-481 Burrete 25 ml capacity GE-482 Burrete 50 ml capacity GE-483 Burrete 100 ml capacity Evaporating Dish heat resistance porcelain. GE-500 Evaporating Dish 9 cm dia., 100 ml capacity GE-501 Evaporating Dish 12 cm dia., 250 ml capacity GE-502 Evaporating Dish 15 cm dia., 350 ml capacity GE-503 Evaporating Dish 17 cm dia., 500 ml capacity Mortar and Pestle Thick porcelain dish grinding materials. GE-510 Mortar and Pestle 12 cm diameter approx. GE-511 Mortar and Pestle 15 cm diameter approx. GE-512 Mortar and Pestle 18 cm diameter approx. Wash Bottle Plastic bottle, with tubing GE-521 Wash Bottle 250 ml capacity GE-522 Wash Bottle 500 ml capacity GE-523 Wash Bottle 1000 ml capacity Pipette Graduated glass for accurate water leaving in flask. GE-530 Pipette 5 ml capacity GE-531 Pipette 10 ml capacity GE-532 Pipette 15 ml capacity Crucibles Porcelain with perforated bottom without cover. GE-540 Crucible 13ml capacity approx. GE-541 Crucible 18ml capacity approx. GE-542 Crucible 25ml capacity approx. GE-543 Crucible 40ml capacity approx.",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Funnel-Burrete-Evaporating-Dish-Mortar-and-Pestle-Wash-Bottle-Pipette-Crucibles.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/funnel-burrete-evaporating-dish-mortar-and-pestle-wash-bottle-pipette-crucibles/"
+ },
+ {
+  "slug": "enlenmeyer-flask-vacuum-flask-density-bottle",
+  "name": "Enlenmeyer Flask, Vacuum Flask, Density Bottle",
+  "code": "GE-432 / GE-432A / GE-441",
+  "category": "general",
+  "standards": [],
+  "purpose": "",
+  "specs": {},
+  "components": [
+   {
+    "code": "GE-430",
+    "name": "Enlenmeyer Flask",
+    "desc": "125 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-431",
+    "name": "Enlenmeyer Flask",
+    "desc": "250 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-432",
+    "name": "Enlenmeyer Flask",
+    "desc": "500 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-433",
+    "name": "Enlenmeyer Flask",
+    "desc": "1000 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-434",
+    "name": "Enlenmeyer Flask",
+    "desc": "2000 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-430A",
+    "name": "Vacuum Flask",
+    "desc": "125 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-431A",
+    "name": "Vacuum Flask",
+    "desc": "250 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-432A",
+    "name": "Vacuum Flask",
+    "desc": "500 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-433A",
+    "name": "Vacuum Flask",
+    "desc": "1000 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-434A",
+    "name": "Vacuum Flask",
+    "desc": "2000 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-440",
+    "name": "Density Bottle",
+    "desc": "50 ml capacity",
+    "qty": ""
+   },
+   {
+    "code": "GE-441",
+    "name": "Density Bottle",
+    "desc": "100 ml capacity",
+    "qty": ""
+   }
+  ],
+  "descRaw": "Enlenmeyer Flask Glass made, provided with scale. GE-430 Enlenmeyer Flask 125 ml capacity GE-431 Enlenmeyer Flask 250 ml capacity GE-432 Enlenmeyer Flask 500 ml capacity GE-433 Enlenmeyer Flask 1000 ml capacity GE-434 Enlenmeyer Flask 2000 ml capacity Vacuum Flask Thick glass with side tabulation for vacuum hose, provided with scale. GE-430A Vacuum Flask 125 ml capacity GE-431A Vacuum Flask 250 ml capacity GE-432A Vacuum Flask 500 ml capacity GE-433A Vacuum Flask 1000 ml capacity GE-434A Vacuum Flask 2000 ml capacity Density Bottle GE-440 Density Bottle 50 ml capacity GE-441 Density Bottle 100 ml capacity",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Enlenmeyer-Flask-Vacuum-Flask-Density-Bottle.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/enlenmeyer-flask-vacuum-flask-density-bottle/"
+ },
+ {
+  "slug": "drying-oven-hot-plate-water-bath",
+  "name": "Drying Oven, Hot Plate, Water Bath",
+  "code": "GE-174 / GE-191 / GE-200",
+  "category": "general",
+  "standards": [],
+  "purpose": "",
+  "specs": {},
+  "components": [
+   {
+    "code": "GE-171",
+    "name": "Drying Oven",
+    "desc": "14 ltr capacity, internal dimension (l x w x h) 320 x 240 x 175 mm",
+    "qty": ""
+   },
+   {
+    "code": "GE-172",
+    "name": "Drying Oven",
+    "desc": "32 ltr capacity, internal dimension (l x w x h) 400 x 320 x 250 mm",
+    "qty": ""
+   },
+   {
+    "code": "GE-173",
+    "name": "Drying Oven",
+    "desc": "39 ltr capacity, internal dimension (l x w x h) 480 x 320 x 250 mm",
+    "qty": ""
+   },
+   {
+    "code": "GE-174",
+    "name": "Drying Oven",
+    "desc": "53 ltr capacity, internal dimension (l x w x h) 400 x 400 x 330 mm",
+    "qty": ""
+   },
+   {
+    "code": "GE-175",
+    "name": "Drying Oven",
+    "desc": "108 ltr capacity, internal dimension (l x w x h) 560 x 480 x 400 mm",
+    "qty": ""
+   },
+   {
+    "code": "GE-176",
+    "name": "Drying Oven",
+    "desc": "256 ltr capacity, internal dimension (l x w x h) 800 x 640 x 500 mm",
+    "qty": ""
+   },
+   {
+    "code": "GE-177",
+    "name": "Drying Oven",
+    "desc": "416 ltr capacity, internal dimension (l x w x h) 1040 x 800 x 500 mm",
+    "qty": ""
+   },
+   {
+    "code": "GE-178",
+    "name": "Drying Oven",
+    "desc": "749 ltr capacity, internal dimension (l x w x h) 1040 x 1200 x 600 mm",
+    "qty": ""
+   },
+   {
+    "code": "GE-191",
+    "name": "Hot Plate",
+    "desc": "Electric, 1000 Watt, 220 V V Single burner plate",
+    "qty": ""
+   },
+   {
+    "code": "GE-192",
+    "name": "Hot Plate",
+    "desc": "Electric, 1500 Watt, 220 V V Double burner plate",
+    "qty": ""
+   }
+  ],
+  "descRaw": "Oven (Memmert) Universal oven, double walled metal shield. temperature range from room temperature t0 200oC GE-171 Drying Oven 14 ltr capacity, internal dimension (l x w x h) 320 x 240 x 175 mm GE-172 Drying Oven 32 ltr capacity, internal dimension (l x w x h) 400 x 320 x 250 mm GE-173 Drying Oven 39 ltr capacity, internal dimension (l x w x h) 480 x 320 x 250 mm GE-174 Drying Oven 53 ltr capacity, internal dimension (l x w x h) 400 x 400 x 330 mm GE-175 Drying Oven 108 ltr capacity, internal dimension (l x w x h) 560 x 480 x 400 mm GE-176 Drying Oven 256 ltr capacity, internal dimension (l x w x h) 800 x 640 x 500 mm GE-177 Drying Oven 416 ltr capacity, internal dimension (l x w x h) 1040 x 800 x 500 mm GE-178 Drying Oven 749 ltr capacity, internal dimension (l x w x h) 1040 x 1200 x 600 mm Hot Plate GE-191 Hot Plate Electric, 1000 Watt, 220 V V Single burner plate GE-192 Hot Plate Electric, 1500 Watt, 220 V V Double burner plate GE-200 Water Bath 12 litre capacity, internal bath dimensiion 35 x 27 x 12 cm (l x w x h) Temperature range from room temperature to 70oC (working temperature 60oC",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Drying-Oven-Hot-Plate-Water-Bath.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/drying-oven-hot-plate-water-bath/"
+ },
+ {
+  "slug": "dessicator",
+  "name": "Dessicator",
+  "code": "GE-452 / GE-452A / GE-455",
+  "category": "general",
+  "standards": [],
+  "purpose": "",
+  "specs": {},
+  "components": [
+   {
+    "code": "GE-450",
+    "name": "Dessicator",
+    "desc": "21 cm diameter",
+    "qty": ""
+   },
+   {
+    "code": "GE-451",
+    "name": "Dessicator",
+    "desc": "24 cm diameter",
+    "qty": ""
+   },
+   {
+    "code": "GE-452",
+    "name": "Dessicator",
+    "desc": "30 cm diameter",
+    "qty": ""
+   },
+   {
+    "code": "GE-450A",
+    "name": "Dessicator",
+    "desc": "21 cm diameter",
+    "qty": ""
+   },
+   {
+    "code": "GE-451A",
+    "name": "Dessicator",
+    "desc": "24 cm diameter",
+    "qty": ""
+   },
+   {
+    "code": "GE-452A",
+    "name": "Dessicator",
+    "desc": "30 cm diameter",
+    "qty": ""
+   }
+  ],
+  "descRaw": "Dessicator Non vacuum type, supplied without silica gel. GE-450 Dessicator 21 cm diameter GE-451 Dessicator 24 cm diameter GE-452 Dessicator 30 cm diameter Dessicator Vacuum type, supplied without silica gel. GE-450A Dessicator 21 cm diameter GE-451A Dessicator 24 cm diameter GE-452A Dessicator 30 cm diameter",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Dessicator.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/dessicator/"
+ },
+ {
+  "slug": "cooling-system-butae-field-heater-bunsen-burner-statif-tripod-stand-asbestos-wire-gauze",
+  "name": "Cooling System, Butae Field Heater, Bunsen Burner, Statif, Tripod Stand, Asbestos Wire Gauze",
+  "code": "GE-203 / GE-222 / GE-230",
+  "category": "general",
+  "standards": [],
+  "purpose": "",
+  "specs": {},
+  "components": [],
+  "descRaw": "GE-203 Cooling System Electric, 220 V-AC. Supplied complete with water tank. GE-222 Butae Field Heater Ideal for field or laboratory use. LPG consumption, single burner, supplied complete with LPG tank. GE-230 Bunsen Burner LPG consumption, complete with fiting base and air consumption control GE-233 Statif Painted rectaangular iron base, vertical round rod GE-235 Tripod Stand Painted iron, circular top, 15 cm dia. approx. GE-237 Asbestos Wire Gauze Asbestos centre, 15 x 15 cm GE-239 Glass Clamp Cast alumunium with adjustable opening",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Cooling-System-Butae-Field-Heater-Bunsen-Burner-Statif-Tripod-Stand-Asbestos-Wire-Gauze.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/cooling-system-butae-field-heater-bunsen-burner-statif-tripod-stand-asbestos-wire-gauze/"
+ },
+ {
+  "slug": "cent-o-gram-balance",
+  "name": "Cent O-GRAM BALANCE",
+  "code": "GE-150 / GE-152 / GE-157",
+  "category": "general",
+  "standards": [],
+  "purpose": "",
+  "specs": {},
+  "components": [
+   {
+    "code": "GE-150",
+    "name": "Cent O-Gram Balance",
+    "desc": "311 gr capacity 0.01 sensitivity",
+    "qty": ""
+   },
+   {
+    "code": "GE-151",
+    "name": "Cent O-Gram Balance",
+    "desc": "311 gr capacity 0.01 sensitivity with dial type adjustment",
+    "qty": ""
+   },
+   {
+    "code": "GE-152",
+    "name": "Triple Beam Balance",
+    "desc": "2.610 gr capacity 0.1 sensitivity. Supplied complete with weights.",
+    "qty": ""
+   },
+   {
+    "code": "GE-153",
+    "name": "Dial O-Gram Balance",
+    "desc": "2.610 gr capacity 0.1 sensitivity with dial type adjustment. Supplied complete with weights.",
+    "qty": ""
+   },
+   {
+    "code": "GE-160",
+    "name": "Digital Balance",
+    "desc": "Capacity",
+    "qty": "310"
+   },
+   {
+    "code": "GE-161",
+    "name": "Digital Balance",
+    "desc": "Capacity",
+    "qty": "6100"
+   }
+  ],
+  "descRaw": "Cent O-Gram Balance GE-150 Cent O-Gram Balance 311 gr capacity 0.01 sensitivity GE-151 Cent O-Gram Balance 311 gr capacity 0.01 sensitivity with dial type adjustment Triple Beam Balance GE-152 Triple Beam Balance 2.610 gr capacity 0.1 sensitivity. Supplied complete with weights. GE-153 Dial O-Gram Balance 2.610 gr capacity 0.1 sensitivity with dial type adjustment. Supplied complete with weights. GE-157 Heavy Duty Solution Balance 20 kg capacity, 1 gr sensitivity. Supplied complete with weights GE-159 Platform Scale 50 kg capacity, 10 gr sensitivity, dial type. Digital Balance GE-160 Digital Balance Capacity 310 x 0.001 gr GE-161 Digital Balance Capacity 6100 x 0.100 gr",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Cent-O-GRAM-BALANCE.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/cent-o-gram-balance/"
+ },
+ {
+  "slug": "tensile-testing-machine",
+  "name": "Tensile Testing Machine",
+  "code": "MI-100",
+  "category": "misc",
+  "standards": [],
+  "purpose": "",
+  "specs": {
+   "Dimension (l x w x h)": "50 x 60 x 100 cm",
+   "Gross Weight": "75 kg",
+   "Specification : Tensile Capacity": "500 kg.f",
+   "Horizontal Clearance": "150 mm",
+   "Grip Travel": "250 mm",
+   "Grip System": "For flat sample",
+   "Tensile Speed": "10 + 2 mm/minute",
+   "Power Consumption": "500 W / 220 V-AC"
+  },
+  "components": [],
+  "descRaw": "Dimension (l x w x h) : 50 x 60 x 100 cm Gross Weight : 75 kg JIS K-7113 Particulary designed for tensile test of PVC materials. Specification : Tensile Capacity : 500 kg.f Horizontal Clearance : 150 mm Grip Travel : 250 mm Grip System : For flat sample Tensile Speed : 10 + 2 mm/minute Power Consumption : 500 W / 220 V-AC",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Tensile-Testing-Machine.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/tensile-testing-machine/"
+ },
+ {
+  "slug": "rain-gauge",
+  "name": "Rain Gauge",
+  "code": "MI-130 Rain Gauge",
+  "category": "misc",
+  "standards": [],
+  "purpose": "",
+  "specs": {},
+  "components": [],
+  "descRaw": "Bucket type 100 cm2 mouth area, made of metal sheet, supplied complete with measuring glass with special scale.",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Rain-Gauge.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/rain-gauge/"
+ },
+ {
+  "slug": "dibble-tugal",
+  "name": "Dibble (Tugal)",
+  "code": "MI-120",
+  "category": "misc",
+  "standards": [],
+  "purpose": "",
+  "specs": {
+   "Dimension (l x w x h)": "30 x 20 x 100 cm",
+   "Gross Weight": "5 kg"
+  },
+  "components": [],
+  "descRaw": "Dimension (l x w x h) : 30 x 20 x 100 cm Gross Weight : 5 kg The dibble is used to make a hole in the ground and to grow the seeds faster, such as pea, corn, etc.",
+  "image": "https://alatujiteknik.com/wp-content/uploads/2026/05/Dibble-Tugal.jpg",
+  "oldUrl": "https://alatujiteknik.com/product/dibble-tugal/"
+ }
+]

@@ -1,0 +1,53 @@
+---
+import '../styles/global.css';
+import { buildMeta, type MetaInput } from '../lib/seo/meta';
+import { organizationSchema, localBusinessSchema, itemSchema } from '../lib/seo/schema';
+import Header from '../components/layout/Header.astro';
+import Footer from '../components/layout/Footer.astro';
+import MobileDock from '../components/islands/MobileDock.svelte';
+import { site } from '../data/site';
+
+interface Props extends MetaInput {
+  schema?: Record<string, unknown>[];
+}
+
+const { schema = [], ...metaInput } = Astro.props;
+const meta = buildMeta(metaInput);
+const graph = itemSchema([organizationSchema(), ...(Astro.url.pathname === '/' ? [localBusinessSchema()] : []), ...schema]);
+---
+
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{meta.title}</title>
+    <meta name="description" content={meta.description} />
+    <link rel="canonical" href={meta.canonical} />
+    {meta.noindex && <meta name="robots" content="noindex" />}
+    <meta property="og:type" content={meta.type} />
+    <meta property="og:site_name" content={site.brand} />
+    <meta property="og:title" content={meta.title} />
+    <meta property="og:description" content={meta.description} />
+    <meta property="og:url" content={meta.canonical} />
+    <meta property="og:image" content={new URL(meta.ogImage, site.domain).href} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <script type="application/ld+json" set:html={JSON.stringify(graph)} />
+    <script is:inline>document.documentElement.classList.add('js');</script>
+  </head>
+  <body>
+    <Header />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer />
+    <MobileDock client:idle />
+    <script>
+      const io = new IntersectionObserver((es) => {
+        for (const e of es) if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
+      }, { threshold: 0.12 });
+      document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+    </script>
+  </body>
+</html>

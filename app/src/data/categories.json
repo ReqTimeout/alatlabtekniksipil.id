@@ -1,0 +1,44 @@
+[
+ {
+  "slug": "tanah",
+  "id": "soil",
+  "name": "Alat Uji Tanah",
+  "en": "Soil Equipment"
+ },
+ {
+  "slug": "agregat",
+  "id": "aggregate",
+  "name": "Alat Uji Agregat",
+  "en": "Aggregate Equipment"
+ },
+ {
+  "slug": "aspal",
+  "id": "asphalt",
+  "name": "Alat Uji Aspal",
+  "en": "Asphalt Equipment"
+ },
+ {
+  "slug": "beton",
+  "id": "concrete",
+  "name": "Alat Uji Beton",
+  "en": "Concrete Equipment"
+ },
+ {
+  "slug": "semen",
+  "id": "cement",
+  "name": "Alat Uji Semen",
+  "en": "Cement Equipment"
+ },
+ {
+  "slug": "alat-umum",
+  "id": "general",
+  "name": "Alat Umum Laboratorium",
+  "en": "General Equipment"
+ },
+ {
+  "slug": "lainnya",
+  "id": "misc",
+  "name": "Alat Lainnya",
+  "en": "Misc Equipment"
+ }
+]

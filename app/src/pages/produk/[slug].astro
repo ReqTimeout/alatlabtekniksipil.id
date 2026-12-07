@@ -1,0 +1,132 @@
+---
+import Layout from '../../layouts/Base.astro';
+import { products, categories, byCategory, catName } from '../../lib/products';
+import { productSchema, breadcrumbSchema, faqSchema } from '../../lib/seo/schema';
+import { site, waLink } from '../../data/site';
+import { ChevronRight, MessageCircle, FileText, Check } from '@lucide/astro';
+
+export function getStaticPaths() {
+  return products.map((p) => ({ params: { slug: p.slug }, props: { p } }));
+}
+
+const { p } = Astro.props;
+const cat = categories.find((c) => c.id === p.category);
+const related = byCategory(p.category ?? '').filter((x) => x.slug !== p.slug).slice(0, 4);
+const title = p.name + (cat ? ` — ${cat.name}` : '');
+const desc = `${p.idTag ?? p.name} ${p.code ? `(${p.code})` : ''}. ${p.idDesc ?? p.descRaw.slice(0, 130)} Supplier ${site.productLine} sejak ${site.since}. Tanya harga via WhatsApp.`;
+const faqs = [
+  { q: `Apa fungsi ${p.name}?`, a: p.idTag || `Alat uji ${catName(p.category)} untuk kebutuhan laboratorium teknik sipil.` },
+  ...(p.standards.length ? [{ q: `${p.name} mengacu standar apa?`, a: `Peralatan ini mengacu pada ${p.standards.join(' dan ')}.${p.purpose ? ` Acuan metode: ${p.purpose.replace(/\.\.?$/, '')}.` : ''}` }] : []),
+  { q: `Berapa harga ${p.name}?`, a: `Harga menyesuaikan spesifikasi & opsi aksesoris. Hubungi tim kami via WhatsApp ${site.phone[0]} untuk penawaran terbaru.` },
+  { q: `Apakah ${p.name} dikirim ke luar Bandung?`, a: `Ya. Kami mengirim ke seluruh Indonesia dengan pengemasan khusus alat laboratorium, termasuk ke lokasi proyek.` },
+];
+---
+
+<Layout title={title} description={desc} path={`/produk/${p.slug}/`} ogImage={p.image ?? '/og-image.jpg'} schema={[productSchema({ name: p.name, slug: p.slug, desc, image: p.image ? [new URL(p.image, site.domain).href] : [], category: cat?.name, code: p.code ?? undefined }), faqSchema(faqs), breadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Katalog', path: '/katalog/' }, ...(cat ? [{ name: cat.name, path: `/kategori/${cat.slug}/` }] : []), { name: p.name, path: `/produk/${p.slug}/` }])]}>
+  <div class="mx-auto max-w-6xl px-4 py-6">
+    <nav class="flex items-center gap-1.5 text-[13px] text-muted mb-6" aria-label="Breadcrumb">
+      <a href="/" class="hover:text-merah-600">Home</a><ChevronRight size={13} />
+      <a href="/katalog/" class="hover:text-merah-600">Katalog</a>
+      {cat && <><ChevronRight size={13} /><a href={`/kategori/${cat.slug}/`} class="hover:text-merah-600">{cat.name}</a></>}
+      <><ChevronRight size={13} /><span class="text-ink font-semibold">{p.name}</span></>
+    </nav>
+
+    <div class="grid lg:grid-cols-2 gap-10">
+      <div class="reveal">
+        <div class="rounded-xl border border-border bg-surface p-6 sticky top-24">
+          {p.image ? (
+            <img src={p.image} srcset={`${p.image.replace('.webp', '-400.webp')} 400w, ${p.image} 800w`} sizes="(max-width: 768px) 90vw, 600px" alt={`${p.name} — ${catName(p.category)} dari ${site.brand}`} width="800" height="600" class="w-full h-auto rounded-lg" />
+          ) : (
+            <div class="aspect-square rounded-lg bg-surface-2 flex items-center justify-center text-muted text-sm">Foto {p.name}</div>
+          )}
+          <p class="mt-4 text-center font-mono text-[12px] text-muted">Kode produk: {p.code ?? '—'}</p>
+        </div>
+      </div>
+
+      <div>
+        <h1 class="font-display font-extrabold text-3xl md:text-4xl tracking-tight">{p.name}</h1>
+        <p class="mt-2 text-[13px] font-semibold text-merah-600">{catName(p.category)}{p.code ? ` · Kode ${p.code}` : ''}</p>
+        {p.idDesc && <p class="mt-4 text-[15px] leading-relaxed text-ink-700">{p.idDesc}</p>}
+        {p.purpose && <p class="mt-2 text-[13px] text-muted italic">Acuan metode: {p.purpose.replace(/\.\.?$/, '')}.</p>}
+
+        {p.standards.length > 0 && (
+          <div class="mt-5 flex flex-wrap gap-2" aria-label="Standar acuan">
+            {p.standards.map((s) => <span class="font-mono text-[12px] font-bold bg-teal-50 text-teal-700 border border-teal-100 rounded-pill px-3 py-1">{s}</span>)}
+          </div>
+        )}
+
+        <div class="mt-7 grid sm:grid-cols-2 gap-3">
+          <a href={waLink(`Halo, saya ingin tanya harga & ketersediaan ${p.name}${p.code ? ` (${p.code})` : ''}.`)} class="flex items-center justify-center gap-2 bg-wa text-white font-bold rounded-pill px-5 py-3.5 shadow-wa hover:bg-wa-dark transition-colors" data-wa-cta="product">
+            <MessageCircle size={18} /> Tanya Harga via WhatsApp
+          </a>
+          <a href="/katalog/" class="flex items-center justify-center gap-2 border-2 border-ink/15 font-bold rounded-pill px-5 py-3.5 hover:border-merah-600 hover:text-merah-600 transition-colors">
+            <FileText size={18} /> Lihat Katalog Lain
+          </a>
+        </div>
+
+        {Object.keys(p.specs).length > 0 && (
+          <section class="mt-8">
+            <h2 class="font-heading font-bold text-lg mb-3">Spesifikasi</h2>
+            <table class="w-full text-[14px] border border-border rounded-lg overflow-hidden">
+              <tbody>
+                {Object.entries(p.specs).map(([k, v]) => (
+                  <tr class="border-b border-border last:border-0">
+                    <th scope="row" class="text-left font-semibold text-ink-700 px-4 py-2.5 bg-surface w-1/3">{k}</th>
+                    <td class="px-4 py-2.5">{v}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </section>
+        )}
+
+        {p.components.length > 0 && (
+          <section class="mt-8">
+            <h2 class="font-heading font-bold text-lg mb-3">Kelengkapan Alat</h2>
+            <ul class="rounded-lg border border-border overflow-hidden divide-y divide-border">
+              {p.components.map((c) => (
+                <li class="flex gap-3 px-4 py-3 text-[14px]">
+                  <Check size={16} class="text-teal-600 shrink-0 mt-1" />
+                  <div>
+                    <span class="font-mono text-[12px] text-muted mr-2">{c.code}</span>
+                    <span class="font-semibold">{c.name}</span>
+                    {c.desc && <span class="text-muted"> — {c.desc}</span>}
+                    {c.qty && <span class="text-ink-700 font-semibold ml-1">({c.qty})</span>}
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+      </div>
+    </div>
+
+    <!-- FAQ -->
+    <section class="mt-14">
+      <h2 class="font-heading font-bold text-xl mb-4">Pertanyaan tentang {p.name}</h2>
+      <div class="grid md:grid-cols-2 gap-4">
+        {faqs.map((f) => (
+          <details class="reveal rounded-lg border border-border bg-paper p-4" open={f === faqs[0]}>
+            <summary class="font-semibold text-[14px] cursor-pointer select-none">{f.q}</summary>
+            <p class="mt-2 text-[13px] text-muted leading-relaxed">{f.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    {related.length > 0 && (
+      <section class="mt-14">
+        <h2 class="font-heading font-bold text-xl mb-4">Alat Serupa — {catName(p.category)}</h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          {related.map((r) => (
+            <a href={`/produk/${r.slug}/`} class="reveal group rounded-xl border border-border p-4 hover:border-merah-600/40 hover:shadow-md transition-all">
+              {r.image && <img src={r.image} alt={r.name} width="300" height="300" loading="lazy" class="aspect-square w-full object-contain rounded-lg bg-surface mb-3" />}
+              <h3 class="font-heading font-bold text-[14px] leading-snug group-hover:text-merah-700">{r.name}</h3>
+              <p class="text-[12px] font-mono text-muted mt-1">{r.code}</p>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+  </div>
+</Layout>

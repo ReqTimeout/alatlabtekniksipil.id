@@ -1,0 +1,7 @@
+node_modules
+dist
+.astro
+*.log
+.env
+app/alatlab-dist.zip
+.DS_Store

@@ -1,0 +1,109 @@
+---
+import Layout from '../layouts/Base.astro';
+import { site } from '../data/site';
+import { waLink } from '../data/site';
+import { categories, products, byCategory } from '../lib/products';
+import { Ruler, ShieldCheck, Truck, Headset, ArrowRight } from '@lucide/astro';
+
+const stats = [
+  { v: String(new Date().getFullYear() - site.since) + '+', l: 'Tahun pengalaman' },
+  { v: site.stats.clients, l: 'Klien se-Indonesia' },
+  { v: site.stats.orders, l: 'Produk dipesan' },
+];
+---
+
+<Layout
+  title="Alat Uji Teknik Sipil — Supplier Alat Lab Tanah, Aspal & Beton Sejak 1991"
+  description="Supplier 88+ alat uji teknik sipil: soil, aggregate, asphalt, concrete, cement & mining equipment. PT. Mekanika Micasa Mesin, Bandung — kirim ke seluruh Indonesia sejak 1991. Konsultasi gratis via WhatsApp."
+  path="/"
+  ogImage="/og-image.jpg"
+>
+  <!-- HERO -->
+  <section class="relative bg-ink text-white overflow-hidden">
+    <div class="absolute inset-0 dot-grid opacity-[0.06]"></div>
+    <div class="relative mx-auto max-w-6xl px-4 pt-16 pb-14 md:pt-24 md:pb-20">
+      <p class="inline-flex items-center gap-2 text-[12px] font-mono uppercase tracking-widest text-kuning-400 border border-kuning-400/40 rounded-pill px-3 py-1 mb-6">
+        <span class="w-1.5 h-1.5 bg-kuning-400 rounded-full"></span> Melayani sejak {site.since}
+      </p>
+      <h1 class="font-display font-extrabold text-4xl md:text-6xl leading-[1.05] tracking-tight max-w-3xl text-white">
+        Alat Uji <span class="text-merah-400">Teknik Sipil</span> untuk Laboratorium Anda
+      </h1>
+      <p class="mt-5 text-slate-300 text-lg max-w-2xl">
+        {site.tagline}. {products.length}+ alat terstandar <span class="text-white font-semibold">ASTM · AASHTO · SNI</span>, dikirim aman ke seluruh Indonesia.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href={waLink('Halo, saya butuh konsultasi alat uji untuk laboratorium saya.')} class="inline-flex items-center gap-2 bg-wa text-white font-bold rounded-pill px-6 py-3.5 shadow-wa hover:bg-wa-dark transition-colors">
+          <Headset size={18} /> Konsultasi Gratis via WhatsApp
+        </a>
+        <a href="/katalog/" class="inline-flex items-center gap-2 border-2 border-white/25 font-bold rounded-pill px-6 py-3.5 hover:border-kuning-400 hover:text-kuning-400 transition-colors">
+          Lihat {products.length} Produk <ArrowRight size={18} />
+        </a>
+      </div>
+      <!-- STATS -->
+      <div class="mt-12 grid grid-cols-3 gap-4 max-w-xl">
+        {stats.map((s) => (
+          <div class="reveal">
+            <div class="font-display font-extrabold text-3xl md:text-4xl text-kuning-400">{s.v}</div>
+            <div class="text-[13px] text-slate-400 mt-1">{s.l}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+    <div class="hazard-stripe"></div>
+  </section>
+
+  <!-- KATEGORI -->
+  <section class="py-16 md:py-20">
+    <div class="mx-auto max-w-6xl px-4">
+      <div class="flex items-end justify-between mb-8">
+        <div>
+          <h2 class="font-display font-extrabold text-3xl md:text-4xl tracking-tight">Katalog per Kategori</h2>
+          <p class="text-muted mt-2">Pilih kelompok alat uji sesuai kebutuhan laboratorium Anda.</p>
+        </div>
+        <a href="/katalog/" class="hidden md:inline-flex items-center gap-1.5 font-bold text-merah-600 hover:text-merah-700">Semua produk <ArrowRight size={16} /></a>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        {categories.map((c, i) => (
+          <a href={`/kategori/${c.slug}/`} class="reveal group rounded-xl border border-border bg-paper p-6 hover:border-merah-600/40 hover:shadow-lg transition-all" style={`transition-delay:${i * 60}ms`}>
+            <div class="flex items-center justify-between mb-4">
+              <span class="font-mono text-[11px] text-muted uppercase">{c.en}</span>
+              <span class="text-[12px] font-bold bg-surface-2 group-hover:bg-merah-50 group-hover:text-merah-700 rounded-pill px-2.5 py-1">{byCategory(c.id).length} alat</span>
+            </div>
+            <h3 class="font-heading font-bold text-xl mb-2 group-hover:text-merah-700 transition-colors">{c.name}</h3>
+            <p class="text-[13px] text-muted leading-relaxed">{byCategory(c.id).slice(0, 3).map((p) => p.name).join(' · ')}</p>
+            <span class="inline-flex items-center gap-1 mt-4 text-[13px] font-bold text-merah-600">Lihat produk <ArrowRight size={14} class="group-hover:translate-x-1 transition-transform" /></span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- KEUNGGULAN -->
+  <section class="py-16 bg-surface section-bg-grid">
+    <div class="mx-auto max-w-6xl px-4 grid md:grid-cols-4 gap-6">
+      {[
+        [ShieldCheck, 'Terstandar Internasional', 'Mayoritas alat mengacu ASTM / AASHTO / SNI — hasil uji Anda dapat dipertanggungjawabkan.'],
+        [Ruler, '35+ Tahun Pengalaman', 'Berdiri sejak 1991, dipahami quality control ketat sebelum alat dikirim.'],
+        [Truck, 'Kirim Aman se-Indonesia', 'Pengemasan & pengiriman khusus alat laboratorium, termasuk ke daerah proyek.'],
+        [Headset, 'Konsultasi Teknis Gratis', 'Tim bantu pilih alat sesuai metode uji & anggaran laboratorium Anda.'],
+      ].map(([Icon, title, desc], i) => (
+        <div class="reveal bg-paper rounded-xl p-6 border border-border" style={`transition-delay:${i * 70}ms`}>
+          <div class="w-11 h-11 rounded-lg bg-merah-50 text-merah-700 flex items-center justify-center mb-4"><Icon size={22} /></div>
+          <h3 class="font-heading font-bold text-[17px] mb-1.5">{title}</h3>
+          <p class="text-[13px] text-muted leading-relaxed">{desc}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="py-16 bg-merah-700 text-white">
+    <div class="mx-auto max-w-6xl px-4 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <h2 class="font-display font-extrabold text-2xl md:text-3xl tracking-tight text-white">Butuh setup laboratorium lengkap?</h2>
+        <p class="text-merah-100 mt-2">Ceritakan metode uji yang Anda butuhkan — kami susunkan daftar alat + estimasinya.</p>
+      </div>
+      <a href={waLink('Halo, saya ingin konsultasi setup laboratorium uji.')} class="shrink-0 bg-white text-merah-700 font-extrabold rounded-pill px-7 py-3.5 hover:bg-kuning-400 hover:text-ink transition-colors">Konsultasi via WhatsApp</a>
+    </div>
+  </section>
+</Layout>
