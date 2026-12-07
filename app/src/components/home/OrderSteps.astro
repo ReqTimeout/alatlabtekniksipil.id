@@ -1,0 +1,40 @@
+---
+import { waLink } from '../../data/site';
+
+const steps = [
+  { n: '01', title: 'Chat WhatsApp', sub: 'Ceritakan metode uji / alat yang dicari', icon: 'M1 1h14l4 4v13H1zM15 1v4h4' },
+  { n: '02', title: 'Penawaran & Konfirmasi', sub: 'Spesifikasi, harga, estimasi kirim', icon: 'M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11' },
+  { n: '03', title: 'Kirim & Dampingi', sub: 'Packing aman, siap dipakai di lab', icon: 'M1 3h15v13H1zM16 8h4l3 3v5h-7V8zM5.5 18.5a2.5 2.5 0 0 1 5 0 2.5 2.5 0 0 1-5 0zM18.5 18.5a2.5 2.5 0 0 1 5 0 2.5 2.5 0 0 1-5 0z' },
+];
+---
+
+<section class="py-14 md:py-16 bg-ink text-white relative overflow-hidden" aria-labelledby="steps-title">
+  <div class="absolute inset-0 dot-grid opacity-[0.05]"></div>
+  <div class="relative mx-auto max-w-6xl px-4">
+    <div class="text-center max-w-xl mx-auto">
+      <p class="font-mono text-[11px] uppercase tracking-widest text-kuning-400 mb-1.5">Cara Order</p>
+      <h2 id="steps-title" class="font-display font-extrabold text-2xl md:text-3xl tracking-tight text-white">3 Langkah, Alat Siap Pakai</h2>
+      <p class="text-slate-400 text-[14px] mt-2">Tanpa checkout ribet, tanpa login — semua lewat WhatsApp.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-4 mt-10 relative">
+      {steps.map((s, i) => (
+        <div class="relative rounded-xl border border-white/10 bg-white/[0.045] p-6">
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-11 h-11 rounded-lg bg-kuning-400/15 text-kuning-400 flex items-center justify-center">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={s.icon}/></svg>
+            </div>
+            <span class="font-mono text-2xl font-bold text-white/15">{s.n}</span>
+          </div>
+          <h3 class="font-heading font-bold text-[16px] text-white">{s.title}</h3>
+          <p class="text-[13px] text-slate-400 mt-1">{s.sub}</p>
+          {i < 2 && <span class="hidden md:block absolute top-1/2 -right-3 z-10 text-kuning-400/60" aria-hidden="true">→</span>}
+        </div>
+      ))}
+    </div>
+
+    <div class="text-center mt-8">
+      <a href={waLink('Halo, saya ingin konsultasi alat uji laboratorium.')} class="inline-flex bg-wa text-white font-bold rounded-pill px-6 py-3 shadow-wa hover:bg-wa-dark transition-colors">Mulai Chat WhatsApp</a>
+    </div>
+  </div>
+</section>

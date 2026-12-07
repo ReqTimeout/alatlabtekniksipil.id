@@ -1,0 +1,41 @@
+---
+import type { Product } from '../../lib/products';
+import ProductCard from '../product/ProductCard.astro';
+import { ArrowRight } from '@lucide/astro';
+
+interface Props {
+  id?: string;
+  title: string;
+  subtitle?: string;
+  products: Product[];
+  href: string;
+  badge?: string;
+}
+
+const { id, title, subtitle, products, href, badge } = Astro.props;
+---
+
+<section id={id} class="py-14 md:py-16">
+  <div class="mx-auto max-w-6xl px-4">
+    <div class="flex items-end justify-between gap-4 mb-6">
+      <div>
+        {badge && <p class="font-mono text-[11px] uppercase tracking-widest text-merah-600 mb-1.5">{badge}</p>}
+        <h2 class="font-display font-extrabold text-2xl md:text-3xl tracking-tight">{title}</h2>
+        {subtitle && <p class="text-muted text-[14px] mt-1.5">{subtitle}</p>}
+      </div>
+      <a href={href} class="hidden sm:inline-flex items-center gap-1.5 font-bold text-[13px] text-merah-600 hover:text-merah-700 shrink-0">
+        Lihat semua <ArrowRight size={15} />
+      </a>
+    </div>
+    <div class="rail flex gap-4 overflow-x-auto pb-2 -mx-4 px-4">
+      {products.map((p) => (
+        <div class="shrink-0 w-[190px] sm:w-[215px]">
+          <ProductCard {p} />
+        </div>
+      ))}
+    </div>
+    <a href={href} class="sm:hidden inline-flex items-center gap-1.5 font-bold text-[13px] text-merah-600 mt-4">
+      Lihat semua <ArrowRight size={15} />
+    </a>
+  </div>
+</section>

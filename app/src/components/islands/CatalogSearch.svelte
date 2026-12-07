@@ -1,5 +1,6 @@
 <script lang="ts">
   import Fuse from 'fuse.js';
+  import { onMount } from 'svelte';
   import { Search, X, ArrowRight } from '@lucide/svelte';
   import { waLink } from '../../data/site';
   const waFallback = waLink('Halo, saya mencari alat yang tidak ada di katalog:');
@@ -9,6 +10,11 @@
 
   let query = $state('');
   let activeCat = $state<string | null>(null);
+
+  onMount(() => {
+    const q = new URLSearchParams(location.search).get('q');
+    if (q) query = q;
+  });
 
   const fuse = new Fuse(products, { keys: ['name', 'code', 'standards', 'idTag'], threshold: 0.34, ignoreLocation: true });
 

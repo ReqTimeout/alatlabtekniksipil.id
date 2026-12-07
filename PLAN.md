@@ -205,6 +205,17 @@ Tinggal transform: `products.json` → `src/data/products.ts` (+ normalisasi slu
 
 Total ± 7–8 hari kerja. Blog mulai terbit otomatis H+1 setelah go-live.
 
+### Status eksekusi (7 Des malam)
+
+| # | Fase | Status |
+|---|---|---|
+| 0 | Setup | ✅ Astro 7.4 + Svelte 5 + Tailwind 4.3, repo git lokal, CF Pages `alatlabtekniksipil` (preview live) |
+| 1 | Data & migrasi | ✅ 88 gambar → WebP lokal 2 rendisi, copywriting ID 88/88 (`src/data/copy-id.json`), banner kategori |
+| 2 | Halaman inti | ✅ 107 halaman: home, katalog (fuse.js), 7 kategori, 88 PDP, profil, kontak (form→WA), agen×3+index, blog placeholder, 404, privasi, terms |
+| 3 | SEO fondasi | ✅ schema (Org/LocalBusiness/Product/FAQ/Breadcrumb), sitemap 106 URL, llms.txt×3, `seo-audit` **0 temuan**, robots dev |
+| 4 | Mesin SEO otomatis | ⏳ **menunggu login Coolify dari user** |
+| 5 | Verifikasi & go-live | sebagian ✅ (Playwright QA 0 error/0 overflow desktop+mobile, astro check 0 error) · sisa: GitHub repo + CI, domain connect, GSC |
+
 ---
 
 ## 10. KPI & Monitoring

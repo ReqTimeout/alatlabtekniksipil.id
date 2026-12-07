@@ -1,0 +1,54 @@
+---
+import { site } from '../../data/site';
+import { faqSchema } from '../../lib/seo/schema';
+
+const faqs = [
+  {
+    q: 'Di mana lokasi Alat Lab Teknik Sipil?',
+    a: `Kantor pusat di ${site.address.street}, ${site.address.district}, ${site.address.city}, ${site.address.province} ${site.address.zip}. Buka Senin–Jumat ${site.hours.weekday} WIB dan Sabtu ${site.hours.saturday} WIB.`,
+  },
+  {
+    q: 'Bagaimana cara order alat uji?',
+    a: 'Klik tombol "Tanya via WhatsApp" di halaman produk, ceritakan kebutuhan uji Anda. Tim kami konfirmasi spesifikasi, harga, dan jadwal kirim, lalu alat dikirim dengan pengemasan khusus laboratorium.',
+  },
+  {
+    q: 'Apakah bisa kirim ke seluruh Indonesia?',
+    a: 'Ya. Kami rutin mengirim alat ke seluruh Indonesia, termasuk ke lokasi proyek dan laboratorium daerah. Estimasi biaya kirim dikonfirmasi via WhatsApp.',
+  },
+  {
+    q: 'Apakah standar ASTM / AASHTO / SNI tersedia?',
+    a: 'Mayoritas alat mengacu standar internasional ASTM, AASHTO, dan SNI. Standar tiap alat tercantum di halaman produk masing-masing.',
+  },
+  {
+    q: 'Apakah bisa konsultasi sebelum membeli?',
+    a: 'Bisa dan gratis. Tim teknis membantu memilih alat sesuai metode uji, kapasitas laboratorium, dan anggaran Anda — termasuk untuk setup laboratorium baru.',
+  },
+  {
+    q: 'Apakah ada agen di luar Bandung?',
+    a: `Ada. Saat ini agen kami melayani ${site.agents.map((a) => a.city).join(', ')}, selain kantor pusat di Bandung Barat.`,
+  },
+];
+
+const jsonLd = JSON.stringify(faqSchema(faqs));
+---
+
+<section class="py-14 md:py-16" aria-labelledby="faq-title">
+  <div class="mx-auto max-w-6xl px-4">
+    <div class="text-center max-w-xl mx-auto mb-8">
+      <p class="font-mono text-[11px] uppercase tracking-widest text-merah-600 mb-1.5">Pertanyaan Umum</p>
+      <h2 id="faq-title" class="font-display font-extrabold text-2xl md:text-3xl tracking-tight">Sering Ditanyakan</h2>
+    </div>
+    <div class="max-w-3xl mx-auto flex flex-col gap-2.5">
+      {faqs.map((f) => (
+        <details class="group bg-surface border border-border border-l-4 border-l-merah-600 rounded-xl overflow-hidden" name="home-faq">
+          <summary class="flex items-center justify-between gap-3 px-4 py-3.5 cursor-pointer list-none font-heading font-bold text-[14.5px] [&::-webkit-details-marker]:hidden">
+            <span>{f.q}</span>
+            <span class="shrink-0 w-6 h-6 rounded-full bg-merah-600 text-white inline-flex items-center justify-center text-[17px] leading-none font-normal transition-transform duration-200 group-open:rotate-45" aria-hidden="true">+</span>
+          </summary>
+          <p class="px-4 pb-4 text-[13.5px] leading-relaxed text-muted m-0">{f.a}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+<script type="application/ld+json" is:inline set:html={jsonLd} />

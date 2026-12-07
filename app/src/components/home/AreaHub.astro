@@ -1,0 +1,30 @@
+---
+import { site } from '../../data/site';
+import { MapPin, MessageCircle } from '@lucide/astro';
+
+const areas = [
+  { name: 'Bandung Barat', sub: 'Kantor pusat', href: '/kontak/', primary: true },
+  ...site.agents.map((a) => ({ name: a.city, sub: 'Agen resmi', href: `/agen/${a.slug}/`, primary: false })),
+];
+---
+
+<section class="py-12 bg-surface border-y border-border" aria-labelledby="area-title">
+  <div class="mx-auto max-w-6xl px-4">
+    <div class="flex flex-col md:flex-row md:items-center gap-5 md:gap-8">
+      <div class="shrink-0">
+        <h2 id="area-title" class="font-display font-extrabold text-xl tracking-tight flex items-center gap-2"><MapPin size={18} class="text-merah-600" />Area Layanan</h2>
+        <p class="text-[13px] text-muted mt-1">Kantor pusat + agen resmi, pengiriman ke seluruh Indonesia.</p>
+      </div>
+      <div class="flex flex-wrap gap-2.5">
+        {areas.map((a) => (
+          <a href={a.href} class={`inline-flex items-center gap-1.5 rounded-pill px-4 py-2 text-[13px] font-bold border transition-colors ${a.primary ? 'bg-ink text-white border-ink hover:bg-merah-700 hover:border-merah-700' : 'bg-paper border-border hover:border-merah-600 hover:text-merah-700'}`}>
+            {a.name} <span class={`font-normal text-[11.5px] ${a.primary ? 'text-white/60' : 'text-muted'}`}>{a.sub}</span>
+          </a>
+        ))}
+      </div>
+      <a href={site.waPrimary ? `https://wa.me/${site.waPrimary}` : '#'} class="md:ml-auto inline-flex items-center gap-1.5 text-[13px] font-bold text-wa-dark hover:text-wa shrink-0">
+        <MessageCircle size={15} /> Tanya lokasi via WA
+      </a>
+    </div>
+  </div>
+</section>
