@@ -26,7 +26,7 @@ const tiles = categories.map((c) => {
 
     <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
       {tiles.map((t) => (
-        <a href={`/kategori/${t.slug}/`} class="group relative rounded-xl overflow-hidden bg-paper border border-border hover:border-merah-600/40 hover:shadow-lg transition-all">
+        <a href={`/kategori/${t.slug}/`} class="lift group relative rounded-xl overflow-hidden bg-paper border border-border hover:border-merah-600/40 hover:shadow-lg">
           <div class="aspect-[4/3] overflow-hidden bg-white flex items-center justify-center">
             {t.img && <img src={t.img} alt={t.name} width="400" height="300" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />}
           </div>

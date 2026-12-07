@@ -44,7 +44,7 @@
     <span class="text-[13px] font-semibold text-ink-700">Pesan</span>
     <textarea bind:value={pesan} rows="4" class="mt-1 w-full rounded-lg border border-border px-3.5 py-2.5 text-[14px] focus:border-merah-600 focus:outline-none" placeholder="Kebutuhan, jumlah, target waktu pengiriman…"></textarea>
   </label>
-  <button type="submit" class="w-full bg-wa text-white font-bold rounded-pill py-3 shadow-wa hover:bg-wa-dark transition-colors">
+  <button type="submit" class="w-full press bg-wa text-white font-bold rounded-pill py-3 shadow-wa hover:bg-wa-dark transition-colors">
     Susun & Kirim via WhatsApp →
   </button>
   <p class="text-[12px] text-muted text-center">Data tidak disimpan di server — hanya disusun menjadi pesan WhatsApp.</p>

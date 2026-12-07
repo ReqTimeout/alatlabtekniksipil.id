@@ -7,7 +7,7 @@ export function organizationSchema() {
     name: site.legalName,
     alternateName: [site.brand, site.productLine],
     url: site.domain,
-    logo: site.domain + '/logo.png',
+    logo: site.domain + '/logo.svg',
     foundingDate: String(site.since),
     contactPoint: {
       '@type': 'ContactPoint',

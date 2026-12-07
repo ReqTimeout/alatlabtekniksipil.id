@@ -80,11 +80,11 @@ const segments = [
         </form>
 
         <div class="mt-4 flex flex-wrap gap-3">
-          <a href={waLink('Halo, saya butuh konsultasi alat uji untuk laboratorium saya.')} class="inline-flex items-center gap-2 bg-wa text-white font-bold rounded-pill px-5 py-3 shadow-wa hover:bg-wa-dark transition-colors text-[14px]">
+          <a href={waLink('Halo, saya butuh konsultasi alat uji untuk laboratorium saya.')} class="press group inline-flex items-center gap-2 bg-wa text-white font-bold rounded-pill px-5 py-3 shadow-wa hover:bg-wa-dark transition-colors text-[14px]">
             <Headset size={17} /> Konsultasi Gratis via WhatsApp
           </a>
-          <a href="/katalog/" class="inline-flex items-center gap-2 border-2 border-white/25 font-bold rounded-pill px-5 py-3 hover:border-kuning-400 hover:text-kuning-400 transition-colors text-[14px]">
-            Lihat {products.length} Produk <ArrowRight size={17} />
+          <a href="/katalog/" class="press group inline-flex items-center gap-2 border-2 border-white/25 font-bold rounded-pill px-5 py-3 hover:border-kuning-400 hover:text-kuning-400 transition-colors text-[14px]">
+            Lihat {products.length} Produk <ArrowRight size={17} class="nudge" />
           </a>
         </div>
 
@@ -102,7 +102,7 @@ const segments = [
       <div class="hidden lg:block relative">
         <div class="grid grid-cols-2 gap-3 rotate-1">
           {heroImgs.map((p, i) => (
-            <a href={`/produk/${p.slug}/`} class={`group rounded-xl border border-white/10 bg-white p-3 ${i === 0 ? 'col-span-2' : ''} hover:border-kuning-400/50 transition-colors`}>
+            <a href={`/produk/${p.slug}/`} class={`lift group rounded-xl border border-white/10 bg-white p-3 ${i === 0 ? 'col-span-2' : ''} hover:border-kuning-400/50`}>
               <div class={`overflow-hidden rounded-lg bg-surface flex items-center justify-center ${i === 0 ? 'aspect-[16/8]' : 'aspect-square'}`}>
                 <img src={p.image!} alt={p.name} width="400" height="400" loading={i === 0 ? 'eager' : 'lazy'} class={`object-contain p-2 group-hover:scale-[1.03] transition-transform duration-500 ${i === 0 ? 'h-full' : 'w-full h-full'}`} />
               </div>

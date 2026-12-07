@@ -1,6 +1,7 @@
 ---
 import { site } from '../../data/site';
 import { waLink } from '../../data/site';
+import Logo from './Logo.astro';
 import MobileNav from '../islands/MobileNav.svelte';
 
 const nav = [
@@ -13,33 +14,39 @@ const nav = [
 ];
 ---
 
-<header class="sticky top-0 z-40 bg-paper/95 backdrop-blur border-b border-border">
+<header id="site-header" class="sticky top-0 z-40 bg-paper/95 backdrop-blur border-b border-border">
   <div class="hidden md:block bg-ink text-white text-[13px]">
     <div class="mx-auto max-w-6xl px-4 py-1.5 flex items-center justify-between">
       <span>Supplier alat uji teknik sipil sejak {site.since} · Kantor pusat: {site.address.street}, {site.address.city}</span>
       <div class="flex items-center gap-4">
-        <a href={`tel:${site.phone[0].replace(/\s/g, '')}`} class="hover:text-kuning-400">{site.phone[0]}</a>
-        <a href={waLink()} class="text-wa font-semibold hover:text-emerald">WhatsApp</a>
+        <a href={`tel:${site.phone[0].replace(/\s/g, '')}`} class="link-underline hover:text-kuning-400">{site.phone[0]}</a>
+        <a href={waLink()} class="press text-wa font-semibold hover:text-emerald">WhatsApp</a>
       </div>
     </div>
   </div>
   <div class="mx-auto max-w-6xl px-4 h-16 flex items-center justify-between gap-4">
-    <a href="/" class="flex items-center gap-2.5 shrink-0" aria-label={`${site.brand} — Beranda`}>
-      <img src="/logo.png" width="44" height="44" alt={`Logo ${site.brand}`} class="h-10 w-auto" />
-      <span class="leading-tight">
-        <span class="block font-heading font-extrabold text-[15px] md:text-base tracking-tight text-ink">Alat Lab <span class="text-merah-600">Teknik Sipil</span></span>
-        <span class="hidden md:block text-[11px] text-muted">{site.legalName}</span>
-      </span>
+    <a href="/" class="shrink-0" aria-label={`${site.brand} — Beranda`}>
+      <Logo />
     </a>
     <nav class="hidden lg:flex items-center gap-6 text-[14px] font-semibold text-ink-700" aria-label="Navigasi utama">
       {nav.map((n) => (
-        <a href={n.href} class="hover:text-merah-600 transition-colors" aria-current={Astro.url.pathname === n.href ? 'page' : undefined}>{n.label}</a>
+        <a href={n.href} class="nav-link hover:text-merah-600 transition-colors" aria-current={Astro.url.pathname === n.href ? 'page' : undefined}>{n.label}</a>
       ))}
     </nav>
     <div class="hidden lg:flex items-center gap-3">
-      <a href="/katalog/" class="text-[14px] font-bold border border-ink/15 rounded-pill px-4 py-2 hover:border-merah-600 hover:text-merah-600 transition-colors">Lihat Katalog</a>
-      <a href={waLink()} class="bg-wa text-white text-[14px] font-bold rounded-pill px-4 py-2 shadow-wa hover:bg-wa-dark transition-colors">Hubungi via WA</a>
+      <a href="/katalog/" class="press text-[14px] font-bold border border-ink/15 rounded-pill px-4 py-2 hover:border-merah-600 hover:text-merah-600 transition-colors">Lihat Katalog</a>
+      <a href={waLink()} class="press lift bg-wa text-white text-[14px] font-bold rounded-pill px-4 py-2 shadow-wa hover:bg-wa-dark transition-colors">Hubungi via WA</a>
     </div>
     <MobileNav client:idle items={nav} />
   </div>
 </header>
+
+<script is:inline>
+  (() => {
+    const h = document.getElementById('site-header');
+    if (!h) return;
+    const onScroll = () => h.classList.toggle('is-scrolled', window.scrollY > 6);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  })();
+</script>

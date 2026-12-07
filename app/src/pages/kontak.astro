@@ -30,7 +30,7 @@ import { MapPin, Phone, Clock } from '@lucide/astro';
           {site.phone.map((p) => <a href={`tel:${p.replace(/\s/g, '')}`} class="flex items-center gap-2 font-semibold hover:text-merah-600"><Phone size={15} class="text-merah-600" />{p}</a>)}
           <p class="flex items-center gap-2 text-muted"><Clock size={15} />Senin–Jumat {site.hours.weekday} · Sabtu {site.hours.saturday}</p>
         </div>
-        <a href={waLink()} class="mt-4 flex items-center justify-center gap-2 bg-wa text-white font-bold rounded-pill py-2.5 hover:bg-wa-dark transition-colors" data-wa-cta="kontak">Chat WhatsApp</a>
+        <a href={waLink()} class="mt-4 flex items-center justify-center gap-2 press bg-wa text-white font-bold rounded-pill py-2.5 hover:bg-wa-dark transition-colors" data-wa-cta="kontak">Chat WhatsApp</a>
       </div>
       <div class="rounded-xl border border-border overflow-hidden">
         <iframe title="Lokasi Kantor Pusat Alat Lab Teknik Sipil" src="https://www.google.com/maps?q=Jl.+Raya+Cimareme+No.140+Gadobangkong+Ngamprah+Bandung+Barat&output=embed" width="100%" height="260" style="border:0; display:block;" loading="lazy"></iframe>

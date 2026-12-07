@@ -5,3 +5,4 @@ dist
 .env
 app/alatlab-dist.zip
 .DS_Store
+vision/

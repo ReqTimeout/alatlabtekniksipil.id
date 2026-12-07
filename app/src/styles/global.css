@@ -175,3 +175,51 @@ html.js .reveal.is-visible {
 @media (prefers-reduced-motion: reduce) {
   .marquee-track { animation: none; flex-wrap: wrap; width: auto; }
 }
+
+/* =========================================================
+   MICRO-INTERAKSI (CSS-only, hormati prefers-reduced-motion)
+   ========================================================= */
+.press { transition: transform var(--dur-fast) var(--ease-out-quint); }
+.press:active { transform: scale(0.97); }
+
+.lift {
+  transition: transform var(--dur-mid) var(--ease-out-quint),
+              box-shadow var(--dur-mid) var(--ease-out-quint),
+              border-color var(--dur-base) ease;
+}
+.lift:hover { transform: translateY(-3px); }
+
+.nudge { transition: transform var(--dur-mid) var(--ease-out-quint); }
+.group:hover .nudge, .group:focus-visible .nudge { transform: translateX(4px); }
+
+.nav-link { position: relative; }
+.nav-link::after {
+  content: '';
+  position: absolute; left: 0; right: 0; bottom: -5px; height: 2px;
+  background: var(--color-merah-600); border-radius: 2px;
+  transform: scaleX(0); transform-origin: right;
+  transition: transform var(--dur-mid) var(--ease-out-quint);
+}
+.nav-link:hover::after,
+.nav-link[aria-current='page']::after,
+.nav-link:focus-visible::after { transform: scaleX(1); transform-origin: left; }
+
+.link-underline {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-size: 0% 1px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition: background-size var(--dur-mid) var(--ease-out-quint);
+}
+.link-underline:hover, .link-underline:focus-visible { background-size: 100% 1px; }
+
+.logo-mark { transition: transform var(--dur-slow) var(--ease-spring); }
+a:hover .logo-mark, a:focus-visible .logo-mark { transform: rotate(-6deg) scale(1.05); }
+
+#site-header { transition: box-shadow var(--dur-mid) var(--ease-out-quint); }
+#site-header.is-scrolled { box-shadow: var(--shadow-md); }
+
+@media (prefers-reduced-motion: reduce) {
+  .press, .lift, .nudge, .nav-link::after, .link-underline, .logo-mark, #site-header { transition: none !important; }
+  .lift:hover, a:hover .logo-mark, .group:hover .nudge { transform: none; }
+}

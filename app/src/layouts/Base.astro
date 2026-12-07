@@ -32,7 +32,9 @@ const graph = itemSchema([organizationSchema(), ...(Astro.url.pathname === '/' ?
     <meta property="og:url" content={meta.canonical} />
     <meta property="og:image" content={new URL(meta.ogImage, site.domain).href} />
     <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <script type="application/ld+json" set:html={JSON.stringify(graph)} />
     <script is:inline>document.documentElement.classList.add('js');</script>
   </head>

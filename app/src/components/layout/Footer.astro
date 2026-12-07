@@ -2,22 +2,20 @@
 import { site } from '../../data/site';
 import { waLink } from '../../data/site';
 import categories from '../../data/categories.json';
+import Logo from './Logo.astro';
 ---
 
 <footer class="bg-ink text-slate-300 mt-0">
   <div class="hazard-stripe"></div>
   <div class="mx-auto max-w-6xl px-4 py-12 grid gap-10 md:grid-cols-4">
     <div>
-      <div class="flex items-center gap-2 mb-3">
-        <img src="/logo.png" width="36" height="36" alt={`Logo ${site.brand}`} class="h-9 w-auto brightness-0 invert" />
-        <span class="font-heading font-extrabold text-white">Alat Lab <span class="text-kuning-400">Teknik Sipil</span></span>
-      </div>
+      <Logo tone="dark" size="sm" class="mb-3" />
       <p class="text-[13px] leading-relaxed text-slate-400">{site.legalName} — supplier {site.productLine} untuk laboratorium tanah, aspal, beton, agregat, semen &amp; pertambangan. Melayani seluruh Indonesia sejak {site.since}.</p>
     </div>
     <div>
       <h3 class="text-white font-heading font-bold text-sm mb-3">Kategori Produk</h3>
       <ul class="space-y-1.5 text-[13px]">
-        {categories.map((c) => <li><a class="hover:text-kuning-400" href={`/kategori/${c.slug}/`}>{c.name}</a></li>)}
+        {categories.map((c) => <li><a class="hover:text-kuning-400 link-underline" href={`/kategori/${c.slug}/`}>{c.name}</a></li>)}
       </ul>
     </div>
     <div>
@@ -25,15 +23,15 @@ import categories from '../../data/categories.json';
       <ul class="space-y-2 text-[13px]">
         <li><span class="text-white font-semibold">Pusat — Bandung Barat</span><br />{site.address.street}, {site.address.district}</li>
         {site.agents.map((a) => (
-          <li><a class="hover:text-kuning-400" href={`/agen/${a.slug}/`}><span class="text-white font-semibold">Agen {a.city}</span></a> · {a.phone}</li>
+          <li><a class="hover:text-kuning-400 link-underline" href={`/agen/${a.slug}/`}><span class="text-white font-semibold">Agen {a.city}</span></a> · {a.phone}</li>
         ))}
       </ul>
     </div>
     <div>
       <h3 class="text-white font-heading font-bold text-sm mb-3">Hubungi Kami</h3>
       <ul class="space-y-1.5 text-[13px]">
-        {site.phone.map((p) => <li><a class="hover:text-kuning-400" href={`tel:${p.replace(/\s/g, '')}`}>{p}</a></li>)}
-        <li><a class="text-wa font-bold hover:text-emerald" href={waLink()}>Chat WhatsApp →</a></li>
+        {site.phone.map((p) => <li><a class="hover:text-kuning-400 link-underline" href={`tel:${p.replace(/\s/g, '')}`}>{p}</a></li>)}
+        <li><a class="text-wa font-bold hover:text-emerald link-underline" href={waLink()}>Chat WhatsApp →</a></li>
         <li class="text-slate-400 pt-1">Senin–Jumat {site.hours.weekday}<br />Sabtu {site.hours.saturday}</li>
       </ul>
     </div>
@@ -41,7 +39,7 @@ import categories from '../../data/categories.json';
   <div class="border-t border-white/10">
     <div class="mx-auto max-w-6xl px-4 py-4 flex flex-col md:flex-row items-center justify-between gap-2 text-[12px] text-slate-500">
       <span>© {new Date().getFullYear()} {site.legalName}. {site.brand} adalah merek dagang kami.</span>
-      <span class="flex gap-4"><a href="/kebijakan-privasi/" class="hover:text-slate-300">Kebijakan Privasi</a><a href="/syarat-ketentuan/" class="hover:text-slate-300">Syarat &amp; Ketentuan</a></span>
+      <span class="flex gap-4"><a href="/kebijakan-privasi/" class="link-underline hover:text-slate-300">Kebijakan Privasi</a><a href="/syarat-ketentuan/" class="link-underline hover:text-slate-300">Syarat &amp; Ketentuan</a></span>
     </div>
   </div>
 </footer>
