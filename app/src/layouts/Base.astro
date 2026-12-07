@@ -3,8 +3,11 @@ import '../styles/global.css';
 import { buildMeta, type MetaInput } from '../lib/seo/meta';
 import { organizationSchema, localBusinessSchema, itemSchema } from '../lib/seo/schema';
 import Header from '../components/layout/Header.astro';
+import CategoryNav from '../components/layout/CategoryNav.astro';
 import Footer from '../components/layout/Footer.astro';
-import MobileDock from '../components/islands/MobileDock.svelte';
+import FloatingWA from '../components/layout/FloatingWA.astro';
+import BottomNav from '../components/islands/BottomNav.svelte';
+import { categories } from '../lib/products';
 import { site } from '../data/site';
 
 interface Props extends MetaInput {
@@ -14,6 +17,7 @@ interface Props extends MetaInput {
 const { schema = [], ...metaInput } = Astro.props;
 const meta = buildMeta(metaInput);
 const graph = itemSchema([organizationSchema(), ...(Astro.url.pathname === '/' ? [localBusinessSchema()] : []), ...schema]);
+const cats = categories.map((c) => ({ slug: c.slug, name: c.name }));
 ---
 
 <!doctype html>
@@ -39,30 +43,20 @@ const graph = itemSchema([organizationSchema(), ...(Astro.url.pathname === '/' ?
     <script is:inline>document.documentElement.classList.add('js');</script>
   </head>
   <body>
-    <div id="scroll-progress" class="fixed top-0 left-0 right-0 z-[60] h-[3px] bg-merah-600" aria-hidden="true"></div>
+    <a href="#main" class="skip-link">Lompat ke konten utama</a>
     <Header />
+    <CategoryNav />
     <main id="main">
       <slot />
     </main>
     <Footer />
-    <MobileDock client:idle />
+    <FloatingWA />
+    <BottomNav client:idle cats={cats} />
     <script>
       const io = new IntersectionObserver((es) => {
         for (const e of es) if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
       }, { threshold: 0.12 });
       document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
-
-      const bar = document.getElementById('scroll-progress');
-      if (bar) {
-        const upd = () => {
-          const el = document.documentElement;
-          const max = el.scrollHeight - el.clientHeight;
-          bar.style.transform = `scaleX(${max > 0 ? el.scrollTop / max : 0})`;
-        };
-        window.addEventListener('scroll', upd, { passive: true });
-        window.addEventListener('resize', upd);
-        upd();
-      }
     </script>
   </body>
 </html>

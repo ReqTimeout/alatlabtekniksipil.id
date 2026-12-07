@@ -1,39 +1,59 @@
 ---
 import type { Product } from '../../lib/products';
 import { catName } from '../../lib/products';
-import { ArrowRight } from '@lucide/astro';
+import { waLink } from '../../data/site';
+import { MessageCircle } from '@lucide/astro';
 
 interface Props {
   p: Product;
   eager?: boolean;
+  wide?: boolean;
 }
 
 const { p, eager = false } = Astro.props;
+const wa = waLink(`Halo, saya ingin tanya harga & ketersediaan ${p.name}${p.code ? ` (${p.code})` : ''}.`);
 ---
 
-<a
-  href={`/produk/${p.slug}/`}
-  class="lift group flex flex-col rounded-xl border border-border bg-paper p-4 hover:border-merah-600/40 hover:shadow-lg h-full"
->
-  <div class="aspect-square rounded-lg bg-surface overflow-hidden mb-3 flex items-center justify-center">
-    {p.image && (
-      <img
-        src={p.image}
-        alt={p.name}
-        width="400"
-        height="400"
-        loading={eager ? 'eager' : 'lazy'}
-        class="w-full h-full object-contain p-3 group-hover:scale-[1.04] transition-transform duration-500"
-      />
+<div class="pcard lift group h-full flex flex-col rounded-xl border border-border bg-paper overflow-hidden hover:border-merah-600/40 hover:shadow-lg">
+  <a href={`/produk/${p.slug}/`} class="block relative bg-surface">
+    <div class="aspect-square flex items-center justify-center overflow-hidden">
+      {p.image && (
+        <img
+          src={p.image}
+          alt={p.name}
+          width="400"
+          height="400"
+          loading={eager ? 'eager' : 'lazy'}
+          class="w-full h-full object-contain p-3 group-hover:scale-[1.05] transition-transform duration-500"
+        />
+      )}
+    </div>
+    {p.standards[0] && (
+      <span class="absolute top-2 left-2 font-mono text-[10px] font-bold text-teal-800 bg-teal-50/95 border border-teal-100 rounded-pill px-2 py-0.5 backdrop-blur">
+        {p.standards[0]}
+      </span>
     )}
+    <span class="absolute top-2 right-2 font-mono text-[10px] font-bold uppercase tracking-wide text-white bg-ink/85 rounded-pill px-2 py-0.5 backdrop-blur">
+      {catName(p.category)}
+    </span>
+  </a>
+
+  <div class="flex flex-col flex-1 p-3.5">
+    <h3 class="font-heading font-bold text-[13.5px] leading-snug group-hover:text-merah-700 transition-colors line-clamp-2">
+      <a href={`/produk/${p.slug}/`}>{p.name}</a>
+    </h3>
+    <p class="font-mono text-[11px] text-muted mt-1 truncate">{p.code ?? '—'}</p>
+
+    <div class="mt-auto pt-3">
+      <a
+        href={wa}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="press flex items-center justify-center gap-1.5 bg-wa/10 text-wa-dark border border-wa/35 rounded-pill py-2 text-[12.5px] font-bold hover:bg-wa hover:text-white hover:border-wa transition-colors"
+        data-wa-cta="card"
+      >
+        <MessageCircle size={14} /> Tanya Harga
+      </a>
+    </div>
   </div>
-  <span class="font-mono text-[10.5px] uppercase tracking-wide text-muted">{catName(p.category)}</span>
-  <h3 class="font-heading font-bold text-[14px] leading-snug mt-0.5 group-hover:text-merah-700 transition-colors line-clamp-2">{p.name}</h3>
-  <div class="flex items-center justify-between mt-auto pt-2 gap-2">
-    <span class="font-mono text-[11.5px] text-muted truncate">{p.code ?? '—'}</span>
-    {p.standards[0] && <span class="font-mono text-[10.5px] font-bold text-teal-700 bg-teal-50 rounded-pill px-2 py-0.5 shrink-0">{p.standards[0]}</span>}
-  </div>
-  <span class="inline-flex items-center gap-1 mt-2.5 text-[12.5px] font-bold text-merah-600">
-    Detail alat <ArrowRight size={13} class="group-hover:translate-x-1 transition-transform" />
-  </span>
-</a>
+</div>

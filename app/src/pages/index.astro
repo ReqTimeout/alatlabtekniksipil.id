@@ -1,53 +1,37 @@
 ---
 import Layout from '../layouts/Base.astro';
 import { site, waLink } from '../data/site';
-import { products, byCategory, findProduct, type Product } from '../lib/products';
-import CategoryGrid from '../components/home/CategoryGrid.astro';
-import ProductRail from '../components/home/ProductRail.astro';
+import { products, byCategory } from '../lib/products';
+import Hero from '../components/home/Hero.astro';
+import PromoStrip from '../components/home/PromoStrip.astro';
+import ProductTabs from '../components/home/ProductTabs.astro';
 import OrderSteps from '../components/home/OrderSteps.astro';
 import Faq from '../components/home/Faq.astro';
 import AreaHub from '../components/home/AreaHub.astro';
 import Squiggle from '../components/ui/Squiggle.astro';
 import {
-  Ruler, ShieldCheck, Truck, Headset, ArrowRight, Search,
-  HardHat, GraduationCap, Factory, Mountain, FlaskConical,
+  ShieldCheck, Ruler, Truck, Headset,
+  HardHat, GraduationCap, Factory, Mountain, FlaskConical, MapPin, BadgeCheck,
 } from '@lucide/astro';
+
+const semua = products.filter((p) => p.image);
+const tanah = byCategory('soil').filter((p) => p.image);
+const aspal = byCategory('asphalt').filter((p) => p.image);
+const beton = byCategory('concrete').filter((p) => p.image);
+const agregat = byCategory('aggregate').filter((p) => p.image);
 
 const stats = [
   { v: String(new Date().getFullYear() - site.since) + '+', count: new Date().getFullYear() - site.since, suffix: '+', l: 'Tahun pengalaman' },
   { v: site.stats.clients, count: 700, suffix: '+', l: 'Klien se-Indonesia' },
-  { v: site.stats.orders, count: 5000, suffix: '+', l: 'Produk dipesan' },
+  { v: `${products.length}`, count: products.length, suffix: '', l: 'Alat uji tersedia' },
 ];
 
-const pick = (slugs: string[]) => slugs.map((s) => findProduct(s)).filter((p): p is Product => Boolean(p));
-
-const featured = pick([
-  'sand-cone-test-set',
-  'marshall-test-set',
-  'compression-machine',
-  'sieve-shaker',
-  'laboratory-cbr-test-set',
-  'liquid-limit-test-set',
-  'slump-test-set',
-  'los-angeles-abrassion-machine',
-]);
-
-const soilRail = byCategory('soil').filter((p) => p.image).slice(0, 8);
-const asphaltRail = byCategory('asphalt').filter((p) => p.image).slice(0, 8);
-
-const heroImgs = pick(['compression-machine', 'marshall-test-set', 'sieve-shaker']).filter((p) => p.image);
-const mobileStrip = pick([
-  'marshall-test-set',
-  'sand-cone-test-set',
-  'compression-machine',
-  'sieve-shaker',
-  'slump-test-set',
-  'laboratory-cbr-test-set',
-]).filter((p) => p.image);
-
-const standards = [...new Set(products.flatMap((p) => p.standards))]
-  .filter((s) => /^(ASTM|AASHTO|SNI|BS|EN)\s/i.test(s) && s.length < 18)
-  .slice(0, 18);
+const advantages = [
+  [ShieldCheck, 'Standar ASTM · AASHTO', 'Mayoritas alat mengacu standar internasional, hasilnya bisa dipertanggungjawabkan.'],
+  [Ruler, 'QC sebelum kirim', 'Setiap unit dicek dan dicek ulang di workshop kami sebelum packing.'],
+  [Truck, 'Kirim aman se-Indonesia', 'Packing khusus alat laboratorium, termasuk ke lokasi proyek dan daerah.'],
+  [Headset, 'Konsultasi teknis gratis', 'Tim bantu pilih alat sesuai metode uji dan anggaran laboratorium Anda.'],
+];
 
 const segments = [
   { icon: HardHat, t: 'Kontraktor & BUMN Karya' },
@@ -65,120 +49,55 @@ const segments = [
   path="/"
   ogImage="/og-image.jpg"
 >
+  <h1 class="sr-only">Alat Uji Teknik Sipil — Supplier alat uji laboratorium tanah, aspal, beton, agregat, semen dan pertambangan sejak 1991, kirim seluruh Indonesia</h1>
+
   <!-- HERO -->
-  <section class="relative bg-ink text-white overflow-hidden">
-    <div class="absolute inset-0 dot-grid opacity-[0.06]"></div>
-    <div class="relative mx-auto max-w-6xl px-4 pt-14 pb-12 md:pt-20 md:pb-16 grid lg:grid-cols-[1.15fr_0.85fr] gap-10 items-center">
-      <div>
-        <p class="inline-flex items-center gap-2 text-[12px] font-mono uppercase tracking-widest text-kuning-400 border border-kuning-400/40 rounded-pill px-3 py-1 mb-6">
-          <span class="w-1.5 h-1.5 bg-kuning-400 rounded-full"></span> Melayani sejak {site.since}
-        </p>
-        <h1 class="pop-in font-display font-extrabold text-4xl md:text-6xl leading-[1.05] tracking-tight max-w-3xl text-white">
-          Alat Uji <span class="text-merah-400">Teknik Sipil</span> untuk Laboratorium Anda
-        </h1>
-        <p class="mt-5 text-slate-300 text-lg max-w-2xl">
-          {products.length}+ alat terstandar <span class="text-white font-semibold">ASTM · AASHTO · SNI</span> untuk tanah, aspal, beton, agregat, semen & pertambangan — dikirim aman ke seluruh Indonesia.
-        </p>
+  <Hero />
 
-        <form action="/katalog/" method="get" class="mt-7 flex max-w-lg rounded-pill bg-white p-1.5 shadow-lg" role="search">
-          <label class="flex items-center gap-2 flex-1 pl-3 min-w-0">
-            <Search size={17} class="text-muted shrink-0" />
-            <input type="search" name="q" placeholder="Cari alat… (sand cone, marshall, CBR)" class="w-full bg-transparent text-ink text-[14px] placeholder:text-muted focus:outline-none py-1.5" aria-label="Cari alat uji" />
-          </label>
-          <button type="submit" class="bg-merah-600 hover:bg-merah-700 text-white font-bold text-[13.5px] rounded-pill px-5 py-2 transition-colors shrink-0">Cari</button>
-        </form>
-
-        <div class="mt-4 flex flex-wrap gap-3">
-          <a href={waLink('Halo, saya butuh konsultasi alat uji untuk laboratorium saya.')} class="press group inline-flex items-center gap-2 bg-wa text-white font-bold rounded-pill px-5 py-3 shadow-wa hover:bg-wa-dark transition-colors text-[14px]">
-            <Headset size={17} /> Konsultasi Gratis via WhatsApp
-          </a>
-          <a href="/katalog/" class="press group inline-flex items-center gap-2 border-2 border-white/25 font-bold rounded-pill px-5 py-3 hover:border-kuning-400 hover:text-kuning-400 transition-colors text-[14px]">
-            Lihat {products.length} Produk <ArrowRight size={17} class="nudge" />
-          </a>
+  <!-- STATISTIK -->
+  <section class="bg-paper border-b border-border">
+    <div class="mx-auto max-w-6xl px-4 grid grid-cols-3 divide-x divide-border">
+      {stats.map((s) => (
+        <div class="py-3.5 text-center">
+          <div class="font-display font-extrabold text-xl md:text-2xl text-merah-600" data-count={s.count} data-suffix={s.suffix}>{s.v}</div>
+          <div class="text-[10.5px] md:text-[12px] text-muted mt-0.5 leading-tight">{s.l}</div>
         </div>
-
-        <!-- Strip produk (mobile) -->
-        <div class="lg:hidden mt-6 -mx-4 pop-in" style="animation-delay:160ms">
-          <div class="rail flex gap-3 overflow-x-auto px-4 pb-1">
-            {mobileStrip.map((p) => (
-              <a href={`/produk/${p.slug}/`} class="shrink-0 w-[128px] rounded-xl bg-white p-2.5 group">
-                <div class="aspect-square rounded-lg bg-surface overflow-hidden flex items-center justify-center">
-                  <img src={p.image!} alt={p.name} width="200" height="200" loading="lazy" class="w-full h-full object-contain p-1.5 group-hover:scale-[1.05] transition-transform duration-500" />
-                </div>
-                <p class="text-ink font-heading font-bold text-[10.5px] leading-tight mt-1.5 line-clamp-2">{p.name}</p>
-              </a>
-            ))}
-          </div>
-        </div>
-
-        <div class="mt-8 grid grid-cols-3 gap-4 max-w-md">
-          {stats.map((s) => (
-            <div>
-              <div class="font-display font-extrabold text-2xl md:text-3xl text-kuning-400" data-count={s.count} data-suffix={s.suffix}>{s.v}</div>
-              <div class="text-[12px] text-slate-400 mt-0.5">{s.l}</div>
-            </div>
-          ))}
-        </div>
-      </div>
-
-      <!-- Kolase produk -->
-      <div class="hidden lg:block relative">
-        <div class="grid grid-cols-2 gap-3 rotate-1">
-          {heroImgs.map((p, i) => (
-            <a href={`/produk/${p.slug}/`} class={`pop-in lift group rounded-xl border border-white/10 bg-white p-3 ${i === 0 ? 'col-span-2' : ''} hover:border-kuning-400/50`} style={`animation-delay:${120 + i * 90}ms`}>
-              <div class={`overflow-hidden rounded-lg bg-surface flex items-center justify-center ${i === 0 ? 'aspect-[16/8]' : 'aspect-square'}`}>
-                <img src={p.image!} alt={p.name} width="400" height="400" loading={i === 0 ? 'eager' : 'lazy'} class={`object-contain p-2 group-hover:scale-[1.03] transition-transform duration-500 ${i === 0 ? 'h-full' : 'w-full h-full'}`} />
-              </div>
-              <p class="text-ink font-heading font-bold text-[12px] mt-2 truncate">{p.name}</p>
-            </a>
-          ))}
-        </div>
-        <div class="float-slow absolute -bottom-4 -left-4 bg-kuning-400 text-ink font-mono text-[11px] font-bold uppercase tracking-wider rounded-lg px-3 py-1.5 shadow-lg">Terverifikasi ASTM / SNI</div>
-      </div>
+      ))}
     </div>
-
-    <!-- Marquee standar uji -->
-    <div class="relative border-t border-white/10">
-      <div class="marquee py-3">
-        <div class="marquee-track font-mono text-[12px] tracking-wider uppercase text-slate-400">
-          {[...standards, ...standards].map((s) => <span class="whitespace-nowrap"><span class="text-kuning-400/70 mr-2">◆</span>{s}</span>)}
-        </div>
-      </div>
-    </div>
-    <div class="hazard-stripe"></div>
   </section>
 
-  <!-- KATEGORI -->
-  <CategoryGrid />
+  <!-- BANNER KATEGORI -->
+  <PromoStrip />
 
-  <!-- RAIL PRODUK: PALING DICARI -->
-  <ProductRail
-    id="paling-dicari"
-    badge="Best seller"
-    title="Paling Dicari"
-    subtitle="Alat yang paling sering dipesan laboratorium & kontraktor."
-    products={featured}
+  <!-- PRODUK PILIHAN + TAB -->
+  <ProductTabs
+    id="pilih-alat"
+    badge="Pilihan pasar"
+    title="Pilih alat uji sesuai kebutuhan"
+    subtitle="Ganti kategori di bawah, atau lihat semua produk di katalog."
     href="/katalog/"
+    tabs={[
+      { id: 'semua', label: 'Semua', products: semua },
+      { id: 'tanah', label: 'Tanah', products: tanah },
+      { id: 'aspal', label: 'Aspal', products: aspal },
+      { id: 'beton', label: 'Beton', products: beton },
+      { id: 'agregat', label: 'Agregat', products: agregat },
+    ]}
   />
 
   <!-- KEUNGGULAN -->
-  <section class="py-14 bg-surface section-bg-grid">
+  <section class="py-9 md:py-14 bg-surface section-bg-grid">
     <div class="mx-auto max-w-6xl px-4">
-      <div class="text-center max-w-xl mx-auto mb-8">
+      <div class="text-center max-w-xl mx-auto mb-5">
         <p class="font-mono text-[11px] uppercase tracking-widest text-merah-600 mb-1.5">Kenapa Kami</p>
-        <h2 class="font-display font-extrabold text-2xl md:text-3xl tracking-tight">Standar Lab, Bukan Sekadar Toko Alat</h2>
+        <h2 class="font-display font-extrabold text-xl md:text-3xl tracking-tight">Standar lab, bukan sekadar toko alat</h2>
         <Squiggle class="text-merah-600 mx-auto mt-1.5" />
       </div>
-      <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-4">
-        {[
-          [ShieldCheck, 'Terstandar Internasional', 'Mayoritas alat mengacu ASTM / AASHTO / SNI — hasil uji dapat dipertanggungjawabkan.'],
-          [Ruler, '35+ Tahun Pengalaman', 'Berdiri sejak 1991, quality control ketat sebelum alat dikirim.'],
-          [Truck, 'Kirim Aman se-Indonesia', 'Packing khusus alat laboratorium, termasuk ke lokasi proyek & daerah.'],
-          [Headset, 'Konsultasi Teknis Gratis', 'Tim bantu pilih alat sesuai metode uji & anggaran laboratorium Anda.'],
-        ].map(([Icon, title, desc], i) => (
-          <div class="reveal bg-paper rounded-xl p-5 border border-border" style={`transition-delay:${i * 70}ms`}>
+      <div class="rail flex gap-3 overflow-x-auto pb-2 -mx-4 px-4 sm:grid sm:grid-cols-2 sm:gap-4 sm:mx-0 sm:px-0 md:grid-cols-4 sm:overflow-visible">
+        {advantages.map(([Icon, title, desc], i) => (
+          <div class="reveal shrink-0 w-[200px] sm:w-auto bg-paper rounded-xl p-4 border border-border" style={`transition-delay:${i * 70}ms`}>
             <div class="w-10 h-10 rounded-lg bg-merah-50 text-merah-700 flex items-center justify-center mb-3"><Icon size={20} /></div>
-            <h3 class="font-heading font-bold text-[15px] mb-1">{title}</h3>
+            <h3 class="font-heading font-bold text-[14px] mb-1">{title}</h3>
             <p class="text-[12.5px] text-muted leading-relaxed">{desc}</p>
           </div>
         ))}
@@ -186,24 +105,24 @@ const segments = [
     </div>
   </section>
 
-  <!-- RAIL PRODUK: ALAT UJI TANAH -->
-  <ProductRail
+  <!-- RAIL TANAH -->
+  <ProductTabs
     id="uji-tanah"
     badge="Soil testing"
     title="Alat Uji Tanah"
-    subtitle="Sand cone, CBR, proctor, konsolidasi, triaxial & lainnya."
-    products={soilRail}
+    subtitle="Sand cone, CBR, Proctor, konsolidasi & triaxial."
+    products={tanah}
     href="/kategori/tanah/"
   />
 
-  <!-- RAIL PRODUK: ALAT UJI ASPAL -->
+  <!-- RAIL ASPAL -->
   <div class="bg-surface">
-    <ProductRail
+    <ProductTabs
       id="uji-aspal"
       badge="Asphalt testing"
       title="Alat Uji Aspal"
-      subtitle="Marshall, ekstraktor, titik lembek, viskositas & lainnya."
-      products={asphaltRail}
+      subtitle="Marshall, ekstraktor, titik lembek & viskositas."
+      products={aspal}
       href="/kategori/aspal/"
     />
   </div>
@@ -212,38 +131,40 @@ const segments = [
   <OrderSteps />
 
   <!-- CATATAN TIM (human touch) -->
-  <section class="py-12">
+  <section class="py-9 md:py-12 bg-paper">
     <div class="mx-auto max-w-6xl px-4">
-      <div class="reveal relative rounded-2xl border border-kuning-500/30 hand-note p-6 md:p-8 md:flex md:items-center md:justify-between gap-8 overflow-hidden">
+      <div class="reveal relative rounded-2xl border border-kuning-500/30 hand-note p-5 md:p-7 overflow-hidden">
         <span class="absolute -top-1 left-8 h-5 w-24 bg-kuning-400/70 rotate-[-2deg] rounded-[2px] shadow-sm" aria-hidden="true"></span>
-        <div class="max-w-xl">
-          <p class="font-mono text-[11px] uppercase tracking-widest text-kuning-600 mb-2">Salam dari tim</p>
-          <h2 class="font-display font-extrabold text-xl md:text-2xl tracking-tight">Memilih alat lab tidak bisa asal beli.</h2>
-          <p class="text-[14px] text-ink-700 mt-2 leading-relaxed">Ceritakan metode uji yang ingin dijalankan — kami bantu susun daftar alat, cek standar ASTM/AASHTO/SNI-nya, dan estimasi anggarannya. Gratis, tanpa harus langsung membeli.</p>
-          <p class="mt-4 font-heading font-bold text-[13px] text-ink flex items-center gap-2">— Tim Alat Lab Teknik Sipil <Squiggle class="text-kuning-500 w-16" /></p>
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-5">
+          <div class="max-w-xl">
+            <p class="font-mono text-[11px] uppercase tracking-widest text-kuning-600 mb-1.5">Salam dari tim</p>
+            <h2 class="font-display font-extrabold text-lg md:text-2xl tracking-tight">Memilih alat lab tidak bisa asal beli.</h2>
+            <p class="text-[13.5px] text-ink-700 mt-1.5 leading-relaxed">Ceritakan metode uji yang ingin dijalankan — kami bantu susun daftar alat, cek standar ASTM/AASHTO/SNI-nya, dan estimasi anggarannya. Gratis, tanpa harus langsung membeli.</p>
+            <p class="mt-3 font-heading font-bold text-[13px] text-ink flex items-center gap-2">— Tim Alat Lab Teknik Sipil <Squiggle class="text-kuning-500 w-16" /></p>
+          </div>
+          <a href={waLink('Halo tim, saya mau konsultasi memilih alat uji.')} class="press shrink-0 inline-flex items-center justify-center gap-2 bg-wa text-white font-bold rounded-pill px-5 py-3 shadow-wa hover:bg-wa-dark transition-colors text-[14px]">
+            <Headset size={17} /> Tanya tim via WhatsApp
+          </a>
         </div>
-        <a href={waLink('Halo tim, saya mau konsultasi memilih alat uji.')} class="press group mt-5 md:mt-0 shrink-0 inline-flex items-center justify-center gap-2 bg-wa text-white font-bold rounded-pill px-5 py-3 shadow-wa hover:bg-wa-dark transition-colors text-[14px]">
-          <Headset size={17} /> Tanya tim via WhatsApp
-        </a>
       </div>
     </div>
   </section>
 
-  <!-- SEGMEN KLIEN -->
-  <section class="py-14">
+  <!-- SEGMEN KLIEN (chips, ringkas) -->
+  <section class="py-8 md:py-11 bg-surface border-y border-border">
     <div class="mx-auto max-w-6xl px-4">
-      <div class="text-center max-w-xl mx-auto mb-8">
-        <p class="font-mono text-[11px] uppercase tracking-widest text-merah-600 mb-1.5">Dipercaya 700+ Klien</p>
-        <h2 class="font-display font-extrabold text-2xl md:text-3xl tracking-tight">Siapa yang Kami Layani</h2>
-        <Squiggle class="text-merah-600 mx-auto mt-1.5" />
-      </div>
-      <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
-        {segments.map((s) => (
-          <div class="flex items-center gap-3 rounded-xl border border-border bg-paper px-4 py-3.5">
-            <span class="w-9 h-9 rounded-lg bg-surface-2 text-ink-700 flex items-center justify-center shrink-0"><s.icon size={17} /></span>
-            <span class="font-heading font-bold text-[13.5px] leading-snug">{s.t}</span>
-          </div>
-        ))}
+      <div class="flex flex-col md:flex-row md:items-center gap-3 md:gap-5">
+        <div class="shrink-0">
+          <p class="font-mono text-[11px] uppercase tracking-widest text-merah-600">Dipercaya 700+ klien</p>
+          <h2 class="font-display font-extrabold text-lg md:text-xl tracking-tight">Siapa yang kami layani</h2>
+        </div>
+        <div class="rail flex gap-2 overflow-x-auto -mx-4 px-4 md:mx-0 md:px-0 md:flex-wrap">
+          {segments.map((s) => (
+            <span class="shrink-0 inline-flex items-center gap-1.5 rounded-pill bg-paper border border-border px-3 py-1.5 text-[12.5px] font-semibold text-ink-700">
+              <s.icon size={14} class="text-merah-600 shrink-0" /> {s.t}
+            </span>
+          ))}
+        </div>
       </div>
     </div>
   </section>
@@ -255,13 +176,20 @@ const segments = [
   <AreaHub />
 
   <!-- CTA BAND -->
-  <section class="py-14 bg-merah-700 text-white">
-    <div class="mx-auto max-w-6xl px-4 flex flex-col md:flex-row items-center justify-between gap-6">
-      <div class="text-center md:text-left">
-        <h2 class="font-display font-extrabold text-2xl md:text-3xl tracking-tight text-white">Butuh setup laboratorium lengkap?</h2>
-        <p class="text-merah-100 mt-2">Ceritakan metode uji yang Anda butuhkan — kami susunkan daftar alat + estimasinya.</p>
+  <section class="py-10 md:py-12 bg-merah-700 text-white">
+    <div class="mx-auto max-w-6xl px-4 flex flex-col md:flex-row items-center justify-between gap-5 text-center md:text-left">
+      <div>
+        <h2 class="font-display font-extrabold text-xl md:text-2xl tracking-tight text-white">Butuh setup laboratorium lengkap?</h2>
+        <p class="text-merah-100 mt-1.5 text-[14px]">Ceritakan metode uji Anda — kami susun daftar alat + estimasinya.</p>
       </div>
-      <a href={waLink('Halo, saya ingin konsultasi setup laboratorium uji.')} class="shrink-0 bg-white text-merah-700 font-extrabold rounded-pill px-7 py-3.5 hover:bg-kuning-400 hover:text-ink transition-colors">Konsultasi via WhatsApp</a>
+      <div class="flex flex-wrap gap-2.5 justify-center shrink-0">
+        <a href={waLink('Halo, saya ingin konsultasi setup laboratorium uji.')} class="press inline-flex items-center gap-2 bg-white text-merah-700 font-extrabold rounded-pill px-6 py-3 hover:bg-kuning-400 hover:text-ink transition-colors text-[14px]">
+          <BadgeCheck size={17} /> Konsultasi via WhatsApp
+        </a>
+        <a href="/kontak/" class="press inline-flex items-center gap-2 border-2 border-white/40 font-bold rounded-pill px-6 py-3 hover:border-white hover:bg-white/10 transition-colors text-[14px]">
+          <MapPin size={17} /> Lihat Lokasi & Agen
+        </a>
+      </div>
     </div>
   </section>
 </Layout>

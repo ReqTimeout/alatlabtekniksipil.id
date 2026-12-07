@@ -1,0 +1,54 @@
+---
+import { site } from '../../data/site';
+import { waLink } from '../../data/site';
+
+const items = [
+  `Konsultasi teknis gratis — tim kami bantu pilih alat sesuai metode uji Anda`,
+  `Dikirim ke seluruh Indonesia dengan packing khusus alat laboratorium`,
+  `Mayoritas alat mengacu standar ASTM · AASHTO · SNI`,
+  `Konsentrasi ${site.legalName} — ${site.address.city}`,
+];
+---
+
+<div id="topbar" class="bg-ink text-white text-[12px] hidden md:block relative z-30">
+  <div class="mx-auto max-w-6xl px-4 h-9 flex items-center gap-4">
+    <span class="font-mono font-bold uppercase tracking-widest text-kuning-400 bg-kuning-400/15 border border-kuning-400/40 rounded-pill px-2.5 py-0.5 shrink-0">
+      Info
+    </span>
+    <div class="relative flex-1 overflow-hidden mask-fade">
+      <div class="flex gap-10 w-max marquee-track marquee-fast text-slate-300">
+        {[...items, ...items].map((t) => (
+          <span class="whitespace-nowrap flex items-center gap-2">
+            <span class="text-kuning-400">◆</span>{t}
+          </span>
+        ))}
+      </div>
+    </div>
+    <a href={waLink('Halo, saya mau tanya soal alat uji laboratorium.')} class="shrink-0 inline-flex items-center gap-1.5 bg-kuning-400 text-ink font-bold rounded-pill px-3.5 py-1.5 hover:bg-kuning-300 transition-colors">
+      Konsultasi Gratis
+    </a>
+  </div>
+</div>
+
+<style>
+  .mask-fade {
+    mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+  }
+  .marquee-fast {
+    animation: marquee 38s linear infinite;
+  }
+  .marquee-track:hover {
+    animation-play-state: paused;
+  }
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .marquee-fast {
+      animation: none;
+    }
+  }
+</style>

@@ -1,0 +1,210 @@
+---
+import { ArrowRight, Headset, ShieldCheck, Truck, Star } from '@lucide/astro';
+import { waLink } from '../../data/site';
+
+const slides = [
+  {
+    img: '/images/foto/workshop-1.webp',
+    imgM: '/images/foto/workshop-1-m.webp',
+    eyebrow: 'Workshop Bandung Barat',
+    title: 'Alat uji teknik sipil',
+    accent: 'siap pakai di lab Anda',
+    desc: 'Compression machine, Marshall, sand cone & CBR — dicek langsung di workshop kami sebelum dikirim.',
+  },
+  {
+    img: '/images/foto/workshop-3.webp',
+    imgM: '/images/foto/workshop-3-m.webp',
+    eyebrow: 'Kompresi & Beton',
+    title: 'Mesin uji kompresi',
+    accent: 'kapasitas 2000 kN',
+    desc: 'Frame uji tekan, proving ring dan aksesoris lengkap, plus instruksi berbahasa Indonesia.',
+  },
+  {
+    img: '/images/foto/workshop-5.webp',
+    imgM: '/images/foto/workshop-5-m.webp',
+    eyebrow: 'Semen & Mortar',
+    title: 'Peralatan uji semen',
+    accent: 'AKSARA T-177',
+    desc: 'Vicat apparatus, mould, penetrometer dan alat pembantu untuk pengujian sifat semen portland.',
+  },
+];
+---
+
+<section class="hero relative bg-ink text-white overflow-hidden" aria-label="Sorotan produk dan workshop">
+  <div class="relative">
+    <div class="hero-track" data-hero-track>
+      {slides.map((s, i) => (
+        <div class="hero-slide" role="group" aria-roledescription="slide" aria-label={`${i + 1} dari ${slides.length}`}>
+          <picture>
+            <source media="(max-width: 767px)" srcset={s.imgM} />
+            <img src={s.img} alt={`${s.title} — ${s.desc}`} width="1400" height="800" loading={i === 0 ? 'eager' : 'lazy'} class="hero-img" />
+          </picture>
+          <div class="hero-overlay" aria-hidden="true"></div>
+          <div class="hero-content mx-auto max-w-6xl px-4">
+            <span class="hero-eyebrow">
+              <span class="w-1.5 h-1.5 bg-kuning-400 rounded-full" aria-hidden="true"></span>
+              {s.eyebrow}
+            </span>
+            <h2 class="hero-title font-display font-extrabold tracking-tight">
+              {s.title} <span class="text-kuning-400">{s.accent}</span>
+            </h2>
+            <p class="hero-desc">{s.desc}</p>
+            <div class="hero-cta">
+              <a href={waLink('Halo, saya butuh konsultasi alat uji untuk laboratorium saya.')} class="press inline-flex items-center gap-2 bg-wa text-white font-bold rounded-pill px-5 py-3 shadow-wa hover:bg-wa-dark transition-colors text-[14px]">
+                <Headset size={17} /> Konsultasi Gratis
+              </a>
+              <a href="/katalog/" class="press inline-flex items-center gap-2 bg-kuning-400 text-ink font-bold rounded-pill px-5 py-3 hover:bg-kuning-300 transition-colors text-[14px]">
+                Lihat Katalog <ArrowRight size={16} />
+              </a>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <!-- Indikator slide -->
+    <div class="hero-dots absolute left-1/2 -translate-x-1/2 bottom-3 flex items-center gap-2 z-10">
+      {slides.map((_, i) => (
+        <button type="button" class="hero-dot" data-hero-dot={i} aria-label={`Slide ${i + 1}`}></button>
+      ))}
+    </div>
+  </div>
+
+  <!-- Trust strip -->
+  <div class="relative bg-ink border-t border-white/10">
+    <div class="mx-auto max-w-6xl px-2 grid grid-cols-3 divide-x divide-white/10">
+      {[
+        [ShieldCheck, 'ASTM · AASHTO'],
+        [Truck, 'Kirim seluruh RI'],
+        [Star, '700+ klien'],
+      ].map(([Icon, label]) => (
+        <div class="flex items-center justify-center gap-1.5 py-3 px-1 text-[10px] sm:text-[12.5px] font-semibold text-slate-300 text-center min-w-0">
+          <Icon size={14} class="text-kuning-400 shrink-0" />
+          <span class="truncate">{label}</span>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero-track {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+  .hero-track::-webkit-scrollbar { display: none; }
+  .hero-slide {
+    position: relative;
+    flex: 0 0 100%;
+    scroll-snap-align: start;
+    min-height: 400px;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+  }
+  @media (min-width: 768px) {
+    .hero-slide { min-height: 520px; }
+  }
+  .hero-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(15, 23, 42, 0.55) 0%, rgba(15, 23, 42, 0.78) 55%, rgba(15, 23, 42, 0.95) 100%);
+  }
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    padding-bottom: 56px;
+  }
+  @media (min-width: 768px) {
+    .hero-content { padding-bottom: 72px; }
+  }
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--color-kuning-400);
+    border: 1px solid rgba(250, 204, 21, 0.35);
+    background: rgba(250, 204, 21, 0.1);
+    border-radius: 999px;
+    padding: 0.3rem 0.7rem;
+    margin-bottom: 0.9rem;
+  }
+  .hero-title {
+    font-size: clamp(1.85rem, 6.2vw, 3.5rem);
+    line-height: 1.06;
+    max-width: 15ch;
+    color: #fff;
+  }
+  .hero-desc {
+    margin-top: 0.75rem;
+    font-size: 0.875rem;
+    line-height: 1.6;
+    color: #cbd5e1;
+    max-width: 46ch;
+  }
+  @media (min-width: 768px) {
+    .hero-desc { font-size: 1rem; }
+  }
+  .hero-cta {
+    margin-top: 1.25rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+  .hero-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    border: 0;
+    background: rgba(255, 255, 255, 0.45);
+    cursor: pointer;
+    transition: background 200ms, transform 240ms var(--ease-spring);
+  }
+  .hero-dot.is-active {
+    background: var(--color-kuning-400);
+    transform: scale(1.35);
+  }
+</style>
+
+<script is:inline>
+  (() => {
+    const track = document.querySelector('[data-hero-track]');
+    if (!track) return;
+    const dots = [...document.querySelectorAll('[data-hero-dot]')];
+    const slides = [...track.children];
+    let idx = 0;
+
+    const sync = () => {
+      const w = track.clientWidth || 1;
+      idx = Math.round(track.scrollLeft / w);
+      dots.forEach((d, i) => d.classList.toggle('is-active', i === idx));
+    };
+    track.addEventListener('scroll', sync, { passive: true });
+    dots.forEach((d, i) =>
+      d.addEventListener('click', () => {
+        track.scrollTo({ left: i * track.clientWidth, behavior: 'smooth' });
+      })
+    );
+
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    setInterval(() => {
+      const next = (idx + 1) % slides.length;
+      track.scrollTo({ left: next * track.clientWidth, behavior: 'smooth' });
+    }, 5200);
+  })();
+</script>

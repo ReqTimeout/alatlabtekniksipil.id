@@ -103,10 +103,15 @@
     margin: 0;
     min-height: 100vh;
     overflow-x: hidden;
+    padding-bottom: 66px; /* ruang untuk bottom-nav mobile */
     background-image:
       radial-gradient(circle at 0% 0%, rgba(220, 38, 38, 0.022) 0%, transparent 40%),
       radial-gradient(circle at 100% 0%, rgba(13, 148, 136, 0.020) 0%, transparent 35%),
       radial-gradient(circle at 100% 100%, rgba(250, 204, 21, 0.025) 0%, transparent 35%);
+  }
+
+  @media (min-width: 768px) {
+    body { padding-bottom: 0; }
   }
 
   h1, h2, h3, h4, h5, h6 {
@@ -143,23 +148,26 @@
   background-size: 32px 32px;
 }
 
-/* Reveal on scroll — hanya aktif jika JS jalan (html.js) */
-html.js .reveal {
-  opacity: 0;
-  transform: translateY(18px);
-  transition: opacity var(--dur-slow) var(--ease-out-quint), transform var(--dur-slow) var(--ease-out-quint);
+/* Reveal on scroll — progressive enhancement.
+   Kalau browser mendukung scroll-driven animation (Chrome 115+, Safari 26+),
+   elemen muncul saat masuk viewport. Browser lama: konten langsung terlihat
+   (tidak pernah blank) — lebih penting konten tampil daripada efek. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal {
+      animation: reveal-up linear both;
+      animation-timeline: view();
+      animation-range: entry 4% entry 32%;
+    }
+  }
 }
-html.js .reveal.is-visible {
-  opacity: 1;
-  transform: none;
-}
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  html.js .reveal { opacity: 1; transform: none; transition: none; }
+@keyframes reveal-up {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: none; }
 }
 
 /* Rail horizontal (produk) — scroll-snap, scrollbar disembunyikan */
-.rail { scrollbar-width: none; -ms-overflow-style: none; scroll-snap-type: x mandatory; }
+.rail { scrollbar-width: none; -ms-overflow-style: none; scroll-snap-type: x proximity; }
 .rail::-webkit-scrollbar { display: none; }
 .rail > * { scroll-snap-align: start; }
 
@@ -242,11 +250,23 @@ a:hover .logo-mark, a:focus-visible .logo-mark { transform: rotate(-6deg) scale(
 h1, h2, h3 { text-wrap: balance; }
 p { text-wrap: pretty; }
 
-[id] { scroll-margin-top: 88px; }
+[id] { scroll-margin-top: 120px; }
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background: var(--color-ink);
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 0 0 10px 0;
+  font-weight: 700;
+  font-size: 13px;
+}
+.skip-link:focus { left: 0; }
 
 :focus-visible { outline: 2px solid var(--color-merah-600); outline-offset: 2px; border-radius: 6px; }
-
-#scroll-progress { transform-origin: 0 50%; transform: scaleX(0); }
 
 .hand-note {
   background-color: #FFFBEB;

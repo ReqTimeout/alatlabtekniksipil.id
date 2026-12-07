@@ -1,0 +1,41 @@
+---
+import { categories, byCategory } from '../../lib/products';
+import { ArrowRight } from '@lucide/astro';
+
+const foto: Record<string, string> = {
+  tanah: '/images/kategori/k-tanah.webp',
+  aspal: '/images/kategori/k-aspal.webp',
+  beton: '/images/kategori/k-beton.webp',
+  agregat: '/images/kategori/k-tambang.webp',
+};
+
+const tiles = categories.map((c) => {
+  const items = byCategory(c.id);
+  return { ...c, count: items.length, img: foto[c.slug] ?? items.find((p) => p.image)?.image ?? null };
+});
+---
+
+<section class="py-8 md:py-11 bg-paper" aria-labelledby="banner-title">
+  <div class="mx-auto max-w-6xl px-4">
+    <h2 id="banner-title" class="sr-only">Kategori alat uji</h2>
+
+    <!-- Rail foto kategori: mobile swipe, desktop grid -->
+    <div class="rail flex gap-2.5 overflow-x-auto pb-2 -mx-4 px-4 sm:grid sm:grid-cols-4 sm:gap-3 sm:mx-0 sm:px-0 md:grid-cols-7 sm:overflow-visible">
+      {tiles.map((t) => (
+        <a href={`/kategori/${t.slug}/`} class="lift group relative shrink-0 w-[124px] sm:w-auto rounded-xl overflow-hidden bg-paper border border-border hover:border-merah-600/50 hover:shadow-lg transition-all">
+          <div class="aspect-square overflow-hidden bg-surface-2 flex items-center justify-center">
+            {t.img && <img src={t.img} alt={t.name} width="400" height="400" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />}
+          </div>
+          <div class="p-2">
+            <h3 class="font-heading font-bold text-[11.5px] sm:text-[12.5px] leading-tight group-hover:text-merah-700 transition-colors line-clamp-2">{t.name}</h3>
+            <p class="font-mono text-[9.5px] text-muted uppercase mt-0.5">{t.count} alat</p>
+          </div>
+        </a>
+      ))}
+    </div>
+
+    <a href="/katalog/" class="inline-flex items-center gap-1.5 font-bold text-[13px] text-merah-600 mt-3">
+      Lihat semua {tiles.reduce((a, t) => a + t.count, 0)} produk <ArrowRight size={15} />
+    </a>
+  </div>
+</section>

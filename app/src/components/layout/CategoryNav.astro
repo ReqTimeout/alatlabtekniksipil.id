@@ -1,0 +1,32 @@
+---
+import { categories } from '../../lib/products';
+import { Shovel, Boxes, Road, Grid3x3, FlaskConical, Wrench, Package, LayoutGrid } from '@lucide/astro';
+
+const icons: Record<string, typeof LayoutGrid> = {
+  tanah: Shovel,
+  agregat: Boxes,
+  aspal: Road,
+  beton: Grid3x3,
+  semen: FlaskConical,
+  'alat-umum': Wrench,
+  lainnya: Package,
+};
+---
+
+<nav class="sticky top-16 lg:top-[72px] z-30 bg-paper/95 backdrop-blur border-b border-border" aria-label="Kategori produk">
+  <div class="mx-auto max-w-6xl px-4">
+    <div class="rail flex items-center gap-1.5 py-2 overflow-x-auto">
+      <a href="/katalog/" class="shrink-0 inline-flex items-center gap-1.5 rounded-pill bg-merah-600 text-white font-bold text-[13px] px-3.5 h-8 hover:bg-merah-700 transition-colors">
+        <LayoutGrid size={14} /> Semua Produk
+      </a>
+      {categories.map((c) => {
+        const Icon = icons[c.slug] ?? LayoutGrid;
+        return (
+          <a href={`/kategori/${c.slug}/`} class="shrink-0 inline-flex items-center gap-1.5 rounded-pill border border-border bg-paper text-ink-700 font-semibold text-[13px] px-3.5 h-8 hover:border-merah-600 hover:text-merah-700 transition-colors">
+            <Icon size={14} /> {c.name}
+          </a>
+        );
+      })}
+    </div>
+  </div>
+</nav>
