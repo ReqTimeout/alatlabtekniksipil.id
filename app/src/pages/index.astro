@@ -7,15 +7,16 @@ import ProductRail from '../components/home/ProductRail.astro';
 import OrderSteps from '../components/home/OrderSteps.astro';
 import Faq from '../components/home/Faq.astro';
 import AreaHub from '../components/home/AreaHub.astro';
+import Squiggle from '../components/ui/Squiggle.astro';
 import {
   Ruler, ShieldCheck, Truck, Headset, ArrowRight, Search,
   HardHat, GraduationCap, Factory, Mountain, FlaskConical,
 } from '@lucide/astro';
 
 const stats = [
-  { v: String(new Date().getFullYear() - site.since) + '+', l: 'Tahun pengalaman' },
-  { v: site.stats.clients, l: 'Klien se-Indonesia' },
-  { v: site.stats.orders, l: 'Produk dipesan' },
+  { v: String(new Date().getFullYear() - site.since) + '+', count: new Date().getFullYear() - site.since, suffix: '+', l: 'Tahun pengalaman' },
+  { v: site.stats.clients, count: 700, suffix: '+', l: 'Klien se-Indonesia' },
+  { v: site.stats.orders, count: 5000, suffix: '+', l: 'Produk dipesan' },
 ];
 
 const pick = (slugs: string[]) => slugs.map((s) => findProduct(s)).filter((p): p is Product => Boolean(p));
@@ -35,6 +36,14 @@ const soilRail = byCategory('soil').filter((p) => p.image).slice(0, 8);
 const asphaltRail = byCategory('asphalt').filter((p) => p.image).slice(0, 8);
 
 const heroImgs = pick(['compression-machine', 'marshall-test-set', 'sieve-shaker']).filter((p) => p.image);
+const mobileStrip = pick([
+  'marshall-test-set',
+  'sand-cone-test-set',
+  'compression-machine',
+  'sieve-shaker',
+  'slump-test-set',
+  'laboratory-cbr-test-set',
+]).filter((p) => p.image);
 
 const standards = [...new Set(products.flatMap((p) => p.standards))]
   .filter((s) => /^(ASTM|AASHTO|SNI|BS|EN)\s/i.test(s) && s.length < 18)
@@ -64,7 +73,7 @@ const segments = [
         <p class="inline-flex items-center gap-2 text-[12px] font-mono uppercase tracking-widest text-kuning-400 border border-kuning-400/40 rounded-pill px-3 py-1 mb-6">
           <span class="w-1.5 h-1.5 bg-kuning-400 rounded-full"></span> Melayani sejak {site.since}
         </p>
-        <h1 class="font-display font-extrabold text-4xl md:text-6xl leading-[1.05] tracking-tight max-w-3xl text-white">
+        <h1 class="pop-in font-display font-extrabold text-4xl md:text-6xl leading-[1.05] tracking-tight max-w-3xl text-white">
           Alat Uji <span class="text-merah-400">Teknik Sipil</span> untuk Laboratorium Anda
         </h1>
         <p class="mt-5 text-slate-300 text-lg max-w-2xl">
@@ -88,10 +97,24 @@ const segments = [
           </a>
         </div>
 
-        <div class="mt-10 grid grid-cols-3 gap-4 max-w-md">
+        <!-- Strip produk (mobile) -->
+        <div class="lg:hidden mt-6 -mx-4 pop-in" style="animation-delay:160ms">
+          <div class="rail flex gap-3 overflow-x-auto px-4 pb-1">
+            {mobileStrip.map((p) => (
+              <a href={`/produk/${p.slug}/`} class="shrink-0 w-[128px] rounded-xl bg-white p-2.5 group">
+                <div class="aspect-square rounded-lg bg-surface overflow-hidden flex items-center justify-center">
+                  <img src={p.image!} alt={p.name} width="200" height="200" loading="lazy" class="w-full h-full object-contain p-1.5 group-hover:scale-[1.05] transition-transform duration-500" />
+                </div>
+                <p class="text-ink font-heading font-bold text-[10.5px] leading-tight mt-1.5 line-clamp-2">{p.name}</p>
+              </a>
+            ))}
+          </div>
+        </div>
+
+        <div class="mt-8 grid grid-cols-3 gap-4 max-w-md">
           {stats.map((s) => (
             <div>
-              <div class="font-display font-extrabold text-2xl md:text-3xl text-kuning-400">{s.v}</div>
+              <div class="font-display font-extrabold text-2xl md:text-3xl text-kuning-400" data-count={s.count} data-suffix={s.suffix}>{s.v}</div>
               <div class="text-[12px] text-slate-400 mt-0.5">{s.l}</div>
             </div>
           ))}
@@ -102,7 +125,7 @@ const segments = [
       <div class="hidden lg:block relative">
         <div class="grid grid-cols-2 gap-3 rotate-1">
           {heroImgs.map((p, i) => (
-            <a href={`/produk/${p.slug}/`} class={`lift group rounded-xl border border-white/10 bg-white p-3 ${i === 0 ? 'col-span-2' : ''} hover:border-kuning-400/50`}>
+            <a href={`/produk/${p.slug}/`} class={`pop-in lift group rounded-xl border border-white/10 bg-white p-3 ${i === 0 ? 'col-span-2' : ''} hover:border-kuning-400/50`} style={`animation-delay:${120 + i * 90}ms`}>
               <div class={`overflow-hidden rounded-lg bg-surface flex items-center justify-center ${i === 0 ? 'aspect-[16/8]' : 'aspect-square'}`}>
                 <img src={p.image!} alt={p.name} width="400" height="400" loading={i === 0 ? 'eager' : 'lazy'} class={`object-contain p-2 group-hover:scale-[1.03] transition-transform duration-500 ${i === 0 ? 'h-full' : 'w-full h-full'}`} />
               </div>
@@ -110,7 +133,7 @@ const segments = [
             </a>
           ))}
         </div>
-        <div class="absolute -bottom-4 -left-4 bg-kuning-400 text-ink font-mono text-[11px] font-bold uppercase tracking-wider rounded-lg px-3 py-1.5 shadow-lg -rotate-2">Terverifikasi ASTM / SNI</div>
+        <div class="float-slow absolute -bottom-4 -left-4 bg-kuning-400 text-ink font-mono text-[11px] font-bold uppercase tracking-wider rounded-lg px-3 py-1.5 shadow-lg">Terverifikasi ASTM / SNI</div>
       </div>
     </div>
 
@@ -144,6 +167,7 @@ const segments = [
       <div class="text-center max-w-xl mx-auto mb-8">
         <p class="font-mono text-[11px] uppercase tracking-widest text-merah-600 mb-1.5">Kenapa Kami</p>
         <h2 class="font-display font-extrabold text-2xl md:text-3xl tracking-tight">Standar Lab, Bukan Sekadar Toko Alat</h2>
+        <Squiggle class="text-merah-600 mx-auto mt-1.5" />
       </div>
       <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-4">
         {[
@@ -187,12 +211,31 @@ const segments = [
   <!-- CARA ORDER -->
   <OrderSteps />
 
+  <!-- CATATAN TIM (human touch) -->
+  <section class="py-12">
+    <div class="mx-auto max-w-6xl px-4">
+      <div class="reveal relative rounded-2xl border border-kuning-500/30 hand-note p-6 md:p-8 md:flex md:items-center md:justify-between gap-8 overflow-hidden">
+        <span class="absolute -top-1 left-8 h-5 w-24 bg-kuning-400/70 rotate-[-2deg] rounded-[2px] shadow-sm" aria-hidden="true"></span>
+        <div class="max-w-xl">
+          <p class="font-mono text-[11px] uppercase tracking-widest text-kuning-600 mb-2">Salam dari tim</p>
+          <h2 class="font-display font-extrabold text-xl md:text-2xl tracking-tight">Memilih alat lab tidak bisa asal beli.</h2>
+          <p class="text-[14px] text-ink-700 mt-2 leading-relaxed">Ceritakan metode uji yang ingin dijalankan — kami bantu susun daftar alat, cek standar ASTM/AASHTO/SNI-nya, dan estimasi anggarannya. Gratis, tanpa harus langsung membeli.</p>
+          <p class="mt-4 font-heading font-bold text-[13px] text-ink flex items-center gap-2">— Tim Alat Lab Teknik Sipil <Squiggle class="text-kuning-500 w-16" /></p>
+        </div>
+        <a href={waLink('Halo tim, saya mau konsultasi memilih alat uji.')} class="press group mt-5 md:mt-0 shrink-0 inline-flex items-center justify-center gap-2 bg-wa text-white font-bold rounded-pill px-5 py-3 shadow-wa hover:bg-wa-dark transition-colors text-[14px]">
+          <Headset size={17} /> Tanya tim via WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- SEGMEN KLIEN -->
   <section class="py-14">
     <div class="mx-auto max-w-6xl px-4">
       <div class="text-center max-w-xl mx-auto mb-8">
         <p class="font-mono text-[11px] uppercase tracking-widest text-merah-600 mb-1.5">Dipercaya 700+ Klien</p>
         <h2 class="font-display font-extrabold text-2xl md:text-3xl tracking-tight">Siapa yang Kami Layani</h2>
+        <Squiggle class="text-merah-600 mx-auto mt-1.5" />
       </div>
       <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
         {segments.map((s) => (
@@ -222,3 +265,29 @@ const segments = [
     </div>
   </section>
 </Layout>
+
+<script is:inline>
+  (() => {
+    const els = document.querySelectorAll('[data-count]');
+    if (!els.length || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        io.unobserve(e.target);
+        const el = e.target;
+        const target = Number(el.dataset.count) || 0;
+        const suffix = el.dataset.suffix || '';
+        const start = performance.now();
+        const dur = 1100;
+        const tick = (now) => {
+          const t = Math.min(1, (now - start) / dur);
+          const eased = 1 - Math.pow(1 - t, 3);
+          el.textContent = Math.round(target * eased) + suffix;
+          if (t < 1) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+      });
+    }, { threshold: 0.5 });
+    els.forEach((el) => io.observe(el));
+  })();
+</script>

@@ -2,6 +2,7 @@
 import type { Product } from '../../lib/products';
 import ProductCard from '../product/ProductCard.astro';
 import { ArrowRight } from '@lucide/astro';
+import Squiggle from '../ui/Squiggle.astro';
 
 interface Props {
   id?: string;
@@ -21,6 +22,7 @@ const { id, title, subtitle, products, href, badge } = Astro.props;
       <div>
         {badge && <p class="font-mono text-[11px] uppercase tracking-widest text-merah-600 mb-1.5">{badge}</p>}
         <h2 class="font-display font-extrabold text-2xl md:text-3xl tracking-tight">{title}</h2>
+        <Squiggle class="text-merah-600 mt-1.5" />
         {subtitle && <p class="text-muted text-[14px] mt-1.5">{subtitle}</p>}
       </div>
       <a href={href} class="hidden sm:inline-flex items-center gap-1.5 font-bold text-[13px] text-merah-600 hover:text-merah-700 shrink-0">

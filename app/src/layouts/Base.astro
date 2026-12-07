@@ -39,6 +39,7 @@ const graph = itemSchema([organizationSchema(), ...(Astro.url.pathname === '/' ?
     <script is:inline>document.documentElement.classList.add('js');</script>
   </head>
   <body>
+    <div id="scroll-progress" class="fixed top-0 left-0 right-0 z-[60] h-[3px] bg-merah-600" aria-hidden="true"></div>
     <Header />
     <main id="main">
       <slot />
@@ -50,6 +51,18 @@ const graph = itemSchema([organizationSchema(), ...(Astro.url.pathname === '/' ?
         for (const e of es) if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
       }, { threshold: 0.12 });
       document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+      const bar = document.getElementById('scroll-progress');
+      if (bar) {
+        const upd = () => {
+          const el = document.documentElement;
+          const max = el.scrollHeight - el.clientHeight;
+          bar.style.transform = `scaleX(${max > 0 ? el.scrollTop / max : 0})`;
+        };
+        window.addEventListener('scroll', upd, { passive: true });
+        window.addEventListener('resize', upd);
+        upd();
+      }
     </script>
   </body>
 </html>

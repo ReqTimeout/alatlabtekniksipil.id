@@ -1,0 +1,10 @@
+---
+interface Props {
+  class?: string;
+}
+const { class: cls = 'text-kuning-400' } = Astro.props;
+---
+
+<svg class={`block h-2 w-24 ${cls}`} viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true">
+  <path d="M2 5Q14 1 26 5T50 5T74 5T98 5" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" />
+</svg>

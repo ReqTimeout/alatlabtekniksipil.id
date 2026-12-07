@@ -223,3 +223,37 @@ a:hover .logo-mark, a:focus-visible .logo-mark { transform: rotate(-6deg) scale(
   .press, .lift, .nudge, .nav-link::after, .link-underline, .logo-mark, #site-header { transition: none !important; }
   .lift:hover, a:hover .logo-mark, .group:hover .nudge { transform: none; }
 }
+
+/* =========================================================
+   LIFE & HUMAN TOUCH
+   ========================================================= */
+.float-slow { animation: floaty 5.5s ease-in-out infinite; }
+@keyframes floaty {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50% { transform: translateY(-6px) rotate(-1deg); }
+}
+
+.pop-in { animation: popIn 0.65s var(--ease-spring) both; }
+@keyframes popIn {
+  from { opacity: 0; transform: translateY(14px) scale(0.97); }
+  to { opacity: 1; transform: none; }
+}
+
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+
+[id] { scroll-margin-top: 88px; }
+
+:focus-visible { outline: 2px solid var(--color-merah-600); outline-offset: 2px; border-radius: 6px; }
+
+#scroll-progress { transform-origin: 0 50%; transform: scaleX(0); }
+
+.hand-note {
+  background-color: #FFFBEB;
+  background-image: repeating-linear-gradient(to bottom, transparent 0 27px, rgba(180, 130, 20, 0.12) 27px 28px);
+  background-position: 0 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .float-slow, .pop-in { animation: none; }
+}

@@ -1,5 +1,6 @@
 ---
 import { categories, byCategory } from '../../lib/products';
+import Squiggle from '../ui/Squiggle.astro';
 
 const banner: Record<string, string> = {
   aspal: '/images/kategori/aspal.webp',
@@ -19,6 +20,7 @@ const tiles = categories.map((c) => {
       <div>
         <p class="font-mono text-[11px] uppercase tracking-widest text-merah-600 mb-1.5">Pilih Kategori</p>
         <h2 id="kategori-title" class="font-display font-extrabold text-2xl md:text-3xl tracking-tight">Katalog per Kategori</h2>
+        <Squiggle class="text-merah-600 mt-1.5" />
         <p class="text-muted text-[14px] mt-1.5">Kelompok alat uji sesuai kebutuhan laboratorium Anda.</p>
       </div>
       <a href="/katalog/" class="hidden sm:inline-flex items-center gap-1.5 font-bold text-[13px] text-merah-600 hover:text-merah-700 shrink-0">Semua produk →</a>

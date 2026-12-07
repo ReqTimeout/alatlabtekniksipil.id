@@ -1,6 +1,7 @@
 ---
 import { site } from '../../data/site';
 import { faqSchema } from '../../lib/seo/schema';
+import Squiggle from '../ui/Squiggle.astro';
 
 const faqs = [
   {
@@ -37,6 +38,7 @@ const jsonLd = JSON.stringify(faqSchema(faqs));
     <div class="text-center max-w-xl mx-auto mb-8">
       <p class="font-mono text-[11px] uppercase tracking-widest text-merah-600 mb-1.5">Pertanyaan Umum</p>
       <h2 id="faq-title" class="font-display font-extrabold text-2xl md:text-3xl tracking-tight">Sering Ditanyakan</h2>
+      <Squiggle class="text-merah-600 mx-auto mt-1.5" />
     </div>
     <div class="max-w-3xl mx-auto flex flex-col gap-2.5">
       {faqs.map((f) => (
