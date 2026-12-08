@@ -4,6 +4,7 @@ import { site, waLink } from '../../data/site';
 import { localBusinessSchema, breadcrumbSchema } from '../../lib/seo/schema';
 import { byCategory } from '../../lib/products';
 import { MapPin, Phone, MessageCircle } from '@lucide/astro';
+import PageHero from '../../components/layout/PageHero.astro';
 
 export function getStaticPaths() {
   return site.agents.map((a) => ({ params: { slug: a.slug }, props: { a } }));
@@ -12,17 +13,22 @@ export function getStaticPaths() {
 const { a } = Astro.props;
 const soil = byCategory('soil').slice(0, 3);
 const desc = `Agen ${site.brand} di ${a.city}, ${a.province}. ${site.legalName} melayani konsultasi & pengiriman alat uji tanah, aspal, beton ke wilayah ${a.city} dan sekitarnya. Hubungi ${a.phone}.`;
+
+const heroFoto: Record<string, string> = {
+  malang: '/images/foto/workshop-2.webp',
+  cianjur: '/images/foto/workshop-3.webp',
+  surabaya: '/images/foto/workshop-5.webp',
+};
 ---
 
 <Layout title={`Agen ${a.city} — ${site.brand} (${site.legalName})`} description={desc} path={`/agen/${a.slug}/`} schema={[localBusinessSchema(), breadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Agen', path: '/agen/' }, { name: a.city, path: `/agen/${a.slug}/` }])]}>
-  <div class="bg-ink text-white">
-    <div class="mx-auto max-w-6xl px-4 py-12">
-      <p class="font-mono text-[12px] uppercase tracking-widest text-kuning-400 mb-2">Jaringan Agen · {a.province}</p>
-      <h1 class="font-display font-extrabold text-3xl md:text-5xl tracking-tight text-white">Agen {site.brand} {a.city}</h1>
-      <p class="mt-3 text-slate-300 max-w-2xl">Konsultasi, pemesanan, dan dukungan teknis alat uji laboratorium untuk wilayah {a.city} &amp; {a.province} — langsung dari tim {site.legalName}.</p>
-    </div>
-    <div class="hazard-stripe"></div>
-  </div>
+  <PageHero
+    eyebrow={`Jaringan Agen · ${a.province}`}
+    title={`Agen ${site.brand} ${a.city}`}
+    desc={`Konsultasi, pemesanan, dan dukungan teknis alat uji laboratorium untuk wilayah ${a.city} &amp; ${a.province} — langsung dari tim ${site.legalName}.`}
+    img={heroFoto[a.slug] ?? '/images/foto/workshop-2.webp'}
+    crumbs={[{ name: 'Home', href: '/' }, { name: 'Agen', href: '/agen/' }, { name: a.city, href: `/agen/${a.slug}/` }]}
+  />
 
   <div class="mx-auto max-w-6xl px-4 py-14 grid md:grid-cols-2 gap-8">
     <div class="rounded-xl border border-border p-6 space-y-4">

@@ -1,0 +1,96 @@
+---
+import { ChevronRight } from '@lucide/astro';
+
+interface Crumb {
+  name: string;
+  href: string;
+}
+
+interface Props {
+  eyebrow?: string;
+  title: string;
+  desc?: string;
+  img?: string;
+  imgM?: string;
+  crumbs?: Crumb[];
+  align?: 'left' | 'center';
+}
+
+const {
+  eyebrow,
+  title,
+  desc,
+  img = '/images/foto/workshop-2.webp',
+  imgM,
+  crumbs = [],
+  align = 'left',
+} = Astro.props;
+---
+
+<section class="page-hero relative bg-ink text-white overflow-hidden" aria-label={title}>
+  <picture>
+    {imgM && <source media="(max-width: 767px)" srcset={imgM} />}
+    <img src={img} alt="" width="1400" height="800" loading="eager" decoding="async" class="page-hero-img" />
+  </picture>
+  <div class="page-hero-overlay" aria-hidden="true"></div>
+
+  <!-- Art aksen: blueprint corner + ticks -->
+  <div class="page-hero-art" aria-hidden="true">
+    <svg class="corner corner-tl" width="56" height="56" viewBox="0 0 56 56" fill="none"><path d="M2 22V2h20" stroke="currentColor" stroke-width="2"/><path d="M2 34V2h34" stroke="currentColor" stroke-width="1" opacity=".45"/><circle cx="10" cy="10" r="2.5" fill="currentColor"/></svg>
+    <svg class="corner corner-br" width="56" height="56" viewBox="0 0 56 56" fill="none"><path d="M54 34v20H34" stroke="currentColor" stroke-width="2"/><path d="M54 22V2H20" stroke="currentColor" stroke-width="1" opacity=".45"/><circle cx="46" cy="46" r="2.5" fill="currentColor"/></svg>
+    <svg class="ticks" width="140" height="14" viewBox="0 0 140 14" fill="none">
+      {Array.from({ length: 14 }).map((_, i) => (
+        <line x1={i * 10 + 1} y1={i % 5 === 0 ? 2 : 7} x2={i * 10 + 1} y2="13" stroke="currentColor" stroke-width="1.5" opacity={i % 5 === 0 ? 0.9 : 0.45} />
+      ))}
+    </svg>
+  </div>
+
+  <div class:list={['relative mx-auto max-w-6xl px-4 py-10 md:py-14', align === 'center' && 'text-center']}>
+    {crumbs.length > 0 && (
+      <nav class="flex flex-wrap items-center gap-1.5 text-[12.5px] text-slate-400 mb-4" aria-label="Breadcrumb">
+        {crumbs.map((c, i) => (
+          <>
+            {i > 0 && <ChevronRight size={13} class="opacity-60" />}
+            <a href={c.href} class="hover:text-kuning-400 link-underline">{c.name}</a>
+          </>
+        ))}
+      </nav>
+    )}
+    {eyebrow && (
+      <p class="font-mono text-[11px] uppercase tracking-[0.18em] text-kuning-400 mb-2 flex items-center gap-2 justify-inherit">
+        <span class="w-1.5 h-1.5 bg-kuning-400 rounded-full" aria-hidden="true"></span>{eyebrow}
+      </p>
+    )}
+    <h1 class="font-display font-extrabold text-2xl md:text-4xl lg:text-[42px] tracking-tight leading-[1.08] max-w-3xl text-white">{title}</h1>
+    {desc && <p class="mt-3 text-slate-300 text-[14px] md:text-[15.5px] leading-relaxed max-w-2xl">{desc}</p>}
+  </div>
+
+  <div class="hazard-stripe relative"></div>
+</section>
+
+<style>
+  .page-hero { min-height: 190px; }
+  @media (min-width: 768px) { .page-hero { min-height: 230px; } }
+  .page-hero-img {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    object-fit: cover; object-position: center 60%;
+  }
+  .page-hero-overlay {
+    position: absolute; inset: 0;
+    background:
+      linear-gradient(100deg, rgba(15, 23, 42, 0.94) 0%, rgba(15, 23, 42, 0.82) 48%, rgba(15, 23, 42, 0.55) 100%),
+      radial-gradient(ellipse at 85% 20%, rgba(250, 204, 21, 0.14) 0%, transparent 55%);
+  }
+  .page-hero-art {
+    position: absolute; inset: 0; pointer-events: none;
+    color: rgba(250, 204, 21, 0.55);
+  }
+  .corner { position: absolute; }
+  .corner-tl { top: 14px; left: 14px; }
+  .corner-br { bottom: 22px; right: 14px; }
+  .ticks { position: absolute; top: 18px; right: 84px; opacity: 0.7; }
+  @media (max-width: 640px) {
+    .ticks { display: none; }
+    .corner-br { bottom: 18px; }
+  }
+</style>

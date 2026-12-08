@@ -4,6 +4,7 @@ import { site, waLink } from '../data/site';
 import { localBusinessSchema, breadcrumbSchema } from '../lib/seo/schema';
 import ContactForm from '../components/islands/ContactForm.svelte';
 import { MapPin, Phone, Clock } from '@lucide/astro';
+import PageHero from '../components/layout/PageHero.astro';
 ---
 
 <Layout
@@ -12,14 +13,14 @@ import { MapPin, Phone, Clock } from '@lucide/astro';
   path="/kontak/"
   schema={[localBusinessSchema(), breadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Kontak', path: '/kontak/' }])]}
 >
-  <div class="bg-ink text-white">
-    <div class="mx-auto max-w-6xl px-4 py-12">
-      <p class="font-mono text-[12px] uppercase tracking-widest text-kuning-400 mb-2">Kontak</p>
-      <h1 class="font-display font-extrabold text-3xl md:text-5xl tracking-tight text-white">Hubungi Kami</h1>
-      <p class="mt-3 text-slate-300 max-w-xl">Informasi produk, harga, dan pemesanan — tim kami siap membantu kapan pun dan di mana pun.</p>
-    </div>
-    <div class="hazard-stripe"></div>
-  </div>
+  <PageHero
+    eyebrow="Kontak & Pemesanan"
+    title="Hubungi Kami"
+    desc="Konsultasi alat, cek harga, atau susun daftar kebutuhan lab — dibalas oleh tim teknis kami, bukan bot."
+    img="/images/foto/workshop-1.webp"
+    imgM="/images/foto/workshop-1-m.webp"
+    crumbs={[{ name: 'Home', href: '/' }, { name: 'Kontak', href: '/kontak/' }]}
+  />
 
   <div class="mx-auto max-w-6xl px-4 py-14 grid lg:grid-cols-5 gap-10">
     <div class="lg:col-span-2 space-y-6">

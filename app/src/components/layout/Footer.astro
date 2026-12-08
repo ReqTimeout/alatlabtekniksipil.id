@@ -3,14 +3,51 @@ import { site } from '../../data/site';
 import { waLink } from '../../data/site';
 import categories from '../../data/categories.json';
 import Logo from './Logo.astro';
+import { MapPin, Phone, MessageCircle, Clock, ArrowUpRight } from '@lucide/astro';
+
+const kantor = {
+  name: 'Kantor Pusat',
+  sub: 'Bandung Barat · Workshop & gudang',
+  phones: site.phone,
+  address: `${site.address.street}, ${site.address.district}, ${site.address.city}, ${site.address.province} ${site.address.zip}`,
+  href: '/kontak/',
+  primary: true,
+  wa: undefined as string | undefined,
+};
+
+const offices: Array<typeof kantor> = [
+  kantor,
+  ...site.agents.map((a) => ({
+    name: `Agen ${a.label}`,
+    sub: `Agen resmi · ${a.city}`,
+    phones: [a.phone],
+    address: a.address,
+    href: `/agen/${a.slug}/`,
+    primary: false,
+    wa: a.wa,
+  })),
+];
+
+const quickLinks = [
+  ['Profil Perusahaan', '/profil/'],
+  ['Katalog Lengkap', '/katalog/'],
+  ['Jaringan Agen', '/agen/'],
+  ['Artikel & Panduan', '/blog/'],
+  ['Kontak & Pemesanan', '/kontak/'],
+];
 ---
 
 <footer class="bg-ink text-slate-300 mt-0">
   <div class="hazard-stripe"></div>
-  <div class="mx-auto max-w-6xl px-4 py-12 grid gap-10 md:grid-cols-4">
+
+  <!-- Utama: brand + kategori + hubungi + tautan -->
+  <div class="mx-auto max-w-6xl px-4 pt-10 pb-8 grid gap-8 md:grid-cols-4">
     <div>
       <Logo tone="dark" size="sm" class="mb-3" />
-      <p class="text-[13px] leading-relaxed text-slate-400">{site.legalName} — supplier {site.productLine} untuk laboratorium tanah, aspal, beton, agregat, semen &amp; pertambangan. Melayani seluruh Indonesia sejak {site.since}.</p>
+      <p class="text-[13px] leading-relaxed text-slate-400">Sejak {site.since} kami memasok alat uji tanah, aspal, beton, semen &amp; pertambangan ke laboratorium di seluruh Indonesia — dicek dulu di workshop Bandung Barat sebelum dikirim.</p>
+      <div class="mt-3 inline-flex items-center gap-1.5 rounded-pill border border-kuning-400/40 bg-kuning-400/10 px-2.5 py-1 font-mono text-[10px] font-bold uppercase tracking-widest text-kuning-400">
+        Berdiri sejak {site.since}
+      </div>
     </div>
     <div>
       <h3 class="text-white font-heading font-bold text-sm mb-3">Kategori Produk</h3>
@@ -19,23 +56,71 @@ import Logo from './Logo.astro';
       </ul>
     </div>
     <div>
-      <h3 class="text-white font-heading font-bold text-sm mb-3">Kantor &amp; Agen</h3>
-      <ul class="space-y-2 text-[13px]">
-        <li><span class="text-white font-semibold">Pusat — Bandung Barat</span><br />{site.address.street}, {site.address.district}</li>
-        {site.agents.map((a) => (
-          <li><a class="hover:text-kuning-400 link-underline" href={`/agen/${a.slug}/`}><span class="text-white font-semibold">Agen {a.city}</span></a> · {a.phone}</li>
+      <h3 class="text-white font-heading font-bold text-sm mb-3">Hubungi Kami</h3>
+      <ul class="space-y-1.5 text-[13px]">
+        {site.phone.map((p) => (
+          <li>
+            <a class="inline-flex items-center gap-1.5 hover:text-kuning-400 link-underline" href={`tel:${p.replace(/\s/g, '')}`}>
+              <Phone size={13} class="text-kuning-400 shrink-0" /> {p}
+            </a>
+          </li>
         ))}
+        <li>
+          <a class="inline-flex items-center gap-1.5 font-bold text-wa hover:text-emerald link-underline" href={waLink()} data-wa-cta="footer">
+            <MessageCircle size={13} /> Chat WhatsApp →
+          </a>
+        </li>
+        <li class="inline-flex items-start gap-1.5 text-slate-400 pt-1">
+          <Clock size={13} class="text-slate-500 shrink-0 mt-0.5" />
+          <span>Senin–Jumat {site.hours.weekday}<br />Sabtu {site.hours.saturday}</span>
+        </li>
       </ul>
     </div>
     <div>
-      <h3 class="text-white font-heading font-bold text-sm mb-3">Hubungi Kami</h3>
+      <h3 class="text-white font-heading font-bold text-sm mb-3">Tautan Cepat</h3>
       <ul class="space-y-1.5 text-[13px]">
-        {site.phone.map((p) => <li><a class="hover:text-kuning-400 link-underline" href={`tel:${p.replace(/\s/g, '')}`}>{p}</a></li>)}
-        <li><a class="text-wa font-bold hover:text-emerald link-underline" href={waLink()}>Chat WhatsApp →</a></li>
-        <li class="text-slate-400 pt-1">Senin–Jumat {site.hours.weekday}<br />Sabtu {site.hours.saturday}</li>
+        {quickLinks.map(([label, href]) => (
+          <li><a class="inline-flex items-center gap-1 hover:text-kuning-400 link-underline" href={href}>{label}<ArrowUpRight size={12} class="opacity-50" /></a></li>
+        ))}
       </ul>
     </div>
   </div>
+
+  <!-- Blok Kantor & Agen: alamat + telepon lengkap tiap lokasi -->
+  <div class="border-t border-white/10 bg-white/[0.025]">
+    <div class="mx-auto max-w-6xl px-4 py-8">
+      <div class="flex items-center gap-2.5 mb-4">
+        <MapPin size={16} class="text-kuning-400" />
+        <h3 class="text-white font-heading font-bold text-sm tracking-wide">Kantor &amp; Agen Kami</h3>
+        <span class="text-[11px] text-slate-500 font-mono uppercase tracking-widest hidden sm:inline">— melayani langsung di 4 kota</span>
+      </div>
+      <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        {offices.map((o) => (
+          <div class={`rounded-xl border p-4 ${o.primary ? 'border-kuning-400/35 bg-kuning-400/[0.06]' : 'border-white/10 bg-white/[0.03]'}`}>
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <h4 class={`font-heading font-bold text-[14px] ${o.primary ? 'text-kuning-400' : 'text-white'}`}>{o.name}</h4>
+              <a href={o.href} class="text-[11px] font-bold text-slate-400 hover:text-kuning-400 link-underline shrink-0">Detail</a>
+            </div>
+            <p class="text-[11px] text-slate-500 font-mono uppercase tracking-wider mb-2">{o.sub}</p>
+            <div class="space-y-1 mb-2">
+              {o.phones.map((p) => (
+                <a href={`tel:${p.replace(/\s/g, '')}`} class="flex items-center gap-1.5 text-[13.5px] font-bold text-white hover:text-kuning-400 transition-colors">
+                  <Phone size={13} class="text-kuning-400 shrink-0" />{p}
+                </a>
+              ))}
+            </div>
+            <p class="text-[12.5px] leading-relaxed text-slate-400">{o.address}</p>
+            {o.wa && (
+              <a href={`https://wa.me/${o.wa}`} target="_blank" rel="noopener noreferrer" class="mt-2.5 inline-flex items-center gap-1.5 rounded-pill border border-wa/40 px-2.5 py-1 text-[11.5px] font-bold text-wa hover:bg-wa hover:text-white transition-colors" data-wa-cta={`footer-${o.name}`}>
+                <MessageCircle size={12} /> Chat agen
+              </a>
+            )}
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+
   <div class="border-t border-white/10">
     <div class="mx-auto max-w-6xl px-4 py-4 flex flex-col md:flex-row items-center justify-between gap-2 text-[12px] text-slate-500">
       <span>© {new Date().getFullYear()} {site.legalName}. {site.brand} adalah merek dagang kami.</span>

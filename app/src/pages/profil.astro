@@ -3,6 +3,7 @@ import Layout from '../layouts/Base.astro';
 import { site, waLink } from '../data/site';
 import { breadcrumbSchema } from '../lib/seo/schema';
 import { MapPin, Phone, Award, Target, Wrench, Users } from '@lucide/astro';
+import PageHero from '../components/layout/PageHero.astro';
 
 const misi = [
   'Menjaga kualitas produk tetap tinggi sebelum sampai ke tangan Anda.',
@@ -24,14 +25,14 @@ const timeline = [
   path="/profil/"
   schema={[breadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Profil', path: '/profil/' }])]}
 >
-  <div class="bg-ink text-white">
-    <div class="mx-auto max-w-6xl px-4 py-12">
-      <p class="font-mono text-[12px] uppercase tracking-widest text-kuning-400 mb-2">Profil Perusahaan</p>
-      <h1 class="font-display font-extrabold text-3xl md:text-5xl tracking-tight text-white">{site.legalName}</h1>
-      <p class="mt-3 text-slate-300 max-w-2xl">{site.tagline}</p>
-    </div>
-    <div class="hazard-stripe"></div>
-  </div>
+  <PageHero
+    eyebrow="Profil Perusahaan"
+    title={site.legalName}
+    desc={`${site.tagline} — dipercaya 700+ klien di seluruh Indonesia, dari workshop kami di Kabupaten Bandung Barat.`}
+    img="/images/foto/workshop-5.webp"
+    imgM="/images/foto/workshop-5-m.webp"
+    crumbs={[{ name: 'Home', href: '/' }, { name: 'Profil', href: '/profil/' }]}
+  />
 
   <div class="mx-auto max-w-6xl px-4 py-14 grid lg:grid-cols-2 gap-12">
     <div>

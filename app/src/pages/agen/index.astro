@@ -1,16 +1,18 @@
 ---
 import Layout from '../../layouts/Base.astro';
 import { site } from '../../data/site';
+import PageHero from '../../components/layout/PageHero.astro';
 ---
 
 <Layout title="Jaringan Agen — Alat Lab Teknik Sipil" description={`Temukan agen ${site.brand} di Malang, Cianjur, dan Surabaya. Dukungan lokal alat uji tanah, aspal & beton dari ${site.legalName}.`} path="/agen/">
-  <div class="bg-ink text-white">
-    <div class="mx-auto max-w-6xl px-4 py-12">
-      <h1 class="font-display font-extrabold text-3xl md:text-5xl tracking-tight text-white">Jaringan Agen</h1>
-      <p class="mt-3 text-slate-300">Selain kantor pusat Bandung, kami hadir lewat agen untuk layanan lebih dekat.</p>
-    </div>
-    <div class="hazard-stripe"></div>
-  </div>
+  <PageHero
+    eyebrow="Jaringan Agen"
+    title="Agen Resmi di 3 Kota"
+    desc="Selain kantor pusat Bandung Barat, kami hadir lewat agen di Malang, Cianjur & Jawa Timur — konsultasi dan dukungan teknis lebih dekat ke lokasi Anda."
+    img="/images/foto/workshop-3.webp"
+    imgM="/images/foto/workshop-3-m.webp"
+    crumbs={[{ name: 'Home', href: '/' }, { name: 'Agen', href: '/agen/' }]}
+  />
   <div class="mx-auto max-w-6xl px-4 py-14 grid md:grid-cols-3 gap-6">
     {site.agents.map((a) => (
       <a href={`/agen/${a.slug}/`} class="reveal group rounded-xl border border-border bg-paper p-6 hover:border-merah-600/40 hover:shadow-lg transition-all">

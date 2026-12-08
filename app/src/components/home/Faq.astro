@@ -2,42 +2,46 @@
 import { site } from '../../data/site';
 import { faqSchema } from '../../lib/seo/schema';
 import Squiggle from '../ui/Squiggle.astro';
+import Deco from '../ui/Deco.astro';
 
 const faqs = [
   {
     q: 'Di mana lokasi Alat Lab Teknik Sipil?',
-    a: `Kantor pusat di ${site.address.street}, ${site.address.district}, ${site.address.city}, ${site.address.province} ${site.address.zip}. Buka Senin–Jumat ${site.hours.weekday} WIB dan Sabtu ${site.hours.saturday} WIB.`,
+    a: `Kantor pusat & workshop di ${site.address.street}, ${site.address.district}, ${site.address.city}, ${site.address.province} ${site.address.zip}. Buka Senin–Jumat ${site.hours.weekday} WIB dan Sabtu ${site.hours.saturday} WIB. Agen: ${site.agents.map((a) => `${a.label} (${a.city})`).join(', ')}.`,
   },
   {
     q: 'Bagaimana cara order alat uji?',
-    a: 'Klik tombol "Tanya via WhatsApp" di halaman produk, ceritakan kebutuhan uji Anda. Tim kami konfirmasi spesifikasi, harga, dan jadwal kirim, lalu alat dikirim dengan pengemasan khusus laboratorium.',
+    a: 'Klik "Tanya Harga" atau "Tanya via WhatsApp" di halaman produk, ceritakan kebutuhan uji Anda. Tim konfirmasi spesifikasi, harga, dan jadwal kirim — lalu alat dikirim dengan pengemasan khusus laboratorium.',
   },
   {
     q: 'Apakah bisa kirim ke seluruh Indonesia?',
-    a: 'Ya. Kami rutin mengirim alat ke seluruh Indonesia, termasuk ke lokasi proyek dan laboratorium daerah. Estimasi biaya kirim dikonfirmasi via WhatsApp.',
+    a: 'Ya. Packing khusus alat laboratorium, rutin dikirim ke proyek, kampus, dan laboratorium daerah — termasuk Papua & Kalimantan. Estimasi biaya kirim dikonfirmasi via WhatsApp sebelum deal.',
   },
   {
     q: 'Apakah standar ASTM / AASHTO / SNI tersedia?',
-    a: 'Mayoritas alat mengacu standar internasional ASTM, AASHTO, dan SNI. Standar tiap alat tercantum di halaman produk masing-masing.',
+    a: 'Ya — mayoritas alat mengacu standar ASTM, AASHTO, dan SNI. Nomor standarnya tercantum di halaman masing-masing produk, jadi bisa Anda verifikasi sendiri sebelum membeli.',
   },
   {
     q: 'Apakah bisa konsultasi sebelum membeli?',
-    a: 'Bisa dan gratis. Tim teknis membantu memilih alat sesuai metode uji, kapasitas laboratorium, dan anggaran Anda — termasuk untuk setup laboratorium baru.',
+    a: 'Bisa dan gratis. Tim teknis bantu memilih alat sesuai metode uji, kapasitas lab, dan anggaran — termasuk menyusun daftar alat untuk setup laboratorium baru. Tidak wajib beli.',
   },
   {
     q: 'Apakah ada agen di luar Bandung?',
-    a: `Ada. Saat ini agen kami melayani ${site.agents.map((a) => a.city).join(', ')}, selain kantor pusat di Bandung Barat.`,
+    a: `Ada. Agen resmi kami di ${site.agents.map((a) => `${a.label} (${a.city})`).join(', ')} — melayani konsultasi & pemesanan lokal, pengiriman tetap dari workshop Bandung Barat.`,
   },
 ];
 
 const jsonLd = JSON.stringify(faqSchema(faqs));
 ---
 
-<section class="py-14 md:py-16" aria-labelledby="faq-title">
+<section class="py-14 md:py-16 relative" aria-labelledby="faq-title">
+  <Deco variant="brackets" tone="slate" class="absolute left-3 top-8 opacity-50 hidden md:inline-flex" />
   <div class="mx-auto max-w-6xl px-4">
     <div class="text-center max-w-xl mx-auto mb-8">
-      <p class="font-mono text-[11px] uppercase tracking-widest text-merah-600 mb-1.5">Pertanyaan Umum</p>
-      <h2 id="faq-title" class="font-display font-extrabold text-2xl md:text-3xl tracking-tight">Sering Ditanyakan</h2>
+      <p class="font-mono text-[11px] uppercase tracking-widest text-merah-600 mb-1.5 flex items-center justify-center gap-2">
+        <Deco variant="diagonal" tone="merah" /> Pertanyaan Umum <Deco variant="diagonal" tone="merah" class="scale-x-[-1]" />
+      </p>
+      <h2 id="faq-title" class="font-display font-extrabold text-2xl md:text-3xl tracking-tight">Jawaban jujur, tanpa basa-basi</h2>
       <Squiggle class="text-merah-600 mx-auto mt-1.5" />
     </div>
     <div class="max-w-3xl mx-auto flex flex-col gap-2.5">

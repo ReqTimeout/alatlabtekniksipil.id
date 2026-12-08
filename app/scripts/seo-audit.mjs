@@ -39,8 +39,9 @@ for (const f of files) {
   if (!canon.includes('https://alatlabtekniksipil.id')) add('canonical salah/hilang');
   if (!/property="og:title"/.test(html)) add('tanpa og:title');
   if (!/property="og:image"/.test(html)) add('tanpa og:image');
-  const noAlt = [...html.matchAll(/<img(?![^>]*alt="[^"]+")[^>]*>/g)].length;
-  if (noAlt) add(`${noAlt} img tanpa alt`);
+  // alt="" (dekoratif) valid — hanya tandai img yang benar-benar tanpa atribut alt
+  const noAlt = [...html.matchAll(/<img(?![^>]*\balt=)[^>]*>/g)].length;
+  if (noAlt) add(`${noAlt} img tanpa atribut alt`);
   const jsonld = /application\/ld\+json/.test(html);
   if (!jsonld) add('tanpa JSON-LD');
   for (const m of html.matchAll(/href="(\/[^"#]*?)\/?"/g)) {

@@ -1,6 +1,7 @@
 ---
 import { categories, byCategory } from '../../lib/products';
 import { ArrowRight } from '@lucide/astro';
+import Deco from '../ui/Deco.astro';
 
 const foto: Record<string, string> = {
   tanah: '/images/kategori/k-tanah.webp',
@@ -15,9 +16,20 @@ const tiles = categories.map((c) => {
 });
 ---
 
-<section class="py-8 md:py-11 bg-paper" aria-labelledby="banner-title">
+<section class="py-8 md:py-11 bg-paper relative overflow-hidden" aria-labelledby="banner-title">
+  <Deco variant="brackets" tone="slate" class="absolute left-2 top-4 opacity-50 hidden md:inline-flex" />
   <div class="mx-auto max-w-6xl px-4">
-    <h2 id="banner-title" class="sr-only">Kategori alat uji</h2>
+    <div class="flex items-end justify-between gap-3 mb-3">
+      <div>
+        <p class="font-mono text-[11px] uppercase tracking-widest text-merah-600 mb-1 flex items-center gap-2">
+          <Deco variant="diagonal" tone="merah" /> Jelajahi per kategori
+        </p>
+        <h2 id="banner-title" class="font-display font-extrabold text-lg md:text-2xl tracking-tight">Mulai dari kebutuhan uji Anda</h2>
+      </div>
+      <a href="/katalog/" class="hidden sm:inline-flex items-center gap-1.5 font-bold text-[13px] text-merah-600 hover:text-merah-700 shrink-0">
+        Semua kategori <ArrowRight size={15} />
+      </a>
+    </div>
 
     <!-- Rail foto kategori: mobile swipe, desktop grid -->
     <div class="rail flex gap-2.5 overflow-x-auto pb-2 -mx-4 px-4 sm:grid sm:grid-cols-4 sm:gap-3 sm:mx-0 sm:px-0 md:grid-cols-7 sm:overflow-visible">
@@ -34,7 +46,7 @@ const tiles = categories.map((c) => {
       ))}
     </div>
 
-    <a href="/katalog/" class="inline-flex items-center gap-1.5 font-bold text-[13px] text-merah-600 mt-3">
+    <a href="/katalog/" class="sm:hidden inline-flex items-center gap-1.5 font-bold text-[13px] text-merah-600 mt-3">
       Lihat semua {tiles.reduce((a, t) => a + t.count, 0)} produk <ArrowRight size={15} />
     </a>
   </div>

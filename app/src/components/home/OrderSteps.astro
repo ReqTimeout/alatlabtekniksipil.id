@@ -2,22 +2,27 @@
 import { waLink } from '../../data/site';
 import { MessageCircle, ClipboardList, Truck, ArrowRight } from '@lucide/astro';
 import Squiggle from '../ui/Squiggle.astro';
+import Deco from '../ui/Deco.astro';
 
 const steps = [
-  { n: '01', title: 'Chat WhatsApp', sub: 'Ceritakan metode uji / alat yang dicari', Icon: MessageCircle },
-  { n: '02', title: 'Penawaran & Konfirmasi', sub: 'Spesifikasi, harga, estimasi kirim', Icon: ClipboardList },
-  { n: '03', title: 'Kirim & Dampingi', sub: 'Packing aman, siap dipakai di lab', Icon: Truck },
+  { n: '01', title: 'Chat WhatsApp', sub: 'Sebutkan alat atau metode uji yang dibutuhkan', Icon: MessageCircle },
+  { n: '02', title: 'Terima penawaran', sub: 'Spesifikasi, harga & estimasi ongkir — jelas di awal', Icon: ClipboardList },
+  { n: '03', title: 'Kirim & didampingi', sub: 'Packing aman, alat siap pakai, kami dampingi sampai jalan', Icon: Truck },
 ];
 ---
 
 <section class="py-9 md:py-14 bg-ink text-white relative overflow-hidden" aria-labelledby="steps-title">
   <div class="absolute inset-0 dot-grid opacity-[0.05]"></div>
+  <Deco variant="ruler" tone="kuning" class="absolute left-4 top-4 opacity-60" />
+  <Deco variant="crosshair" tone="kuning" class="absolute right-5 top-5 opacity-50 hidden md:inline-flex" />
   <div class="relative mx-auto max-w-6xl px-4">
     <div class="text-center max-w-xl mx-auto">
-      <p class="font-mono text-[11px] uppercase tracking-widest text-kuning-400 mb-1.5">Cara Order</p>
-      <h2 id="steps-title" class="font-display font-extrabold text-xl md:text-3xl tracking-tight text-white">3 langkah, alat siap pakai</h2>
+      <p class="font-mono text-[11px] uppercase tracking-widest text-kuning-400 mb-1.5 flex items-center justify-center gap-2">
+        <Deco variant="diagonal" tone="kuning" /> Cara Order <Deco variant="diagonal" tone="kuning" class="scale-x-[-1]" />
+      </p>
+      <h2 id="steps-title" class="font-display font-extrabold text-xl md:text-3xl tracking-tight text-white">3 langkah, alat sampai di lab</h2>
       <Squiggle class="text-kuning-400 mx-auto mt-1.5" />
-      <p class="text-slate-400 text-[13.5px] mt-2">Tanpa checkout ribet, tanpa akun — semua lewat WhatsApp.</p>
+      <p class="text-slate-400 text-[13.5px] mt-2">Tanpa keranjang, tanpa akun — pesanan & pembayaran dikonfirmasi langsung dengan tim kami.</p>
     </div>
 
     <div class="rail flex gap-3 mt-6 overflow-x-auto pb-2 -mx-4 px-4 md:grid md:grid-cols-3 md:gap-4 md:mx-0 md:px-0 md:overflow-visible">

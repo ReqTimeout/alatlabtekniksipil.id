@@ -3,7 +3,8 @@ import Layout from '../../layouts/Base.astro';
 import { categories, byCategory } from '../../lib/products';
 import { breadcrumbSchema, collectionSchema } from '../../lib/seo/schema';
 import { site, waLink } from '../../data/site';
-import { ChevronRight, MessageCircle } from '@lucide/astro';
+import { MessageCircle } from '@lucide/astro';
+import PageHero from '../../components/layout/PageHero.astro';
 
 export function getStaticPaths() {
   return categories.map((c) => ({ params: { slug: c.slug }, props: { c } }));
@@ -13,22 +14,23 @@ const { c } = Astro.props;
 const items = byCategory(c.id);
 const title = `${c.name} (${c.en}) — ${items.length} Alat Uji`;
 const desc = `Katalog ${c.name}: ${items.slice(0, 6).map((p) => p.name).join(', ')} dan ${items.length} alat uji lainnya. Terstandar ASTM/AASHTO/SNI, dikirim seluruh Indonesia sejak ${site.since}.`;
+
+const heroFoto: Record<string, string> = {
+  tanah: '/images/kategori/tanah.webp',
+  aspal: '/images/kategori/aspal.webp',
+  beton: '/images/kategori/beton.webp',
+  agregat: '/images/kategori/tambang.webp',
+};
 ---
 
 <Layout title={title} description={desc} path={`/kategori/${c.slug}/`} schema={[breadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Katalog', path: '/katalog/' }, { name: c.name, path: `/kategori/${c.slug}/` }]), collectionSchema(c.name, `/kategori/${c.slug}/`, items)]}>
-  <div class="bg-ink text-white">
-    <div class="mx-auto max-w-6xl px-4 py-7 md:py-10">
-      <nav class="flex items-center gap-1.5 text-[13px] text-slate-400 mb-4" aria-label="Breadcrumb">
-        <a href="/" class="hover:text-kuning-400">Home</a><ChevronRight size={13} />
-        <a href="/katalog/" class="hover:text-kuning-400">Katalog</a><ChevronRight size={13} />
-        <span class="text-white font-semibold">{c.name}</span>
-      </nav>
-      <p class="font-mono text-[11px] uppercase tracking-widest text-kuning-400 mb-1.5">{c.en}</p>
-      <h1 class="font-display font-extrabold text-2xl md:text-4xl tracking-tight">{c.name}</h1>
-      <p class="mt-2.5 text-slate-300 text-[14px] max-w-2xl">{items.length} alat uji terstandar untuk laboratorium {c.name.toLowerCase()} — {site.legalName}, sejak {site.since}.</p>
-    </div>
-    <div class="hazard-stripe"></div>
-  </div>
+  <PageHero
+    eyebrow={c.en}
+    title={c.name}
+    desc={`${items.length} alat uji terstandar untuk laboratorium ${c.name.toLowerCase()} — ${site.legalName}, sejak ${site.since}.`}
+    img={heroFoto[c.slug] ?? '/images/foto/workshop-1.webp'}
+    crumbs={[{ name: 'Home', href: '/' }, { name: 'Katalog', href: '/katalog/' }, { name: c.name, href: `/kategori/${c.slug}/` }]}
+  />
 
   <div class="mx-auto max-w-6xl px-4 py-6 md:py-8">
     <ul class="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-4 list-none p-0 m-0">

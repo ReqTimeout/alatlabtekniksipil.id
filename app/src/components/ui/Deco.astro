@@ -1,0 +1,94 @@
+---
+/**
+ * Aksen art dekoratif per section — blueprint/industrial.
+ * variant: brackets | stamp | ruler | crosshair | wave | arrow | diagonal
+ */
+interface Props {
+  variant?: 'brackets' | 'stamp' | 'ruler' | 'crosshair' | 'wave' | 'arrow' | 'diagonal';
+  class?: string;
+  label?: string;
+  tone?: 'merah' | 'kuning' | 'slate' | 'white';
+}
+
+const {
+  variant = 'brackets',
+  class: cls = '',
+  label,
+  tone = 'merah',
+} = Astro.props;
+
+const color =
+  tone === 'kuning' ? 'text-kuning-400' :
+  tone === 'slate' ? 'text-slate-400' :
+  tone === 'white' ? 'text-white' :
+  'text-merah-600';
+---
+
+<span class:list={['deco deco-' + variant, color, cls]} aria-hidden="true">
+  {variant === 'stamp' && (
+    <span class="deco-stamp">{label ?? 'QC'}</span>
+  )}
+  {variant === 'brackets' && (
+    <svg width="46" height="46" viewBox="0 0 46 46" fill="none">
+      <path d="M1 16V1h15" stroke="currentColor" stroke-width="2"/>
+      <path d="M45 30v15H30" stroke="currentColor" stroke-width="2"/>
+      <circle cx="8" cy="8" r="2" fill="currentColor"/>
+      <circle cx="38" cy="38" r="2" fill="currentColor"/>
+    </svg>
+  )}
+  {variant === 'ruler' && (
+    <svg width="120" height="12" viewBox="0 0 120 12" fill="none">
+      {Array.from({ length: 12 }).map((_, i) => (
+        <line x1={i * 10 + 1} y1={i % 4 === 0 ? 1 : 5} x2={i * 10 + 1} y2="11" stroke="currentColor" stroke-width="1.5" opacity={i % 4 === 0 ? 1 : 0.5} />
+      ))}
+    </svg>
+  )}
+  {variant === 'crosshair' && (
+    <svg width="34" height="34" viewBox="0 0 34 34" fill="none">
+      <circle cx="17" cy="17" r="10" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <path d="M17 0v8M17 26v8M0 17h8M26 17h8" stroke="currentColor" stroke-width="1.5"/>
+      <circle cx="17" cy="17" r="2.5" fill="currentColor"/>
+    </svg>
+  )}
+  {variant === 'wave' && (
+    <svg width="84" height="14" viewBox="0 0 84 14" fill="none">
+      <path d="M1 7c5-6 11-6 16 0s11 6 16 0 11-6 16 0 11 6 16 0 11-6 16 0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+  )}
+  {variant === 'arrow' && (
+    <svg width="56" height="18" viewBox="0 0 56 18" fill="none">
+      <path d="M1 9h50M44 2l8 7-8 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  )}
+  {variant === 'diagonal' && (
+    <svg width="64" height="24" viewBox="0 0 64 24" fill="none">
+      {[0, 10, 20, 30, 40, 50].map((x) => (
+        <path d={`M${x + 4} 22L${x + 14} 2`} stroke="currentColor" stroke-width="3" opacity={0.35 + (x / 50) * 0.65} />
+      ))}
+    </svg>
+  )}
+</span>
+
+<style>
+  .deco {
+    display: inline-flex;
+    align-items: center;
+    pointer-events: none;
+    user-select: none;
+  }
+  .deco-stamp {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    border: 2px solid currentColor;
+    border-radius: 4px;
+    padding: 2px 7px;
+    transform: rotate(-6deg);
+    opacity: 0.75;
+    line-height: 1.5;
+  }
+  .deco-diagonal { opacity: 0.85; }
+</style>

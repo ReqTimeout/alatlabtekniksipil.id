@@ -4,6 +4,7 @@ import { products, categories } from '../lib/products';
 import CatalogSearch from '../components/islands/CatalogSearch.svelte';
 import { breadcrumbSchema } from '../lib/seo/schema';
 import { site } from '../data/site';
+import PageHero from '../components/layout/PageHero.astro';
 ---
 
 <Layout
@@ -12,14 +13,14 @@ import { site } from '../data/site';
   path="/katalog/"
   schema={[breadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Katalog', path: '/katalog/' }])]}
 >
-  <div class="bg-ink text-white">
-    <div class="mx-auto max-w-6xl px-4 py-7 md:py-10">
-      <p class="font-mono text-[11px] uppercase tracking-widest text-kuning-400 mb-1.5">Katalog lengkap</p>
-      <h1 class="font-display font-extrabold text-2xl md:text-4xl tracking-tight">{products.length} Alat Uji Teknik Sipil</h1>
-      <p class="mt-2.5 text-slate-300 text-[14px]">Tanah, agregat, aspal, beton, semen & alat umum — terstandar ASTM/AASHTO/SNI, dikirim seluruh Indonesia.</p>
-    </div>
-    <div class="hazard-stripe"></div>
-  </div>
+  <PageHero
+    eyebrow="Katalog lengkap"
+    title={`${products.length} Alat Uji Teknik Sipil`}
+    desc="Tanah, agregat, aspal, beton, semen & alat umum — terstandar ASTM/AASHTO/SNI, dicek di workshop sebelum dikirim ke seluruh Indonesia."
+    img="/images/foto/workshop-4.webp"
+    imgM="/images/foto/workshop-4-m.webp"
+    crumbs={[{ name: 'Home', href: '/' }, { name: 'Katalog', href: '/katalog/' }]}
+  />
   <div class="mx-auto max-w-6xl px-4 py-6 md:py-8">
     <CatalogSearch client:idle products={products.map((p) => ({ slug: p.slug, name: p.name, code: p.code, category: p.category, standards: p.standards, image: p.image, idTag: p.idTag }))} categories={categories} />
   </div>

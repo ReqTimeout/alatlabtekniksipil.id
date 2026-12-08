@@ -3,6 +3,7 @@ import Layout from '../../layouts/Base.astro';
 import { site } from '../../data/site';
 import { byCategory } from '../../lib/products';
 import { BookOpen, ArrowRight } from '@lucide/astro';
+import PageHero from '../../components/layout/PageHero.astro';
 
 const guides = [
   { t: 'Panduan memilih alat uji tanah untuk lab baru', p: '/panduan/' },
@@ -16,14 +17,14 @@ const guides = [
   description={`Belum ada artikel. ${site.brand} akan menerbitkan panduan rutin: metode uji tanah, aspal, beton, kalibrasi alat, dan setup laboratorium — berdasarkan standar ASTM/AASHTO/SNI.`}
   path="/blog/"
 >
-  <div class="bg-ink text-white">
-    <div class="mx-auto max-w-6xl px-4 py-12">
-      <p class="font-mono text-[12px] uppercase tracking-widest text-kuning-400 mb-2">Edukasi</p>
-      <h1 class="font-display font-extrabold text-3xl md:text-5xl tracking-tight text-white">Artikel & Panduan</h1>
-      <p class="mt-3 text-slate-300 max-w-2xl">Panduan teknis seputar alat uji dan metode pengujian laboratorium teknik sipil. Pustaka artikel kami bangun bertahap — setiap minggu terbit panduan baru.</p>
-    </div>
-    <div class="hazard-stripe"></div>
-  </div>
+  <PageHero
+    eyebrow="Edukasi"
+    title="Artikel & Panduan"
+    desc="Panduan teknis seputar alat uji dan metode pengujian laboratorium teknik sipil — berdasarkan standar ASTM, AASHTO & SNI. Pustaka artikel kami bangun bertahap."
+    img="/images/foto/workshop-3.webp"
+    imgM="/images/foto/workshop-3-m.webp"
+    crumbs={[{ name: 'Home', href: '/' }, { name: 'Artikel', href: '/blog/' }]}
+  />
 
   <div class="mx-auto max-w-6xl px-4 py-14">
     <div class="rounded-xl border-2 border-dashed border-border p-10 text-center mb-12">
