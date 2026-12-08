@@ -18,8 +18,8 @@ const kantor = {
 const offices: Array<typeof kantor> = [
   kantor,
   ...site.agents.map((a) => ({
-    name: `Agen ${a.label}`,
-    sub: `Agen resmi · ${a.city}`,
+    name: `Agen ${a.city}`,
+    sub: `Resmi · ${a.province}`,
     phones: [a.phone],
     address: a.address,
     href: `/agen/${a.slug}/`,

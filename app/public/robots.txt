@@ -1,2 +1,8 @@
 User-agent: *
-Disallow: /
+Allow: /
+
+# Area tanpa nilai indeks
+Disallow: /_astro/
+Disallow: /api/
+
+Sitemap: https://alatlabtekniksipil.id/sitemap-0.xml

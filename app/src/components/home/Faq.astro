@@ -1,32 +1,39 @@
 ---
 import { site } from '../../data/site';
 import { faqSchema } from '../../lib/seo/schema';
+import { ArrowRight, MessageCircle } from '@lucide/astro';
 import Deco from '../ui/Deco.astro';
+
+const agentCities = site.agents.map((a) => a.city).join(', ');
 
 const faqs = [
   {
-    q: 'Di mana lokasi Alat Lab Teknik Sipil?',
-    a: `Kantor pusat & workshop di ${site.address.street}, ${site.address.district}, ${site.address.city}, ${site.address.province} ${site.address.zip}. Buka Senin–Jumat ${site.hours.weekday} WIB dan Sabtu ${site.hours.saturday} WIB. Agen: ${site.agents.map((a) => `${a.label} (${a.city})`).join(', ')}.`,
+    q: 'Di mana workshop dan kantor pusat Alat Lab Teknik Sipil?',
+    a: `Kantor pusat sekaligus workshop kami berada di ${site.address.street}, ${site.address.district}, ${site.address.city}, ${site.address.province} ${site.address.zip}. Buka Senin–Jumat ${site.hours.weekday} dan Sabtu ${site.hours.saturday}. Semua unit dirakit dan dicek di sini sebelum dikirim.`,
   },
   {
-    q: 'Bagaimana cara order alat uji?',
-    a: 'Klik "Tanya Harga" atau "Tanya via WhatsApp" di halaman produk, ceritakan kebutuhan uji Anda. Tim konfirmasi spesifikasi, harga, dan jadwal kirim — lalu alat dikirim dengan pengemasan khusus laboratorium.',
+    q: 'Bagaimana cara memesan alat uji laboratorium?',
+    a: 'Klik tombol Tanya Harga di halaman produk, atau kirim pesan lewat WhatsApp. Sebutkan alat yang dicari atau metode uji yang sedang dikerjakan. Tim kami akan mengonfirmasi spesifikasi, kelengkapan set, harga, dan jadwal kirim sebelum ada transaksi.',
   },
   {
-    q: 'Apakah bisa kirim ke seluruh Indonesia?',
-    a: 'Ya. Packing khusus alat laboratorium, rutin dikirim ke proyek, kampus, dan laboratorium daerah — termasuk Papua & Kalimantan. Estimasi biaya kirim dikonfirmasi via WhatsApp sebelum deal.',
+    q: 'Berapa harga alat uji laboratorium?',
+    a: 'Harga mengikuti tipe, kapasitas, dan kelengkapan set alat, jadi tidak ada satu angka yang berlaku untuk semua. Konsultasi dan penawaran harga kami kirim gratis lewat WhatsApp — termasuk opsi konfigurasi untuk anggaran laboratorium Anda.',
   },
   {
-    q: 'Apakah standar ASTM / AASHTO / SNI tersedia?',
-    a: 'Ya — mayoritas alat mengacu standar ASTM, AASHTO, dan SNI. Nomor standarnya tercantum di halaman masing-masing produk, jadi bisa Anda verifikasi sendiri sebelum membeli.',
+    q: 'Apakah bisa dikirim ke seluruh Indonesia?',
+    a: 'Bisa. Pengemasan khusus alat laboratorium kami pakai untuk pengiriman ke proyek, kampus, dan laboratorium daerah di seluruh Indonesia, termasuk Papua dan Kalimantan. Ongkos kirim dan jadwal tiba dikonfirmasi di awal.',
+  },
+  {
+    q: 'Apakah standar ASTM, AASHTO, dan SNI tersedia?',
+    a: 'Tersedia. Sebagian besar alat mengacu standar ASTM, AASHTO, atau SNI sesuai metode uji yang dipakai di proyek. Nomor standarnya tercantum di halaman tiap produk, jadi bisa Anda verifikasi sendiri sebelum membeli.',
   },
   {
     q: 'Apakah bisa konsultasi sebelum membeli?',
-    a: 'Bisa dan gratis. Tim teknis bantu memilih alat sesuai metode uji, kapasitas lab, dan anggaran — termasuk menyusun daftar alat untuk setup laboratorium baru. Tidak wajib beli.',
+    a: 'Bisa, dan gratis. Tim teknis kami bantu memilih alat sesuai metode uji, kapasitas laboratorium, serta anggaran Anda — termasuk menyusun daftar kebutuhan untuk setup laboratorium baru. Tidak ada kewajiban untuk langsung membeli.',
   },
   {
     q: 'Apakah ada agen di luar Bandung?',
-    a: `Ada. Agen resmi kami di ${site.agents.map((a) => `${a.label} (${a.city})`).join(', ')} — melayani konsultasi & pemesanan lokal, pengiriman tetap dari workshop Bandung Barat.`,
+    a: `Ada. Agen resmi kami berada di ${agentCities}. Mereka melayani konsultasi dan pemesanan di wilayah masing-masing, sementara pengiriman unit tetap dilakukan dari workshop Bandung Barat dengan pengemasan khusus laboratorium.`,
   },
 ];
 
@@ -35,22 +42,45 @@ const jsonLd = JSON.stringify(faqSchema(faqs));
 
 <section class="py-14 md:py-20 relative" aria-labelledby="faq-title">
   <Deco variant="brackets" tone="slate" class="absolute left-3 top-8 opacity-50 hidden md:inline-flex" />
+  <Deco variant="crosshair" tone="merah" class="absolute right-3 bottom-8 opacity-40 hidden lg:inline-flex" />
+
   <div class="mx-auto max-w-6xl px-4">
-    <div class="max-w-2xl mb-8 md:mb-10">
-      <p class="eyebrow text-merah-600 mb-3">Pertanyaan Umum</p>
-      <h2 id="faq-title" class="display-2 text-2xl md:text-[2.5rem]">Jawaban jujur, tanpa basa-basi</h2>
-      <span class="title-rule"></span>
-    </div>
-    <div class="max-w-3xl border-t border-border">
-      {faqs.map((f) => (
-        <details class="group border-b border-border">
-          <summary class="flex items-center justify-between gap-3 py-4 cursor-pointer list-none font-heading font-bold text-[14.5px] md:text-[15.5px] [&::-webkit-details-marker]:hidden group-open:text-merah-700 transition-colors">
-            <span>{f.q}</span>
-            <span class="shrink-0 w-6 h-6 rounded-full border border-ink/25 text-ink inline-flex items-center justify-center text-[16px] leading-none font-normal transition-transform duration-200 group-open:rotate-45 group-open:bg-merah-600 group-open:border-merah-600 group-open:text-white" aria-hidden="true">+</span>
-          </summary>
-          <p class="pb-5 pr-8 text-[13.5px] md:text-[14px] leading-relaxed text-muted m-0">{f.a}</p>
-        </details>
-      ))}
+    <div class="grid md:grid-cols-[minmax(0,19rem)_1fr] gap-8 md:gap-14 items-start">
+      {/* KOLOM KIRI: judul + ajakan */}
+      <div class="md:sticky md:top-24">
+        <p class="eyebrow text-merah-600 mb-3">Pertanyaan Umum</p>
+        <h2 id="faq-title" class="display-2 text-2xl md:text-[2.35rem]">Jawaban jujur,<br />tanpa basa-basi</h2>
+        <span class="title-rule"></span>
+        <p class="text-[13.5px] md:text-[14px] text-ink-700 leading-relaxed mt-4 max-w-sm">
+          Pertanyaan yang paling sering masuk ke tim kami. Kalau yang Anda cari belum ada di sini,
+          tanya langsung — dijawab teknisi, bukan bot.
+        </p>
+        <div class="mt-5 flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:gap-4">
+          <a
+            href={site.waPrimary ? `https://wa.me/${site.waPrimary}` : '/kontak/'}
+            class="press inline-flex items-center gap-2 bg-wa text-white font-bold rounded-pill px-5 py-3 shadow-wa hover:bg-wa-dark transition-colors text-[13.5px]"
+            data-wa-cta="faq"
+          >
+            <MessageCircle size={16} /> Tanya via WhatsApp
+          </a>
+          <a href="/kontak/" class="inline-flex items-center gap-1.5 whitespace-nowrap font-mono text-[11px] font-bold uppercase tracking-wider text-ink hover:text-merah-600 border-b-2 border-merah-600 pb-0.5 transition-colors">
+            Halaman kontak <ArrowRight size={13} />
+          </a>
+        </div>
+      </div>
+
+      {/* KOLOM KANAN: daftar FAQ (menuhun 2 kolom di layar lebar) */}
+      <div class="grid md:grid-cols-2 gap-x-8 gap-y-0 border-t border-border md:border-t-0">
+        {faqs.map((f) => (
+          <details class="group border-b border-border md:pt-4 md:first:pt-0">
+            <summary class="flex items-start justify-between gap-3 py-4 md:py-3.5 cursor-pointer list-none font-heading font-bold text-[14.5px] md:text-[15px] leading-snug [&::-webkit-details-marker]:hidden group-open:text-merah-700 transition-colors">
+              <span>{f.q}</span>
+              <span class="shrink-0 w-6 h-6 rounded-full border border-ink/25 text-ink inline-flex items-center justify-center text-[16px] leading-none font-normal transition-transform duration-200 group-open:rotate-45 group-open:bg-merah-600 group-open:border-merah-600 group-open:text-white" aria-hidden="true">+</span>
+            </summary>
+            <p class="pb-5 md:pb-4 pr-8 text-[13.5px] md:text-[13.5px] leading-relaxed text-muted m-0">{f.a}</p>
+          </details>
+        ))}
+      </div>
     </div>
   </div>
 </section>

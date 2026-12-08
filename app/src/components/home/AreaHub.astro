@@ -5,7 +5,7 @@ import Deco from '../ui/Deco.astro';
 
 const areas = [
   { name: 'Bandung Barat', sub: 'Kantor pusat', href: '/kontak/', primary: true },
-  ...site.agents.map((a) => ({ name: a.label, sub: `Agen ${a.city}`, href: `/agen/${a.slug}/`, primary: false })),
+  ...site.agents.map((a) => ({ name: a.city, sub: 'Agen resmi', href: `/agen/${a.slug}/`, primary: false })),
 ];
 ---
 
