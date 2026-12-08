@@ -8,22 +8,22 @@ interface Props {
 
 const { tone = 'light', showLegal = true, size = 'md', class: cls = '' } = Astro.props;
 const dark = tone === 'dark';
-const mark = size === 'sm' ? 'h-8 w-8' : 'h-10 w-10';
+/* Logo resmi dari website lama: siluet peta Indonesia.
+   Light  = mark merah (untuk latar terang), Dark = mark putih (untuk latar gelap). */
+const mark = dark ? '/logo-mark-light.png' : '/logo-mark-dark.png';
+const markH = size === 'sm' ? 'h-7 md:h-8' : 'h-8 md:h-10';
 const title = size === 'sm' ? 'text-[13.5px]' : 'text-[15px] md:text-base';
-const uid = `lm-${Math.random().toString(36).slice(2, 8)}`;
 ---
 
 <span class={`inline-flex items-center gap-2.5 ${cls}`}>
-  <svg class={`logo-mark ${mark} shrink-0 rounded-[10px] shadow-sm`} viewBox="0 0 48 48" role="img" aria-label="Logo Alat Lab Teknik Sipil">
-    <defs>
-      <clipPath id={uid}><rect width="48" height="48" rx="12" /></clipPath>
-    </defs>
-    <g clip-path={`url(#${uid})`}>
-      <rect width="48" height="48" fill="#DC2626" />
-      <path d="M24 9 9 33M24 9l15 24M13.7 25.5h20.6" stroke="#fff" stroke-width="4.5" stroke-linecap="round" />
-      <path d="M-16 48l12-12h8L-4 48Zm14 0 12-12h8L10 48Zm14 0 12-12h8L24 48Zm14 0 6-6v6Z" fill="#FACC15" />
-    </g>
-  </svg>
+  <img
+    src={mark}
+    alt=""
+    aria-hidden="true"
+    width="800"
+    height="330"
+    class={`logo-mark ${markH} w-auto shrink-0`}
+  />
   <span class="leading-tight">
     <span class={`block font-heading font-extrabold tracking-tight ${title} ${dark ? 'text-white' : 'text-ink'}`}>Alat Lab <span class={dark ? 'text-kuning-400' : 'text-merah-600'}>Teknik Sipil</span></span>
     {showLegal && <span class={`block text-[10.5px] ${dark ? 'text-slate-400' : 'text-muted'}`}>PT. Mekanika Micasa Mesin</span>}

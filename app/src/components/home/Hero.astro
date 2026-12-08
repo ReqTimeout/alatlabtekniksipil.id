@@ -6,10 +6,10 @@ const slides = [
   {
     img: '/images/foto/workshop-1.webp',
     imgM: '/images/foto/workshop-1-m.webp',
-    eyebrow: 'Workshop Bandung Barat · Sejak 1991',
+    eyebrow: 'Alat Lab Teknik Sipil · Sejak 1991',
     title: 'Alat uji yang benar,',
     accent: 'hasil uji terpercaya',
-    desc: 'Compression machine, Marshall, sand cone, CBR — setiap unit dicek di workshop kami sebelum packing. 88 alat, siap kirim.',
+    desc: 'Supplier alat lab teknik sipil — compression machine, Marshall, sand cone, CBR. Setiap unit dicek di workshop Bandung Barat sebelum packing. 88 alat, siap kirim.',
   },
   {
     img: '/images/foto/workshop-2.webp',
@@ -116,6 +116,13 @@ const slides = [
        brightness supaya terbaca sebagai lapisan gelap yang disengaja,
        bukan foto putih kabur. */
     filter: contrast(1.28) saturate(1.12) brightness(0.86);
+    /* Ken Burns halus — foto diam terasa hidup tanpa mengganggu teks */
+    animation: heroKen 22s ease-in-out infinite alternate;
+    will-change: transform;
+  }
+  @keyframes heroKen {
+    from { transform: scale(1); }
+    to { transform: scale(1.06); }
   }
   .hero-overlay {
     position: absolute;
@@ -178,6 +185,28 @@ const slides = [
     display: flex;
     flex-wrap: wrap;
     gap: 0.65rem;
+  }
+  /* Entrance stagger — teks hero naik perlahan saat halaman dimuat */
+  .hero-eyebrow,
+  .hero-title,
+  .hero-desc,
+  .hero-cta {
+    animation: heroIn 0.75s var(--ease-out-expo) both;
+  }
+  .hero-title { animation-delay: 0.1s; }
+  .hero-desc { animation-delay: 0.22s; }
+  .hero-cta { animation-delay: 0.34s; }
+  @keyframes heroIn {
+    from { opacity: 0; transform: translateY(22px); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hero-img,
+    .hero-eyebrow,
+    .hero-title,
+    .hero-desc,
+    .hero-cta {
+      animation: none;
+    }
   }
   .hero-dot {
     width: 8px;
