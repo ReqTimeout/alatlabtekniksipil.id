@@ -14,8 +14,9 @@ const { p, eager = false } = Astro.props;
 const wa = waLink(`Halo, saya ingin tanya harga & ketersediaan ${p.name}${p.code ? ` (${p.code})` : ''}.`);
 ---
 
-<article class="pcard lift group h-full flex flex-col bg-paper border border-border rounded-lg overflow-hidden hover:border-ink/60 hover:shadow-lg">
-  <a href={`/produk/${p.slug}/`} class="block relative bg-surface overflow-hidden">
+<article class="pcard lift tilt group h-full flex flex-col bg-paper border border-border rounded-lg overflow-hidden hover:border-ink/60 hover:shadow-lg">
+  <a href={`/produk/${p.slug}/`} class="block relative bg-surface overflow-hidden shine-host">
+    <span class="shine" aria-hidden="true"></span>
     <div class="aspect-square flex items-center justify-center">
       {p.image && (
         <img
@@ -52,7 +53,7 @@ const wa = waLink(`Halo, saya ingin tanya harga & ketersediaan ${p.name}${p.code
       data-wa-cta="card"
     >
       <span class="text-[12px] font-bold text-ink group-hover/wa:text-wa-dark transition-colors">Tanya Harga</span>
-      <span class="press w-8 h-8 shrink-0 rounded-full bg-wa text-white inline-flex items-center justify-center shadow-wa group-hover/wa:scale-105 transition-transform">
+      <span class="press w-8 h-8 shrink-0 rounded-full bg-wa text-white inline-flex items-center justify-center shadow-wa group-hover/wa:scale-105 transition-transform group-hover/wa:bg-wa-dark">
         <MessageCircle size={15} />
       </span>
     </a>

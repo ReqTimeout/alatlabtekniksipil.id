@@ -217,6 +217,16 @@
    Kalau browser mendukung scroll-driven animation (Chrome 115+, Safari 26+),
    elemen muncul saat masuk viewport. Browser lama: konten langsung terlihat
    (tidak pernah blank) — lebih penting konten tampil daripada efek. */
+/* Fallback untuk browser tanpa scroll-driven animation (Safari/Firefox):
+   elemen naik halus saat masuk viewport. Hanya aktif kalau JS hidup
+   (html.js) supaya konten tetap tampil kalau JS dimatikan. */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.6s var(--ease-out-quint), transform 0.6s var(--ease-out-quint);
+}
+.js .reveal.is-visible { opacity: 1; transform: none; }
+
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
     .reveal {
@@ -224,11 +234,126 @@
       animation-timeline: view();
       animation-range: entry 4% entry 32%;
     }
+    .js .reveal { transition: none; }
   }
+}
+@media (prefers-reduced-motion: reduce) {
+  .js .reveal { opacity: 1; transform: none; transition: none; }
 }
 @keyframes reveal-up {
   from { opacity: 0; transform: translateY(18px); }
   to { opacity: 1; transform: none; }
+}
+
+/* =========================================================
+   MICRO-INTERAKSI (pola dari referensi sariglassbangunan.com)
+   ========================================================= */
+
+/* 1. Shine sweep — cahaya melintas diagonal saat hover (kartu & tombol) */
+.shine-host { position: relative; overflow: hidden; }
+.shine {
+  position: absolute;
+  top: -30%;
+  bottom: -30%;
+  left: 0;
+  width: 110px;
+  background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.22) 50%, transparent);
+  transform: skew(-18deg) translateX(-200px);
+  pointer-events: none;
+  opacity: 0;
+}
+.shine-host:hover .shine,
+.shine-host:focus-visible .shine {
+  opacity: 1;
+  animation: shine-sweep 0.95s var(--ease-out-quint) forwards;
+}
+@keyframes shine-sweep {
+  0% { transform: skew(-18deg) translateX(-200px); }
+  55% { transform: skew(-18deg) translateX(calc(100% + 200px)); }
+  to { transform: skew(-18deg) translateX(calc(100% + 200px)); }
+}
+
+/* 2. Card rise — kartu naik halus + sedikit zoom saat masuk viewport */
+.rise {
+  animation: card-rise 0.55s var(--ease-out-quint) both;
+}
+@keyframes card-rise {
+  from { opacity: 0; transform: translateY(14px) scale(0.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* 3. Pulse dot — titik denyut untuk penanda "tersedia" / "balasan cepat" */
+.pulse-dot {
+  position: relative;
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--color-kuning-400);
+}
+.pulse-dot::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 999px;
+  background: inherit;
+  animation: pulse-ring 1.8s var(--ease-out-quint) infinite;
+}
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgb(250 204 21 / 0.55); }
+  70% { box-shadow: 0 0 0 7px rgb(250 204 21 / 0); }
+  to { box-shadow: 0 0 0 0 rgb(250 204 21 / 0); }
+}
+
+/* 4. Orb drift — bola cahaya lembut melayang (depth untuk hero & CTA) */
+.orb {
+  position: absolute;
+  border-radius: 999px;
+  pointer-events: none;
+  filter: blur(2px);
+}
+.orb-a {
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgb(250 204 21 / 0.16), transparent 68%);
+  animation: orb-drift-a 15s ease-in-out infinite alternate;
+}
+.orb-b {
+  width: 240px;
+  height: 240px;
+  background: radial-gradient(circle, rgb(255 255 255 / 0.08), transparent 68%);
+  animation: orb-drift-b 19s ease-in-out infinite alternate;
+}
+@keyframes orb-drift-a {
+  from { transform: translate(0, 0) scale(1); }
+  to { transform: translate(-26px, 26px) scale(1.12); }
+}
+@keyframes orb-drift-b {
+  from { transform: translate(0, 0) scale(1); }
+  to { transform: translate(24px, -22px) scale(1.08); }
+}
+
+/* 5. Tilt halus — kartu produk sedikit "miring" saat hover */
+.tilt {
+  transform-style: preserve-3d;
+  transition: transform var(--dur-mid) var(--ease-out-quint), box-shadow var(--dur-mid) var(--ease-out-quint);
+}
+.tilt:hover {
+  transform: perspective(900px) rotateX(3.5deg) rotateY(-4deg) translateY(-4px);
+}
+
+/* 6. Icon pop — ikon membesar & miring sesaat saat hover */
+.icon-pop { transition: transform var(--dur-mid) var(--ease-spring), color var(--dur-base) ease; }
+.group:hover .icon-pop { transform: scale(1.16) rotate(-6deg); }
+
+/* Semua efek di atas dimatikan bila pengguna minta reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+  .shine,
+  .shine-host:hover .shine,
+  .shine-host:focus-visible .shine { animation: none; opacity: 0; }
+  .rise { animation: none; }
+  .orb-a, .orb-b { animation: none; }
+  .tilt:hover { transform: none; }
 }
 
 /* Rail horizontal (produk) — scroll-snap, scrollbar disembunyikan */
@@ -292,7 +417,7 @@
 a:hover .logo-mark, a:focus-visible .logo-mark { transform: rotate(-6deg) scale(1.05); }
 
 #site-header { transition: box-shadow var(--dur-mid) var(--ease-out-quint); }
-#site-header.is-scrolled { box-shadow: var(--shadow-md); }
+[data-catnav].is-scrolled { box-shadow: 0 6px 20px -12px rgb(15 23 42 / 0.35); }
 
 @media (prefers-reduced-motion: reduce) {
   .press, .lift, .nudge, .nav-link::after, .link-underline, .logo-mark, #site-header { transition: none !important; }

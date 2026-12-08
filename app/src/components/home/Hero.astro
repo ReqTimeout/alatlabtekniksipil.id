@@ -31,6 +31,10 @@ const slides = [
 ---
 
 <section class="hero relative bg-ink text-white overflow-hidden" aria-label="Sorotan produk dan workshop">
+  <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+    <span class="orb orb-a -top-24 -left-16"></span>
+    <span class="orb orb-b bottom-[-90px] right-[-60px]"></span>
+  </div>
   <div class="relative">
     <div class="hero-track" data-hero-track>
       {slides.map((s, i) => (
@@ -49,10 +53,12 @@ const slides = [
             </h2>
             <p class="hero-desc">{s.desc}</p>
             <div class="hero-cta">
-              <a href={waLink('Halo, saya butuh konsultasi alat uji untuk laboratorium saya.')} class="press w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-wa text-white font-bold rounded-pill px-6 py-3.5 shadow-wa hover:bg-wa-dark transition-colors text-[14.5px]">
+              <a href={waLink('Halo, saya butuh konsultasi alat uji untuk laboratorium saya.')} class="press shine-host w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-wa text-white font-bold rounded-pill px-6 py-3.5 shadow-wa hover:bg-wa-dark transition-colors text-[14.5px]">
+                <span class="shine" aria-hidden="true"></span>
                 <Headset size={17} /> Konsultasi Gratis
               </a>
-              <a href="/katalog/" class="press w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-kuning-400 text-ink font-bold rounded-pill px-6 py-3.5 hover:bg-kuning-300 transition-colors text-[14.5px]">
+              <a href="/katalog/" class="press shine-host w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-kuning-400 text-ink font-bold rounded-pill px-6 py-3.5 hover:bg-kuning-300 transition-colors text-[14.5px]">
+                <span class="shine" aria-hidden="true"></span>
                 Lihat Katalog <ArrowRight size={16} />
               </a>
             </div>
@@ -181,6 +187,7 @@ const slides = [
     .hero-desc { font-size: 1.05rem; }
   }
   .hero-cta {
+    position: relative;
     margin-top: 1.5rem;
     display: flex;
     flex-wrap: wrap;

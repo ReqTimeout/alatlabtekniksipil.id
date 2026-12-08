@@ -16,7 +16,7 @@ const nav = [
 
 <TopBar />
 
-<header id="site-header" class="sticky top-0 z-40 bg-paper border-b border-border">
+<header id="site-header" class="relative z-40 bg-paper border-b border-border">
   <div class="mx-auto max-w-6xl px-4">
     <!-- Row 1: logo + actions (mobile) / logo + search + actions (desktop) -->
     <div class="flex items-center gap-3 h-16 lg:h-[72px]">
@@ -63,9 +63,10 @@ const nav = [
 
 <script is:inline>
   (() => {
-    const h = document.getElementById('site-header');
-    if (!h) return;
-    const onScroll = () => h.classList.toggle('is-scrolled', window.scrollY > 6);
+    /* Header tidak sticky — yang nempel saat scroll adalah nav kategori. */
+    const nav = document.querySelector('[data-catnav]');
+    if (!nav) return;
+    const onScroll = () => nav.classList.toggle('is-scrolled', window.scrollY > 120);
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
   })();

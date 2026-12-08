@@ -108,7 +108,7 @@ const segments = [
         {advantages.map(([Icon, title, desc], i) => (
           <div class="reveal border-t-2 border-ink pt-4" style={`transition-delay:${i * 70}ms`}>
             <div class="flex items-start justify-between">
-              <Icon size={22} class="text-merah-600" />
+              <Icon size={22} class="text-merah-600 icon-pop" />
               <span class="num-outline text-[2.6rem]">{String(i + 1).padStart(2, '0')}</span>
             </div>
             <h3 class="font-heading font-bold text-[13.5px] md:text-[15px] mt-2.5 md:mt-3 mb-1.5 leading-snug">{title}</h3>
@@ -212,6 +212,10 @@ const segments = [
 
   <!-- CTA BAND -->
   <section class="py-9 md:py-16 bg-merah-700 text-white relative overflow-hidden" aria-labelledby="cta-title">
+    <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+      <span class="orb orb-a !w-[280px] !h-[280px] -top-20 -left-10"></span>
+      <span class="orb orb-b !w-[220px] !h-[220px] bottom-[-80px] right-[-40px]"></span>
+    </div>
     <Deco variant="diagonal" tone="white" class="absolute left-0 top-0 opacity-40" />
     <Deco variant="diagonal" tone="white" class="absolute right-0 bottom-0 opacity-40 scale-x-[-1] scale-y-[-1]" />
     <Deco variant="crosshair" tone="white" class="absolute right-8 top-6 opacity-40 hidden md:inline-flex" />
