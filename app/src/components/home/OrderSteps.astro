@@ -1,7 +1,6 @@
 ---
 import { waLink } from '../../data/site';
 import { MessageCircle, ClipboardList, Truck, ArrowRight } from '@lucide/astro';
-import Squiggle from '../ui/Squiggle.astro';
 import Deco from '../ui/Deco.astro';
 
 const steps = [
@@ -11,37 +10,33 @@ const steps = [
 ];
 ---
 
-<section class="py-9 md:py-14 bg-ink text-white relative overflow-hidden" aria-labelledby="steps-title">
+<section class="py-14 md:py-20 bg-ink text-white relative overflow-hidden" aria-labelledby="steps-title">
   <div class="absolute inset-0 dot-grid opacity-[0.05]"></div>
   <Deco variant="ruler" tone="kuning" class="absolute left-4 top-4 opacity-60" />
   <Deco variant="crosshair" tone="kuning" class="absolute right-5 top-5 opacity-50 hidden md:inline-flex" />
   <div class="relative mx-auto max-w-6xl px-4">
-    <div class="text-center max-w-xl mx-auto">
-      <p class="font-mono text-[11px] uppercase tracking-widest text-kuning-400 mb-1.5 flex items-center justify-center gap-2">
-        <Deco variant="diagonal" tone="kuning" /> Cara Order <Deco variant="diagonal" tone="kuning" class="scale-x-[-1]" />
-      </p>
-      <h2 id="steps-title" class="font-display font-extrabold text-xl md:text-3xl tracking-tight text-white">3 langkah, alat sampai di lab</h2>
-      <Squiggle class="text-kuning-400 mx-auto mt-1.5" />
-      <p class="text-slate-400 text-[13.5px] mt-2">Tanpa keranjang, tanpa akun — pesanan & pembayaran dikonfirmasi langsung dengan tim kami.</p>
+    <div class="max-w-2xl mb-9 md:mb-11">
+      <p class="eyebrow text-kuning-400 mb-3">Cara Order</p>
+      <h2 id="steps-title" class="display-2 text-2xl md:text-[2.5rem] text-white">3 langkah, alat sampai di lab</h2>
+      <span class="title-rule title-rule--kuning"></span>
+      <p class="text-slate-400 text-[13.5px] md:text-[14.5px] mt-4">Tanpa keranjang, tanpa akun — pesanan & pembayaran dikonfirmasi langsung dengan tim kami.</p>
     </div>
 
-    <div class="rail flex gap-3 mt-6 overflow-x-auto pb-2 -mx-4 px-4 md:grid md:grid-cols-3 md:gap-4 md:mx-0 md:px-0 md:overflow-visible">
+    <div class="rail flex gap-4 md:grid md:grid-cols-3 md:gap-6 overflow-x-auto pb-2 -mx-4 px-4 md:mx-0 md:px-0 md:overflow-visible" data-fade>
       {steps.map((s) => (
-        <div class="shrink-0 w-[210px] md:w-auto relative rounded-xl border border-white/10 bg-white/[0.045] p-5">
-          <div class="flex items-center justify-between mb-3">
-            <div class="w-10 h-10 rounded-lg bg-kuning-400/15 text-kuning-400 flex items-center justify-center">
-              <s.Icon size={19} />
-            </div>
-            <span class="font-mono text-xl font-bold text-white/15">{s.n}</span>
+        <div class="shrink-0 w-[220px] md:w-auto relative border-t-2 border-kuning-400/50 pt-4">
+          <div class="flex items-start justify-between">
+            <s.Icon size={22} class="text-kuning-400" />
+            <span class="font-mono text-[11px] font-bold text-white/40 tracking-widest">{s.n}</span>
           </div>
-          <h3 class="font-heading font-bold text-[15px] text-white">{s.title}</h3>
+          <h3 class="font-heading font-bold text-[16px] text-white mt-3">{s.title}</h3>
           <p class="text-[12.5px] text-slate-400 mt-1">{s.sub}</p>
         </div>
       ))}
     </div>
 
-    <div class="text-center mt-6">
-      <a href={waLink('Halo, saya ingin konsultasi alat uji laboratorium.')} class="inline-flex press items-center gap-2 bg-wa text-white font-bold rounded-pill px-6 py-3 shadow-wa hover:bg-wa-dark transition-colors text-[14px]">
+    <div class="mt-9">
+      <a href={waLink('Halo, saya ingin konsultasi alat uji laboratorium.')} class="inline-flex press items-center gap-2 bg-wa text-white font-bold rounded-pill px-6 py-3.5 shadow-wa hover:bg-wa-dark transition-colors text-[14px]">
         Mulai Chat WhatsApp <ArrowRight size={16} />
       </a>
     </div>

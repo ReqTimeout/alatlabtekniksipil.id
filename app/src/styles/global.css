@@ -29,6 +29,8 @@
   --color-paper:     #FFFFFF;
   --color-surface:   #F8FAFC;
   --color-surface-2: #F1F5F9;
+  --color-cream:      #F7F3EA;  /* band editorial hangat */
+  --color-cream-dark: #EFE8DA;
   --color-border:    #E2E8F0;
   --color-border-strong: #CBD5E1;
 
@@ -120,11 +122,74 @@
     letter-spacing: -0.02em;
     color: var(--color-ink);
   }
+
+  /* Penting: taruh di @layer base — kalau unlayered, `text-wrap` menimpa
+     `white-space: nowrap` dari utility `.truncate` sehingga label meta membungkus. */
+  h1, h2, h3 { text-wrap: balance; }
+  p { text-wrap: pretty; }
 }
 
 .font-display { font-family: var(--font-display); }
 .font-heading { font-family: var(--font-heading); }
 .font-mono    { font-family: var(--font-mono); }
+
+/* =========================================================
+   SKALA TIPOGRAFI EDITORIAL
+   ========================================================= */
+.display-1 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1;
+  text-wrap: balance;
+}
+.display-2 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+.sec-num {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  padding: 1px 7px;
+  opacity: 0.5;
+}
+.title-rule {
+  display: block;
+  width: 44px;
+  height: 3px;
+  margin-top: 14px;
+  background: var(--color-merah-600);
+}
+.title-rule--kuning { background: var(--color-kuning-400); }
+.title-rule--white  { background: #fff; }
+
+/* Angka outline besar (indeks section) */
+.num-outline {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--color-border-strong);
+}
+.num-outline--light { -webkit-text-stroke-color: rgba(255, 255, 255, 0.22); }
 
 /* =========================================================
    CSS ART — pattern industrial (tanpa gradient brand)
@@ -170,6 +235,21 @@
 .rail { scrollbar-width: none; -ms-overflow-style: none; scroll-snap-type: x proximity; }
 .rail::-webkit-scrollbar { display: none; }
 .rail > * { scroll-snap-align: start; }
+
+/* Rail fade — tepi kanan/left memudar saat masih ada konten di luar viewport.
+   Memberi affordance "bisa digeser" tanpa membuat kartu آخر terlihat terpotong. */
+.rail[data-fade].rail-start {
+  -webkit-mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 34px), transparent 100%);
+  mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 34px), transparent 100%);
+}
+.rail[data-fade].rail-end {
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 34px, #000 100%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 34px, #000 100%);
+}
+.rail[data-fade].rail-start.rail-end {
+  -webkit-mask-image: none;
+  mask-image: none;
+}
 
 /* Marquee strip (standar uji) */
 .marquee {
@@ -246,9 +326,6 @@ a:hover .logo-mark, a:focus-visible .logo-mark { transform: rotate(-6deg) scale(
   from { opacity: 0; transform: translateY(14px) scale(0.97); }
   to { opacity: 1; transform: none; }
 }
-
-h1, h2, h3 { text-wrap: balance; }
-p { text-wrap: pretty; }
 
 [id] { scroll-margin-top: 120px; }
 

@@ -60,10 +60,11 @@ const segments = [
     <Deco variant="ruler" tone="slate" class="absolute left-2 top-1 opacity-60" />
     <Deco variant="ruler" tone="slate" class="absolute right-2 bottom-1 opacity-60 rotate-180" />
     <div class="mx-auto max-w-6xl px-4 grid grid-cols-3 divide-x divide-border relative">
-      {stats.map((s) => (
-        <div class="py-3.5 text-center">
-          <div class="font-display font-extrabold text-xl md:text-2xl text-merah-600" data-count={s.count} data-suffix={s.suffix}>{s.v}</div>
-          <div class="text-[10.5px] md:text-[12px] text-muted mt-0.5 leading-tight">{s.l}</div>
+      {stats.map((s, i) => (
+        <div class="py-4 md:py-6 text-center">
+          <div class="font-mono text-[9px] md:text-[10px] uppercase tracking-[0.2em] text-muted mb-1">0{i + 1}</div>
+          <div class="display-1 text-2xl md:text-[2.5rem] text-ink" data-count={s.count} data-suffix={s.suffix}>{s.v}</div>
+          <div class="font-mono text-[9.5px] md:text-[11px] uppercase tracking-wide text-muted mt-1 leading-tight">{s.l}</div>
         </div>
       ))}
     </div>
@@ -92,25 +93,25 @@ const segments = [
   </div>
 
   <!-- KEUNGGULAN -->
-  <section class="py-9 md:py-14 bg-surface section-bg-grid relative overflow-hidden" aria-labelledby="keunggulan-title">
-    <Deco variant="brackets" tone="merah" class="absolute left-3 top-6 opacity-50" />
-    <Deco variant="brackets" tone="merah" class="absolute right-3 bottom-6 opacity-50 rotate-180" />
+  <section class="py-14 md:py-20 bg-cream relative overflow-hidden" aria-labelledby="keunggulan-title">
+    <Deco variant="brackets" tone="merah" class="absolute left-3 top-6 opacity-40" />
+    <Deco variant="brackets" tone="merah" class="absolute right-3 bottom-6 opacity-40 rotate-180" />
     <div class="mx-auto max-w-6xl px-4 relative">
-      <div class="text-center max-w-xl mx-auto mb-5">
-        <p class="font-mono text-[11px] uppercase tracking-widest text-merah-600 mb-1.5 flex items-center justify-center gap-2">
-          <Deco variant="diagonal" tone="merah" /> Kenapa Kami <Deco variant="diagonal" tone="merah" class="scale-x-[-1]" />
-        </p>
-        <h2 id="keunggulan-title" class="font-display font-extrabold text-xl md:text-3xl tracking-tight">Bukan sekadar toko alat — partner lab Anda</h2>
-        <Squiggle class="text-merah-600 mx-auto mt-1.5" />
-        <p class="text-muted text-[13.5px] mt-2">35+ tahun menemani laboratorium uji dari Sabang sampai Merauke.</p>
+      <div class="max-w-2xl mb-9 md:mb-12">
+        <p class="eyebrow text-merah-600 mb-3">Kenapa Kami</p>
+        <h2 id="keunggulan-title" class="display-2 text-[1.7rem] md:text-[2.7rem]">Bukan sekadar toko alat — partner lab Anda</h2>
+        <span class="title-rule"></span>
+        <p class="text-ink-700 text-[13.5px] md:text-[15px] mt-4">35+ tahun menemani laboratorium uji dari Sabang sampai Merauke.</p>
       </div>
-      <div class="rail flex gap-3 overflow-x-auto pb-2 -mx-4 px-4 sm:grid sm:grid-cols-2 sm:gap-4 sm:mx-0 sm:px-0 md:grid-cols-4 sm:overflow-visible">
+      <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-x-7 gap-y-9">
         {advantages.map(([Icon, title, desc], i) => (
-          <div class="reveal shrink-0 w-[200px] sm:w-auto bg-paper rounded-xl p-4 border border-border relative" style={`transition-delay:${i * 70}ms`}>
-            <span class="absolute top-2 right-2 font-mono text-[10px] font-bold text-merah-600/30">{String(i + 1).padStart(2, '0')}</span>
-            <div class="w-10 h-10 rounded-lg bg-merah-50 text-merah-700 flex items-center justify-center mb-3"><Icon size={20} /></div>
-            <h3 class="font-heading font-bold text-[14px] mb-1">{title}</h3>
-            <p class="text-[12.5px] text-muted leading-relaxed">{desc}</p>
+          <div class="reveal border-t-2 border-ink pt-4" style={`transition-delay:${i * 70}ms`}>
+            <div class="flex items-start justify-between">
+              <Icon size={22} class="text-merah-600" />
+              <span class="num-outline text-[2.6rem]">{String(i + 1).padStart(2, '0')}</span>
+            </div>
+            <h3 class="font-heading font-bold text-[15px] mt-3 mb-1.5">{title}</h3>
+            <p class="text-[12.5px] text-ink-700 leading-relaxed">{desc}</p>
           </div>
         ))}
       </div>
@@ -147,16 +148,16 @@ const segments = [
   <OrderSteps />
 
   <!-- CATATAN TIM (human touch) -->
-  <section class="py-9 md:py-12 bg-paper relative">
+  <section class="py-12 md:py-16 bg-paper relative">
     <div class="mx-auto max-w-6xl px-4">
-      <div class="reveal relative rounded-2xl border border-kuning-500/30 hand-note p-5 md:p-7 overflow-hidden">
+      <div class="reveal relative rounded-2xl border border-kuning-500/30 hand-note p-5 md:p-8 overflow-hidden">
         <span class="absolute -top-1 left-8 h-5 w-24 bg-kuning-400/70 rotate-[-2deg] rounded-[2px] shadow-sm" aria-hidden="true"></span>
         <Deco variant="crosshair" tone="kuning" class="absolute right-4 top-4 opacity-70" />
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-5">
           <div class="max-w-xl">
-            <p class="font-mono text-[11px] uppercase tracking-widest text-kuning-600 mb-1.5">Salam dari tim</p>
-            <h2 class="font-display font-extrabold text-lg md:text-2xl tracking-tight">Membeli alat lab itu bukan soal murah — soal tepat.</h2>
-            <p class="text-[13.5px] text-ink-700 mt-1.5 leading-relaxed">Salah pilih alat = uji gagal, anggaran habis, revisi berulang. Ceritakan metode uji yang ingin dijalankan — kami bantu susun daftar alat, cocokkan standar ASTM/AASHTO/SNI-nya, dan estimasi anggarannya. Gratis, tanpa harus langsung membeli.</p>
+            <p class="eyebrow text-kuning-600 mb-2">Salam dari tim</p>
+            <h2 class="display-2 text-xl md:text-[1.9rem]">Membeli alat lab itu bukan soal murah — soal tepat.</h2>
+            <p class="text-[13.5px] text-ink-700 mt-2 leading-relaxed">Salah pilih alat = uji gagal, anggaran habis, revisi berulang. Ceritakan metode uji yang ingin dijalankan — kami bantu susun daftar alat, cocokkan standar ASTM/AASHTO/SNI-nya, dan estimasi anggarannya. Gratis, tanpa harus langsung membeli.</p>
             <p class="mt-3 font-heading font-bold text-[13px] text-ink flex items-center gap-2">— Tim Alat Lab Teknik Sipil <Squiggle class="text-kuning-500 w-16" /></p>
           </div>
           <a href={waLink('Halo tim, saya mau konsultasi memilih alat uji.')} class="press shrink-0 inline-flex items-center justify-center gap-2 bg-wa text-white font-bold rounded-pill px-5 py-3 shadow-wa hover:bg-wa-dark transition-colors text-[14px]">
@@ -167,21 +168,32 @@ const segments = [
     </div>
   </section>
 
-  <!-- SEGMEN KLIEN (chips, ringkas) -->
-  <section class="py-8 md:py-11 bg-surface border-y border-border relative overflow-hidden" aria-labelledby="segmen-title">
+  <!-- SEGMEN KLIEN (grid editorial) -->
+  <section class="py-12 md:py-16 bg-cream border-y border-border relative overflow-hidden" aria-labelledby="segmen-title">
     <Deco variant="wave" tone="merah" class="absolute -right-4 top-3 opacity-30 hidden md:inline-flex" />
-    <div class="mx-auto max-w-6xl px-4">
-      <div class="flex flex-col md:flex-row md:items-center gap-3 md:gap-5">
-        <div class="shrink-0">
-          <p class="font-mono text-[11px] uppercase tracking-widest text-merah-600">Dipercaya 700+ klien</p>
-          <h2 id="segmen-title" class="font-display font-extrabold text-lg md:text-xl tracking-tight">Siapa yang sudah pesan</h2>
-          <Deco variant="arrow" tone="merah" class="mt-1 opacity-60" />
+    <Deco variant="crosshair" tone="slate" class="absolute left-2 bottom-2 opacity-40 hidden lg:inline-flex" />
+    <div class="mx-auto max-w-6xl px-4 relative">
+      <div class="grid md:grid-cols-[minmax(0,17rem)_1fr] gap-6 md:gap-10 items-start">
+        <div>
+          <p class="eyebrow text-merah-600 mb-2.5">700+ klien</p>
+          <h2 id="segmen-title" class="display-2 text-xl md:text-[1.75rem]">Siapa yang sudah pesan</h2>
+          <span class="title-rule"></span>
+          <p class="text-[13.5px] text-ink-700 mt-3.5 leading-relaxed">
+            Dari kontraktor dan BUMN Karya sampai kampus teknik. Methodenya beda, standarnya sama: alat layak pakai, datang tepat waktu.
+          </p>
         </div>
-        <div class="rail flex gap-2 overflow-x-auto -mx-4 px-4 md:mx-0 md:px-0 md:flex-wrap">
-          {segments.map((s) => (
-            <span class="shrink-0 inline-flex items-center gap-1.5 rounded-pill bg-paper border border-border px-3 py-1.5 text-[12.5px] font-semibold text-ink-700">
-              <s.icon size={14} class="text-merah-600 shrink-0" /> {s.t}
-            </span>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-5">
+          {segments.map((s, i) => (
+            <div class="flex items-start gap-3 border-t-2 border-ink/85 pt-3.5">
+              <span class="num-outline text-[1.9rem] leading-none shrink-0">{String(i + 1).padStart(2, '0')}</span>
+              <div class="min-w-0">
+                <span class="inline-flex items-center gap-1.5 text-ink-700">
+                  <s.icon size={15} class="text-merah-600 shrink-0" />
+                  <span class="font-heading font-bold text-[13.5px] leading-snug">{s.t}</span>
+                </span>
+              </div>
+            </div>
           ))}
         </div>
       </div>
@@ -195,21 +207,21 @@ const segments = [
   <AreaHub />
 
   <!-- CTA BAND -->
-  <section class="py-10 md:py-12 bg-merah-700 text-white relative overflow-hidden" aria-labelledby="cta-title">
+  <section class="py-12 md:py-16 bg-merah-700 text-white relative overflow-hidden" aria-labelledby="cta-title">
     <Deco variant="diagonal" tone="white" class="absolute left-0 top-0 opacity-40" />
     <Deco variant="diagonal" tone="white" class="absolute right-0 bottom-0 opacity-40 scale-x-[-1] scale-y-[-1]" />
     <Deco variant="crosshair" tone="white" class="absolute right-8 top-6 opacity-40 hidden md:inline-flex" />
-    <div class="mx-auto max-w-6xl px-4 flex flex-col md:flex-row items-center justify-between gap-5 text-center md:text-left relative">
+    <div class="mx-auto max-w-6xl px-4 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left relative">
       <div>
-        <p class="font-mono text-[11px] uppercase tracking-widest text-kuning-300 mb-1.5">Langkah berikutnya</p>
-        <h2 id="cta-title" class="font-display font-extrabold text-xl md:text-2xl tracking-tight text-white">Rencanakan lab uji Anda bareng kami</h2>
-        <p class="text-merah-100 mt-1.5 text-[14px]">Kirim daftar metode uji — kami balas dengan usulan alat + estimasi biaya.</p>
+        <p class="eyebrow text-kuning-300 mb-2.5">Langkah berikutnya</p>
+        <h2 id="cta-title" class="display-2 text-2xl md:text-[2.4rem] text-white">Rencanakan lab uji Anda bareng kami</h2>
+        <p class="text-merah-100 mt-2 text-[14px] md:text-[15px]">Kirim daftar metode uji — kami balas dengan usulan alat + estimasi biaya.</p>
       </div>
       <div class="flex flex-wrap gap-2.5 justify-center shrink-0">
-        <a href={waLink('Halo, saya ingin konsultasi setup laboratorium uji.')} class="press inline-flex items-center gap-2 bg-white text-merah-700 font-extrabold rounded-pill px-6 py-3 hover:bg-kuning-400 hover:text-ink transition-colors text-[14px]">
+        <a href={waLink('Halo, saya ingin konsultasi setup laboratorium uji.')} class="press inline-flex items-center gap-2 bg-white text-merah-700 font-extrabold rounded-pill px-6 py-3.5 hover:bg-kuning-400 hover:text-ink transition-colors text-[14px]">
           <BadgeCheck size={17} /> Konsultasi via WhatsApp
         </a>
-        <a href="/kontak/" class="press inline-flex items-center gap-2 border-2 border-white/40 font-bold rounded-pill px-6 py-3 hover:border-white hover:bg-white/10 transition-colors text-[14px]">
+        <a href="/kontak/" class="press inline-flex items-center gap-2 border-2 border-white/40 font-bold rounded-pill px-6 py-3.5 hover:border-white hover:bg-white/10 transition-colors text-[14px]">
           <MapPin size={17} /> Lihat Lokasi & Agen
         </a>
       </div>

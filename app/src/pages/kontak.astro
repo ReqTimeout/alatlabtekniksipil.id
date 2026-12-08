@@ -3,7 +3,7 @@ import Layout from '../layouts/Base.astro';
 import { site, waLink } from '../data/site';
 import { localBusinessSchema, breadcrumbSchema } from '../lib/seo/schema';
 import ContactForm from '../components/islands/ContactForm.svelte';
-import { MapPin, Phone, Clock } from '@lucide/astro';
+import { Phone, Clock } from '@lucide/astro';
 import PageHero from '../components/layout/PageHero.astro';
 ---
 
@@ -24,14 +24,16 @@ import PageHero from '../components/layout/PageHero.astro';
 
   <div class="mx-auto max-w-6xl px-4 py-14 grid lg:grid-cols-5 gap-10">
     <div class="lg:col-span-2 space-y-6">
-      <div class="rounded-xl border border-border p-6">
-        <h2 class="font-heading font-bold text-lg mb-4 flex items-center gap-2"><MapPin size={18} class="text-merah-600" />Kantor Pusat</h2>
-        <p class="text-[14px] text-ink-700 leading-relaxed">{site.address.street}, {site.address.district},<br />{site.address.city}, {site.address.province} {site.address.zip}</p>
+      <div class="rounded-xl border border-border p-6 relative overflow-hidden">
+        <p class="eyebrow text-merah-600 mb-2.5">Kantor pusat</p>
+        <h2 class="display-2 text-xl">Alat Lab Teknik Sipil</h2>
+        <span class="title-rule"></span>
+        <p class="text-[14px] text-ink-700 leading-relaxed mt-4">{site.address.street}, {site.address.district},<br />{site.address.city}, {site.address.province} {site.address.zip}</p>
         <div class="mt-4 space-y-2 text-[14px]">
           {site.phone.map((p) => <a href={`tel:${p.replace(/\s/g, '')}`} class="flex items-center gap-2 font-semibold hover:text-merah-600"><Phone size={15} class="text-merah-600" />{p}</a>)}
           <p class="flex items-center gap-2 text-muted"><Clock size={15} />Senin–Jumat {site.hours.weekday} · Sabtu {site.hours.saturday}</p>
         </div>
-        <a href={waLink()} class="mt-4 flex items-center justify-center gap-2 press bg-wa text-white font-bold rounded-pill py-2.5 hover:bg-wa-dark transition-colors" data-wa-cta="kontak">Chat WhatsApp</a>
+        <a href={waLink()} class="mt-5 flex items-center justify-center gap-2 press bg-wa text-white font-bold rounded-pill py-2.5 hover:bg-wa-dark transition-colors" data-wa-cta="kontak">Chat WhatsApp</a>
       </div>
       <div class="rounded-xl border border-border overflow-hidden">
         <iframe title="Lokasi Kantor Pusat Alat Lab Teknik Sipil" src="https://www.google.com/maps?q=Jl.+Raya+Cimareme+No.140+Gadobangkong+Ngamprah+Bandung+Barat&output=embed" width="100%" height="260" style="border:0; display:block;" loading="lazy"></iframe>
@@ -40,15 +42,18 @@ import PageHero from '../components/layout/PageHero.astro';
 
     <div class="lg:col-span-3">
       <div class="rounded-xl border border-border p-6 md:p-8">
-        <h2 class="font-heading font-bold text-xl mb-1.5">Kirim Permintaan</h2>
-        <p class="text-[13px] text-muted mb-6">Isi form — pesan langsung tersusun otomatis ke WhatsApp kami.</p>
+        <p class="eyebrow text-merah-600 mb-2.5">Permintaan</p>
+        <h2 class="display-2 text-xl md:text-[1.7rem]">Kirim Permintaan</h2>
+        <span class="title-rule"></span>
+        <p class="text-[13px] text-muted mb-6 mt-3">Isi form — pesan langsung tersusun otomatis ke WhatsApp kami.</p>
         <ContactForm client:idle />
       </div>
       <div class="grid sm:grid-cols-3 gap-4 mt-6">
         {site.agents.map((a) => (
-          <a href={`/agen/${a.slug}/`} class="rounded-xl border border-border bg-paper p-4 hover:border-merah-600/40 transition-colors">
+          <a href={`/agen/${a.slug}/`} class="rounded-xl border border-border bg-paper p-4 hover:border-merah-600/40 transition-colors flex flex-col">
             <h3 class="font-heading font-bold text-[14px]">Agen {a.city}</h3>
-            <p class="text-[12px] text-muted mt-1">{a.phone}</p>
+            <p class="text-[12px] text-muted mt-1 flex-1">{a.address}</p>
+            <p class="text-[12.5px] font-semibold mt-2 text-ink-700">{a.phone}</p>
           </a>
         ))}
       </div>

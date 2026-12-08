@@ -4,6 +4,7 @@ import { site, waLink } from '../data/site';
 import { breadcrumbSchema } from '../lib/seo/schema';
 import { MapPin, Phone, Award, Target, Wrench, Users } from '@lucide/astro';
 import PageHero from '../components/layout/PageHero.astro';
+import Deco from '../components/ui/Deco.astro';
 
 const misi = [
   'Menjaga kualitas produk tetap tinggi sebelum sampai ke tangan Anda.',
@@ -36,42 +37,52 @@ const timeline = [
 
   <div class="mx-auto max-w-6xl px-4 py-14 grid lg:grid-cols-2 gap-12">
     <div>
-      <h2 class="font-heading font-bold text-2xl mb-4">Tentang Kami</h2>
-      <p class="text-ink-700 leading-relaxed">
+      <p class="eyebrow text-merah-600 mb-2.5">Tentang kami</p>
+      <h2 class="display-2 text-[1.7rem] md:text-[2.2rem]">Partner laboratorium sejak {site.since}</h2>
+      <span class="title-rule"></span>
+      <p class="text-ink-700 leading-relaxed mt-4">
         {site.legalName} merupakan penyedia berbagai alat laboratorium teknik di Kota Bandung. Alat uji tanah, beton, aspal hingga pertambangan kami sediakan.
         Berdiri sejak tahun {site.since}, kami dipercaya oleh ratusan klien dari seluruh penjuru Indonesia. Kami melayani pemesanan dan pengiriman ke wilayah mana pun
         tanpa kecuali — dengan segudang pengalaman yang kami miliki, kami siap menjadi partner terbaik laboratorium Anda.
       </p>
       <div class="grid grid-cols-3 gap-4 mt-8">
-        {[[String(new Date().getFullYear() - site.since) + '+', 'Tahun'], [site.stats.clients, 'Klien'], [site.stats.orders, 'Pesanan']].map(([v, l]) => (
-          <div class="rounded-lg border border-border bg-surface p-4 text-center">
-            <div class="font-display font-extrabold text-2xl text-merah-600">{v}</div>
-            <div class="text-[12px] text-muted mt-1">{l}</div>
+        {[[String(new Date().getFullYear() - site.since) + '+', 'Tahun'], [site.stats.clients, 'Klien'], [site.stats.orders, 'Pesanan']].map(([v, l], i) => (
+          <div class="border-t-2 border-ink pt-3">
+            <div class="num-outline text-[2.2rem]">{v}</div>
+            <div class="font-mono text-[10px] uppercase tracking-[0.16em] text-muted mt-1">0{i + 1} — {l}</div>
           </div>
         ))}
       </div>
     </div>
     <div class="space-y-8">
-      <div class="rounded-xl border border-border p-6">
+      <div class="rounded-xl border border-border p-6 relative overflow-hidden">
+        <span class="absolute right-4 top-3 num-outline text-[3rem]">01</span>
         <div class="flex items-center gap-2.5 mb-3"><Target size={20} class="text-merah-600" /><h2 class="font-heading font-bold text-xl">Visi</h2></div>
-        <p class="text-ink-700">Menjadi penyedia alat uji teknik sipil terbaik di Indonesia dan dikenal di dunia internasional.</p>
+        <p class="text-ink-700 relative">Menjadi penyedia alat uji teknik sipil terbaik di Indonesia dan dikenal di dunia internasional.</p>
       </div>
-      <div class="rounded-xl border border-border p-6">
+      <div class="rounded-xl border border-border p-6 relative overflow-hidden">
+        <span class="absolute right-4 top-3 num-outline text-[3rem]">02</span>
         <div class="flex items-center gap-2.5 mb-3"><Wrench size={20} class="text-merah-600" /><h2 class="font-heading font-bold text-xl">Misi</h2></div>
-        <ul class="space-y-2 text-ink-700 text-[15px]">
-          {misi.map((m) => <li class="flex gap-2.5"><span class="text-kuning-500 font-bold">›</span> {m}</li>)}
+        <ul class="space-y-2 text-ink-700 text-[15px] relative">
+          {misi.map((m) => <li class="flex gap-2.5"><span class="text-merah-600 font-bold">›</span> {m}</li>)}
         </ul>
       </div>
     </div>
   </div>
 
-  <section class="py-14 bg-surface section-bg-grid">
-    <div class="mx-auto max-w-6xl px-4">
-      <div class="flex items-center gap-2.5 mb-8"><Award size={22} class="text-merah-600" /><h2 class="font-heading font-bold text-2xl">Perjalanan Kami</h2></div>
-      <div class="grid md:grid-cols-4 gap-5">
-        {timeline.map(([y, t]) => (
-          <div class="reveal rounded-xl bg-paper border border-border p-5">
-            <div class="font-display font-extrabold text-2xl text-merah-600 mb-2">{y}</div>
+  <section class="py-14 bg-surface section-bg-grid relative overflow-hidden">
+    <Deco variant="ruler" tone="slate" class="absolute right-4 top-4 opacity-50 hidden md:inline-flex" />
+    <div class="mx-auto max-w-6xl px-4 relative">
+      <div class="flex items-center gap-2.5 mb-2.5"><Award size={22} class="text-merah-600" /><p class="eyebrow text-merah-600">Sejarah</p></div>
+      <h2 class="display-2 text-[1.7rem] md:text-[2.2rem]">Perjalanan Kami</h2>
+      <span class="title-rule"></span>
+      <div class="grid md:grid-cols-4 gap-5 mt-8">
+        {timeline.map(([y, t], i) => (
+          <div class="reveal relative border-t-2 border-ink pt-4">
+            <div class="flex items-start justify-between mb-2">
+              <div class="display-1 text-[1.9rem] text-merah-600">{y}</div>
+              <span class="num-outline text-[2rem]">{String(i + 1).padStart(2, '0')}</span>
+            </div>
             <p class="text-[13px] text-ink-700 leading-relaxed">{t}</p>
           </div>
         ))}
@@ -79,10 +90,13 @@ const timeline = [
     </div>
   </section>
 
-  <section class="py-14">
-    <div class="mx-auto max-w-6xl px-4">
-      <div class="flex items-center gap-2.5 mb-8"><Users size={22} class="text-merah-600" /><h2 class="font-heading font-bold text-2xl">Kantor Pusat &amp; Agen</h2></div>
-      <div class="grid md:grid-cols-4 gap-5">
+  <section class="py-14 relative overflow-hidden">
+    <Deco variant="stamp" tone="merah" label="Kantor" class="absolute right-6 top-6 hidden lg:inline-flex" />
+    <div class="mx-auto max-w-6xl px-4 relative">
+      <div class="flex items-center gap-2.5 mb-2.5"><Users size={22} class="text-merah-600" /><p class="eyebrow text-merah-600">Lokasi</p></div>
+      <h2 class="display-2 text-[1.7rem] md:text-[2.2rem]">Kantor Pusat &amp; Agen</h2>
+      <span class="title-rule"></span>
+      <div class="grid md:grid-cols-4 gap-5 mt-8">
         <div class="rounded-xl border-2 border-merah-600/30 bg-merah-50/50 p-5">
           <h3 class="font-heading font-bold mb-1.5">Pusat — Bandung Barat</h3>
           <p class="text-[13px] text-ink-700 flex gap-2"><MapPin size={15} class="shrink-0 text-merah-600 mt-0.5" />{site.address.street}, {site.address.district}, {site.address.city}</p>

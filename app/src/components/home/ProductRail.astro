@@ -29,7 +29,7 @@ const { id, title, subtitle, products, href, badge } = Astro.props;
         Lihat semua <ArrowRight size={15} />
       </a>
     </div>
-    <div class="rail flex gap-4 overflow-x-auto pb-2 -mx-4 px-4">
+    <div class="rail flex gap-4 overflow-x-auto pb-2 -mx-4 px-4" data-fade>
       {products.map((p) => (
         <div class="shrink-0 w-[190px] sm:w-[215px]">
           <ProductCard {p} />

@@ -24,7 +24,7 @@ const faqs = [
 
 <Layout title={title} description={desc} path={`/produk/${p.slug}/`} ogImage={p.image ?? '/og-image.jpg'} schema={[productSchema({ name: p.name, slug: p.slug, desc, image: p.image ? [new URL(p.image, site.domain).href] : [], category: cat?.name, code: p.code ?? undefined }), faqSchema(faqs), breadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Katalog', path: '/katalog/' }, ...(cat ? [{ name: cat.name, path: `/kategori/${cat.slug}/` }] : []), { name: p.name, path: `/produk/${p.slug}/` }])]}>
   <div class="mx-auto max-w-6xl px-4 py-6">
-    <nav class="flex items-center gap-1.5 text-[13px] text-muted mb-6" aria-label="Breadcrumb">
+    <nav class="flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.16em] text-muted mb-6" aria-label="Breadcrumb">
       <a href="/" class="hover:text-merah-600">Home</a><ChevronRight size={13} />
       <a href="/katalog/" class="hover:text-merah-600">Katalog</a>
       {cat && <><ChevronRight size={13} /><a href={`/kategori/${cat.slug}/`} class="hover:text-merah-600">{cat.name}</a></>}
@@ -44,30 +44,47 @@ const faqs = [
       </div>
 
       <div>
-        <h1 class="font-display font-extrabold text-3xl md:text-4xl tracking-tight">{p.name}</h1>
-        <p class="mt-2 text-[13px] font-semibold text-merah-600">{catName(p.category)}{p.code ? ` · Kode ${p.code}` : ''}</p>
+        <p class="eyebrow text-merah-600 mb-2.5">{catName(p.category)}</p>
+        <h1 class="display-1 text-[1.8rem] md:text-[2.6rem]">{p.name}</h1>
+        <span class="title-rule"></span>
+        <p class="mt-3 font-mono text-[10.5px] uppercase tracking-[0.16em] font-bold text-muted">{p.code ? `Kode produk ${p.code}` : 'Tanya konfigurasi & aksesoris via WhatsApp'}</p>
         {p.idDesc && <p class="mt-4 text-[15px] leading-relaxed text-ink-700">{p.idDesc}</p>}
         {p.purpose && <p class="mt-2 text-[13px] text-muted italic">Acuan metode: {p.purpose.replace(/\.\.?$/, '')}.</p>}
 
         {p.standards.length > 0 && (
           <div class="mt-5 flex flex-wrap gap-2" aria-label="Standar acuan">
-            {p.standards.map((s) => <span class="font-mono text-[12px] font-bold bg-teal-50 text-teal-700 border border-teal-100 rounded-pill px-3 py-1">{s}</span>)}
+            {p.standards.map((s) => <span class="font-mono text-[11.5px] font-bold bg-paper text-ink border border-ink/20 rounded-pill px-3 py-1">{s}</span>)}
           </div>
         )}
 
         <div class="mt-7 grid sm:grid-cols-2 gap-3">
-          <a href={waLink(`Halo, saya ingin tanya harga & ketersediaan ${p.name}${p.code ? ` (${p.code})` : ''}.`)} class="flex items-center justify-center gap-2 press bg-wa text-white font-bold rounded-pill px-5 py-3.5 shadow-wa hover:bg-wa-dark transition-colors" data-wa-cta="product">
+          <a href={waLink(`Halo, saya ingin tanya harga & ketersediaan ${p.name}${p.code ? ` (${p.code})` : ''}.`)} class="flex items-center justify-center gap-2 press bg-wa text-white font-bold rounded-pill px-4 py-3.5 shadow-wa hover:bg-wa-dark transition-colors text-[14.5px] whitespace-nowrap" data-wa-cta="product">
             <MessageCircle size={18} /> Tanya Harga via WhatsApp
           </a>
-          <a href="/katalog/" class="flex items-center justify-center gap-2 border-2 border-ink/15 font-bold rounded-pill px-5 py-3.5 hover:border-merah-600 hover:text-merah-600 transition-colors">
+          <a href="/katalog/" class="flex items-center justify-center gap-2 border-2 border-ink/15 font-bold rounded-pill px-4 py-3.5 hover:border-merah-600 hover:text-merah-600 transition-colors text-[14.5px] whitespace-nowrap">
             <FileText size={18} /> Lihat Katalog Lain
           </a>
         </div>
 
+        <ul class="mt-6 grid sm:grid-cols-3 gap-x-4 gap-y-2.5" aria-label="Keunggulan layanan">
+          {[
+            ['Standar ASTM · AASHTO', 'Unit dicek fungsi sebelum packing'],
+            ['Packing khusus alat lab', 'Aman dikirim ke seluruh Indonesia'],
+            ['Konsultasi teknik', 'Bebas Tanya harga & konfigurasi'],
+          ].map(([t, d]) => (
+            <li class="border-t border-border pt-2.5">
+              <span class="block font-heading font-bold text-[12.5px]">{t}</span>
+              <span class="block text-[12px] text-muted leading-snug mt-0.5">{d}</span>
+            </li>
+          ))}
+        </ul>
+
         {Object.keys(p.specs).length > 0 && (
-          <section class="mt-8">
-            <h2 class="font-heading font-bold text-lg mb-3">Spesifikasi</h2>
-            <table class="w-full text-[14px] border border-border rounded-lg overflow-hidden">
+          <section class="mt-9">
+            <p class="eyebrow text-merah-600 mb-2">Detail teknis</p>
+            <h2 class="display-2 text-xl md:text-[1.6rem]">Spesifikasi</h2>
+            <span class="title-rule"></span>
+            <table class="w-full text-[14px] border border-border rounded-lg overflow-hidden mt-4">
               <tbody>
                 {Object.entries(p.specs).map(([k, v]) => (
                   <tr class="border-b border-border last:border-0">
@@ -81,9 +98,11 @@ const faqs = [
         )}
 
         {p.components.length > 0 && (
-          <section class="mt-8">
-            <h2 class="font-heading font-bold text-lg mb-3">Kelengkapan Alat</h2>
-            <ul class="rounded-lg border border-border overflow-hidden divide-y divide-border">
+          <section class="mt-9">
+            <p class="eyebrow text-merah-600 mb-2">Isi paket</p>
+            <h2 class="display-2 text-xl md:text-[1.6rem]">Kelengkapan Alat</h2>
+            <span class="title-rule"></span>
+            <ul class="rounded-lg border border-border overflow-hidden divide-y divide-border mt-4">
               {p.components.map((c) => (
                 <li class="flex gap-3 px-4 py-3 text-[14px]">
                   <Check size={16} class="text-teal-600 shrink-0 mt-1" />
@@ -103,8 +122,10 @@ const faqs = [
 
     <!-- FAQ -->
     <section class="mt-14">
-      <h2 class="font-heading font-bold text-xl mb-4">Pertanyaan tentang {p.name}</h2>
-      <div class="grid md:grid-cols-2 gap-4">
+      <p class="eyebrow text-merah-600 mb-2">Pertanyaan umum</p>
+      <h2 class="display-2 text-xl md:text-[1.7rem]">Tanya lebih jauh tentang {p.name}</h2>
+      <span class="title-rule"></span>
+      <div class="grid md:grid-cols-2 gap-4 mt-5">
         {faqs.map((f) => (
           <details class="reveal rounded-lg border border-border bg-paper p-4" open={f === faqs[0]}>
             <summary class="font-semibold text-[14px] cursor-pointer select-none">{f.q}</summary>
@@ -116,8 +137,10 @@ const faqs = [
 
     {related.length > 0 && (
       <section class="mt-14">
-        <h2 class="font-heading font-bold text-xl mb-4">Alat Serupa — {catName(p.category)}</h2>
-        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <p class="eyebrow text-merah-600 mb-2">Lengkapi setup lab Anda</p>
+        <h2 class="display-2 text-xl md:text-[1.7rem]">Alat Serupa — {catName(p.category)}</h2>
+        <span class="title-rule"></span>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-5">
           {related.map((r) => (
             <a href={`/produk/${r.slug}/`} class="reveal group rounded-xl border border-border p-4 hover:border-merah-600/40 hover:shadow-md transition-all">
               {r.image && <img src={r.image} alt={r.name} width="300" height="300" loading="lazy" class="aspect-square w-full object-contain rounded-lg bg-surface mb-3" />}

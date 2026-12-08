@@ -1,7 +1,6 @@
 ---
 import { site } from '../../data/site';
 import { faqSchema } from '../../lib/seo/schema';
-import Squiggle from '../ui/Squiggle.astro';
 import Deco from '../ui/Deco.astro';
 
 const faqs = [
@@ -34,24 +33,22 @@ const faqs = [
 const jsonLd = JSON.stringify(faqSchema(faqs));
 ---
 
-<section class="py-14 md:py-16 relative" aria-labelledby="faq-title">
+<section class="py-14 md:py-20 relative" aria-labelledby="faq-title">
   <Deco variant="brackets" tone="slate" class="absolute left-3 top-8 opacity-50 hidden md:inline-flex" />
   <div class="mx-auto max-w-6xl px-4">
-    <div class="text-center max-w-xl mx-auto mb-8">
-      <p class="font-mono text-[11px] uppercase tracking-widest text-merah-600 mb-1.5 flex items-center justify-center gap-2">
-        <Deco variant="diagonal" tone="merah" /> Pertanyaan Umum <Deco variant="diagonal" tone="merah" class="scale-x-[-1]" />
-      </p>
-      <h2 id="faq-title" class="font-display font-extrabold text-2xl md:text-3xl tracking-tight">Jawaban jujur, tanpa basa-basi</h2>
-      <Squiggle class="text-merah-600 mx-auto mt-1.5" />
+    <div class="max-w-2xl mb-8 md:mb-10">
+      <p class="eyebrow text-merah-600 mb-3">Pertanyaan Umum</p>
+      <h2 id="faq-title" class="display-2 text-2xl md:text-[2.5rem]">Jawaban jujur, tanpa basa-basi</h2>
+      <span class="title-rule"></span>
     </div>
-    <div class="max-w-3xl mx-auto flex flex-col gap-2.5">
+    <div class="max-w-3xl border-t border-border">
       {faqs.map((f) => (
-        <details class="group bg-surface border border-border border-l-4 border-l-merah-600 rounded-xl overflow-hidden" name="home-faq">
-          <summary class="flex items-center justify-between gap-3 px-4 py-3.5 cursor-pointer list-none font-heading font-bold text-[14.5px] [&::-webkit-details-marker]:hidden">
+        <details class="group border-b border-border">
+          <summary class="flex items-center justify-between gap-3 py-4 cursor-pointer list-none font-heading font-bold text-[14.5px] md:text-[15.5px] [&::-webkit-details-marker]:hidden group-open:text-merah-700 transition-colors">
             <span>{f.q}</span>
-            <span class="shrink-0 w-6 h-6 rounded-full bg-merah-600 text-white inline-flex items-center justify-center text-[17px] leading-none font-normal transition-transform duration-200 group-open:rotate-45" aria-hidden="true">+</span>
+            <span class="shrink-0 w-6 h-6 rounded-full border border-ink/25 text-ink inline-flex items-center justify-center text-[16px] leading-none font-normal transition-transform duration-200 group-open:rotate-45 group-open:bg-merah-600 group-open:border-merah-600 group-open:text-white" aria-hidden="true">+</span>
           </summary>
-          <p class="px-4 pb-4 text-[13.5px] leading-relaxed text-muted m-0">{f.a}</p>
+          <p class="pb-5 pr-8 text-[13.5px] md:text-[14px] leading-relaxed text-muted m-0">{f.a}</p>
         </details>
       ))}
     </div>
