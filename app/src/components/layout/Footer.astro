@@ -2,7 +2,6 @@
 import { site } from '../../data/site';
 import { waLink } from '../../data/site';
 import categories from '../../data/categories.json';
-import Logo from './Logo.astro';
 import { MapPin, Phone, MessageCircle, Clock, ArrowUpRight } from '@lucide/astro';
 
 const kantor = {
@@ -43,8 +42,14 @@ const quickLinks = [
   <!-- Utama: brand + kategori + hubungi + tautan -->
   <div class="mx-auto max-w-6xl px-4 pt-8 pb-7 grid grid-cols-2 gap-x-4 gap-y-7 md:gap-8 md:grid-cols-4">
     <div class="col-span-2 md:col-span-1">
-      <Logo tone="dark" size="sm" class="mb-3" />
-      <p class="text-[12.5px] md:text-[13px] leading-relaxed text-slate-400">Sejak {site.since} kami memasok alat uji tanah, aspal, beton, semen &amp; pertambangan ke laboratorium di seluruh Indonesia — dicek dulu di workshop Bandung Barat sebelum dikirim.</p>
+      <div class="flex items-center gap-2.5 mb-3">
+        <img src="/emblem.png" alt="Emblem PT. Mekanika Micasa Mesin" width="253" height="253" class="logo-mark h-11 w-11 shrink-0" />
+        <span class="leading-tight">
+          <span class="block font-heading font-extrabold text-[13.5px] text-white leading-tight">PT. Mekanika Micasa Mesin</span>
+          <span class="block text-[10.5px] text-slate-400 mt-0.5">Alat Lab Teknik Sipil</span>
+        </span>
+      </div>
+      <p class="text-[12.5px] md:text-[13px] leading-relaxed text-slate-400">Sejak {site.since}, PT. Mekanika Micasa Mesin memasok alat uji tanah, aspal, beton, semen &amp; pertambangan ke laboratorium di seluruh Indonesia — dicek dulu di workshop Bandung Barat sebelum dikirim.</p>
       <div class="mt-3 inline-flex items-center gap-1.5 rounded-pill border border-kuning-400/40 bg-kuning-400/10 px-2.5 py-1 font-mono text-[10px] font-bold uppercase tracking-widest text-kuning-400">
         Berdiri sejak {site.since}
       </div>

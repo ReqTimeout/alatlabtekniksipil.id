@@ -1,0 +1,81 @@
+---
+import { site, waLink } from '../../data/site';
+import { products } from '../../lib/products';
+import { ArrowRight, Building, PackageCheck, Users, MapPin, Headset } from '@lucide/astro';
+import Deco from '../ui/Deco.astro';
+
+const angka = [
+  [Building, String(new Date().getFullYear() - site.since) + '+', 'Tahun antivitas', 'Berdiri 1991 di Bandung'],
+  [PackageCheck, String(products.length), 'Alat uji siap kirim', 'Terstandar ASTM · AASHTO · SNI'],
+  [Users, site.stats.clients, 'Klien terlayani', 'Kontaktor, kampus, QA/QC lab'],
+  [MapPin, String(site.agents.length), 'Agen resmi', 'Malang, Cianjur, Jawa Timur'],
+];
+---
+
+<section class="py-11 md:py-16 bg-cream border-y border-border relative overflow-hidden" aria-labelledby="about-title">
+  <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+    <span class="orb orb-a !w-[300px] !h-[300px] -top-24 -left-16"></span>
+    <span class="orb orb-b !w-[220px] !h-[220px] bottom-[-80px] right-[-40px]"></span>
+  </div>
+  <Deco variant="stamp" tone="merah" label="M3M" class="absolute right-6 top-6 hidden lg:inline-flex" />
+  <Deco variant="brackets" tone="slate" class="absolute left-3 top-8 opacity-40 hidden md:inline-flex" />
+
+  <div class="mx-auto max-w-6xl px-4 relative">
+    <div class="grid lg:grid-cols-[minmax(0,1fr)_23rem] gap-8 lg:gap-12 items-center">
+      {/* TEKS */}
+      <div>
+        <p class="eyebrow text-merah-600 mb-3">Sekilas Perusahaan</p>
+        <h2 id="about-title" class="display-2 text-[1.6rem] md:text-[2.4rem]">PT. Mekanika Micasa Mesin</h2>
+        <span class="title-rule"></span>
+        <p class="text-[13.5px] md:text-[15px] text-ink-700 leading-relaxed mt-4 max-w-2xl">
+          PT. Mekanika Micasa Mesin adalah supplier alat uji teknik sipil di Indonesia. Dari workshop dan gudang kami di
+          Kabupaten Bandung Barat, kami menyiapkan alat uji tanah, agregat, aspal, beton, semen, hingga pertambangan —
+          semuanya mengacu standar ASTM, AASHTO, atau SNI sesuai metode uji yang dipakai di proyek Anda.
+        </p>
+        <p class="text-[13.5px] md:text-[15px] text-ink-700 leading-relaxed mt-3 max-w-2xl">
+          Berdiri sejak {site.since}, kami melayani laboratorium, kontraktor, konsultan pengawas, industri beton,
+          dan kampus dari Sabang sampai Merauke. <strong class="font-heading">Alat Lab Teknik Sipil</strong> adalah merek
+          dagang kami untuk rangkaian alat uji laboratorium teknik tersebut.
+        </p>
+
+        <div class="mt-6 flex flex-wrap gap-2.5">
+          <a
+            href="/profil/"
+            class="press shine-host inline-flex items-center gap-2 bg-ink text-white font-bold rounded-pill px-5 py-3 hover:bg-merah-700 transition-colors text-[13.5px]"
+          >
+            <span class="shine" aria-hidden="true"></span>
+            Baca profil lengkap <ArrowRight size={15} />
+          </a>
+          <a
+            href={waLink('Halo, saya ingin konsultasi alat uji untuk laboratorium saya.')}
+            class="press inline-flex items-center gap-2 border-2 border-ink/15 font-bold rounded-pill px-5 py-3 hover:border-merah-600 hover:text-merah-600 transition-colors text-[13.5px]"
+            data-wa-cta="about-brief"
+          >
+            <Headset size={15} /> Konsultasi tim
+          </a>
+        </div>
+      </div>
+
+      {/* KARTU: emblem + angka */}
+      <div class="grid grid-cols-2 gap-3">
+        <div class="col-span-2 rounded-xl border border-border bg-paper p-5 flex items-center gap-4">
+          <img src="/emblem.png" alt="Emblem PT. Mekanika Micasa Mesin" width="253" height="253" class="h-14 w-14 shrink-0" loading="lazy" />
+          <div class="min-w-0">
+            <p class="font-heading font-extrabold text-[15px] text-ink leading-tight">PT. Mekanika Micasa Mesin</p>
+            <p class="text-[11.5px] text-muted mt-1 leading-snug">Alat Lab Teknik Sipil — merek dagang kami. Workshop &amp; gudang di {site.address.city}.</p>
+          </div>
+        </div>
+        {angka.map(([Icon, v, l, sub]) => (
+          <div class="rounded-xl border border-border bg-paper p-4">
+            <div class="flex items-center justify-between">
+              <Icon size={17} class="text-merah-600 icon-pop" />
+              <span class="num-outline text-[1.8rem] leading-none">{v}</span>
+            </div>
+            <p class="font-heading font-bold text-[12.5px] mt-2 leading-tight">{l}</p>
+            <p class="text-[11px] text-muted mt-0.5 leading-snug">{sub}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>

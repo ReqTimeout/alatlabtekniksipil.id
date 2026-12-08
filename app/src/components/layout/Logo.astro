@@ -2,10 +2,11 @@
 interface Props {
   tone?: 'light' | 'dark';
   size?: 'sm' | 'md';
+  showLegal?: boolean;
   class?: string;
 }
 
-const { tone = 'light', size = 'md', class: cls = '' } = Astro.props;
+const { tone = 'light', size = 'md', showLegal = false, class: cls = '' } = Astro.props;
 /* Logo resmi PT. Mekanika Micasa Mesin (dari alatujiteknik.com):
    lstb.png = versi warna untuk latar terang, lft-1.png = versi putih untuk latar gelap. */
 const mark = tone === 'dark' ? '/lft-1.png' : '/lstb.png';
@@ -26,5 +27,6 @@ const title = size === 'sm' ? 'text-[13.5px]' : 'text-[15px] md:text-base';
   />
   <span class="leading-tight">
     <span class={`block font-heading font-extrabold tracking-tight ${title} ${tone === 'dark' ? 'text-white' : 'text-ink'}`}>Alat Lab <span class={tone === 'dark' ? 'text-kuning-400' : 'text-merah-600'}>Teknik Sipil</span></span>
+    {showLegal && <span class={`block text-[10px] md:text-[10.5px] leading-tight mt-0.5 ${tone === 'dark' ? 'text-slate-400' : 'text-muted'}`}>PT. Mekanika Micasa Mesin</span>}
   </span>
 </span>
