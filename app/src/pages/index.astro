@@ -94,7 +94,7 @@ const segments = [
   </div>
 
   <!-- KEUNGGULAN -->
-  <section class="py-14 md:py-20 bg-cream relative overflow-hidden" aria-labelledby="keunggulan-title">
+  <section class="py-10 md:py-20 bg-cream relative overflow-hidden" aria-labelledby="keunggulan-title">
     <Deco variant="brackets" tone="merah" class="absolute left-3 top-6 opacity-40" />
     <Deco variant="brackets" tone="merah" class="absolute right-3 bottom-6 opacity-40 rotate-180" />
     <div class="mx-auto max-w-6xl px-4 relative">
@@ -104,15 +104,15 @@ const segments = [
         <span class="title-rule"></span>
         <p class="text-ink-700 text-[13.5px] md:text-[15px] mt-4">35+ tahun menemani laboratorium uji dari Sabang sampai Merauke.</p>
       </div>
-      <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-x-7 gap-y-9">
+      <div class="grid grid-cols-2 gap-x-4 gap-y-6 md:grid-cols-4 md:gap-x-7 md:gap-y-9">
         {advantages.map(([Icon, title, desc], i) => (
           <div class="reveal border-t-2 border-ink pt-4" style={`transition-delay:${i * 70}ms`}>
             <div class="flex items-start justify-between">
               <Icon size={22} class="text-merah-600" />
               <span class="num-outline text-[2.6rem]">{String(i + 1).padStart(2, '0')}</span>
             </div>
-            <h3 class="font-heading font-bold text-[15px] mt-3 mb-1.5">{title}</h3>
-            <p class="text-[12.5px] text-ink-700 leading-relaxed">{desc}</p>
+            <h3 class="font-heading font-bold text-[13.5px] md:text-[15px] mt-2.5 md:mt-3 mb-1.5 leading-snug">{title}</h3>
+            <p class="text-[11.5px] md:text-[12.5px] text-ink-700 leading-relaxed">{desc}</p>
           </div>
         ))}
       </div>
@@ -152,7 +152,7 @@ const segments = [
   <OrderSteps />
 
   <!-- CATATAN TIM (human touch) -->
-  <section class="py-12 md:py-16 bg-paper relative">
+  <section class="py-9 md:py-16 bg-paper relative">
     <div class="mx-auto max-w-6xl px-4">
       <div class="reveal relative rounded-2xl border border-kuning-500/30 hand-note p-5 md:p-8 overflow-hidden">
         <span class="absolute -top-1 left-8 h-5 w-24 bg-kuning-400/70 rotate-[-2deg] rounded-[2px] shadow-sm" aria-hidden="true"></span>
@@ -173,7 +173,7 @@ const segments = [
   </section>
 
   <!-- SEGMEN KLIEN (grid editorial) -->
-  <section class="py-12 md:py-16 bg-cream border-y border-border relative overflow-hidden" aria-labelledby="segmen-title">
+  <section class="py-9 md:py-16 bg-cream border-y border-border relative overflow-hidden" aria-labelledby="segmen-title">
     <Deco variant="wave" tone="merah" class="absolute -right-4 top-3 opacity-30 hidden md:inline-flex" />
     <Deco variant="crosshair" tone="slate" class="absolute left-2 bottom-2 opacity-40 hidden lg:inline-flex" />
     <div class="mx-auto max-w-6xl px-4 relative">
@@ -187,7 +187,7 @@ const segments = [
           </p>
         </div>
 
-        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-5">
+        <div class="grid grid-cols-2 gap-x-4 gap-y-4 lg:grid-cols-3 lg:gap-x-6 lg:gap-y-5">
           {segments.map((s, i) => (
             <div class="flex items-start gap-3 border-t-2 border-ink/85 pt-3.5">
               <span class="num-outline text-[1.9rem] leading-none shrink-0">{String(i + 1).padStart(2, '0')}</span>
@@ -211,7 +211,7 @@ const segments = [
   <AreaHub />
 
   <!-- CTA BAND -->
-  <section class="py-12 md:py-16 bg-merah-700 text-white relative overflow-hidden" aria-labelledby="cta-title">
+  <section class="py-9 md:py-16 bg-merah-700 text-white relative overflow-hidden" aria-labelledby="cta-title">
     <Deco variant="diagonal" tone="white" class="absolute left-0 top-0 opacity-40" />
     <Deco variant="diagonal" tone="white" class="absolute right-0 bottom-0 opacity-40 scale-x-[-1] scale-y-[-1]" />
     <Deco variant="crosshair" tone="white" class="absolute right-8 top-6 opacity-40 hidden md:inline-flex" />

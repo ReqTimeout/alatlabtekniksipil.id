@@ -41,10 +41,10 @@ const quickLinks = [
   <div class="hazard-stripe"></div>
 
   <!-- Utama: brand + kategori + hubungi + tautan -->
-  <div class="mx-auto max-w-6xl px-4 pt-10 pb-8 grid gap-8 md:grid-cols-4">
-    <div>
+  <div class="mx-auto max-w-6xl px-4 pt-8 pb-7 grid grid-cols-2 gap-x-4 gap-y-7 md:gap-8 md:grid-cols-4">
+    <div class="col-span-2 md:col-span-1">
       <Logo tone="dark" size="sm" class="mb-3" />
-      <p class="text-[13px] leading-relaxed text-slate-400">Sejak {site.since} kami memasok alat uji tanah, aspal, beton, semen &amp; pertambangan ke laboratorium di seluruh Indonesia — dicek dulu di workshop Bandung Barat sebelum dikirim.</p>
+      <p class="text-[12.5px] md:text-[13px] leading-relaxed text-slate-400">Sejak {site.since} kami memasok alat uji tanah, aspal, beton, semen &amp; pertambangan ke laboratorium di seluruh Indonesia — dicek dulu di workshop Bandung Barat sebelum dikirim.</p>
       <div class="mt-3 inline-flex items-center gap-1.5 rounded-pill border border-kuning-400/40 bg-kuning-400/10 px-2.5 py-1 font-mono text-[10px] font-bold uppercase tracking-widest text-kuning-400">
         Berdiri sejak {site.since}
       </div>
@@ -76,9 +76,9 @@ const quickLinks = [
         </li>
       </ul>
     </div>
-    <div>
+    <div class="col-span-2 md:col-span-1">
       <h3 class="text-white font-heading font-bold text-sm mb-3">Tautan Cepat</h3>
-      <ul class="space-y-1.5 text-[13px]">
+      <ul class="grid grid-cols-2 gap-x-3 gap-y-1.5 text-[13px] md:block md:space-y-1.5">
         {quickLinks.map(([label, href]) => (
           <li><a class="inline-flex items-center gap-1 hover:text-kuning-400 link-underline" href={href}>{label}<ArrowUpRight size={12} class="opacity-50" /></a></li>
         ))}
@@ -88,13 +88,13 @@ const quickLinks = [
 
   <!-- Blok Kantor & Agen: alamat + telepon lengkap tiap lokasi -->
   <div class="border-t border-white/10 bg-white/[0.025]">
-    <div class="mx-auto max-w-6xl px-4 py-8">
+    <div class="mx-auto max-w-6xl px-4 py-6 md:py-8">
       <div class="flex items-center gap-2.5 mb-4">
         <MapPin size={16} class="text-kuning-400" />
         <h3 class="text-white font-heading font-bold text-sm tracking-wide">Kantor &amp; Agen Kami</h3>
         <span class="text-[11px] text-slate-500 font-mono uppercase tracking-widest hidden sm:inline">— melayani langsung di 4 kota</span>
       </div>
-      <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="grid grid-cols-2 gap-3 lg:grid-cols-4">
         {offices.map((o) => (
           <div class={`rounded-xl border p-4 ${o.primary ? 'border-kuning-400/35 bg-kuning-400/[0.06]' : 'border-white/10 bg-white/[0.03]'}`}>
             <div class="flex items-center justify-between gap-2 mb-1.5">
@@ -109,7 +109,7 @@ const quickLinks = [
                 </a>
               ))}
             </div>
-            <p class="text-[12.5px] leading-relaxed text-slate-400">{o.address}</p>
+            <p class="text-[11.5px] md:text-[12.5px] leading-relaxed text-slate-400">{o.address}</p>
             {o.wa && (
               <a href={`https://wa.me/${o.wa}`} target="_blank" rel="noopener noreferrer" class="mt-2.5 inline-flex items-center gap-1.5 rounded-pill border border-wa/40 px-2.5 py-1 text-[11.5px] font-bold text-wa hover:bg-wa hover:text-white transition-colors" data-wa-cta={`footer-${o.name}`}>
                 <MessageCircle size={12} /> Chat agen

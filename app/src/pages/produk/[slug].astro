@@ -53,7 +53,7 @@ const faqs = [
         {p.useCases.length > 0 && (
           <div class="mt-5">
             <p class="eyebrow text-merah-600 mb-2">Cocok untuk</p>
-            <ul class="grid sm:grid-cols-3 gap-2.5">
+            <ul class="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-2.5">
               {p.useCases.map((u) => (
                 <li class="flex items-start gap-2 rounded-lg border border-border bg-surface px-3 py-2.5 text-[12.5px] leading-snug text-ink-700">
                   <Check size={14} class="text-teal-600 shrink-0 mt-0.5" />
@@ -95,7 +95,7 @@ const faqs = [
         </ul>
 
         {Object.keys(p.specs).length > 0 && (
-          <section class="mt-9">
+          <section class="mt-7 md:mt-9">
             <p class="eyebrow text-merah-600 mb-2">Detail teknis</p>
             <h2 class="display-2 text-xl md:text-[1.6rem]">Spesifikasi</h2>
             <span class="title-rule"></span>
@@ -113,7 +113,7 @@ const faqs = [
         )}
 
         {p.components.length > 0 && (
-          <section class="mt-9">
+          <section class="mt-7 md:mt-9">
             <p class="eyebrow text-merah-600 mb-2">Isi paket</p>
             <h2 class="display-2 text-xl md:text-[1.6rem]">Kelengkapan Alat</h2>
             <span class="title-rule"></span>
@@ -136,7 +136,7 @@ const faqs = [
     </div>
 
     <!-- FAQ -->
-    <section class="mt-14">
+    <section class="mt-10 md:mt-14">
       <p class="eyebrow text-merah-600 mb-2">Pertanyaan umum</p>
       <h2 class="display-2 text-xl md:text-[1.7rem]">Tanya lebih jauh tentang {p.name}</h2>
       <span class="title-rule"></span>
@@ -151,11 +151,11 @@ const faqs = [
     </section>
 
     {related.length > 0 && (
-      <section class="mt-14">
+      <section class="mt-10 md:mt-14">
         <p class="eyebrow text-merah-600 mb-2">Lengkapi setup lab Anda</p>
         <h2 class="display-2 text-xl md:text-[1.7rem]">Alat Serupa — {catName(p.category)}</h2>
         <span class="title-rule"></span>
-        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-5">
+        <div class="grid grid-cols-2 gap-3 mt-4 lg:grid-cols-4 lg:gap-4">
           {related.map((r) => (
             <a href={`/produk/${r.slug}/`} class="reveal group rounded-xl border border-border p-4 hover:border-merah-600/40 hover:shadow-md transition-all">
               {r.image && <img src={r.image} alt={r.name} width="300" height="300" loading="lazy" class="aspect-square w-full object-contain rounded-lg bg-surface mb-3" />}

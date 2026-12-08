@@ -84,7 +84,7 @@ const heroFoto: Record<string, string> = {
 
   <!-- COPY LOKAL -->
   <section class="bg-cream border-b border-border">
-    <div class="mx-auto max-w-6xl px-4 py-9 md:py-12 grid lg:grid-cols-[minmax(0,1fr)_21rem] gap-7 lg:gap-12 items-start">
+    <div class="mx-auto max-w-6xl px-4 py-9 md:py-9 grid lg:grid-cols-[minmax(0,1fr)_21rem] gap-7 lg:gap-12 items-start">
       <div>
         <h2 class="display-2 text-[1.4rem] md:text-[1.85rem]">{lok.head}</h2>
         <span class="title-rule"></span>
@@ -101,7 +101,7 @@ const heroFoto: Record<string, string> = {
     </div>
   </section>
 
-  <div class="mx-auto max-w-6xl px-4 py-14 grid md:grid-cols-2 gap-8">
+  <div class="mx-auto max-w-6xl px-4 py-11 grid md:grid-cols-2 gap-8">
     <div class="rounded-xl border border-border p-6 space-y-4">
       <h2 class="font-heading font-bold text-xl flex items-center gap-2"><MapPin size={19} class="text-merah-600" />Alamat Agen {a.city}</h2>
       <p class="text-ink-700 leading-relaxed">{a.address}</p>
@@ -123,14 +123,14 @@ const heroFoto: Record<string, string> = {
   </div>
 
   <!-- FAQ -->
-  <section class="py-12 md:py-14 bg-surface border-t border-border">
+  <section class="py-9 md:py-11 bg-surface border-t border-border">
     <div class="mx-auto max-w-6xl px-4">
       <div class="max-w-2xl mb-7">
         <p class="eyebrow text-merah-600 mb-2.5">Pertanyaan umum</p>
         <h2 class="display-2 text-[1.5rem] md:text-[2rem]">Soal agen {a.city}</h2>
         <span class="title-rule"></span>
       </div>
-      <div class="grid md:grid-cols-3 gap-4">
+      <div class="grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-4">
         {faqs.map((f, i) => (
           <details class="reveal rounded-lg border border-border bg-paper p-4" open={i === 0}>
             <summary class="font-semibold text-[13.5px] cursor-pointer select-none">{f.q}</summary>

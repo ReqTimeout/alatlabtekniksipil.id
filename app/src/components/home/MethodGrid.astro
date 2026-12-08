@@ -48,7 +48,7 @@ const metode = [
 const catName = (id: string) => categories.find((c) => c.id === id)?.name ?? 'Alat Uji';
 ---
 
-<section class="py-14 md:py-20 bg-paper relative overflow-hidden" aria-labelledby="metode-title">
+<section class="py-10 md:py-20 bg-paper relative overflow-hidden" aria-labelledby="metode-title">
   <Deco variant="crosshair" tone="merah" class="absolute left-4 top-6 opacity-40 hidden lg:inline-flex" />
   <Deco variant="wave" tone="slate" class="absolute right-3 bottom-4 opacity-40 hidden md:inline-flex" />
 
@@ -63,13 +63,13 @@ const catName = (id: string) => categories.find((c) => c.id === id)?.name ?? 'Al
       </p>
     </div>
 
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-7">
+    <div class="grid grid-cols-2 gap-x-3.5 gap-y-5 md:gap-x-6 lg:grid-cols-3 lg:gap-y-7">
       {metode.map((m, i) => (
         <a href={`/kategori/${m.slug}/`} class="reveal group flex flex-col border-t-2 border-ink pt-4 hover:border-merah-600 transition-colors" style={`transition-delay:${i * 60}ms`}>
-          <span class="font-mono text-[10px] uppercase tracking-[0.18em] text-muted">{catName(m.cat)}</span>
-          <h3 class="font-heading font-bold text-[15.5px] mt-1.5 group-hover:text-merah-700 transition-colors">{m.t}</h3>
-          <p class="text-[12.5px] text-ink-700 leading-relaxed mt-1.5">{m.d}</p>
-          <span class="inline-flex items-center gap-1.5 mt-3 font-mono text-[10.5px] font-bold uppercase tracking-wider text-merah-600">
+          <span class="font-mono text-[9px] md:text-[10px] uppercase tracking-[0.16em] text-muted">{catName(m.cat)}</span>
+          <h3 class="font-heading font-bold text-[13px] md:text-[15.5px] mt-1.5 group-hover:text-merah-700 transition-colors leading-snug">{m.t}</h3>
+          <p class="text-[11.5px] md:text-[12.5px] text-ink-700 leading-relaxed mt-1.5 line-clamp-3">{m.d}</p>
+          <span class="inline-flex items-center gap-1.5 mt-2.5 font-mono text-[9.5px] md:text-[10.5px] font-bold uppercase tracking-wider text-merah-600">
             Lihat paket <ArrowRight size={13} class="transition-transform group-hover:translate-x-1" />
           </span>
         </a>

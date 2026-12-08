@@ -34,7 +34,7 @@ const benefits = [
 
   <!-- COPY SEO -->
   <section class="bg-cream border-b border-border">
-    <div class="mx-auto max-w-6xl px-4 py-9 md:py-12 grid lg:grid-cols-[minmax(0,1fr)_21rem] gap-7 lg:gap-12 items-start">
+    <div class="mx-auto max-w-6xl px-4 py-9 md:py-9 grid lg:grid-cols-[minmax(0,1fr)_21rem] gap-7 lg:gap-12 items-start">
       <div>
         <h2 class="display-2 text-[1.4rem] md:text-[1.9rem]">Agen alat uji laboratorium di Malang, Cianjur, dan Jawa Timur</h2>
         <span class="title-rule"></span>
@@ -57,12 +57,12 @@ const benefits = [
   </section>
 
   <!-- DAFTAR AGEN -->
-  <section class="py-14">
+  <section class="py-11">
     <div class="mx-auto max-w-6xl px-4">
       <div class="flex items-center gap-2.5 mb-2.5"><MapPin size={21} class="text-merah-600" /><p class="eyebrow text-merah-600">Kontak Lokal</p></div>
       <h2 class="display-2 text-[1.7rem] md:text-[2.2rem]">Alamat & Nomor Agen</h2>
       <span class="title-rule"></span>
-      <div class="grid md:grid-cols-3 gap-6 mt-8">
+      <div class="grid grid-cols-2 gap-3 mt-7 md:grid-cols-3 md:gap-6">
         {site.agents.map((a) => (
           <a href={`/agen/${a.slug}/`} class="reveal group rounded-xl border border-border bg-paper p-6 hover:border-merah-600/40 hover:shadow-lg transition-all">
             <h3 class="font-heading font-bold text-xl group-hover:text-merah-700">Agen {a.city}</h3>
@@ -79,7 +79,7 @@ const benefits = [
   </section>
 
   <!-- KEUNGGULAN AGEN -->
-  <section class="py-14 bg-surface border-y border-border relative overflow-hidden" aria-labelledby="agen-adv-title">
+  <section class="py-11 bg-surface border-y border-border relative overflow-hidden" aria-labelledby="agen-adv-title">
     <Deco variant="brackets" tone="merah" class="absolute left-3 top-6 opacity-40" />
     <div class="mx-auto max-w-6xl px-4 relative">
       <div class="max-w-2xl mb-9">
@@ -87,7 +87,7 @@ const benefits = [
         <h2 id="agen-adv-title" class="display-2 text-[1.7rem] md:text-[2.3rem]">Lebih dekat, tetap Standar</h2>
         <span class="title-rule"></span>
       </div>
-      <div class="grid sm:grid-cols-3 gap-x-7 gap-y-8">
+      <div class="grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-3 sm:gap-x-7 sm:gap-y-8">
         {Advantage.map(([Icon, t, d], i) => (
           <div class="reveal border-t-2 border-ink pt-4" style={`transition-delay:${i * 70}ms`}>
             <div class="flex items-start justify-between">
@@ -103,7 +103,7 @@ const benefits = [
   </section>
 
   <!-- CTA -->
-  <section class="py-12 md:py-14 bg-merah-700 text-white relative overflow-hidden">
+  <section class="py-9 md:py-11 bg-merah-700 text-white relative overflow-hidden">
     <Deco variant="diagonal" tone="white" class="absolute left-0 top-0 opacity-40" />
     <Deco variant="crosshair" tone="white" class="absolute right-8 top-6 opacity-40 hidden md:inline-flex" />
     <div class="mx-auto max-w-6xl px-4 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left relative">
