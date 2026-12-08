@@ -6,7 +6,8 @@
   const waFallback = waLink('Halo, saya mencari alat yang tidak ada di katalog:');
 
   interface P { slug: string; name: string; code: string | null; category: string | null; standards: string[]; image: string | null; idTag?: string }
-  let { products = [], categories = [] }: { products: P[]; categories: { slug: string; id: string; name: string }[] } = $props();
+  interface C { id: string; name: string; slug: string; gallery?: boolean }
+  let { products = [], categories = [] }: { products: P[]; categories: { slug: string; id: string; name: string; gallery?: boolean }[] } = $props();
 
   let query = $state('');
   let activeCat = $state<string | null>(null);
@@ -63,7 +64,11 @@
     <div class="rail flex gap-2 mt-2.5 overflow-x-auto" role="group" aria-label="Filter kategori" data-fade>
       <button class="shrink-0 rounded-pill px-3.5 py-1.5 text-[12.5px] font-bold border transition-colors {activeCat === null ? 'bg-ink text-white border-ink' : 'bg-paper text-ink-700 border-border hover:border-ink'}" onclick={() => (activeCat = null)}>Semua</button>
       {#each categories as c}
-        <button class="shrink-0 rounded-pill px-3.5 py-1.5 text-[12.5px] font-bold border transition-colors {activeCat === c.id ? 'bg-ink text-white border-ink' : 'bg-paper text-ink-700 border-border hover:border-ink'}" onclick={() => (activeCat = activeCat === c.id ? null : c.id)}>{c.name}</button>
+        {#if c.gallery}
+          <a href={`/kategori/${c.slug}/`} class="shrink-0 rounded-pill px-3.5 py-1.5 text-[12.5px] font-bold border bg-paper text-ink-700 border-border hover:border-ink transition-colors">{c.name}</a>
+        {:else}
+          <button class="shrink-0 rounded-pill px-3.5 py-1.5 text-[12.5px] font-bold border transition-colors {activeCat === c.id ? 'bg-ink text-white border-ink' : 'bg-paper text-ink-700 border-border hover:border-ink'}" onclick={() => (activeCat = activeCat === c.id ? null : c.id)}>{c.name}</button>
+        {/if}
       {/each}
     </div>
   </div>

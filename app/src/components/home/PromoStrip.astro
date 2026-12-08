@@ -4,6 +4,7 @@ import { ArrowRight } from '@lucide/astro';
 import Deco from '../ui/Deco.astro';
 
 const foto: Record<string, string> = {
+  pertambangan: '/images/pertambangan/pertambangan-1-600.webp',
   tanah: '/images/kategori/k-tanah.webp',
   aspal: '/images/kategori/k-aspal.webp',
   beton: '/images/kategori/k-beton.webp',
@@ -12,7 +13,12 @@ const foto: Record<string, string> = {
 
 const tiles = categories.map((c) => {
   const items = byCategory(c.id);
-  return { ...c, count: items.length, img: foto[c.slug] ?? items.find((p) => p.image)?.image ?? null };
+  return {
+    ...c,
+    count: items.length,
+    isGallery: !!c.gallery,
+    img: foto[c.slug] ?? items.find((p) => p.image)?.image ?? null,
+  };
 });
 ---
 
@@ -30,7 +36,7 @@ const tiles = categories.map((c) => {
     </div>
 
     <!-- Rail foto kategori: mobile swipe, desktop grid -->
-    <div class="rail flex gap-2.5 overflow-x-auto pb-2 -mx-4 px-4 sm:grid sm:grid-cols-4 sm:gap-3 sm:mx-0 sm:px-0 md:grid-cols-7 sm:overflow-visible" data-fade>
+    <div class="rail flex gap-2.5 overflow-x-auto pb-2 -mx-4 px-4 sm:grid sm:grid-cols-4 sm:gap-3 sm:mx-0 sm:px-0 xl:grid-cols-8 sm:overflow-visible" data-fade>
       {tiles.map((t) => (
         <a href={`/kategori/${t.slug}/`} class="lift group relative shrink-0 w-[124px] sm:w-auto rounded-lg overflow-hidden bg-paper border border-border hover:border-ink transition-all">
           <div class="aspect-square overflow-hidden bg-surface-2 flex items-center justify-center">
@@ -38,7 +44,7 @@ const tiles = categories.map((c) => {
           </div>
           <div class="p-2 border-t border-border">
             <h3 class="font-heading font-bold text-[11.5px] sm:text-[12px] leading-tight group-hover:text-merah-700 transition-colors line-clamp-2">{t.name}</h3>
-            <p class="font-mono text-[9px] text-muted uppercase tracking-wide mt-0.5">{t.count} alat</p>
+            <p class="font-mono text-[9px] text-muted uppercase tracking-wide mt-0.5">{t.isGallery ? 'Galeri foto' : `${t.count} alat`}</p>
           </div>
         </a>
       ))}

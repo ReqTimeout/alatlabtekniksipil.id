@@ -37,6 +37,8 @@ export interface Category {
   id: string;
   name: string;
   en: string;
+  /** Kategori tanpa daftar produk — ditampilkan sebagai galeri foto. */
+  gallery?: boolean;
 }
 
 const copyId = copyIdRaw as Record<string, ProductCopy>;

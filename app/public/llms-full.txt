@@ -10,6 +10,7 @@
 - [Alat Uji Semen](https://alatlabtekniksipil.id/kategori/semen/): Cement Equipment
 - [Alat Umum Laboratorium](https://alatlabtekniksipil.id/kategori/alat-umum/): General Equipment
 - [Alat Lainnya](https://alatlabtekniksipil.id/kategori/lainnya/): Misc Equipment
+- [Alat Uji Pertambangan](https://alatlabtekniksipil.id/kategori/pertambangan/): Mining Equipment
 
 ## Produk
 - [Unconfined Compression Machine](https://alatlabtekniksipil.id/produk/unconfined-compression-machine/) (SO-500) — ASTM D-2166, AASHTO T-208

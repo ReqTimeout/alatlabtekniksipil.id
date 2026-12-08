@@ -40,5 +40,12 @@
   "id": "misc",
   "name": "Alat Lainnya",
   "en": "Misc Equipment"
+ },
+ {
+  "slug": "pertambangan",
+  "id": "mining",
+  "name": "Alat Uji Pertambangan",
+  "en": "Mining Equipment",
+  "gallery": true
  }
 ]

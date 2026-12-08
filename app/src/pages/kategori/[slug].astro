@@ -3,7 +3,7 @@ import Layout from '../../layouts/Base.astro';
 import { categories, byCategory } from '../../lib/products';
 import { breadcrumbSchema, collectionSchema } from '../../lib/seo/schema';
 import { site, waLink } from '../../data/site';
-import { MessageCircle, Check } from '@lucide/astro';
+import { MessageCircle, Check, ArrowRight } from '@lucide/astro';
 import PageHero from '../../components/layout/PageHero.astro';
 
 export function getStaticPaths() {
@@ -48,6 +48,11 @@ const intro: Record<string, { head: string; body: string; bullets: string[] }> =
     body: 'Neraca analitik, oven, desikator, mikroskop, termometer, pH meter, dan berbagai alat ukur dasar — pelengkap wajib untuk laboratorium teknik agar pengujian spesimen berjalan akurat dan rapi setiap hari.',
     bullets: ['Instrumen ukur & analisis', 'Perlengkapan glassware & vial', 'Pendukung laboratorium rutin'],
   },
+  mining: {
+    head: 'Alat uji pertambangan untuk proses benefisiasi bijih',
+    body: 'Ball mill, jaw crusher, roll crusher, disc pulverizer, sample divider, dan sieve shaker — rangkaian alatERVED untuk crushing, grinding, serta sampling bijih. Foto di bawah ini menunjukkan spesifikasi teknis tiap unit; kirim pesan bila butuh Advisor teknis untuk menentukan kombinasi mesin yang tepat.',
+    bullets: ['Ball mill & crusher (jaw, roll, disc)', 'Sample divider & rotary sample divider', 'Sieve shaker dan crushing head set'],
+  },
   misc: {
     head: 'Perlengkapan tambahan untuk kebutuhan laboratorium spesifik',
     body: 'Berat badan, water bath, dan berbagai alat kecil yang jarang masuk daftar utama — tetap kami siapkan agar setup laboratorium Anda lengkap tanpa harus mencari ke banyak pemasok.',
@@ -56,11 +61,22 @@ const intro: Record<string, { head: string; body: string; bullets: string[] }> =
 };
 const introData = intro[c.id] ?? intro.general;
 
+/* Galeri foto (kategori tanpa daftar produk) — sumber foto: alatujiteknik.com/mining-equipment */
+const galeri = c.gallery
+  ? [
+      { src: '/images/pertambangan/pertambangan-1.webp', thumb: '/images/pertambangan/pertambangan-1-600.webp', alt: 'Katalog alat uji pertambangan: Ball Mill, Lab Pulverizer, Disc Pulverizer, Super Press, Grinding Mill, dan Hardness Grindability' },
+      { src: '/images/pertambangan/pertambangan-2.webp', thumb: '/images/pertambangan/pertambangan-2-600.webp', alt: 'Katalog alat uji pertambangan: Aggregate Crusher, Rotary Sample Divider, 80-TAP, 120-TAP, dan 96-TAP Sieve Shaker' },
+      { src: '/images/pertambangan/pertambangan-3.webp', thumb: '/images/pertambangan/pertambangan-3-600.webp', alt: 'Katalog alat uji pertambangan: Jaw Crusher 3 inci, 4 inci, 6 inci, Lab-Type Jaw Crusher, Double Roll Crusher, dan Pulverizer Mill' },
+      { src: '/images/pertambangan/pertambangan-4.webp', thumb: '/images/pertambangan/pertambangan-4-600.webp', alt: 'Katalog alat uji pertambangan: 4 inci Stainless-Steel Sieve, 8 inci Sieve, Hopplate, Jaw Face, Disc Pulverizer, dan Crushing Head Set' },
+    ]
+  : [];
+
 const heroFoto: Record<string, string> = {
   tanah: '/images/kategori/tanah.webp',
   aspal: '/images/kategori/aspal.webp',
   beton: '/images/kategori/beton.webp',
   agregat: '/images/kategori/tambang.webp',
+  pertambangan: '/images/kategori/pertambangan.webp',
 };
 ---
 
@@ -93,6 +109,67 @@ const heroFoto: Record<string, string> = {
   </section>
 
   <div class="mx-auto max-w-6xl px-4 py-5 md:py-8">
+    {c.gallery ? (
+      /* ============ MODE GALERI (kategori tanpa daftar produk) ============ */
+      <section aria-labelledby="galeri-title">
+        <div class="flex items-end justify-between gap-3 mb-4">
+          <div>
+            <p class="eyebrow text-merah-600 mb-2">Galeri Alat</p>
+            <h2 id="galeri-title" class="display-2 text-xl md:text-[1.7rem]">Spesifikasi Teknis Alat Uji Pertambangan</h2>
+            <span class="title-rule"></span>
+          </div>
+          <span class="font-mono text-[10.5px] uppercase tracking-wider text-muted shrink-0">{galeri.length} lembar katalog</span>
+        </div>
+
+        <ul class="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-4 list-none p-0 m-0">
+          {galeri.map((g, i) => (
+            <li class="min-w-0">
+              <a
+                href={g.src}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="lift group block rounded-xl border border-border bg-paper overflow-hidden hover:border-merah-600/40 hover:shadow-lg transition-all"
+              >
+                <div class="aspect-[9/16] overflow-hidden bg-surface-2">
+                  <img
+                    src={g.thumb}
+                    alt={g.alt}
+                    width="600"
+                    height="1067"
+                    loading={i === 0 ? 'eager' : 'lazy'}
+                    class="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-500"
+                  />
+                </div>
+                <div class="p-2.5 sm:p-3 border-t border-border flex items-center justify-between gap-2">
+                  <span class="font-mono text-[9.5px] uppercase tracking-wider text-muted">Lembar {String(i + 1).padStart(2, '0')}</span>
+                  <span class="inline-flex items-center gap-1 font-mono text-[10px] font-bold uppercase tracking-wider text-merah-600">Lihat <ArrowRight size={12} /></span>
+                </div>
+              </a>
+            </li>
+          ))}
+        </ul>
+
+        <div class="mt-8 rounded-xl border border-border bg-cream p-5 md:p-6 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+          <div class="max-w-xl">
+            <p class="eyebrow text-merah-600 mb-2">Butuh konfigurasi?</p>
+            <h3 class="font-heading font-bold text-[16px] md:text-[18px]">Ceritakan material bijihnya, kami rangkai mesinnya</h3>
+            <p class="text-[13px] text-ink-700 leading-relaxed mt-1.5">
+              Kapasitas umpan, ukuran partikel target, dan tipe bijih menentukan pilihan crusher, mill, serta sample divider.
+              Tim teknis kami bantu menyusun daftar alat dan estimasi anggarannya.
+            </p>
+          </div>
+          <a
+            href={waLink('Halo, saya butuh konsultasi alat uji pertambangan (ball mill, crusher, sample divider).')}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="press shrink-0 inline-flex items-center justify-center gap-2 bg-wa text-white font-bold rounded-pill px-5 py-3.5 shadow-wa hover:bg-wa-dark transition-colors text-[14px]"
+            data-wa-cta="mining-gallery"
+          >
+            <MessageCircle size={17} /> Tanya Alat Tambang
+          </a>
+        </div>
+      </section>
+    ) : (
     <ul class="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-4 list-none p-0 m-0">
       {items.map((p) => (
         <li class="min-w-0">
@@ -124,5 +201,6 @@ const heroFoto: Record<string, string> = {
         </li>
       ))}
     </ul>
+    )}
   </div>
 </Layout>
