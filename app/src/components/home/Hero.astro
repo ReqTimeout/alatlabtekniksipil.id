@@ -12,16 +12,16 @@ const slides = [
     desc: 'Compression machine, Marshall, sand cone, CBR — setiap unit dicek di workshop kami sebelum packing. 88 alat, siap kirim.',
   },
   {
-    img: '/images/foto/workshop-3.webp',
-    imgM: '/images/foto/workshop-3-m.webp',
+    img: '/images/foto/workshop-2.webp',
+    imgM: '/images/foto/workshop-2-m.webp',
     eyebrow: 'Konstruksi & QC',
     title: 'Uji beton',
     accent: 'tanpa tebakan',
     desc: 'Frame uji tekan s/d 2000 kN, proving ring, aksesoris lengkap — plus instruksi berbahasa Indonesia, siap operasional.',
   },
   {
-    img: '/images/foto/workshop-5.webp',
-    imgM: '/images/foto/workshop-5-m.webp',
+    img: '/images/foto/workshop-3.webp',
+    imgM: '/images/foto/workshop-3-m.webp',
     eyebrow: 'Semen & Mortar',
     title: 'Standar tercantum,',
     accent: 'bukan klaim kosong',
@@ -112,13 +112,26 @@ const slides = [
     width: 100%;
     height: 100%;
     object-fit: cover;
+    /* Foto asli berhaze/kontras rendah — dinaikkan kontrasnya & diturunkan
+       brightness supaya terbaca sebagai lapisan gelap yang disengaja,
+       bukan foto putih kabur. */
+    filter: contrast(1.28) saturate(1.12) brightness(0.86);
   }
   .hero-overlay {
     position: absolute;
     inset: 0;
+    /* Base gelap konsisten di seluruh frame + aksen kiri kuat untuk teks.
+       Sebelumnya sisi kanan hanya 0.10 alpha sehingga haze foto tembus jadi abu susu. */
     background:
-      linear-gradient(180deg, rgba(15, 23, 42, 0.30) 0%, rgba(15, 23, 42, 0.66) 45%, rgba(15, 23, 42, 0.96) 100%),
-      linear-gradient(95deg, rgba(15, 23, 42, 0.86) 0%, rgba(15, 23, 42, 0.25) 62%, rgba(15, 23, 42, 0.10) 100%);
+      linear-gradient(180deg, rgba(15, 23, 42, 0.60) 0%, rgba(15, 23, 42, 0.38) 34%, rgba(15, 23, 42, 0.93) 100%),
+      linear-gradient(90deg, rgba(15, 23, 42, 0.92) 0%, rgba(15, 23, 42, 0.74) 46%, rgba(15, 23, 42, 0.58) 100%);
+  }
+  /* Vignette halus — kunci perhatian ke tengah-kiri, tepi ikut gelap */
+  .hero-overlay::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 32% 62%, transparent 34%, rgba(2, 6, 23, 0.42) 100%);
   }
   .hero-content {
     position: relative;
