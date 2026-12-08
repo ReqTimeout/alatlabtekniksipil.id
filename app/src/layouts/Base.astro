@@ -18,6 +18,8 @@ const { schema = [], ...metaInput } = Astro.props;
 const meta = buildMeta(metaInput);
 const graph = itemSchema([organizationSchema(), ...(Astro.url.pathname === '/' ? [localBusinessSchema()] : []), ...schema]);
 const cats = categories.map((c) => ({ slug: c.slug, name: c.name }));
+// GTM: isi PUBLIC_GTM_ID saat build (PUBLIC_GTM_ID=GTM-XXXX npx astro build) — kosong = tanpa tag
+const gtmId = import.meta.env.PUBLIC_GTM_ID as string | undefined;
 ---
 
 <!doctype html>
@@ -40,9 +42,15 @@ const cats = categories.map((c) => ({ slug: c.slug, name: c.name }));
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <script type="application/ld+json" set:html={JSON.stringify(graph)} />
+    {gtmId && (
+      <script is:inline set:html={`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${gtmId}');`} />
+    )}
     <script is:inline>document.documentElement.classList.add('js');</script>
   </head>
   <body>
+    {gtmId && (
+      <noscript is:inline><iframe src={`https://www.googletagmanager.com/ns.html?id=${gtmId}`} height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
+    )}
     <a href="#main" class="skip-link">Lompat ke konten utama</a>
     <Header />
     <CategoryNav />
