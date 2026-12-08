@@ -1,9 +1,9 @@
 ---
 import Layout from '../../layouts/Base.astro';
 import { site, waLink } from '../../data/site';
-import { localBusinessSchema, breadcrumbSchema } from '../../lib/seo/schema';
+import { localBusinessSchema, breadcrumbSchema, faqSchema } from '../../lib/seo/schema';
 import { byCategory } from '../../lib/products';
-import { MapPin, Phone, MessageCircle } from '@lucide/astro';
+import { MapPin, Phone, MessageCircle, Check, Truck, PackageCheck, Headset } from '@lucide/astro';
 import PageHero from '../../components/layout/PageHero.astro';
 
 export function getStaticPaths() {
@@ -11,24 +11,95 @@ export function getStaticPaths() {
 }
 
 const { a } = Astro.props;
-const soil = byCategory('soil').slice(0, 3);
-const desc = `Agen ${site.brand} di ${a.city}, ${a.province}. ${site.legalName} melayani konsultasi & pengiriman alat uji tanah, aspal, beton ke wilayah ${a.city} dan sekitarnya. Hubungi ${a.phone}.`;
+const soil = [...new Map(byCategory('soil').map((p) => [p.name, p])).values()].slice(0, 3);
+const desc = `Agen resmi ${site.brand} di ${a.city}, ${a.province}. ${site.legalName} melayani konsultasi, pemesanan, dan pengiriman alat uji laboratorium tanah, aspal, beton, semen, dan agregat ke wilayah ${a.city} dan sekitarnya. Hubungi ${a.phone}.`;
+
+/* Copy lokal per agen — menyebut nama kota & provinsi agar relevan dengan
+   pencarian lokal ("alat uji laboratorium di Malang", dst). */
+const lokal: Record<string, { head: string; body: string; items: string[] }> = {
+  malang: {
+    head: 'Alat uji laboratorium di Malang, siap kirim dari workshop Bandung Barat',
+    body: 'Laboratorium teknik di Malang dan sekitarnya tidak perlu menunggu kiriman dari luar Jawa untuk menyiapkan alat uji. Lewat agen resmi kami di Bumiayu, Anda bisa konsultasi alat uji tanah, aspal, beton, dan semen, lalu paketnya dikirim dari workshop Bandung Barat dengan pengemasan khusus laboratorium.',
+    items: [
+      'Konsultasi pemilihan alat uji sesuai metode dan standar di proyek Anda',
+      'Pemesanan tanpa minimum dan bisa untuk refurbishment bertahap',
+      'Pengiriman ke Malang, Batu,ławu, dan seluruh Malang Raya',
+    ],
+  },
+  cianjur: {
+    head: 'Agen alat uji teknik sipil di Cianjur untuk laboratorium Jawa Barat',
+    body: 'Cianjur punya banyak proyek jalan, bendungan, dan bangunan-hal yang butuh laboratorium uji aktif di lokasi. Agen resmi kami di BLUE WAREHOUSE Gunteng membantu memilih alat uji yang sesuai standar SNI/ASTM yang dipakai kontraktor, lengkap dengan aksesoris dan panduan pemakaian.',
+    items: [
+      'Paket uji untuk laboratorium proyek dan QA/QC lapangan',
+      'Alat uji aspal, beton, dan tanah sesuai standar yang dipakai kontraktor',
+      'Konsultasi langsung di Cianjur dan sekitarnya',
+    ],
+  },
+  surabaya: {
+    head: 'Agen alat uji laboratorium Jawa Timur di Surabaya',
+    body: 'Untuk laboratorium di Surabaya, Mojokerto, dan sekitarnya, agen resmi kami siap menjadi titik konsultasi. Satu paket lengkap yang cepat: alat uji aspal, beton, tanah, semen, dan agregat tersedia lengkap, dikirim dari workshop Bandung Barat dengan packing khusus alat laboratorium.',
+    items: [
+      'Layanan agen di Surabaya, Mojokerto, Pasuruan, dan sekitarnya',
+      'Pengiriman dari Bandung dengan packing khusus alat laboratorium',
+      'Pendampingan setup untuk laboratorium baru serta refurbishment',
+    ],
+  },
+};
+const lok = lokal[a.slug] ?? {
+  head: `Agen alat uji laboratorium di ${a.city}`,
+  body: `Konsultasi, pemesanan, dan dukungan teknis alat uji laboratorium untuk wilayah ${a.city} & ${a.province} — langsung dari tim ${site.legalName}.`,
+  items: ['Konsultasi pemilihan alat uji', 'Pemesanan tanpa minimum', 'Pengiriman dengan packing khusus laboratorium'],
+};
+
+const faqs = [
+  {
+    q: `Apakah agen ${a.city} melayani wilayah sekitar?`,
+    a: `Ya. Agen ${a.city} melayani ${a.city} dan kota-kota di sekitarnya. Area di luar jangkauan agen tetap bisa dilayani langsung lewat WhatsApp ${site.phone[0]}, dengan ongkir yang dikonfirmasi di awal.`,
+  },
+  {
+    q: `Apakah harga di agen ${a.city} sama dengan kantor pusat?`,
+    a: 'Harga mengikuti tipe, kapasitas, dan kelengkapan set alat — sama berlaku di kantor pusat maupun agen. Untuk unit ready stock, penawaran bisa diberikan di hari yang sama.',
+  },
+  {
+    q: 'Berapa lama pesanan sampai ke tangan saya?',
+    a: 'Untuk unit ready stock bisa selesai beberapa hari setelah konfirmasi. Paket yang dirakit membutuhkan waktu penyiapan, dan jadwalnya kami informasikan di awal.',
+  },
+];
 
 const heroFoto: Record<string, string> = {
   malang: '/images/foto/workshop-2.webp',
   cianjur: '/images/foto/workshop-3.webp',
-  surabaya: '/images/foto/workshop-5.webp',
+  surabaya: '/images/foto/workshop-1.webp',
 };
 ---
 
-<Layout title={`Agen ${a.city} — ${site.brand} (${site.legalName})`} description={desc} path={`/agen/${a.slug}/`} schema={[localBusinessSchema(), breadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Agen', path: '/agen/' }, { name: a.city, path: `/agen/${a.slug}/` }])]}>
+<Layout title={`Agen Alat Uji Teknik Sipil ${a.city}`} description={desc} path={`/agen/${a.slug}/`} schema={[localBusinessSchema(), faqSchema(faqs), breadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Agen', path: '/agen/' }, { name: a.city, path: `/agen/${a.slug}/` }])]}>
   <PageHero
     eyebrow={`Jaringan Agen · ${a.province}`}
     title={`Agen ${site.brand} ${a.city}`}
-    desc={`Konsultasi, pemesanan, dan dukungan teknis alat uji laboratorium untuk wilayah ${a.city} &amp; ${a.province} — langsung dari tim ${site.legalName}.`}
+    desc={`Konsultasi, pemesanan, dan dukungan teknis alat uji laboratorium untuk wilayah ${a.city} & ${a.province} — langsung dari tim ${site.legalName}.`}
     img={heroFoto[a.slug] ?? '/images/foto/workshop-2.webp'}
     crumbs={[{ name: 'Home', href: '/' }, { name: 'Agen', href: '/agen/' }, { name: a.city, href: `/agen/${a.slug}/` }]}
   />
+
+  <!-- COPY LOKAL -->
+  <section class="bg-cream border-b border-border">
+    <div class="mx-auto max-w-6xl px-4 py-9 md:py-12 grid lg:grid-cols-[minmax(0,1fr)_21rem] gap-7 lg:gap-12 items-start">
+      <div>
+        <h2 class="display-2 text-[1.4rem] md:text-[1.85rem]">{lok.head}</h2>
+        <span class="title-rule"></span>
+        <p class="text-[13.5px] md:text-[15px] text-ink-700 leading-relaxed mt-3.5 max-w-2xl">{lok.body}</p>
+      </div>
+      <ul class="space-y-2.5">
+        {lok.items.map((it) => (
+          <li class="flex items-start gap-2 text-[13px] text-ink-700">
+            <Check size={15} class="text-teal-600 shrink-0 mt-0.5" />
+            <span>{it}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
 
   <div class="mx-auto max-w-6xl px-4 py-14 grid md:grid-cols-2 gap-8">
     <div class="rounded-xl border border-border p-6 space-y-4">
@@ -42,12 +113,31 @@ const heroFoto: Record<string, string> = {
     <div class="rounded-xl border border-border bg-surface p-6">
       <h2 class="font-heading font-bold text-xl mb-3">Layanan di wilayah {a.city}</h2>
       <ul class="space-y-2 text-[14px] text-ink-700">
-        <li>· Konsultasi pemilihan alat uji (tanah, aspal, beton, semen, agregat)</li>
-        <li>· Pengiriman dari Bandung dengan pengemasan khusus lab</li>
-        <li>· Pendampingan kalibrasi & perawatan peralatan</li>
-        <li>· Setup paket laboratorium baru (kontraktor, konsultan, kampus)</li>
+        <li class="flex gap-2"><Headset size={15} class="text-merah-600 shrink-0 mt-0.5" />Konsultasi pemilihan alat uji (tanah, aspal, beton, semen, agregat)</li>
+        <li class="flex gap-2"><Truck size={15} class="text-merah-600 shrink-0 mt-0.5" />Pengiriman dari Bandung dengan pengemasan khusus lab</li>
+        <li class="flex gap-2"><PackageCheck size={15} class="text-merah-600 shrink-0 mt-0.5" />Pendampingan setup &amp; perawatan peralatan di lokasi</li>
+        <li class="flex gap-2"><Check size={15} class="text-merah-600 shrink-0 mt-0.5" />Setup paket laboratorium baru (kontraktor, konsultan, kampus)</li>
       </ul>
       <p class="text-[13px] text-muted mt-4">Produk favorit area ini: {soil.map((s) => s.name).join(', ')}.</p>
     </div>
   </div>
+
+  <!-- FAQ -->
+  <section class="py-12 md:py-14 bg-surface border-t border-border">
+    <div class="mx-auto max-w-6xl px-4">
+      <div class="max-w-2xl mb-7">
+        <p class="eyebrow text-merah-600 mb-2.5">Pertanyaan umum</p>
+        <h2 class="display-2 text-[1.5rem] md:text-[2rem]">Soal agen {a.city}</h2>
+        <span class="title-rule"></span>
+      </div>
+      <div class="grid md:grid-cols-3 gap-4">
+        {faqs.map((f, i) => (
+          <details class="reveal rounded-lg border border-border bg-paper p-4" open={i === 0}>
+            <summary class="font-semibold text-[13.5px] cursor-pointer select-none">{f.q}</summary>
+            <p class="mt-2 text-[12.5px] text-muted leading-relaxed">{f.a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
 </Layout>

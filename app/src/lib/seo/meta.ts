@@ -20,8 +20,17 @@ export function clampDesc(s: string, max = 148): string {
 export function buildTitle(title: string): string {
   const suffix = 'Alat Lab Teknik Sipil';
   const clean = title.replace(/&/g, 'dan').replace(/["""]/g, '').replace(/\s+/g, ' ').trim();
+  /* Kalau brand sudah ada di dalam title, jangan diulang — hasil SEARCH yang
+     terpotong "Alat Uji Teknik Sipil – Alat Lab Teknik Sipil" jauh lebih buruk. */
+  if (clean.includes(suffix)) return clean.length > 65 ? `${clean.slice(0, 62).trim()}…` : clean;
   const budget = 41;
-  const t = clean.length > budget ? clean.slice(0, budget).replace(/\s+\S*$/, '') : clean;
+  let t = clean;
+  if (t.length > budget) {
+    t = t.slice(0, budget).replace(/\s+\S*$/, '');
+    /* Buang separator menggantung ("—", "-", ",") di ujung agar hasil potong
+       tetap rapi: "Profil PT. Mekanika Micasa Mesin – Alat Lab Teknik Sipil". */
+    t = t.replace(/[\s,;:.·—–-]+$/, '');
+  }
   return `${t} – ${suffix}`;
 }
 

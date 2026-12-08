@@ -1,22 +1,53 @@
 ---
 import Layout from '../layouts/Base.astro';
 import { site, waLink } from '../data/site';
-import { localBusinessSchema, breadcrumbSchema } from '../lib/seo/schema';
+import { localBusinessSchema, breadcrumbSchema, faqSchema } from '../lib/seo/schema';
 import ContactForm from '../components/islands/ContactForm.svelte';
-import { Phone, Clock } from '@lucide/astro';
+import { Phone, Clock, MessageCircle, ClipboardList, PackageCheck, Truck } from '@lucide/astro';
 import PageHero from '../components/layout/PageHero.astro';
+import Deco from '../components/ui/Deco.astro';
+
+const faqs = [
+  {
+    q: 'Berapa harga alat uji laboratorium?',
+    a: 'Harga mengikuti tipe, kapasitas, dan kelengkapan set alat. Karena tiap laboratorium punya standar dan anggaran berbeda, kami tuliskan harga resmi beserta opsi aksesoris lewat WhatsApp — tanpa biaya konsultasi.',
+  },
+  {
+    q: 'Apakah bisa dikirim ke luar Jawa?',
+    a: `Bisa. Kami rutin mengirim ke laboratorium dan proyek di seluruh Indonesia, termasuk Sumatra, Kalimantan, Sulawesi, hingga Papua. Pengemasan khusus alat laboratorium dipakai agar unit tidak rusak di perjalanan, dan ongkir dikonfirmasi di awal.`,
+  },
+  {
+    q: 'Berapa lama proses pemesanan sampai barang dikirim?',
+    a: 'Untuk unit yang ready stock, proses bisa selesai dalam hitungan hari setelah konfirmasi. Untuk paket yang dirakit atau set lengkap, kami informasikan jadwal perakitan paling lambat di hari yang sama agar tidak ada kejutan.',
+  },
+  {
+    q: 'Apakah bisa konsultasi sebelum membeli?',
+    a: 'Bisa, dan gratis. Tim teknis kami bantu memilih alat sesuai metode uji, standar ASTM/AASHTO/SNI yang dipakai, kapasitas laboratorium, dan anggaran Anda. Tidak ada kewajiban untuk langsung membeli.',
+  },
+  {
+    q: 'Apakah ada garansi dan dukungan setelah pembelian?',
+    a: 'Setiap unit dicek fungsi dan kelengkapan di workshop sebelum dikirim. Bila unit tidak sesuai standar atau aksesoris kurang, tim teknis kami akan membantu. Setelah barang sampai, tim kami tetap bisa dihubungi untuk pendampingan pemakaian dan perawatan.',
+  },
+];
+
+const langkah = [
+  [ClipboardList, 'Sebutkan kebutuhan', 'Kirim daftar metode uji atau nama alat yang Anda cari lewat form atau WhatsApp.'],
+  [MessageCircle, 'Terima penawaran', 'Kami balas dengan spesifikasi, kelengkapan set, dan harga resmi — dibahas dulu sebelum deal.'],
+  [PackageCheck, 'Unit dicek & dipacking', 'Fungsi dan kelengkapan diperiksa di workshop, lalu dikemas khusus alat laboratorium.'],
+  [Truck, 'Kirim ke tujuan', 'Dikirim ke alamat Anda di seluruh Indonesia, dengan nomor resi yang bisa dilacak.'],
+];
 ---
 
 <Layout
-  title="Kontak & Pemesanan — Alat Lab Teknik Sipil"
-  description={`Hubungi ${site.legalName} untuk konsultasi & pemesanan alat uji teknik sipil. Pusat: ${site.address.street}, ${site.address.city}. Telp/WA ${site.phone[0]}. Agen Malang, Cianjur & Surabaya.`}
+  title="Kontak Supplier Alat Uji Teknik Sipil"
+  description={`Hubungi ${site.legalName} untuk konsultasi & pemesanan alat uji laboratorium: tanah, aspal, beton, semen. Kantor pusat Jl. Raya Cimareme No.140 Kabupaten Bandung Barat. Telp/WA ${site.phone[0]}. Agen Malang, Cianjur & Surabaya.`}
   path="/kontak/"
-  schema={[localBusinessSchema(), breadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Kontak', path: '/kontak/' }])]}
+  schema={[localBusinessSchema(), faqSchema(faqs), breadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Kontak', path: '/kontak/' }])]}
 >
   <PageHero
     eyebrow="Kontak & Pemesanan"
     title="Hubungi Kami"
-    desc="Konsultasi alat, cek harga, atau susun daftar kebutuhan lab — dibalas oleh tim teknis kami, bukan bot."
+    desc="Konsultasi alat uji, cek harga, atau susun daftar kebutuhan laboratorium — dibalas langsung oleh tim teknis kami, bukan bot."
     img="/images/foto/workshop-1.webp"
     imgM="/images/foto/workshop-1-m.webp"
     crumbs={[{ name: 'Home', href: '/' }, { name: 'Kontak', href: '/kontak/' }]}
@@ -37,6 +68,13 @@ import PageHero from '../components/layout/PageHero.astro';
       </div>
       <div class="rounded-xl border border-border overflow-hidden">
         <iframe title="Lokasi Kantor Pusat Alat Lab Teknik Sipil" src="https://www.google.com/maps?q=Jl.+Raya+Cimareme+No.140+Gadobangkong+Ngamprah+Bandung+Barat&output=embed" width="100%" height="260" style="border:0; display:block;" loading="lazy"></iframe>
+      </div>
+      <div class="rounded-xl border border-border bg-surface p-6">
+        <p class="eyebrow text-merah-600 mb-2.5">Lebih suka bertanya langsung?</p>
+        <h2 class="font-heading font-bold text-lg">Bicara dengan teknisi, bukan call center</h2>
+        <p class="text-[13px] text-ink-700 leading-relaxed mt-2.5">
+          Tim kami beranggotakan teknisi yang harian memeriksa alat uji di workshop — bukan sekadar admin yang membaca pesan.
+        </p>
       </div>
     </div>
 
@@ -59,4 +97,47 @@ import PageHero from '../components/layout/PageHero.astro';
       </div>
     </div>
   </div>
+
+  <!-- CARA PEMESANAN -->
+  <section class="py-14 bg-cream border-y border-border relative overflow-hidden" aria-labelledby="langkah-title">
+    <Deco variant="ruler" tone="slate" class="absolute left-4 top-6 opacity-50 hidden md:inline-flex" />
+    <div class="mx-auto max-w-6xl px-4 relative">
+      <div class="max-w-2xl mb-9 md:mb-11">
+        <p class="eyebrow text-merah-600 mb-3">Cara Pesan</p>
+        <h2 id="langkah-title" class="display-2 text-[1.7rem] md:text-[2.4rem]">Empat langkah dari chat sampai alat di lab</h2>
+        <span class="title-rule"></span>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-8">
+        {langkah.map(([Icon, t, d], i) => (
+          <div class="reveal border-t-2 border-ink pt-4" style={`transition-delay:${i * 70}ms`}>
+            <div class="flex items-start justify-between">
+              <Icon size={21} class="text-merah-600" />
+              <span class="num-outline text-[2.4rem]">{String(i + 1).padStart(2, '0')}</span>
+            </div>
+            <h3 class="font-heading font-bold text-[14.5px] mt-3 mb-1.5">{t}</h3>
+            <p class="text-[12.5px] text-ink-700 leading-relaxed">{d}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-14" aria-labelledby="faq-title">
+    <div class="mx-auto max-w-6xl px-4">
+      <div class="max-w-2xl mb-8">
+        <p class="eyebrow text-merah-600 mb-3">Pertanyaan umum</p>
+        <h2 id="faq-title" class="display-2 text-[1.7rem] md:text-[2.2rem]">Yang paling sering ditanyakan</h2>
+        <span class="title-rule"></span>
+      </div>
+      <div class="grid md:grid-cols-2 gap-4">
+        {faqs.map((f, i) => (
+          <details class="reveal rounded-lg border border-border bg-paper p-4" open={i === 0}>
+            <summary class="font-semibold text-[14px] cursor-pointer select-none">{f.q}</summary>
+            <p class="mt-2 text-[13px] text-muted leading-relaxed">{f.a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
 </Layout>

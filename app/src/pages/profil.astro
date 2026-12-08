@@ -1,8 +1,9 @@
 ---
 import Layout from '../layouts/Base.astro';
 import { site, waLink } from '../data/site';
+import { products } from '../lib/products';
 import { breadcrumbSchema } from '../lib/seo/schema';
-import { MapPin, Phone, Award, Target, Wrench, Users } from '@lucide/astro';
+import { MapPin, Phone, Award, Target, Wrench, Users, BadgeCheck, Truck, Wallet } from '@lucide/astro';
 import PageHero from '../components/layout/PageHero.astro';
 import Deco from '../components/ui/Deco.astro';
 
@@ -12,6 +13,17 @@ const misi = [
   'Memberikan pelayanan after-sales yang prima dan profesional.',
   'Membantu laboratorium di seluruh Indonesia setup dengan anggaran yang efisien.',
 ];
+
+const visi = 'Menjadi penyedia alat uji teknik sipil terbaik di Indonesia dan dikenal di dunia internasional.';
+
+/* Empat pilar yang jadi alasan klien memilih kami — dipakai di homepage, katalog, dan profil. */
+const pilar = [
+  [BadgeCheck, 'Kualitas Tertinggi', 'Setiap unit dibuat dari material terbaik dan lolos pemeriksaan fungsi serta kelengkapan di workshop kami sebelum dikirim. Tidak ada unit yang dikirim tanpa pemeriksaan fungsi.'],
+  [Wallet, 'Harga Bersaing', 'Penawaran harga terbaik untuk setiap produk — kualitas standar laboratorium dengan anggaran yang masuk akal, termasuk untuk setup lab baru.'],
+  [Wrench, 'Berpengalaman', 'Tim yang sudah 35+ tahun menangani laboratorium di lapangan: dari tender proyek, QA/QC, sampai laboratorium kampus.'],
+  [Truck, 'Seluruh Indonesia', 'Packing khusus alat laboratorium dan pengiriman aman ke proyek, kampus, serta laboratorium daerah — dari Jawa sampai Papua.'],
+];
+
 const timeline = [
   ['1991', 'Berdiri di Bandung sebagai penyedia alat laboratorium teknik sipil.'],
   ['2000-an', 'Ekspansi lini: alat uji aspal, beton, semen, dan pertambangan.'],
@@ -21,30 +33,36 @@ const timeline = [
 ---
 
 <Layout
-  title={`Profil ${site.legalName} — Supplier Alat Uji Sejak ${site.since}`}
-  description={`${site.legalName} (Alat Uji Teknik Sipil) penyedia alat laboratorium tanah, aspal, beton & pertambangan di Bandung sejak ${site.since}. Dipercaya 700+ klien se-Indonesia dengan 3 agen. Kenali visi, misi, dan tim kami.`}
+  title={`Profil Supplier Alat Uji Teknik Sipil`}
+  description={`Profil ${site.legalName} (Alat Lab Teknik Sipil): supplier alat uji laboratorium tanah, aspal, beton & pertambangan di Kabupaten Bandung Barat sejak ${site.since}. 88 alat terstandar ASTM/AASHTO/SNI, 700+ klien, 3 agen resmi.`}
   path="/profil/"
   schema={[breadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Profil', path: '/profil/' }])]}
 >
   <PageHero
     eyebrow="Profil Perusahaan"
     title={site.legalName}
-    desc={`${site.tagline} — dipercaya 700+ klien di seluruh Indonesia, dari workshop kami di Kabupaten Bandung Barat.`}
-    img="/images/foto/workshop-5.webp"
-    imgM="/images/foto/workshop-5-m.webp"
+    desc={`${site.tagline} — 88 alat uji terstandar, 700+ klien, dan 3 agen resmi. Semua unit dicek fungsi di workshop kami di Kabupaten Bandung Barat sebelum dikirim ke seluruh Indonesia.`}
+    img="/images/foto/workshop-2.webp"
+    imgM="/images/foto/workshop-2-m.webp"
     crumbs={[{ name: 'Home', href: '/' }, { name: 'Profil', href: '/profil/' }]}
   />
 
   <div class="mx-auto max-w-6xl px-4 py-14 grid lg:grid-cols-2 gap-12">
     <div>
       <p class="eyebrow text-merah-600 mb-2.5">Tentang kami</p>
-      <h2 class="display-2 text-[1.7rem] md:text-[2.2rem]">Partner laboratorium sejak {site.since}</h2>
+      <h2 class="display-2 text-[1.7rem] md:text-[2.2rem]">Supplier alat uji laboratorium yang sudah 35+ tahun di lapangan</h2>
       <span class="title-rule"></span>
       <p class="text-ink-700 leading-relaxed mt-4">
-        {site.legalName} merupakan penyedia berbagai alat laboratorium teknik di Kota Bandung. Alat uji tanah, beton, aspal hingga pertambangan kami sediakan.
-        Berdiri sejak tahun {site.since}, kami dipercaya oleh ratusan klien dari seluruh penjuru Indonesia. Kami melayani pemesanan dan pengiriman ke wilayah mana pun
-        tanpa kecuali — dengan segudang pengalaman yang kami miliki, kami siap menjadi partner terbaik laboratorium Anda.
+        {site.legalName} adalah supplier alat uji teknik sipil yang beroperasi dari workshop dan gudang kami di
+        Kabupaten Bandung Barat. Kami menyediakan {products.length} alat uji laboratorium untuk tanah, agregat, aspal,
+        beton, semen, hingga pertambangan — semuanya mengacu standar ASTM, AASHTO, atau SNI sesuai metode uji yang
+        dipakai di proyek Anda.
       </p>
+      <p class="text-ink-700 leading-relaxed mt-3">
+        Sejak {site.since}, kami membantu laboratorium, kontraktor, konsultan pengawas, industri beton, dan kampus dari
+        Sabang sampai Merauke. Alur kerja kami sederhana: mendengarkan kebutuhan uji, alat siap dipacking dengan
+        pengemasan khusus laboratorium, dan tim teknis kami tetap bisa dihubungi saat alat sudah terpasang. Ribuan
+        pesanan sudah kami tangani dengan prinsip yang sama — alat yang benar, standar yang jelas, dan harga yang masuk akal.      </p>
       <div class="grid grid-cols-3 gap-4 mt-8">
         {[[String(new Date().getFullYear() - site.since) + '+', 'Tahun'], [site.stats.clients, 'Klien'], [site.stats.orders, 'Pesanan']].map(([v, l], i) => (
           <div class="border-t-2 border-ink pt-3">
@@ -58,7 +76,7 @@ const timeline = [
       <div class="rounded-xl border border-border p-6 relative overflow-hidden">
         <span class="absolute right-4 top-3 num-outline text-[3rem]">01</span>
         <div class="flex items-center gap-2.5 mb-3"><Target size={20} class="text-merah-600" /><h2 class="font-heading font-bold text-xl">Visi</h2></div>
-        <p class="text-ink-700 relative">Menjadi penyedia alat uji teknik sipil terbaik di Indonesia dan dikenal di dunia internasional.</p>
+        <p class="text-ink-700 relative">{visi}</p>
       </div>
       <div class="rounded-xl border border-border p-6 relative overflow-hidden">
         <span class="absolute right-4 top-3 num-outline text-[3rem]">02</span>
@@ -69,6 +87,35 @@ const timeline = [
       </div>
     </div>
   </div>
+
+  <!-- EMPAT PILAR -->
+  <section class="py-14 bg-cream border-y border-border relative overflow-hidden" aria-labelledby="pilar-title">
+    <Deco variant="brackets" tone="merah" class="absolute left-3 top-6 opacity-40" />
+    <Deco variant="brackets" tone="merah" class="absolute right-3 bottom-6 opacity-40 rotate-180" />
+    <div class="mx-auto max-w-6xl px-4 relative">
+      <div class="max-w-2xl mb-9 md:mb-11">
+        <p class="eyebrow text-merah-600 mb-3">Kenapa Kami</p>
+        <h2 id="pilar-title" class="display-2 text-[1.7rem] md:text-[2.4rem]">Empat alasan laboratorium kembali ke kami</h2>
+        <span class="title-rule"></span>
+        <p class="text-ink-700 text-[13.5px] md:text-[15px] mt-4 leading-relaxed">
+          Harga yang masuk akal, pengalaman yang panjang, kualitas yang konsisten, dan pengiriman ke mana saja — empat hal
+          ini yang jadi alasan laboratorium dan kontraktor kembali pesan di kami.
+        </p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-x-7 gap-y-8">
+        {pilar.map(([Icon, title, desc], i) => (
+          <div class="reveal border-t-2 border-ink pt-4" style={`transition-delay:${i * 70}ms`}>
+            <div class="flex items-start justify-between">
+              <Icon size={22} class="text-merah-600" />
+              <span class="num-outline text-[2.6rem]">{String(i + 1).padStart(2, '0')}</span>
+            </div>
+            <h3 class="font-heading font-bold text-[15px] mt-3 mb-1.5">{title}</h3>
+            <p class="text-[12.5px] text-ink-700 leading-relaxed">{desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
 
   <section class="py-14 bg-surface section-bg-grid relative overflow-hidden">
     <Deco variant="ruler" tone="slate" class="absolute right-4 top-4 opacity-50 hidden md:inline-flex" />

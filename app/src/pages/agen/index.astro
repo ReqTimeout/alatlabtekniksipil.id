@@ -1,25 +1,120 @@
 ---
 import Layout from '../../layouts/Base.astro';
-import { site } from '../../data/site';
+import { site, waLink } from '../../data/site';
+import { breadcrumbSchema } from '../../lib/seo/schema';
+import { MapPin, Phone, MessageCircle, Truck, Headset, PackageCheck, ArrowRight } from '@lucide/astro';
 import PageHero from '../../components/layout/PageHero.astro';
+import Deco from '../../components/ui/Deco.astro';
+
+const desc = `Temukan agen resmi ${site.brand} di Malang, Cianjur, dan Jawa Timur. Konsultasi & pemesanan alat uji laboratorium tanah, aspal, beton, semen lebih dekat ke lokasi Anda — dikirim dari workshop Bandung Barat.`;
+
+const Advantage = [
+  [Headset, 'Konsultasi di tempat', 'Ceritakan kebutuhan uji Anda langsung ke agen — tanpa ongkos kirim dan tanpa ruang lingkup.'],
+  [PackageCheck, 'Harga & konfigurasi jelas', 'Agen memberi spesifikasi, kelengkapan set, dan harga resmi sebelum deal.'],
+  [Truck, 'Dikirim dari workshop Bandung', 'Pengemasan khusus alat laboratorium, dikirim langsung ke alamat Anda di wilayah tersebut.'],
+];
+
+const benefits = [
+  'Alat uji tanah, aspal, beton, semen, dan agregat lengkap dengan aksesoris',
+  'Standar ASTM, AASHTO, dan SNI tercantum di setiap halaman produk',
+  'Unit dicek fungsi dan kelengkapan sebelum dikirim dari workshop Bandung Barat',
+  'Pendampingan teknis untuk setting alat di laboratorium Anda',
+];
 ---
 
-<Layout title="Jaringan Agen — Alat Lab Teknik Sipil" description={`Temukan agen ${site.brand} di Malang, Cianjur, dan Surabaya. Dukungan lokal alat uji tanah, aspal & beton dari ${site.legalName}.`} path="/agen/">
+<Layout title="Jaringan Agen Alat Uji Teknik Sipil" description={desc} path="/agen/" schema={[breadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Agen', path: '/agen/' }])]}>
   <PageHero
     eyebrow="Jaringan Agen"
     title="Agen Resmi di 3 Kota"
-    desc="Selain kantor pusat Bandung Barat, kami hadir lewat agen di Malang, Cianjur & Jawa Timur — konsultasi dan dukungan teknis lebih dekat ke lokasi Anda."
+    desc="Selain kantor pusat di Kabupaten Bandung Barat, kami hadir lewat agen resmi di Malang, Cianjur, dan Jawa Timur — konsultasi dan dukungan teknis lebih dekat ke lokasi Anda."
     img="/images/foto/workshop-3.webp"
     imgM="/images/foto/workshop-3-m.webp"
     crumbs={[{ name: 'Home', href: '/' }, { name: 'Agen', href: '/agen/' }]}
   />
-  <div class="mx-auto max-w-6xl px-4 py-14 grid md:grid-cols-3 gap-6">
-    {site.agents.map((a) => (
-      <a href={`/agen/${a.slug}/`} class="reveal group rounded-xl border border-border bg-paper p-6 hover:border-merah-600/40 hover:shadow-lg transition-all">
-        <h2 class="font-heading font-bold text-xl group-hover:text-merah-700">Agen {a.city}</h2>
-        <p class="text-[13px] text-muted mt-2 leading-relaxed">{a.address}</p>
-        <p class="text-[14px] font-bold mt-3 text-ink-700">{a.phone}</p>
+
+  <!-- COPY SEO -->
+  <section class="bg-cream border-b border-border">
+    <div class="mx-auto max-w-6xl px-4 py-9 md:py-12 grid lg:grid-cols-[minmax(0,1fr)_21rem] gap-7 lg:gap-12 items-start">
+      <div>
+        <h2 class="display-2 text-[1.4rem] md:text-[1.9rem]">Agen alat uji laboratorium di Malang, Cianjur, dan Jawa Timur</h2>
+        <span class="title-rule"></span>
+        <p class="text-[13.5px] md:text-[15px] text-ink-700 leading-relaxed mt-3.5 max-w-2xl">
+          Mendapatkan alat uji Teknik Sipil dari Bandung tidak selalu harus jauh. Lewat agen resmi kami di Malang,
+          Cianjur, dan Jawa Timur, Anda bisa konsultasi alat uji laboratorium, melihat konfigurasi set yang dibutuhkan,
+          lalu kode diarahkan ke workshop kami di Kabupaten Bandung Barat untuk dikirim dengan pengemasan khusus.
+          Semua unit tetap berasal dari satu workshop yang sama — jadi standar, kelengkapan, dan garansinya konsisten.
+        </p>
+      </div>
+      <ul class="space-y-2.5">
+        {benefits.map((b) => (
+          <li class="flex items-start gap-2 text-[13px] text-ink-700">
+            <PackageCheck size={15} class="text-teal-600 shrink-0 mt-0.5" />
+            <span>{b}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- DAFTAR AGEN -->
+  <section class="py-14">
+    <div class="mx-auto max-w-6xl px-4">
+      <div class="flex items-center gap-2.5 mb-2.5"><MapPin size={21} class="text-merah-600" /><p class="eyebrow text-merah-600">Kontak Lokal</p></div>
+      <h2 class="display-2 text-[1.7rem] md:text-[2.2rem]">Alamat & Nomor Agen</h2>
+      <span class="title-rule"></span>
+      <div class="grid md:grid-cols-3 gap-6 mt-8">
+        {site.agents.map((a) => (
+          <a href={`/agen/${a.slug}/`} class="reveal group rounded-xl border border-border bg-paper p-6 hover:border-merah-600/40 hover:shadow-lg transition-all">
+            <h3 class="font-heading font-bold text-xl group-hover:text-merah-700">Agen {a.city}</h3>
+            <p class="text-[12px] font-mono uppercase tracking-[0.14em] text-muted mt-1">{a.province}</p>
+            <p class="text-[13px] text-muted mt-3 leading-relaxed">{a.address}</p>
+            <p class="text-[14px] font-bold mt-3 text-ink-700 flex items-center gap-1.5"><Phone size={14} class="text-merah-600" />{a.phone}</p>
+            <span class="inline-flex items-center gap-1.5 mt-4 font-mono text-[10.5px] font-bold uppercase tracking-wider text-merah-600">
+              Lihat layanan area ini <ArrowRight size={13} class="transition-transform group-hover:translate-x-1" />
+            </span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- KEUNGGULAN AGEN -->
+  <section class="py-14 bg-surface border-y border-border relative overflow-hidden" aria-labelledby="agen-adv-title">
+    <Deco variant="brackets" tone="merah" class="absolute left-3 top-6 opacity-40" />
+    <div class="mx-auto max-w-6xl px-4 relative">
+      <div class="max-w-2xl mb-9">
+        <p class="eyebrow text-merah-600 mb-3">Kenapa lewat agen</p>
+        <h2 id="agen-adv-title" class="display-2 text-[1.7rem] md:text-[2.3rem]">Lebih dekat, tetap Standar</h2>
+        <span class="title-rule"></span>
+      </div>
+      <div class="grid sm:grid-cols-3 gap-x-7 gap-y-8">
+        {Advantage.map(([Icon, t, d], i) => (
+          <div class="reveal border-t-2 border-ink pt-4" style={`transition-delay:${i * 70}ms`}>
+            <div class="flex items-start justify-between">
+              <Icon size={21} class="text-merah-600" />
+              <span class="num-outline text-[2.4rem]">{String(i + 1).padStart(2, '0')}</span>
+            </div>
+            <h3 class="font-heading font-bold text-[14.5px] mt-3 mb-1.5">{t}</h3>
+            <p class="text-[12.5px] text-ink-700 leading-relaxed">{d}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-12 md:py-14 bg-merah-700 text-white relative overflow-hidden">
+    <Deco variant="diagonal" tone="white" class="absolute left-0 top-0 opacity-40" />
+    <Deco variant="crosshair" tone="white" class="absolute right-8 top-6 opacity-40 hidden md:inline-flex" />
+    <div class="mx-auto max-w-6xl px-4 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left relative">
+      <div>
+        <p class="eyebrow text-kuning-300 mb-2.5">Masih di luar Jawa?</p>
+        <h2 class="display-2 text-2xl md:text-[2.3rem] text-white">Bisa kirim ke seluruh Indonesia</h2>
+        <p class="text-merah-100 mt-2 text-[14px]">Konsultasi tetap lewat WhatsApp — ongkir dan jadwal sampai dikonfirmasi di awal.</p>
+      </div>
+      <a href={waLink('Halo, saya ingin tanya pengiriman alat uji ke kota saya.')} class="press inline-flex items-center gap-2 bg-white text-merah-700 font-extrabold rounded-pill px-6 py-3.5 hover:bg-kuning-400 hover:text-ink transition-colors text-[14px]">
+        <MessageCircle size={17} /> Tanya Pengiriman
       </a>
-    ))}
-  </div>
+    </div>
+  </section>
 </Layout>
