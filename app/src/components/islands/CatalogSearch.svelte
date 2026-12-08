@@ -94,6 +94,9 @@
             <h2 class="font-heading font-bold text-[12px] sm:text-[13.5px] leading-snug mt-1 hover:text-merah-700 transition-colors line-clamp-2">
               <a href={`/produk/${p.slug}/`}>{p.name}</a>
             </h2>
+            {#if p.idTag}
+              <p class="text-[11px] leading-snug text-muted mt-1 line-clamp-2">{p.idTag}</p>
+            {/if}
             <div class="mt-auto pt-2.5">
               <a
                 href={waLink(`Halo, saya ingin tanya harga & ketersediaan ${p.name}${p.code ? ` (${p.code})` : ''}.`)}

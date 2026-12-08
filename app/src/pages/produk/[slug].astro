@@ -13,9 +13,9 @@ const { p } = Astro.props;
 const cat = categories.find((c) => c.id === p.category);
 const related = byCategory(p.category ?? '').filter((x) => x.slug !== p.slug).slice(0, 4);
 const title = p.name + (cat ? ` — ${cat.name}` : '');
-const desc = `${p.idTag ?? p.name} ${p.code ? `(${p.code})` : ''}. ${p.idDesc ?? p.descRaw.slice(0, 130)} Supplier ${site.productLine} sejak ${site.since}. Tanya harga via WhatsApp.`;
+const desc = `${p.idTag ?? p.name}${p.code ? ` (${p.code})` : ''}. ${p.idDesc ?? p.descRaw.slice(0, 130)} ${cat ? `Supplier ${cat.name.toLowerCase()} ` : ''}${site.productLine} sejak ${site.since}. Tanya harga via WhatsApp.`;
 const faqs = [
-  { q: `Apa fungsi ${p.name}?`, a: p.idTag || `Alat uji ${catName(p.category)} untuk kebutuhan laboratorium teknik sipil.` },
+  { q: `Apa fungsi ${p.name}?`, a: p.idDesc || p.idTag || `Alat uji ${catName(p.category)} untuk kebutuhan laboratorium teknik sipil.` },
   ...(p.standards.length ? [{ q: `${p.name} mengacu standar apa?`, a: `Peralatan ini mengacu pada ${p.standards.join(' dan ')}.${p.purpose ? ` Acuan metode: ${p.purpose.replace(/\.\.?$/, '')}.` : ''}` }] : []),
   { q: `Berapa harga ${p.name}?`, a: `Harga menyesuaikan spesifikasi & opsi aksesoris. Hubungi tim kami via WhatsApp ${site.phone[0]} untuk penawaran terbaru.` },
   { q: `Apakah ${p.name} dikirim ke luar Bandung?`, a: `Ya. Kami mengirim ke seluruh Indonesia dengan pengemasan khusus alat laboratorium, termasuk ke lokasi proyek.` },
@@ -49,7 +49,22 @@ const faqs = [
         <span class="title-rule"></span>
         <p class="mt-3 font-mono text-[10.5px] uppercase tracking-[0.16em] font-bold text-muted">{p.code ? `Kode produk ${p.code}` : 'Tanya konfigurasi & aksesoris via WhatsApp'}</p>
         {p.idDesc && <p class="mt-4 text-[15px] leading-relaxed text-ink-700">{p.idDesc}</p>}
-        {p.purpose && <p class="mt-2 text-[13px] text-muted italic">Acuan metode: {p.purpose.replace(/\.\.?$/, '')}.</p>}
+
+        {p.useCases.length > 0 && (
+          <div class="mt-5">
+            <p class="eyebrow text-merah-600 mb-2">Cocok untuk</p>
+            <ul class="grid sm:grid-cols-3 gap-2.5">
+              {p.useCases.map((u) => (
+                <li class="flex items-start gap-2 rounded-lg border border-border bg-surface px-3 py-2.5 text-[12.5px] leading-snug text-ink-700">
+                  <Check size={14} class="text-teal-600 shrink-0 mt-0.5" />
+                  <span>{u}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        {p.purpose && <p class="mt-5 text-[13px] text-muted italic">Acuan metode: {p.purpose.replace(/\.\.?$/, '')}.</p>}
 
         {p.standards.length > 0 && (
           <div class="mt-5 flex flex-wrap gap-2" aria-label="Standar acuan">

@@ -1,236 +1,236 @@
 unconfined compression machine
-alat uji kuat tekan tanah tanpa tekanan lateral (unconfined).
+alat uji tekan tanah kohesif tanpa pengurung (unconfined)
 astm d-2166 unconfined compression machine
 aashto t-208 unconfined compression machine
-versi mekanik hand-operated untuk uji uc tanah kohesif.
+alat uji tekan tanah kohesif tanpa tekanan pengunci (unconfined)
 tva penemometer
-penetrometer lapangan untuk estimasi kuat geser tanah lunak.
+alat uji tanah penemometer (tva) untuk uji penetrasi tanah lempung
 triaxial test set, digital reading pore pressure
-set uji triaxial dengan pembacaan digital tekanan pori.
+alat uji tanah triaxial dengan pembacaan tekanan pori digital
 standard penetration test
-alat spt untuk identifikasi lapisan & kepadatan tanah.
+alat uji penetrasi tanah spt (standard penetration test)
 astm d-1586 standard penetration test
 aashto t-206 standard penetration test
 speedy moisture tester
-uji kadar air cepat di lapangan dengan metode kalsium karbit.
+alat uji tanah kadar air cepat dengan kalsium karbit
 aashto t-217 for determining the moisture content of soil by means of calcium carbide gas pressure meter. speedy moisture tester
 specific gravity (vacuum method)
-set penentuan berat jenis agregat halus metode vakum.
+alat uji tanah berat jenis dan agregat metode vakum
 astm d-854 specific gravity (vacuum method)
 aashto t-100 specific gravity (vacuum method)
-varian set sg vakum untuk agregat dengan kapasitas berbeda.
+alat uji tanah berat jenis metode vakum (specific gravity)
 specific gravity (heating method)
-uji berat jenis agregat dengan metode rebus (boiling).
+alat uji berat jenis tanah dengan metode pemanasan
 astm d-854 specific gravity (heating method)
 aashto t-100 specific gravity (heating method)
 sondir hydraulic 10 ton
-sondir/borcone hydraulic 10 ton untuk cpt lapangan.
+alat uji tanah sondir hidrolik 10 ton untuk cpt lapangan
 sand cone test set
-uji kepadatan tanah lapangan dengan metode sand cone.
+alat uji tanah kepadatan lapangan dengan metode sand cone
 astm d-1556 sand cone test set
 aashto t-191 sand cone test set
 sample extruder
-extruder untuk mengeluarkan sampel tabung tanpa gangguan.
-varian extruder manual untuk diameter tabung berbeda.
+alat uji tanah sample extruder untuk sampel undisturbed 68 mm
+alat uji ekstrusi sampel tanah 68 mm (sample extruder)
 proving ring penemometer
-penemometer dengan proving ring untuk pembacaan gaya.
+alat uji tanah penetrasi dengan proving ring
 liquid limit test set
-set lengkap penentuan batas cair tanah (casagrande).
+alat uji tanah batas cair tanah metode casagrande
 astm d-4318 liquid limit test set
 aashto t-89 liquid limit test set
 liquid limit device
-alat liquid limit mekanik dengan penghitung ketukan.
+alat uji tanah batas cair (liquid limit) astm d-4318
 astm d-4318 liquid limit device
 aashto t-89 liquid limit device
-varian alat liquid limit dengan motor listrik.
+alat uji batas cair tanah (liquid limit device)
 laboratory cbr test set
-uji cbr laboratorium untuk desain perkerasan jalan.
+alat uji tanah cbr (california bearing ratio) di laboratorium
 astm d-1883 laboratory cbr test set
 aashto t-193 laboratory cbr test set
-set cbr lengkap dengan bak rendam dan aksesoris.
+alat uji tanah cbr laboratorium dengan mesin pembebatan manual
 hand bor
-bor tangan untuk penyelidikan tanah dangkal.
+alat uji tanah bor tangan (hand auger) untuk sampel undisturbed
 dutch cone penetrometer
-cone penetrometer mekanik untuk profil tanah lapangan.
+alat uji tanah dutch cone penetrometer (uji sondir)
 astm d-3441 for determining cone resistance and friction resistance of soil layers. dutch cone penetrometer
-varian cone penetrometer dengan pembacaan digital.
+alat uji tanah dutch cone penetrometer (cpt)
 direct shear test set
-uji kuat geser langsung (direct shear) tanah.
+alat uji tanah kuat geser langsung (direct shear)
 astm d-3080 direct shear test set
 aashto t-236 direct shear test set
 consolidation test set
-uji konsolidasi untuk prediksi penurunan tanah.
+alat uji tanah konsolidasi (consolidation test set / oedometer)
 astm d-2435 consolidation test set
 aashto t-216 consolidation test set
 compaction test set
-set uji pemadatan proctor untuk kontrol timbunan.
+alat uji pemadatan tanah (compaction test set) proctor
 astm d-698 / d-1557 compaction test set
 aashto t-99 / t-180 compaction test set
 wooden sieve
-ayakan kayu untuk gradasi tanah & agregat halus.
+alat uji agregat ayakan kayu untuk analisis gradasi
 specific gravity & absorption of coarse aggregate test set
-uji berat jenis & penyerapan agregat kasar.
+alat uji agregat berat jenis dan penyerapan air agregat kasar
 astm c-127 specific gravity & absorption of coarse aggregate test set
 aashto t-85 specific gravity & absorption of coarse aggregate test set
 sieve shaker
-mesin pengayak agregat mekanik.
-varian sieve shaker kapasitas lebih besar.
+alat uji agregat sieve shaker pengayak analisis gradasi
+alat uji gradasi agregat dengan sieve shaker
 sand equivalent test set
-uji kesetaraan pasir untuk mutu fine aggregate.
+alat uji agregat sand equivalent (uji kesetaraan pasir)
 astm d-2419 sand equivalent test set
 aashto t-176 sand equivalent test set
 sample splitter
-pembagi sampel agregat (riffle) untuk benda uji representatif.
+alat uji agregat pembagi sampel (sample splitter) riffle
 precission sample splitter
-splitter presisi untuk pembagian sampel yang akurat.
+alat uji agregat sample splitter untuk pembagian sampel presisi
 organic impurities test set
-uji kadar bahan organik pasir untuk beton.
+alat uji bahan organik dalam pasir (organic impurities test set)
 astm c-40 organic impurities test set
 aashto t-21 organic impurities test set
 los angeles abrassion machine
-mesin los angeles untuk keausan agregat.
+alat uji agregat mesin los angeles untuk uji keausan
 astm c-131 los angeles abrassion machine
 aashto t-96 los angeles abrassion machine
 length gauge
-alat ukur panjang/stabilisasi beton.
+alat uji agregat length gauge untuk mengukur panjang benda uji
 brass round sieve
-ayakan kuningan standar untuk analisis gradasi.
+alat uji agregat ayakan kuningan (brass round sieve) gradasi
 aggregate impact test
-uji kepecahan agregat (impact value).
+alat uji agregat kepecahan (aggregate impact test) bs-812
 bs-812 for determining the aggregate impact value and resistance of aggregate to sudden shock or impact. aggregate impact test
 water content in petroleum products
-uji kadar air produk minyak/aspal.
+alat uji aspal kadar air pada produk minyak bumi
 astm d-95 water content in petroleum products
 aashto t-55 water content in petroleum products
 specific gravity of semi-solid bituminous materials
-berat jenis material bitumin semi-solid.
+alat uji aspal berat jenis bitumen semi-solid dengan piknometer
 astm d-70 specific gravity of semi-solid bituminous materials
 aashto t-228 specific gravity of semi-solid bituminous materials
 softening point test set
-uji titik lembek aspal (ring & ball).
+alat uji aspal titik lembek metode ring and ball
 astm d-36 softening point test set
 aashto t-53 softening point test set
 saybolt viscosimeter
-viskosimeter saybolt untuk aspal cair.
+alat uji viskositas aspal cair (saybolt viscosimeter)
 astm d-88 saybolt viscosimeter
 aashto t-72 saybolt viscosimeter
 reflux extractor test set
-ekstraksi aspal dari campuran dengan pelarut.
+alat uji aspal reflux extractor penentu kadar bitumen
 astm d-2172 reflux extractor test set
 aashto t-164 reflux extractor test set
 marshall test set
-set uji marshall untuk desain & qc campuran aspal.
+alat uji aspal marshall untuk stabilitas dan flow campuran
 astm d-1559 marshall test set
 aashto t-245 marshall test set
 loss on heating/thin-film test
-uji kehilangan berat aspal (rtfo/thin film).
+alat uji aspal kehilangan berat (loss on heating / thin film oven)
 astm d-6/d-1754 loss on heating/thin-film test
 aashto t-47/t-179 loss on heating/thin-film test
 flash and fire point by clevelend open cup
-uji titik nyala & bakar aspal cleveland.
+alat uji titik nyala dan titik bakar (cleveland open cup)
 astm d-92 flash and fire point by clevelend open cup
 aashto t-48 flash and fire point by clevelend open cup
-varian cleveland oc dengan pemanas listrik.
+alat uji aspal titik nyala dan titik api cleveland open cup
 ductility of bituminous materials test set
-uji kekenyalan (ductility) aspal.
+alat uji aspal kekenyalan (ductility) material bitumin
 astm d-113 ductility of bituminous materials test set
 aashto t-51 ductility of bituminous materials test set
 distilation of cutback asphalts
-distilasi aspal cutback.
+alat uji aspal distilasi aspal cutback (astm d-70)
 astm d-70 distilation of cutback asphalts
 aashto t-228 distilation of cutback asphalts
 core drilling test set
-core drill pengambilan benda uji perkerasan.
+alat uji bor inti aspal dan beton (core drilling test set)
 centrifuge extractor test set
-ekstraktor sentrifugal kadar aspal.
+alat uji aspal centrifuge extractor penentu kadar bitumen
 astm d-2172 centrifuge extractor test set
 aashto t-164 centrifuge extractor test set
 benkleman beam
-benkelman beam defleksi perkerasan.
+alat uji aspal defleksi perkerasan lentur dengan benkleman beam
 vertical cylinder capping set
-capping silinder beton sebelum uji tekan.
+alat uji beton capping silinder beton (vertical cylinder capping set)
 astm c-617 equipment for forming caps on ends of 15 cm diameter concrete cylinder to provide uniform loading surface for compression test. vertical cylinder capping set
 slump test set
-uji slump beton segar di lab & lapangan.
+alat uji slump beton (slump test set) astm c-143
 astm c-143 slump test set
 aashto t-119 slump test set
 laboratory concrete mixer
-mixer beton laboratorium kapasitas kecil.
+alat uji beton laboratory concrete mixer untuk desain campuran
 hydraulic concrete beam testing machine
-mesin uji tekan beton hidraulik.
+alat uji beton balok hidraulik untuk uji kuat lentur
 astm c-78 for determining the flexural strength of concrete beam by using a simple beam with third point loading. 100 kn cap., hidraulic hand pump, manometer reading, sample size 15 x 15 60 cm, welded steel construction hydraulic concrete beam testing machine
 concrete test hammer
-hammer uji kuat tekan beton non-destruktif.
+alat uji beton concrete test hammer (schmidt hammer) non-destruktif
 astm � � � c-805 for rapid quality control of concrete works, with built in pointer scale and graph for various angle concrete test hammer
 concrete cylinder mold
-cetakan silinder beton standar.
+alat uji cetakan silinder beton (concrete cylinder mold)
 concrete cube mold
-cetakan kubus beton 15 cm.
+alat uji beton cetakan kubus 10 cm dan 15 cm
 concrete beam mold
-cetakan balok uji lentur beton.
+alat uji beton cetakan balok uji (concrete beam mold)
 compression machine
-mesin tekan beton hidraulik kapasitas besar.
+alat uji beton compression machine (mesin uji tekan beton)
 astm c-39 for determining compressive strength of concrete cube 15 x 15 x15 cm or concrete cylinder 15 cm dia. x 30 cn height compression machine
-varian mesin tekan dengan gauge digital.
+alat uji kuat tekan beton (compression machine) astm c-39
 air content of fresh mixed concrete
-uji kadar udara beton segar (pressure method).
+alat uji beton kadar udara adukan segar metode tekanan
 astm c-231 air content of fresh mixed concrete
 aashto t-152 air content of fresh mixed concrete
 time of setting of hydraulic cement by vicat needle
-alat vicat waktu ikat semen.
+alat uji semen vicat untuk waktu ikat dan konsistensi normal
 astm c-187/c-191 time of setting of hydraulic cement by vicat needle
 aashto t-129/t-133 time of setting of hydraulic cement by vicat needle
 specific gravity of hydraulic cement test
-berat jenis semen (le chatelier flask).
+alat uji semen berat jenis semen hidraulik le chatelier
 astm c-188 specific gravity of hydraulic cement test
 aashto t-133 specific gravity of hydraulic cement test
 compressive strength of hydraulic cement mortar
-uji kuat tekan mortar semen.
+alat uji kuat tekan mortar semen (astm c-109)
 astm c-109 compressive strength of hydraulic cement mortar
 aashto t-106 compressive strength of hydraulic cement mortar
-mesin tekan kecil untuk mortar semen.
+alat uji semen compression machine untuk kuat tekan mortar
 astm c-109 compression machine
 wire saw, ge-8805 chissel, straight edge, ruler, gardener’s type trowel
-wire saw + set alat potong & perata lab.
+perlengkapan alat uji laboratorium: wire saw, chisel, straight edge, ruler
 thermometer, dial thermometer, pocket dial thermometer, astm thermometer (specific gravity / loss on heating / saybolt viscosimeter / softening point / open flash)
-set termometer lab (0–110°c).
+alat umum laboratorium termometer astm, dial, dan pocket thermometer
 stop watch, vernier caliper, levels
-stopwatch, jangka sorong & waterpass.
+alat ukur laboratorium: stopwatch, vernier caliper, dan level
 square pan, rectangular pan, round pan, mixing bowl, sample can, thin box
-nampan pencampur berbagai bentuk.
+alat umum laboratorium nampan, mixing bowl, dan thin box
 separatory funnel, filter funnel
-corong pisah & corong saring kaca.
+alat uji laboratorium corong pisah dan corong saring kaca
 rubber mallet, hammer, steel wire brush, brass wire brush, soft brush, tamping rod
-palu karet, sikat baja & alat pembersih.
+alat umum laboratorium palu, sikat kawat, dan tamping rod pemadatan
 rubber gloves, leather gloves, asbestos gloves, quatering canvas
-apd sarung tangan lab.
+alat pelindung diri laboratorium: sarung tangan dan kanvas
 round scoop, flat scoop, scoop pan, aggregate scoop
-sekop lab berbagai bentuk.
+alat umum laboratorium scoop untuk pengambilan sampel
 proving ring , dial indicator
-proving ring + dial gauge kalibrasi gaya.
+alat uji laboratorium proving ring dan dial indicator
 open end wrench, ring spanner, allen key, pipe wrench, strap wrench, adjustable wrench
-set perkakas bengkel lab.
+alat umum laboratorium set kunci pas, ring spanner, dan kunci lainnya
 manometer, vacuum manometer, vacuum pump
-manometer & pompa vakum lab.
+alat manometer, vacuum manometer, dan pompa vakum laboratorium
 hydraulic cylinder, hydraulic hand pump, hydraulic electric pump, hydraulic hose
-silinder & pompa hidraulik.
+alat umum laboratorium silinder, pompa, dan selang hidraulik
 graduated cylinder, graduated cylinder, volumetric flask, breaker glass, rectangular pan, round pan, mixing bowl, sample can, thin box
-gelas ukur berbagai kapasitas.
+alat uji laboratorium gelas ukur, labu volumetrik, dan wadah
 funnel, burrete, evaporating dish, mortar and pestle, wash bottle, pipette, crucibles
-set alat gelas & porselin lab.
+alat umum laboratorium corong, burette, evaporating dish, mortar
 enlenmeyer flask, vacuum flask, density bottle
-labu erlenmeyer, vakum & density bottle.
+alat labu erlenmeyer, labu vakum, dan density bottle (pyknometer)
 drying oven, hot plate, water bath
-oven pengering & penangas lab.
+alat umum laboratorium drying oven, hot plate, dan water bath
 dessicator
-desikator pendingin kering.
+alat uji laboratorium desikator (dessicator) penyimpan sampel kering
 cooling system, butae field heater, bunsen burner, statif, tripod stand, asbestos wire gauze
-sistem pemanas & pendingin lab.
+alat umum laboratorium sistem pemanas dan pendingin (burner, statif)
 cent o-gram balance
-timbangan cent-o-gram untuk kadar air cepat.
+alat timbangan cent-o-gram dan digital balance untuk kadar air
 tensile testing machine
-mesin uji tarik beton (splitting tension).
+alat uji tarik beton tensile testing machine 500 kg.f
 rain gauge
-ombrometer pengukur curah hujan.
+alat ukur curah hujan / ombrometer (rain gauge) untuk alat uji lapangan
 dibble (tugal)
-tugal/dibble untuk lubang sampel tanah.
+alat lainnya tugal (dibble) untuk pengambilan sampel tanah

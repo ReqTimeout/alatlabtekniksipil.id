@@ -1,31 +1,30 @@
 ---
 interface Props {
   tone?: 'light' | 'dark';
-  showLegal?: boolean;
   size?: 'sm' | 'md';
   class?: string;
 }
 
-const { tone = 'light', showLegal = true, size = 'md', class: cls = '' } = Astro.props;
-const dark = tone === 'dark';
-/* Logo resmi dari website lama: siluet peta Indonesia.
-   Light  = mark merah (untuk latar terang), Dark = mark putih (untuk latar gelap). */
-const mark = dark ? '/logo-mark-light.png' : '/logo-mark-dark.png';
-const markH = size === 'sm' ? 'h-7 md:h-8' : 'h-8 md:h-10';
+const { tone = 'light', size = 'md', class: cls = '' } = Astro.props;
+/* Logo resmi PT. Mekanika Micasa Mesin (dari alatujiteknik.com):
+   lstb.png = versi warna untuk latar terang, lft-1.png = versi putih untuk latar gelap. */
+const mark = tone === 'dark' ? '/lft-1.png' : '/lstb.png';
+const src2x = tone === 'dark' ? undefined : '/lhdb.png';
+const markH = size === 'sm' ? 'h-8 md:h-9' : 'h-9 md:h-11';
 const title = size === 'sm' ? 'text-[13.5px]' : 'text-[15px] md:text-base';
 ---
 
 <span class={`inline-flex items-center gap-2.5 ${cls}`}>
   <img
     src={mark}
-    alt=""
-    aria-hidden="true"
-    width="800"
-    height="330"
+    srcset={src2x ? `${mark} 185w, ${src2x} 371w` : undefined}
+    sizes={src2x ? '148px' : undefined}
+    alt="Logo PT. Mekanika Micasa Mesin — Alat Lab Teknik Sipil"
+    width="185"
+    height="80"
     class={`logo-mark ${markH} w-auto shrink-0`}
   />
   <span class="leading-tight">
-    <span class={`block font-heading font-extrabold tracking-tight ${title} ${dark ? 'text-white' : 'text-ink'}`}>Alat Lab <span class={dark ? 'text-kuning-400' : 'text-merah-600'}>Teknik Sipil</span></span>
-    {showLegal && <span class={`block text-[10.5px] ${dark ? 'text-slate-400' : 'text-muted'}`}>PT. Mekanika Micasa Mesin</span>}
+    <span class={`block font-heading font-extrabold tracking-tight ${title} ${tone === 'dark' ? 'text-white' : 'text-ink'}`}>Alat Lab <span class={tone === 'dark' ? 'text-kuning-400' : 'text-merah-600'}>Teknik Sipil</span></span>
   </span>
 </span>

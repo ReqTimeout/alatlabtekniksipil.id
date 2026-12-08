@@ -3,7 +3,7 @@ import Layout from '../../layouts/Base.astro';
 import { categories, byCategory } from '../../lib/products';
 import { breadcrumbSchema, collectionSchema } from '../../lib/seo/schema';
 import { site, waLink } from '../../data/site';
-import { MessageCircle } from '@lucide/astro';
+import { MessageCircle, Check } from '@lucide/astro';
 import PageHero from '../../components/layout/PageHero.astro';
 
 export function getStaticPaths() {
@@ -14,6 +14,47 @@ const { c } = Astro.props;
 const items = byCategory(c.id);
 const title = `${c.name} (${c.en}) — ${items.length} Alat Uji`;
 const desc = `Katalog ${c.name}: ${items.slice(0, 6).map((p) => p.name).join(', ')} dan ${items.length} alat uji lainnya. Terstandar ASTM/AASHTO/SNI, dikirim seluruh Indonesia sejak ${site.since}.`;
+
+/* Copy pembuka per kategori — memuat kata kunci pencarian + manfaat, supaya
+   halaman kategori bukan sekadar daftar foto tanpa konteks. */
+const intro: Record<string, { head: string; body: string; bullets: string[] }> = {
+  soil: {
+    head: 'Alat uji tanah lengkap untuk mekarakterisasi setiap lapisan tanah',
+    body: 'Dari uji Proctor, CBR, sand cone, konsolidasi, sampai triaxial dengan pembacaan tekanan pori digital — kami siapkan set alat uji tanah beserta aksesoris dan kunci pas sesuai standar ASTM, AASHTO, atau SNI yang Anda pakai di proyek.',
+    bullets: ['Set lengkap, bukan unit terpisah', 'Standar ASTM · AASHTO · SNI tercantum', 'Dicek fungsi di workshop sebelum kirim'],
+  },
+  aggregate: {
+    head: 'Alat uji agregat untuk memastikan material sesuai spesifikasi',
+    body: 'Sieve shaker, ayakan kuningan, densityometer, sampai alat uji keausan — perangkat yang Anda perlukan untuk pemeriksaan gradasi, bulk density, dan kualitas batu di lapangan maupun di laboratorium Aggregate Ready Mix.',
+    bullets: ['Gradasi & bulk density siap ukur', 'Aksesoris ayakan lengkap', 'Cocok untuk QA/QC material jalan'],
+  },
+  asphalt: {
+    head: 'Alat uji aspal untuk desain campuran dan kontrol mutu perkerasan',
+    body: 'Alat uji Marshall, ekstraktor aspal, titik lembek ring and ball, viskositas Saybolt, sampai penetrasi aspal — paket QC aspal lengkap dengan water bath, mold, dan palu pemadat sesuai ASTM D-1559 dan standar turunannya.',
+    bullets: ['Marshall, D-36, D-88, D-1557', 'Water bath & mold sudah termasuk', 'Untuk mix design dan QA lapangan'],
+  },
+  concrete: {
+    head: 'Alat uji beton untuk memastikan kuat tekan sesuai desain',
+    body: 'Compression machine, slump test set, curing tank, dan alat uji beton lainnya — lengkap dengan aksesoris, stand, dan kunci pas agar pengujian kuat tekan, workability, serta umur beton berjalan sesuai standar ASTM dan SNI.',
+    bullets: ['Kuat tekan & workability', 'Aksesoris & kunci pas lengkap', 'Standar ASTM · SNI untuk beton'],
+  },
+  cement: {
+    head: 'Alat uji semen dan mortar untuk kendali mutu semen hidraulik',
+    body: 'Vicat apparatus, penetrometer semen, mortar mixer, dan oven curing — set alat uji semen lengkap untuk menentukan konsistensi normal, waktu ikat, dan kekuatan mortar sesuai ASTM C-187, C-191, dan AASHTO T-129.',
+    bullets: ['Waktu ikat & konsistensi normal', 'Mortar mixer & curing oven', 'Standar ASTM · AASHTO untuk semen'],
+  },
+  general: {
+    head: 'Alat umum laboratorium penunjang setiap laboratorium teknik',
+    body: 'Neraca analitik, oven, desikator, mikroskop, termometer, pH meter, dan berbagai alat ukur dasar — pelengkap wajib untuk laboratorium teknik agar pengujian spesimen berjalan akurat dan rapi setiap hari.',
+    bullets: ['Instrumen ukur & analisis', 'Perlengkapan glassware & vial', 'Pendukung laboratorium rutin'],
+  },
+  misc: {
+    head: 'Perlengkapan tambahan untuk kebutuhan laboratorium spesifik',
+    body: 'Berat badan, water bath, dan berbagai alat kecil yang jarang masuk daftar utama — tetap kami siapkan agar setup laboratorium Anda lengkap tanpa harus mencari ke banyak pemasok.',
+    bullets: ['Pelengkap & aksesori kecil', 'Stok terbatas, tanya ketersediaan', 'Dikirim bareng paket utama'],
+  },
+};
+const introData = intro[c.id] ?? intro.general;
 
 const heroFoto: Record<string, string> = {
   tanah: '/images/kategori/tanah.webp',
@@ -31,6 +72,25 @@ const heroFoto: Record<string, string> = {
     img={heroFoto[c.slug] ?? '/images/foto/workshop-1.webp'}
     crumbs={[{ name: 'Home', href: '/' }, { name: 'Katalog', href: '/katalog/' }, { name: c.name, href: `/kategori/${c.slug}/` }]}
   />
+
+  <!-- Copy pembuka: keyword + manfaat (SEO) -->
+  <section class="bg-cream border-b border-border">
+    <div class="mx-auto max-w-6xl px-4 py-9 md:py-12 grid lg:grid-cols-[minmax(0,1fr)_20rem] gap-7 lg:gap-12 items-start">
+      <div>
+        <h2 class="display-2 text-[1.4rem] md:text-[1.9rem]">{introData.head}</h2>
+        <span class="title-rule"></span>
+        <p class="text-[13.5px] md:text-[15px] text-ink-700 leading-relaxed mt-3.5 max-w-2xl">{introData.body}</p>
+      </div>
+      <ul class="space-y-2.5 lg:pt-1">
+        {introData.bullets.map((b) => (
+          <li class="flex items-start gap-2 text-[13px] text-ink-700">
+            <Check size={15} class="text-teal-600 shrink-0 mt-0.5" />
+            <span>{b}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
 
   <div class="mx-auto max-w-6xl px-4 py-6 md:py-8">
     <ul class="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-4 list-none p-0 m-0">

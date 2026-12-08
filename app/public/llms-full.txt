@@ -107,265 +107,265 @@
 
 ## Deskripsi Produk
 ### Unconfined Compression Machine (SO-500)
-Mesin Unconfined Compression dipakai untuk menentukan kuat tekan bebas kohesif soil tanpa confining pressure, sesuai ASTM D2166 / SNI. Pengoperasian manual dengan dial gauge atau load ring, cocok untuk lab mekanika tanah kampus maupun konsultan.
+Unconfined Compression Machine adalah alat uji tekan tanah kohesif tanpa tekanan pengurung (unconfined) untuk menentukan hubungan tegangan-regangan tanah liat. Pilihan praktis bagi laboratorium mekanika tanah dan tim QC proyek untuk menilai kekuatan tanah kohesif sesuai ASTM D-2166.
 
 ### Unconfined Compression Machine (SO-500 A)
-Tipe hand-operated dengan pembebanan sekrup, praktis untuk laboratorium dengan intensitas uji sedang. Hasil pembacaan kuat tekan bebas tanah jenuh sesuai standar ASTM D2166.
+Alat uji tekan tanah kohesif ini menentukan hubungan tegangan-regangan tanah tanpa tekanan pengunci sesuai ASTM D-2166 dan AASHTO T-208. Rangka baja, pembebanan listrik yang dapat diatur, serta set lengkap untuk pemotongan sampel dan dial indikator membuat rangkaian uji kuat tekan berjalan cepat dan terdokumentasi di laboratorium.
 
 ### TVA Penemometer (SO-280)
-Alat uji penetrasi tangan (field vane / penemometer) untuk mengukur kuat geser tak drained tanah lempung dan lanau lunak langsung di lapangan atau di laboratorium. Ringkas, portabel, dan cepat dipakai di lokasi proyek.
+Alat uji tanah tipe penemometer (TVA) untuk menentukan tahanan penetrasi tanah lempung langsung di lokasi proyek maupun di laboratorium. Ringkas dan portabel dengan set jarum penetrasi lengkap, sehingga sampling tanah kohesif bisa dilakukan cepat tanpa alat berat.
 
 ### TRIAXIAL TEST SET, Digital reading pore pressure (SO-600)
-Perangkat uji triaxial lengkap untuk parameter kekuatan dan deformasi tanah (cu, cd, UU, UD) dengan sistem pembacaan pore pressure digital. Terdiri dari pressure chamber, loading frame, dan aksesoris sel triaxial sesuai ASTM D2850 / D4767.
+Alat uji tanah triaxial dengan pembacaan tekanan pori digital untuk menentukan parameter kekuatan dan deformasi tanah seperti cu, cd, UU, dan UD. Set lengkap dengan pressure chamber, loading frame, serta aksesoris sel triaxial agar hasil uji sesuai ASTM D-2850 lebih cepat dibaca dan terdokumentasi.
 
 ### Standard Penetration Test (SO-130A)
-Peralatan Standard Penetration Test (SPT) untuk penyelidikan tanah di lapangan: menentukan kedalaman lapisan, N-value, dan estimasi kepadatan tanah. Meliput split spoon sampler, drive weight, dan tabung bor sesuai ASTM D1586.
+Standard Penetration Test (SPT) adalah alat uji penetrasi tanah lapangan untuk mendorong split barrel sampler, mengambil sampel tanah representatif, dan mengukur tahanan tanah terhadap penetrasi. Perkakas lapangan andal untuk memetakan lapisan tanah pada kegiatan investigasi lapangan, mengacu pada ASTM D-1586.
 
 ### Speedy Moisture Tester (SO-430)
-Speedy Moisture Tester menentukan kadar air tanah atau agregat secara cepat di lapangan menggunakan reaksi kalsium karbit dan pengukuran tekanan gas. Ideal untuk kontrol pemadatan saat pekerjaan timbunan berlangsung.
+Alat uji kadar air tanah ini menentukan kadar air tanah dan agregat secara cepat dengan metode tekanan gas kalsium karbit sesuai AASHTO T-217. Hasilnya praktis untuk kontrol pemadatan saat pekerjaan timbunan dan lapis pondasi berlangsung, sehingga lapangan tidak perlu menunggu hasil pengujian laboratorium.
 
 ### Specific Gravity (Vacuum Method) (SO-340 B)
-Perangkat uji specific gravity & absorption agregat halus dengan metode vakum (ASTM C127/C128). Meliput flask vakum, desikator, dan timbangan untuk hasil berat jenis yang konsisten di laboratorium aspal dan beton.
+Alat uji berat jenis tanah dan agregat dengan metode vakum (specific gravity vacuum method) sesuai ASTM D-854 dan AASHTO T-100. Hasil berat jenis yang konsisten dibutuhkan untuk analisis material dan perhitungan desain campur di laboratorium tanah serta beton.
 
 ### Specific Gravity (Vacuum Method) (SO-340A)
-Set berat jenis metode vakum dengan kapasitas flask lebih besar, cocok untuk laboratorium dengan volume uji agregat tinggi. Mengacu pada standar ASTM C127 / C128.
+Alat uji tanah berat jenis metode vakum untuk menentukan specific gravity sampel tanah sesuai ASTM D-854 dan AASHTO T-100. Paket lengkap berisi stand vakum, pompa vakum, manometer, serta flask dan silinder berkalibrasi agar pengukuran di laboratorium berjalan cepat, stabil, dan siap diaudit.
 
 ### Specific Gravity (Heating Method) (SO-340)
-Peralatan specific gravity agregat metode boiling water untuk laboratorium tanpa pompa vakum. Sederhana, andal, dan umum dipakai sesuai ASTM C127 / C128.
+Specific Gravity (Heating Method) adalah alat uji berat jenis tanah dengan pemanasan untuk menentukan berat jenis sampel tanah sesuai ASTM D-854. Metode pemanasan menjadi pilihan praktis bagi laboratorium yang belum memiliki pompa vakum, sehingga penentuan berat jenis tetap berjalan tanpa tambahan alat vakum.
 
 ### SONDIR HYDRAULIC 10 TON (SO-340A)
-Dutch Cone Penetration Test (sondir) manual hydraulic 10 ton untuk menyelidiki profil lapisan tanah, tahanan ujung, dan lekatan selimut secara kontinu di lapangan. Standar NEN 5140 / SNI 2827, umum dipakai untuk desain pondasi.
+Alat uji tanah sondir hidrolik 10 ton untuk menyelidiki profil lapisan tanah, tahanan ujung, dan lekatan selimut secara kontinu di lapangan. Metode Dutch Cone Penetration Test (CPT) memberi data langsung untuk perencanaan desain pondasi dan investigasi tanah, tanpa perlu penggalian besar.
 
 ### Sand Cone Test Set (SO-400)
-Sand Cone Test Set menentukan kepadatan tanah terpadat di lapangan (in-situ density) dengan metode pengisian pasir terkalibrasi, sesuai ASTM D1556 / AASHTO T191. Kelengkapan mencakup botol pasir, corong, base plate, dan timbangan.
+Alat uji tanah untuk menentukan kepadatan tanah yang dipadatkan di lapangan (in-situ density) dengan metode sand cone sesuai ASTM D-1556 dan AASHTO T-191. Set lengkap berisi botol pasir, corong, base plate, pasir graduat, dan aksesori lapangan, sehingga pemeriksaan kepadatan tanah dan perkerasan berjalan cepat serta terdokumentasi.
 
 ### Sample Extruder (SO-140)
-Alat penekan sampel tabung (sample extruder) untuk mengeluarkan benda uji tabung (undisturbed sample) secara aman tanpa gangguan berlebih, menjaga kualitas sampel untuk uji lanjutan di laboratorium.
+Sample extruder untuk alat uji tanah melepaskan sampel tidak terganggu dari tabung sampel 68 mm secara perlahan dan terstruktur tanpa merusak tanah di dalamnya. Bodi baja las bertipe sekrup memberi tekanan stabil sehingga sampel tetap layak untuk uji lanjutan di laboratorium. Paket dikirim tanpa tabung sampel.
 
 ### Sample Extruder (SO-145)
-Sample extruder tipe manual dengan penyesuaian diameter tabung, praktis untuk laboratorium penyelidikan tanah dengan intensitas uji rutin.
+Sample Extruder adalah alat uji ekstrusi sampel tanah untuk mendorong spesimen keluar dari tabung sampel 68 mm, sehingga persiapan sampel menjadi lebih cepat dan rapi. Bodi baja las, penggerak listrik 220 Volt, 750 Watt, 1 fase, dan unit dikirim tanpa tabung sampel.
 
 ### Proving Ring Penemometer (SO-270)
-Field vane / penemometer dengan proving ring untuk mengukur kuat geser tanah lunak secara langsung di lapangan maupun di laboratorium. Pembacaan gaya lebih akurat dibanding tipe pegas mekanik.
+Alat uji penetrasi tanah dengan proving ring menentukan tahanan penetrasi lapisan tanah dengan pembacaan gaya yang lebih akurat dibanding tipe pegas mekanik. Unit ini dapat dipakai untuk pengujian tanah lunak di lapangan maupun di laboratorium, sehingga data kuat geser tanah terdokumentasi rapi.
 
 ### Liquid Limit Test Set (SO-310)
-Liquid Limit Test Set (Casagrande cup) untuk menentukan batas cair tanah lempung sesuai ASTM D4318 / SNI 1967. Meliput cangkir Casagrande, grooving tool, dan aksesori penunjang.
+Alat uji tanah untuk menentukan batas cair tanah lempung (liquid limit test) dengan metode Casagrande sesuai ASTM D-4318 dan AASHTO T-89. Set lengkap berisi cangkir Casagrande, grooving tool ASTM dan Casagrande, serta aksesori, sehingga klasifikasi tanah lebih konsisten untuk desain perkerasan dan fondasi.
 
 ### Liquid Limit Device (SO-311B)
-Perangkat batas cair tipe mekanik dengan crank dan counter untuk menentukan batas cair tanah lempung secara cepat dan konsisten, sesuai ASTM D4318.
+Alat uji batas cair tanah dengan mekanisme crank dan penghitung ketukan untuk menentukan batas cair tanah lempung secara cepat dan konsisten sesuai ASTM D-4318 dan AASHTO T-89. Data batas cair menjadi dasar klasifikasi tanah dan plastisitas tanah untuk acuan desain pondasi dan pekerjaan perbaikan tanah.
 
 ### Liquid Limit Device (SO-311A)
-Liquid limit device dengan penggerak motor listrik, menghilangkan variasi ketukan manual dan mempercepat pengujian batas cair tanah sesuai ASTM D4318.
+Liquid Limit Device adalah alat uji batas cair tanah untuk menentukan kadar air batas cair tanah lempung, data dasar klasifikasi tanah dan perhitungan indeks plastisitas. Varian bermotor listrik membantu menjaga konsistensi ketukan antar operator sehingga hasil pengujian lebih seragam, mengacu pada ASTM D-4318.
 
 ### Laboratory CBR Test Set (SO-360 A)
-California Bearing Ratio (CBR) Test Set untuk menentukan kekuatan relatif subgrade dan material lapis pondasi, acuan utama desain perkerasan jalan. Meliput piston loading, ring CBR, dan pelat beban sesuai ASTM D1883 / SNI 2922.
+Alat uji tanah CBR ini menentukan rasio dukung tanah (California Bearing Ratio) sesuai ASTM D-1883 dan AASHTO T-193, parameter acuan desain perkerasan jalan dan lapis pondasi. Satu set lengkap mencakup mesin pembebatan listrik, cetakan CBR, pelat beban, palu Proctor modifikasi, dan alat ukur, sehingga pengujian laboratorium siap pakai.
 
 ### Laboratory CBR Test Set (SO-360 B)
-Varian CBR test set dengan perlengkapan swelling/soaking lengkap, cocok untuk laboratorium yang rutin menguji material perkerasan sesuai ASTM D1883.
+Alat uji tanah untuk menentukan rasio daya dukung (CBR) tanah di laboratorium sesuai ASTM D-1883 dan AASHTO T-193. Set lengkap dengan mesin pembebatan manual, mold CBR, beban surcharge, palu Proctor modifikasi, dan aksesori, sehingga penilaian kualitas material perkerasan lebih tertata.
 
 ### Hand Bor (SO-110A)
-Hand Auger / bor tangan untuk mengambil sampel tanah tidak terganggu pada kedalaman dangkal, identifikasi profil lapisan, dan pembuatan lubang inspeksi. Ringkas dan efisien untuk survei awal lapangan.
+Alat uji tanah bor tangan untuk mengambil sampel tidak terganggu pada kedalaman dangkal, memetakan profil lapisan tanah, serta membuat lubang inspeksi. Rakit bor, adaptor tabung sampel, auger, dan kelengkapan lapangan sudah terangkot dalam satu paket, sehingga survei awal lapangan lebih ringkas dan hemat waktu.
 
 ### Dutch Cone Penetrometer (SO-210)
-Dutch Cone Penetrometer tipe mekanik (BTS) untuk pengukuran tahanan ujung dan lekatan selimut tanah secara kontinu. Praktis digunakan pada lokasi yang tidak terjangkau alat sondir hidrolik.
+Dutch Cone Penetrometer adalah alat uji tanah untuk mengukur tahanan ujung (cone resistance) dan tahanan friksi selimut tanah pada setiap lapisan sesuai ASTM D-3441. Untuk lokasi yang tidak terjangkau alat sondir hidrolik, alat ini membantu memetakan profil tahanan tanah secara bertahap dengan pengoperasian manual.
 
 ### Dutch Cone Penetrometer (SO-200)
-Cone penetrometer dengan sistem pembacaan digital, mempercepat logging data CPT lapangan dan mengurangi kesalahan pembacaan manual.
+Alat uji tanah Dutch cone penetrometer (CPT) mengukur tahanan cone dan tahanan gesek lapisan tanah sesuai ASTM D-3441. Lengkap dengan perangkat tekan manual, batang sounding, kerucut mantel dan kerucut gesek, serta manometer, sehingga logging data sondir lapangan lebih tertata untuk investigasi tanah dan desain pondasi.
 
 ### Direct Shear Test Set (SO-525)
-Direct Shear Test Set menentukan parameter kuat geser tanah (c dan φ) dengan pembebanan geser langsung pada benda uji terdrainase, sesuai ASTM D3080 / SNI 2907. Meliput shear box, loading yoke, dan aksesoris.
+Alat uji tanah untuk menentukan resistensi geser tanah melalui metode direct shear sesuai ASTM D-3080 dan AASHTO T-236. Set lengkap berisi shear box, tabung benda uji, beban, dan dial indicator, sehingga penentuan parameter kuat geser tanah di laboratorium berjalan praktis dan terdokumentasi.
 
 ### Consolidation Test Set (SO-515)
-Consolidation Test Set (oedometer) untuk mengukur kecepatan dan besarnya penurunan tanah akibat beban, parameter kunci desain pondasi dan timbunan. Sesuai ASTM D2435 / SNI 2818, tersedia tipe loading beam dengan increment beban.
+Alat uji tanah konsolidasi (oedometer) untuk menentukan laju dan besarnya penurunan tanah akibat beban sesuai ASTM D-2435 dan AASHTO T-216. Konsolidometer, beban bercelah, tabung sampel, dan dial indicator terangkot dalam satu set, membantu memperoleh parameter konsolidasi untuk desain pondasi dan timbunan dengan cepat.
 
 ### Compaction Test Set (SO-350)
-Compaction Test Set (Standard & Modified Proctor) menentukan hubungan kadar air–berat isi kering sebagai acuan kontrol pemadatan lapangan, sesuai ASTM D698 / D1557 / SNI 1742. Meliput mold, tamper, dan jack.
+Compaction Test Set adalah alat uji pemadatan tanah (Proctor) untuk menentukan hubungan kadar air dan kerapatan tanah, mencakup Standard Proctor dan Modified Proctor. Satu set lengkap dengan mold, tamper, dan jack hidrolik untuk menjadi acuan kontrol pemadatan timbunan di lapangan sesuai ASTM D-698 / D-1557.
 
 ### Wooden Sieve (AG-404 / AG-492)
-Wooden Sieve kotak (16 mesh) untuk analisis gradasi dan pemisahan butiran tanah/agregat halus secara manual — alternatif ekonomis selain sieve shaker, umum dipakai untuk preparasi sampel dan pengujian lapangan.
+Alat uji agregat berupa ayakan kayu untuk menentukan distribusi ukuran butir partikel tanah, pasir, dan kerikil. Rangka baja tahan karat diameter 8″ menjadikannya pilihan praktis untuk preparasi sampel dan pemeriksaan gradasi di lapangan maupun di laboratorium, hemat biaya dibanding pengocok ayakan.
 
 ### Specific Gravity & Absorption of Coarse Aggregate Test Set (AG-825)
-Perlengkapan uji specific gravity & water absorption agregat kasar (kerikil) sesuai ASTM C127 / SNI 03-1969-1990, parameter penting untuk desain mix concrete dan lapis agregat.
+Alat uji agregat untuk menentukan berat jenis (specific gravity) dan penyerapan air agregat kasar sesuai ASTM C-127 dan AASHTO T-85. Perlengkapan berisi timbangan larutan berkapasitas tinggi dan keranjang benda uji, sehingga data berat jenis siap dipakai untuk desain campur beton dan lapis perkerasan.
 
 ### Sieve Shaker (AG-510)
-Sieve Shaker mekanik untuk pemisahan butiran agregat berdasarkan ukuran secara efisien dan konsisten, mendukung analisis gradasi sesuai ASTM C136.
+Alat uji agregat sieve shaker memisahkan butiran agregat dan tanah berdasarkan ukuran dengan penggetaran, sehingga analisis gradasi berjalan lebih cepat dan konsisten. Hasil gradasi yang tertata memudahkan verifikasi spesifikasi material untuk pekerjaan beton dan aspal di lapangan maupun di laboratorium.
 
 ### Sieve Shaker (AG-515 / AG-250 / AG-XXX)
-Sieve shaker dengan kapasitas tumpukan ayakan lebih besar, cocok untuk laboratorium dengan frekuensi uji gradasi tinggi.
+Sieve Shaker adalah alat uji gradasi agregat yang menggetarkan susunan ayakan sehingga fraksi ukuran butir dapat dipisahkan secara bertingkat. Dengan tumpukan ayakan berkapasitas lebih besar, alat ini mendukung frekuensi uji gradasi tinggi pada laboratorium agregat dan beton.
 
 ### Sand Equivalent Test Set (AG-600)
-Sand Equivalent Test Set menentukan proporsi bahan lempung dalam fine aggregate — indikator kebersihan pasir untuk campuran beton dan lapis pondasi, sesuai ASTM D2419 / SNI 2815.
+Alat uji agregat sand equivalent menunjukkan proporsi relatif bahan berupa lempung dan debu halus dalam tanah granular atau agregat bergradasi sesuai ASTM D-2419 dan AASHTO T-176. Indikator kebersihan material ini menjadi acuan mutu agregat halus untuk campuran beton dan lapis pondasi, dengan set lengkap yang praktis di laboratorium.
 
 ### Sample Splitter (AG-104)
-Sample Splitter / riffler box membagi sampel agregat secara proporsional menjadi bagian yang representatif untuk pengujian laboratorium, mengurangi bias pengambilan contoh.
+Alat uji agregat untuk membagi sampel kerikil dan pasir secara proporsional menjadi bagian yang seragam, sehingga setiap benda uji mewakili sampel yang sama. Tersedia dalam beberapa ukuran lebar kanal dengan 12 atau 8 lubang, lengkap dengan sekop dan wadah penampung.
 
 ### Precission Sample Splitter (AG-122)
-Precision sample splitter dengan saluran lebih halus untuk pembagian sampel yang sangat akurat, ideal untuk laboratorium QC material dengan standar ketat.
+Alat uji agregat sample splitter membagi sampel menjadi dua bagian yang proporsional melalui saluran lebih halus, sehingga setiap bagian tetap mewakili sampel aslinya. Cocok untuk laboratorium QC material yang membutuhkan pembagian sampel akurat dan seragam sebelum sampel dikirim ke pengujian lanjutan.
 
 ### Organic Impurities Test Set (AG-910)
-Organic Impurities Test Set (metode warna) memeriksa kandungan bahan organik pada fine aggregate sesuai ASTM C40 — bahan organik berlebih dapat memperlambat pengikatan beton.
+Organic Impurities Test Set adalah alat uji bahan organik pada pasir (metode warna) untuk menentukan secara pendekatan kandungan senyawa organik sesuai ASTM C-40. Hasil pemeriksaan membantu memastikan agregat halus tidak mengandung bahan organik berlebih yang dapat menghambat pengikatan beton, di laboratorium maupun di lapangan.
 
 ### Los Angeles Abrassion Machine (AG-700)
-Los Angeles Abrasion Machine mengukur ketahanan agregat terhadap keausan/abrasi (LA coefficient), parameter kunci kualitas agregat untuk aspal dan lapis pondasi jalan sesuai ASTM C131 / C535.
+Alat uji agregat mesin Los Angeles mengukur degradasi agregat mineral akibat abrasi, tumbukan, dan penggerusan sesuai ASTM C-131 dan AASHTO T-96. Nilai keausan yang dihasilkan menjadi parameter kunci mutu agregat untuk campuran aspal dan lapis pondasi jalan, dengan penghitung digital yang memudahkan pemeliharaan alat.
 
 ### Length Gauge (AG-170)
-Length Gauge comparator untuk pengukuran perubahan panjang benda uji beton (drying shrinkage / expansion) dengan ketelitian tinggi sesuai ASTM C472 / C157.
+Alat ukur panjang (length gauge) untuk mengukur perubahan panjang benda uji beton dan bahan bangunan, misalnya susut kering (drying shrinkage) dan ekspansi. Ringan dan praktis dipakai saat pengujian, sehingga tren perubahan dimensi benda uji dapat terdokumentasi dengan baik.
 
 ### Brass Round Sieve (AG-208A / AG-250)
-Brass Round Sieve dengan anyaman kuningan tahan korosi untuk analisis ukuran butiran tanah dan agregat, tersedia berbagai diameter 200 mm–300 mm sesuai ASTM E11.
+Alat uji agregat brass round sieve memakai anyaman kuningan yang tahan korosi untuk analisis distribusi ukuran butiran tanah, pasir, dan kerikil. Rangka kuningan diameter 8″ ringan digerakkan, praktis untuk penyaringan sampel di lapangan maupun di laboratorium, dilengkapi nampan dan penutup.
 
 ### Aggregate Impact Test (AG-111)
-Aggregate Impact Testing Machine mengukur ketahanan agregat terhadap pecah akibat beban kejut berulang, indikator ketangguhan material untuk lapisan aspal sesuai BS 812.
+Aggregate Impact Test adalah alat uji agregat untuk menentukan Aggregate Impact Value, yaitu ketahanan agregat terhadap benturan atau kejut mendadak sesuai BS-812. Nilai ini menjadi indikator ketangguhan material yang penting dalam desain campuran aspal dan beton, serta pemeriksaan mutu agregat.
 
 ### Water Content In Petroleum Products (BI-120)
-Water Content in Petroleum Products menentukan kadar air dalam aspal dan bahan bituminous dengan metode destilasi, sesuai ASTM D95 untuk QC material perkerasan.
+Alat uji aspal untuk kadar air menentukan kandungan air dalam minyak bumi mentah, tar, dan produk turunannya dengan metode distilasi sesuai ASTM D-95 dan AASHTO T-55. Hasilnya menjadi acuan kontrol mutu material bitumen pada pekerjaan perkerasan jalan, dengan rangkaian flask, water trap, dan condenser yang lengkap.
 
 ### Specific Gravity of Semi-Solid Bituminous Materials (BI-100A)
-Peralatan Specific Gravity of Semi-Solid Bituminous Materials mengukur berat jenis aspal keras/semi-solid dengan metode piknometer sesuai ASTM D2041, data wajib untuk desain mix aspal.
+Alat uji aspal untuk menentukan berat jenis material bitumin semi-solid, semen aspal, dan pitch tar menggunakan piknometer sesuai ASTM D-70 dan AASHTO T-228. Set berisi piknometer tipe Hubbart dan termometer, sehingga data berat jenis siap dipakai untuk pemeriksaan mutu dan desain campur aspal.
 
 ### Softening Point Test Set (BI-210A)
-Softening Point Test Set metode ring and ball menentukan titik lembek material bitumin, indikator sensitivitas suhu aspal sesuai ASTM D36 / SNI 06-2434-1991.
+Alat uji aspal titik lembek metode ring and ball menentukan suhu titik lembek aspal (bitumen) sesuai ASTM D-36 dan AASHTO T-53. Rakit cincin, bola standar, dan perangkat pemanas tersedia lengkap sehingga hasil uji sensitivitas suhu material bitumin mudah ditranskripsikan ke laporan pengujian.
 
 ### Saybolt Viscosimeter (BI-150A)
-Saybolt Viscosimeter mengukur viskositas cutback asphalt dan bahan bitumin cair, penentu kelas viscosity sesuai ASTM D2442.
+Saybolt Viscosimeter adalah alat uji aspal untuk menentukan viskositas Saybolt produk minyak bumi pada suhu antara 21.1 dan 98.8 C sesuai ASTM D-88. Mandi baja tahan karat dengan pengaduk motor, panel kendali termostat, dan dua tabung viskosimeter menjadikannya pilihan standar untuk pemeriksaan viskositas bahan bitumen cair.
 
 ### Reflux Extractor Test Set (BI-310)
-Reflux Extractor Test Set memisahkan aspal dari campuran beraspal menggunakan pelarut trichlorethylene untuk analisis kadar aspal, sesuai ASTM D1846 / D2172.
+Alat uji aspal reflux extractor menentukan kandungan bitumen pada campuran perkerasan hot mix dan sampel perkerasan jalan sesuai ASTM D-2172 dan AASHTO T-164. Ekstraksi dengan pelarut didukung hot plate dan filter paper low ash, sehingga kadar aspal dapat dihitung untuk kontrol mutu campuran di lapangan maupun laboratorium.
 
 ### Marshall Test Set (BI-320)
-Marshall Test Set menentukan stabilitas dan flow campuran beraspal — metode paling umum untuk desain mix dan kontrol mutu hamparan aspal, sesuai ASTM D1559 / D6926 / SNI 2403. Meliput mold, extractor, loading yoke, proving ring, dan waterbath.
+Alat uji aspal untuk menentukan stabilitas dan flow (aliran) campuran perkerasan bitumin dengan metode Marshall sesuai ASTM D-1559 dan AASHTO T-245. Set lengkap berisi mesin kompresi, mold pemadatan, palu, ekstruder, flow meter, dan water bath, mendukung desain campuran dan kontrol mutu aspal.
 
 ### Loss on Heating/Thin-Film Test (BI-220A)
-Loss on Heating / Thin Film Oven Test mengukur efek pengerasan aspal akibat panas dan udara selama pencampuran, simulasi penuaan pendek sesuai ASTM D1754 / D2872.
+Alat uji aspal kehilangan berat (loss on heating / thin film oven test) mengukur kehilangan massa senyawa aspal setelah dipanaskan sesuai ASTM D-6/D-1754 dan AASHTO T-47/T-179. Oven dengan rak berputar meniru proses penuaan singkat saat pencampuran aspal, berguna untuk menilai ketahanan aspal terhadap pengerasan.
 
 ### Flash and Fire Point by Clevelend Open Cup (BI-200)
- Cleveland Open Cup menentukan flash point dan fire point material bitumin — parameter keselamatan penyimpanan dan pencampuran aspal sesuai ASTM D92.
+Flash and Fire Point by Cleveland Open Cup adalah alat uji aspal untuk menentukan titik nyala (flash point) dan titik bakar (fire point) produk minyak bumi serta cairan lain sesuai ASTM D-92. Parameter ini penting untuk keamanan penyimpanan dan pencampuran bahan bitumen, khususnya bahan dengan titik nyala terbuka di bawah 79 C (173 F).
 
 ### Flash and Fire Point by Clevelend Open Cup (BI-200A)
-Flash and Fire Point tester Cleveland open cup dengan hot plate listrik, kontrol suhu lebih stabil untuk pengujian keselamatan aspal sesuai ASTM D92.
+Alat uji aspal titik nyala dan titik api dengan Cleveland open cup untuk produk minyak bumi dan cairan lain seperti minyak bakar, untuk bahan dengan titik nyala terbuka di bawah 79 C (173 F), sesuai ASTM D-92 dan AASHTO T-48. Pemanas listrik dengan kontrol kecepatan pemanasan membuat hasil uji lebih stabil untuk keselamatan aspal.
 
 ### Ductility of Bituminous Materials Test Set (BI-250)
-Ductility Test Set mengukur panjang regangan aspal sebelum putus pada suhu terkendali — indikator kekenyalan dan kualitas aspal keras sesuai ASTM D113 / SNI 2490.
+Alat uji aspal untuk menentukan kekenyalan (ductility) aspal dan semen aspal dengan mengukur jarak perpanjangan sebelum material putus, sesuai ASTM D-113 dan AASHTO T-51. Set berisi mold kekenyalan kuningan dan mesin uji dengan bak baja serta pengaturan suhu, sehingga pemeriksaan mutu aspal berjalan tertata.
 
 ### Distilation Of Cutback Asphalts (BI-110A)
-Distillation of Cutback Asphalts menentukan distribusi pelarut dan residu pada aspal cutback sesuai ASTM D4006, pengontrolan mutu aspal cair.
+Alat uji aspal distilasi aspal cutback untuk menguji mutu aspal cair sesuai ASTM D-70 dan AASHTO T-228, sekaligus menentukan berat jenis material bitumin semi-padat, semen aspal, dan tar pitch lunak melalui picnometer. Dua picnometer Hubbart dan termometer terkalibrasi disertakan agar data pengujian tercatat rapi.
 
 ### Core Drilling Test Set (BI-400A)
-Core Drilling Test Set mengambil benda uji inti (core) dari hamparan aspal/beton untuk pemeriksaan tebal, kepadatan, dan kualitas lapisan perkerasan yang telah terpasang.
+Core Drilling Test Set adalah alat uji bor inti untuk memotong sampel inti (core) dari aspal, beton, dan material lain pada jalan, landasan pacu, serta struktur. Benda uji hasil pengeboran dapat dipakai untuk pemeriksaan ketebalan, kepadatan, dan mutu lapisan perkerasan yang telah terpasang, dikerjakan langsung di lapangan.
 
 ### Centrifuge Extractor Test Set (BI-300A)
-Centrifuge Extractor memisahkan bitumen dari agregat campuran beraspal secara sentrifugal untuk penentuan kadar aspal cepat di lapangan/laboratorium.
+Alat uji aspal centrifuge extractor memisahkan bitumen dari agregat campuran beraspal secara sentrifugal untuk menentukan kandungan bitumen pada campuran hot mix dan sampel perkerasan jalan sesuai ASTM D-2172 dan AASHTO T-164. Sentrifugal mempercepat ekstraksi sehingga kadar aspal lebih cepat diketahui di lapangan maupun di laboratorium.
 
 ### Benkleman Beam (BI-450)
-Benkelman Beam mengukur defleksi lendutan permukaan perkerasan lentur sebagai dasar penilaian kapasitas struktur jalan (metode LCCA/Bina Marga).
+Alat uji aspal untuk mengukur defleksi permukaan perkerasan lentur akibat beban roda yang bergerak, metode Benkleman Beam yang lazim dipakai pada pemantaian struktur jalan. Set berisi beam tetap, pengukur tekanan ban, dan termometer permukaan, sehingga data lendutan perkerasan terkumpul rapi untuk penilaian kapasitas struktur.
 
 ### Vertical Cylinder Capping Set (CO-470)
-Vertical Cylinder Capping Set meratakan ujung benda uji silinder beton dengan mortar capping sebelum uji kuat tekan, memastikan beban merata sesuai ASTM C617.
+Alat uji beton capping silinder meratakan ujung benda uji silinder beton sebelum uji kuat tekan agar permukaan beban seragam sesuai ASTM C-617. Pelat putar, pemanas capping compound, dan pengangkut silinder dilengkapi, sehingga persiapan benda uji lebih cepat dan hasil uji tekan lebih sahih.
 
 ### Slump Test Set (CO-370)
-Slump Test Set mengukur workability beton segar (nilai slump) untuk kontrol mutu ready mix, sesuai ASTM C143 / SNI 2904. Meliput kerucut slump, pelat, tongkat, dan corong.
+Slump Test Set adalah alat uji beton untuk menentukan nilai slump atau workability beton segar, baik di laboratorium maupun di lapangan sesuai ASTM C-143. Perkakas ini menjadi acuan cepat dalam kontrol mutu ready mix dan beton cor, sehingga kesesuaian campuran dapat langsung dicek sebelum digunakan pada proyek.
 
 ### Laboratory Concrete Mixer (CO-610)
-Laboratory Concrete Mixer (drum tilt) untuk pencampuran benda uji beton skala laboratorium dengan volume presisi, memastikan adukan homogen sebelum cetakan.
+Alat uji beton laboratory concrete mixer untuk mencampur adukan beton percobaan pada desain campuran. Kapasitas sekitar 70 ltr dengan 4 bilah pengaduk, rangka baja las, 2 roda untuk perpindahan mudah, serta motor listrik 1/3 HP, 220 V-AC, 1 Phase, memastikan adukan homogen sebelum masuk cetakan.
 
 ### Hydraulic Concrete Beam Testing Machine (CO-330 Hydraulic)
-Compression Testing Machine hidraulik untuk uji kuat tekan beton dan mortar dengan loading rate terkontrol, sesuai ASTM C39 / SNI 2917. Tersedia kapasitas 30–35 ton hingga tipe digital.
+Alat uji beton untuk menentukan kuat lentur balok beton (flexural strength) dengan metode pembebanan titik ketiga sesuai ASTM C-78. Mesin hidrolik dengan pompa tangan dan pembacaan manometer, kapasitas 100 kN, untuk benda uji 15 x 15 x 60 cm, konstruksi baja las.
 
 ### Concrete Test Hammer (CO-550)
-Schmidt / Concrete Test Hammer memperkirakan kuat tekan beton eksisting secara non-destruktif melalui nilai pantulan — cepat untuk inspeksi struktur bangunan dan perkerasan.
+Alat uji beton concrete test hammer (hammer Schmidt) memperkirakan kuat tekan beton eksisting secara non-destruktif dari nilai pantulan yang terbaca pada skala penunjuk dan grafik untuk berbagai sudut pukulan. Alat praktis untuk pemeriksaan cepat kualitas beton pada struktur dan perkerasan tanpa merusak benda uji.
 
 ### Concrete Cylinder Mold (CO-301)
-Cylinder Mold baja untuk benda uji silinder beton Ø15×30 cm sesuai ASTM C470, presisi dan tahan berulang pakai untuk laboratorium QC.
+Concrete Cylinder Mold adalah alat uji beton berupa cetakan silinder untuk menyiapkan benda uji silinder pada pemeriksaan kuat tekan beton. Tersedia dua ukuran, yaitu diameter 10 cm dengan tinggi 20 cm serta diameter 15 cm dengan tinggi 30 cm, untuk kebutuhan benda uji silinder di laboratorium beton dan lapangan.
 
 ### Concrete Cube Mold (CO-312)
-Cube Mold 15×15×15 cm untuk benda uji kubus beton umum dipakai di proyek Indonesia (SNI/PBI), tersedia tipe sekali pakai dan baja.
+Alat uji beton berupa cetakan kubus untuk menyiapkan benda uji beton ukuran 10 x 10 x 10 cm dan 15 x 15 x 15 cm pada pengujian kuat tekan. Cetakan ini penting bagi setiap rangkaian uji tekan beton agar spesimen terbentuk rapi dan seragam sebelum dimasukan ke dalam mesin tekan.
 
 ### Concrete Beam Mold (CO-317A)
-Beam Mold untuk benda uji balok beton (flexural / beam strength) sesuai ASTM C192, mendukung uji modulus of rupture.
+Alat uji beton berupa cetakan (mold) untuk mencetak benda uji balok beton pada pengujian kuat lentur dan modulus of rupture. Tersedia dua ukuran cetakan balok, sehingga preparasi benda uji di laboratorium lebih rapi dan seragam antar-batch pengujian.
 
 ### Compression Machine (CO-325)
-Compression Testing Machine hidraulik untuk uji kuat tekan silinder/kubus beton dengan frame kokoh dan loading terkontrol, sesuai ASTM C39.
+Alat uji beton compression machine untuk menentukan kuat tekan kubus beton 15 x 15 x 15 cm atau silinder beton diameter 15 cm dengan tinggi 30 cm sesuai ASTM C-39. Pelat atas 180 x 180 mm, pelat bawah diameter 250 mm, dan ruang bebas yang lega mendukung pembebanan stabil untuk laporan hasil uji.
 
 ### Compression Machine (CO-321)
-Compression machine dengan load indicator digital, pembacaan hasil uji lebih cepat dan terdokumentasi untuk laboratorium beton modern.
+Compression Machine adalah alat uji kuat tekan beton untuk menentukan kuat tekan beton kubus 15 x 15 x 15 cm atau silinder beton diameter 15 cm dengan tinggi 30 cm sesuai ASTM C-39. Pelat tekan atas 180 x 180 mm dengan ball seating serta pelat bawah diameter 250 mm mendukung pembacaan kuat tekan yang tertata di laboratorium beton.
 
 ### Air Content of Fresh Mixed Concrete (CO-400)
-Air Content Meter metode tekanan menentukan kadar udara beton segar — parameter penting untuk ketahanan beku-thaw dan mutu beton struktur, sesuai ASTM C231.
+Alat uji beton kadar udara adukan segar menentukan kandungan udara pada beton segar dari perubahan volume akibat perubahan tekanan, sesuai ASTM C-231 dan AASHTO T-152. Parameter penting ini berkaitan dengan ketahanan beton terhadap beku-cair dan mutu beton struktur, didukung meter udara dengan pembacaan langsung 0-10%.
 
 ### Time of Setting of Hydraulic Cement by Vicat Needle (CE-120)
-Vicat Apparatus menentukan waktu ikat awal dan akhir semen hidraulik sesuai ASTM C191 / SNI 1970, pengendalian mutu semen dan penelitian aditif.
+Alat uji semen Vicat (Vicat apparatus) untuk menentukan konsistensi normal dan waktu ikat awal serta akhir semen hidraulik sesuai ASTM C-187/C-191 dan AASHTO T-129/T-133. Set lengkap berisi jarum awal, jarum akhir, cetak cincin kerucut, dan pelat kaca, sehingga pengendalian mutu semen dan uji aditif berjalan praktis.
 
 ### Specific Gravity of Hydraulic Cement Test (CE-110)
-Le Chatelier Flask Set mengukur specific gravity semen hidraulik sesuai ASTM C188, data wajib untuk perhitungan mix design beton.
+Alat uji semen berat jenis hidraulik (specific gravity of hydraulic cement) menentukan berat jenis semen hidraulik sesuai ASTM C-188 dan AASHTO T-133. Flask Le Chatelier, kerosene, termometer, dan peralatan preparasi tersusun dalam satu set, sehingga data berat jenis semen siap dipakai untuk perhitungan campur beton.
 
 ### Compressive Strength of Hydraulic Cement Mortar (CE-160)
-Perlengkapan Compressive Strength of Hydraulic Cement Mortar (ASTM C109) — cetakan, mold strip, dan compression fixture untuk uji kuat tekan pasta/mortar semen.
+Compressive Strength of Hydraulic Cement Mortar adalah alat uji semen untuk menentukan kuat tekan mortar semen hidrolik dengan spesimen kubus 2″ sesuai ASTM C-109. Satu set lengkap berisi cetakan semen, flow table, vernier caliper, tamper, dan alat bantu, sehingga pemeriksaan kuat tekan semen dapat dilakukan tuntas di laboratorium semen.
 
 ### Compression Machine (CE-175)
-Compression Machine kapasitas kecil khusus uji mortar semen (ASTM C109 / EN 196), lengkap dengan loading frame manual dan proving ring.
+Alat uji semen compression machine menentukan kuat tekan mortar semen untuk sampel kubus 2″ x 2″ x 2″ atau silinder diameter 2″ x tinggi 4″ sesuai ASTM C-109. Rangka baja, force gauge diameter 12″ yang terkalibrasi, serta hand operated hydraulic pump kapasitas 250 kN mendukung pembacaan tekan yang andal untuk kontrol mutu semen.
 
 ### Wire Saw, GE-8805 Chissel, Straight Edge, Ruler, Gardener’s Type Trowel (GE-820 / GE-825 / GE-861)
-Wire Saw untuk pemotongan benda uji beton/batuan, dilengkapi chisel, straight edge, dan trowel — set alat bantu preparasi benda uji laboratorium.
+Perlengkapan alat uji untuk preparasi benda uji di laboratorium material, memuat wire saw, chisel, straight edge, dan penggaris. Ringkas dan praktis untuk pemotongan serta perataan benda uji, sehingga contoh uji yang dihasilkan seragam dan siap diuji.
 
 ### Thermometer, Dial Thermometer, Pocket Dial Thermometer, ASTM Thermometer (Specific Gravity / Loss on Heating / Saybolt Viscosimeter / Softening Point / Open Flash) (GE-601 / GE-612 / GE-620)
-Termometer kaca, dial thermometer, dan pocket thermometer berbagai rentang (0–110°C) untuk pengukuran suhu aspal, beton, dan air uji laboratorium.
+Alat umum laboratorium termometer ASTM, dial thermometer, dan pocket thermometer dengan rentang suhu beragam untuk pengujian berat jenis, loss on heating, viskositas Saybolt, titik lembek, dan titik nyala terbuka. Instrumen bergradasi jelas memudahkan pencatatan suhu pada uji aspal, semen, dan air di laboratorium.
 
 ### Stop Watch, Vernier Caliper, Levels (GE-700 / GE-713 / GE-720)
-Set alat ukur pelengkap laboratorium: stopwatch, vernier caliper, dan spirit level untuk pengukuran waktu, dimensi benda uji, dan leveling peralatan.
+Stop Watch, Vernier Caliper, Levels adalah paket alat ukur pelengkap laboratorium yang memuat stopwatch untuk pengukuran waktu, vernier caliper untuk dimensi benda uji, dan level untuk menyetel peralatan. Pilihan stopwatch dan vernier caliper dalam beragam ukuran memudahkan tiap laboratorium menyesuaikan alat ukur dengan kebutuhannya.
 
 ### Square Pan, Rectangular Pan, Round Pan, Mixing Bowl, Sample Can, Thin Box (GE-303 / GE-320 / GE-352)
-Mixing Pan / tray baja berbagai ukuran (kotak, persegi panjang, bulat) untuk pencampuran sampel tanah, agregat, dan adukan beton di laboratorium.
+Alat umum laboratorium berupa nampan persegi, nampan persegi panjang, mangkuk pencampur, dan thin box dalam berbagai ukuran untuk pencampuran sampel tanah, agregat, serta adukan beton. Komponen praktis ini melengkapi kebutuhan preparasi sampel, dari nampan 25 x 25 x 5 cm hingga mangkuk pencampur diameter 24 cm.
 
 ### Separatory Funnel, Filter Funnel (GE-445 / GE-448)
-Separatory Funnel dan Filter Funnel kaca untuk pemisahan dan penyaringan larutan dalam pengujian kimia material laboratorium.
+Alat uji laboratorium berupa corong pisah (separatory funnel) dan corong saring (filter funnel) dari kaca untuk memisahkan serta menyaring larutan pada pengujian kimiawi material. Tersedia dalam beberapa kapasitas volume, sehingga proses pemisahan dan penyaringan di laboratorium lebih praktis dan rapi.
 
 ### Rubber Mallet, Hammer, Steel Wire Brush, Brass Wire Brush, Soft Brush, Tamping Rod (GE-900 / GE-901 / GE-920)
-Rubber Mallet, hammer, steel wire brush, dan brass wire brush untuk pemadatan cetakan, pembersihan mold, dan preparasi benda uji.
+Alat umum laboratorium yang mencakup rubber mallet, hammer, steel wire brush, brass wire brush, soft brush, dan tamping rod untuk pemadatan cetakan, pembersihan cetakan, serta preparasi benda uji. Pilihan ukuran yang tersedia memudahkan penyesuaian dengan jenis pekerjaan di lapangan maupun di laboratorium.
 
 ### Rubber Gloves, Leather Gloves, Asbestos Gloves, Quatering Canvas (GE-747 / GE-748 / GE-749)
-Sarung tangan karet, kulit, dan tahan panas (asbestos/quilting canvas) sebagai alat pelindung diri saat menangani benda uji panas dan bahan kimia laboratorium.
+Rubber Gloves, Leather Gloves, Asbestos Gloves, Quatering Canvas adalah alat pelindung diri (APD) untuk penanganan benda uji dan bahan kimia di laboratorium. Sarung tangan karet, kulit, serta sarung tangan tahan panas dikemas bersama quatering canvas agar perlindungan tangan tetap lengkap saat menangani benda uji panas dan bahan kimia.
 
 ### Round Scoop, Flat Scoop, Scoop Pan, Aggregate Scoop (GE-801 / GE-806 / GE-810)
-Round Scoop, Flat Scoop, dan Aggregate Scoop baja untuk pengambilan dan pemindahan sampel tanah/agregat secara higienis dan terukur.
+Alat umum laboratorium berupa scoop bulat, scoop pipih, scoop pan, dan aggregate scoop dari baja untuk pengambilan serta pemindahan sampel tanah dan agregat secara higienis dan terukur. Empat varian dengan dasar bulat atau datar memudahkan penyerapan material sesuai jenis dan volume sampel yang diuji.
 
 ### Proving Ring , Dial Indicator (GE-101)
-Proving Ring dengan Dial Indicator untuk pengukuran gaya pada mesin uji CBR, Marshall, direct shear — tersedia berbagai kapasitas dengan sertifikat kalibrasi.
+Alat uji untuk pengukuran gaya pada mesin uji seperti CBR, Marshall, dan direct shear, terdiri atas proving ring dan dial indicator dalam beberapa rentang skala. Perkakas penting untuk kalibrasi alat ukur di laboratorium tanah dan aspal, sehingga pembacaan gaya lebih dapat diandalkan.
 
 ### Open End Wrench, Ring Spanner, Allen Key, Pipe Wrench, Strap Wrench, Adjustable Wrench (GE-730 / GE-732 / GE-734)
-Kunci pas, ring spanner, allen key, pipe wrench, dan adjustable wrench untuk perawatan dan perakitan peralatan uji laboratorium.
+Alat umum laboratorium open end wrench, ring spanner, allen key, pipe wrench, strap wrench, dan adjustable wrench untuk perawatan, penyetelan, serta perakitan peralatan uji. Tersedia satuan metrik dan imperial dengan ukuran beragam sehingga kebutuhan kunci di lapangan dapat dipenuhi dari satu paket.
 
 ### Manometer, Vacuum Manometer, Vacuum Pump (GE-676 / GE-679 / GE-680)
-Manometer air-raksa, vacuum gauge, dan vacuum pump untuk kebutuhan uji saturasi benda uji tanah, specific gravity vakum, dan sistem triaxial.
+Manometer, Vacuum Manometer, Vacuum Pump adalah paket alat untuk mengukur tekanan dan kekosongan vakum di laboratorium teknik civil. Manometer tersedia dalam berbagai kapasitas, mulai dari 25 kg/cm2 hingga 700 kg/cm2, untuk mendukung uji saturasi benda uji tanah, uji berat jenis vakum, serta sistem triaxial.
 
 ### Hydraulic Cylinder, Hydraulic Hand Pump, Hydraulic Electric Pump, Hydraulic Hose (GE-681 / GE-691 / GE-695)
-Hydraulic Cylinder, hand pump, dan hose set sebagai sumber tekanan untuk alat sondir, loading frame, dan peralatan hidraulik laboratorium.
+Alat umum laboratorium berupa silinder hidraulik, hand pump, electric pump, dan hydraulic hose dalam berbagai kapasitas sebagai sumber tekanan untuk alat sondir, loading frame, serta peralatan hidraulik lainnya. Rangkaian lengkap ini menyederhanakan setup alat uji tanpa perlu membeli komponen secara terpisah.
 
 ### Graduated Cylinder, Graduated Cylinder, Volumetric Flask, Breaker Glass, Rectangular Pan, Round Pan, Mixing Bowl, Sample Can, Thin Box (GE-404 / GE-404A / GE-412)
-Graduated Cylinder kaca 100 ml–2000 ml untuk pengukuran volume air, larutan, dan bahan uji dalam pengujian laboratorium.
+Alat uji laboratorium untuk pengukuran volume cair dan penanganan bahan uji, berisi gelas ukur (graduated cylinder), labu volumetrik, gelas beaker, pan persegi, mangkuk aduk, dan thin box dalam berbagai kapasitas. Satu paket lengkap untuk pengukuran dan pencampuran bahan uji di laboratorium tanah, beton, dan aspal.
 
 ### Funnel, Burrete, Evaporating Dish, Mortar and Pestle, Wash Bottle, Pipette, Crucibles (GE-470 / GE-472 / GE-482)
-Corong, burette, evaporating dish, dan mortar-pestle untuk keperluan filtrasi, titrasi, dan preparasi sampel laboratorium teknik sipil.
+Alat umum laboratorium yang mencakup corong, burette, evaporating dish, mortar and pestle, wash bottle, pipette, dan crucible untuk keperluan filtrasi, titrasi, serta preparasi sampel teknik sipil. Pilihan ukuran yang beragam memudahkan penyesuaian alat dengan kebutuhan tiap jenis analisis.
 
 ### Enlenmeyer Flask, Vacuum Flask, Density Bottle (GE-432 / GE-432A / GE-441)
-Erlenmeyer Flask, Vacuum Flask, dan Density Bottle (pyknometer) untuk pengukuran berat jenis tanah, semen, dan bahan bitumin sesuai standar.
+Enlenmeyer Flask, Vacuum Flask, Density Bottle adalah paket gelas laboratorium untuk penentuan berat jenis (specific gravity) tanah, semen, dan bahan bitumin. Labu Erlenmeyer dan labu vakum tersedia dalam beragam ukuran, sedangkan density bottle (pyknometer) mendukung pengukuran volume yang teliti pada proses penentuan berat jenis.
 
 ### Drying Oven, Hot Plate, Water Bath (GE-174 / GE-191 / GE-200)
-Drying Oven termostatik, hot plate, dan water bath untuk pengeringan sampel, penyiapan benda uji aspal, dan kontrol suhu pengujian sesuai standar.
+Alat umum laboratorium berupa drying oven, hot plate, dan water bath untuk pengeringan sampel, penyiapan benda uji aspal, serta pengaturan suhu pada pengujian sesuai standar. Tersedia drying oven dalam volume 14 ltr hingga 749 ltr, dilengkapi hot plate 1000 Watt dan 1500 Watt untuk kebutuhan pemanasan harian.
 
 ### Dessicator (GE-452 / GE-452A / GE-455)
-Desiccator dengan silica gel untuk mendinginkan dan menyimpan benda uji/agregat pada kondisi kering stabil sebelum penimbangan.
+Alat uji laboratorium berupa desikator untuk menyimpan benda uji dan agregat dalam kondisi kering sebelum penimbangan, sehingga massa sampel siap ditimbang dengan teliti. Tersedia dalam beberapa ukuran diameter dan praktis dipakai pada pengujian tanah, agregat, serta aspal.
 
 ### Cooling System, Butae Field Heater, Bunsen Burner, Statif, Tripod Stand, Asbestos Wire Gauze (GE-203 / GE-222 / GE-230)
-Field heater, bunsen burner, dan statif-tripod serta sistem pendingin sebagai penunjang pengujian termal aspal dan preparasi benda uji.
+Alat umum laboratorium cooling system, butae field heater, bunsen burner, statif, tripod stand, dan asbestos wire gauze sebagai penunjang pengujian termal aspal dan preparasi benda uji. Susunan pemanas dan pendingin yang lengkap memudahkan pengaturan suhu meja kerja sehingga proses pemanasan material lebih stabil.
 
 ### Cent O-GRAM BALANCE (GE-150 / GE-152 / GE-157)
-Cent-O-Gram Balance menimbang dan mengeringkan sampel tanah/asphalt secara bersamaan (metode kalsium karbit/heat) untuk penentuan kadar air cepat di lapangan.
+Cent O-GRAM BALANCE adalah paket timbangan untuk penentuan kadar air material tanah dan aspal. Varian cent o-gram, dial, triple beam, dan digital balance dilengkapi anak timbangan, sehingga penimbangan sampel dalam skala kecil dapat dilakukan praktis di lapangan maupun di laboratorium.
 
 ### Tensile Testing Machine (MI-100)
-Tensile Testing Machine / splitting device untuk uji kuat tarik belah beton dan material, pelengkap uji tekan pada laboratorium struktur.
+Alat uji tarik beton dengan tensile testing machine untuk menguji kuat tarik material, termasuk uji tarik belah beton pada laboratorium struktur. Kapasitas 500 kg.f, sistem kunci untuk sampel rata, jarak horizontal 150 mm, dan kecepatan tarik 10 + 2 mm/minute mendukung pengujian yang teliti.
 
 ### Rain Gauge (MI-130 Rain Gauge)
-Rain Gauge (ombometer) mengukur intensitas curah hujan untuk data hidrometeorologi proyek sipil, pekerjaan tanah, dan drainase.
+Alat ukur curah hujan (rain gauge) untuk mencatat intensitas hujan di lokasi proyek, menjadi data hidrometeorologi bagi pekerjaan tanah, drainase, dan perencanaan jalan. Dipasang langsung di lapangan, sehingga tim punya data hujan yang tertata untuk pendukung analisis pekerjaan.
 
 ### Dibble (Tugal) (MI-120)
-Dibble / Tugal alat pembuat lubang kecil untuk pengambilan sampel tanah, uji infiltrasi sederhana, dan penanaman dalam pekerjaan laboratorium lapangan.
+Alat lainnya tugal atau dibble untuk membuat lubang kecil pada tanah dan mengambil sampel tanah secara praktis. Dipakai untuk pengujian infiltrasi sederhana serta persiapan lubang tanam pada pekerjaan lapangan, tanpa bor besar sehingga mobilitas lapangan tetap terjaga.
