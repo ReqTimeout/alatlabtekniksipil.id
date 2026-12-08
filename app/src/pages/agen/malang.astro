@@ -1,0 +1,36 @@
+---
+import Layout from '../../layouts/Base.astro';
+import { site } from '../../data/site';
+
+/* Agen Malang dipindahkan ke Jakarta (alamat & nomor telepon berubah).
+   Halaman lama tetap hidup supaya tidak ada tautan buntu, lalu diarahkan
+   ke alamat baru dengan refresh + canonical ke halaman tujuan. */
+const target = '/agen/jakarta/';
+---
+
+<Layout
+  title={`Agen Malang dipindah ke Jakarta — ${site.brand}`}
+  description="Agen Malang kini berpindah ke Jakarta. Kunjungi halaman agen Jakarta untuk konsultasi dan pemesanan alat uji laboratorium."
+  path="/agen/malang/"
+  noindex
+>
+  <div class="mx-auto max-w-3xl px-4 py-16 text-center">
+    <p class="eyebrow text-merah-600 mb-3">Perpindahan Lokasi</p>
+    <h1 class="display-1 text-[1.6rem] md:text-[2.2rem]">Agen Malang kini menjadi Agen Jakarta</h1>
+    <span class="title-rule mx-auto"></span>
+    <p class="text-ink-700 text-[14px] md:text-[15px] leading-relaxed mt-5">
+      Demi layanan yang lebih dekat untuk pelanggan di wilayah Jabodetabek, Agen Malang telah dipindahkan ke
+      <strong class="font-heading">Jakarta</strong> — Global Teknik Pasundan, Jl. Klp. Hibrida Raya No.10 Blok AB,
+      RT.8/RW.13, Pd. Klp., Kec. Duren Sawit, Kota Jakarta Timur.
+    </p>
+    <div class="mt-7 flex flex-wrap gap-2.5 justify-center">
+      <a href={target} class="press inline-flex items-center gap-2 bg-merah-600 text-white font-bold rounded-pill px-6 py-3.5 hover:bg-merah-700 transition-colors text-[14px]">
+        Buka Halaman Agen Jakarta
+      </a>
+      <a href={`tel:${site.agents.find((a) => a.slug === 'jakarta')?.phone.replace(/\s/g, '') ?? ''}`} class="press inline-flex items-center gap-2 border-2 border-ink/15 font-bold rounded-pill px-6 py-3.5 hover:border-merah-600 hover:text-merah-600 transition-colors text-[14px]">
+        Telepon Agen Jakarta
+      </a>
+    </div>
+    <meta http-equiv="refresh" content={`0; url=${target}`} />
+  </div>
+</Layout>

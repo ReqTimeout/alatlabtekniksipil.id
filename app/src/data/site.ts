@@ -19,7 +19,7 @@ export const site = {
   geo: { lat: -6.8235, lng: 107.5725 },
   hours: { weekday: '08:00–17:00', saturday: '08:00–15:00', sunday: 'Tutup (hubungi via WA)' },
   agents: [
-    { slug: 'malang', city: 'Malang', label: 'Malang', province: 'Jawa Timur', address: 'Perumahan Asabri Bumiayu Indah Blok D9, Rt.06 Rw.02, Kec. Kedungkandang, Kel. Bumiayu, Kota Malang, Jawa Timur 65135', phone: '0851 0601 4499', wa: '6285106014499' },
+    { slug: 'jakarta', city: 'Jakarta', label: 'Jakarta', province: 'DKI Jakarta', address: 'Global Teknik Pasundan, Jl. Klp. Hibrida Raya No.10 Blok AB, RT.8/RW.13, Pd. Klp., Kec. Duren Sawit, Kota Jakarta Timur, DKI Jakarta 13450', phone: '0813 1597 0004', wa: '6281315970004' },
     { slug: 'cianjur', city: 'Cianjur', label: 'Cianjur', province: 'Jawa Barat', address: 'BLUE WAREHOUSE G-77, Gunteng Karang Tengah, Cianjur, Jawa Barat', phone: '0812 2929 5573', wa: '6281229295573' },
     { slug: 'surabaya', city: 'Surabaya', label: 'Jawa Timur', province: 'Jawa Timur', address: 'Jl. Kalijudan No. 164, Surabaya, Jawa Timur', phone: '0852 3311 6678', wa: '6285233116678' },
   ],

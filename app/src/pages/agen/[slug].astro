@@ -1,6 +1,6 @@
 ---
 import Layout from '../../layouts/Base.astro';
-import { site, waLink } from '../../data/site';
+import { site } from '../../data/site';
 import { localBusinessSchema, breadcrumbSchema, faqSchema } from '../../lib/seo/schema';
 import { byCategory } from '../../lib/products';
 import { MapPin, Phone, MessageCircle, Check, Truck, PackageCheck, Headset } from '@lucide/astro';
@@ -15,15 +15,15 @@ const soil = [...new Map(byCategory('soil').map((p) => [p.name, p])).values()].s
 const desc = `Agen resmi ${site.brand} di ${a.city}, ${a.province}. ${site.legalName} melayani konsultasi, pemesanan, dan pengiriman alat uji laboratorium tanah, aspal, beton, semen, dan agregat ke wilayah ${a.city} dan sekitarnya. Hubungi ${a.phone}.`;
 
 /* Copy lokal per agen — menyebut nama kota & provinsi agar relevan dengan
-   pencarian lokal ("alat uji laboratorium di Malang", dst). */
+   pencarian lokal ("alat uji laboratorium di Jakarta", dst). */
 const lokal: Record<string, { head: string; body: string; items: string[] }> = {
-  malang: {
-    head: 'Alat uji laboratorium di Malang, siap kirim dari workshop Bandung Barat',
-    body: 'Laboratorium teknik di Malang dan sekitarnya tidak perlu menunggu kiriman dari luar Jawa untuk menyiapkan alat uji. Lewat agen resmi kami di Bumiayu, Anda bisa konsultasi alat uji tanah, aspal, beton, dan semen, lalu paketnya dikirim dari workshop Bandung Barat dengan pengemasan khusus laboratorium.',
+  jakarta: {
+    head: 'Alat uji laboratorium di Jakarta, siap kirim dari workshop Bandung Barat',
+    body: 'Laboratorium teknik di Jakarta dan sekitarnya tidak perlu menunggu kiriman dari luar Jawa untuk menyiapkan alat uji. Lewat agen resmi kami di Duren Sawit, Kota Jakarta Timur, Anda bisa konsultasi alat uji tanah, aspal, beton, semen, dan pertambangan, lalu paketnya dikirim dari workshop Bandung Barat dengan pengemasan khusus laboratorium.',
     items: [
       'Konsultasi pemilihan alat uji sesuai metode dan standar di proyek Anda',
       'Pemesanan tanpa minimum dan bisa untuk refurbishment bertahap',
-      'Pengiriman ke Malang, Batu,ławu, dan seluruh Malang Raya',
+      'Pengiriman ke Jakarta Timur, Bekasi, dan seluruh Jabodetabek',
     ],
   },
   cianjur: {
@@ -67,7 +67,7 @@ const faqs = [
 ];
 
 const heroFoto: Record<string, string> = {
-  malang: '/images/foto/workshop-2.webp',
+  jakarta: '/images/foto/workshop-2.webp',
   cianjur: '/images/foto/workshop-3.webp',
   surabaya: '/images/foto/workshop-1.webp',
 };
@@ -106,7 +106,7 @@ const heroFoto: Record<string, string> = {
       <h2 class="font-heading font-bold text-xl flex items-center gap-2"><MapPin size={19} class="text-merah-600" />Alamat Agen {a.city}</h2>
       <p class="text-ink-700 leading-relaxed">{a.address}</p>
       <p class="flex items-center gap-2 font-semibold"><Phone size={16} class="text-merah-600" />{a.phone}</p>
-      <a href={waLink(`Halo Agen ${a.city}, saya ingin bertanya tentang alat uji.`)} class="flex items-center justify-center gap-2 bg-wa text-white font-bold rounded-pill py-3 hover:bg-wa-dark transition-colors" data-wa-cta={`agen-${a.slug}`}>
+      <a href={`https://wa.me/${a.wa}?text=${encodeURIComponent(`Halo Agen ${a.city}, saya ingin bertanya tentang alat uji.`)}`} class="flex items-center justify-center gap-2 bg-wa text-white font-bold rounded-pill py-3 hover:bg-wa-dark transition-colors" data-wa-cta={`agen-${a.slug}`}>
         <MessageCircle size={17} /> Chat Agen {a.city}
       </a>
     </div>

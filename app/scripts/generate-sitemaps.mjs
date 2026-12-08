@@ -4,7 +4,7 @@ import path from 'node:path';
 
 const DIST = 'dist';
 const SITE = 'https://alatlabtekniksipil.id';
-const skip = (p) => /\/404\/|\/pesan-x/.test(p) || p.includes('.html');
+const skip = (p) => /\/404\/|\/pesan-x/.test(p) || p.includes('.html') || p === '/agen/malang/';
 
 const urls = [];
 (function walk(dir) {
