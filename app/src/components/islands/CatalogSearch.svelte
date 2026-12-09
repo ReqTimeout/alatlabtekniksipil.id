@@ -42,7 +42,7 @@
 </script>
 
 <!-- Search + filter -->
-<div class="sticky top-[104px] lg:top-[72px] z-20 -mx-4 px-4 py-2.5 bg-paper/95 backdrop-blur border-b border-border">
+<div class="-mx-4 px-4 py-2.5 bg-paper/95 backdrop-blur border-b border-border">
   <div class="mx-auto max-w-6xl">
     <div class="flex flex-col sm:flex-row gap-2.5 sm:items-center">
       <label class="relative block w-full sm:w-72 shrink-0">

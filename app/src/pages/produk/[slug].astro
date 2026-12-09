@@ -33,7 +33,7 @@ const faqs = [
 
     <div class="grid lg:grid-cols-2 gap-10">
       <div class="reveal">
-        <div class="rounded-xl border border-border bg-surface p-6 sticky top-24">
+        <div class="rounded-xl border border-border bg-surface p-6 lg:sticky lg:top-24">
           {p.image ? (
             <img src={p.image} srcset={`${p.image.replace('.webp', '-400.webp')} 400w, ${p.image} 800w`} sizes="(max-width: 768px) 90vw, 600px" alt={`${p.name} — ${catName(p.category)} dari ${site.brand}`} width="800" height="600" class="w-full h-auto rounded-lg" />
           ) : (
