@@ -128,7 +128,16 @@ const quickLinks = [
 
   <div class="border-t border-white/10">
     <div class="mx-auto max-w-6xl px-4 py-4 flex flex-col md:flex-row items-center justify-between gap-2 text-[12px] text-slate-500">
-      <span>© {new Date().getFullYear()} {site.legalName}. {site.brand} adalah merek dagang kami.</span>
+      <span>
+        © {new Date().getFullYear()} {site.legalName}. {site.brand} adalah merek dagang kami.
+        <span class="text-slate-600">·</span>
+        <a
+          href="https://beriklan.co.id/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="link-underline hover:text-slate-300"
+        >beriklan.co.id</a>
+      </span>
       <span class="flex gap-4"><a href="/kebijakan-privasi/" class="link-underline hover:text-slate-300">Kebijakan Privasi</a><a href="/syarat-ketentuan/" class="link-underline hover:text-slate-300">Syarat &amp; Ketentuan</a></span>
     </div>
   </div>
