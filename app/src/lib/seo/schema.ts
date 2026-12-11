@@ -7,7 +7,12 @@ export function organizationSchema() {
     name: site.legalName,
     alternateName: [site.brand, site.productLine],
     url: site.domain,
-    logo: site.domain + '/logo.svg',
+    logo: {
+      '@type': 'ImageObject',
+      url: site.domain + '/emblem.png',
+      width: 253,
+      height: 253,
+    },
     foundingDate: String(site.since),
     contactPoint: {
       '@type': 'ContactPoint',
@@ -17,6 +22,25 @@ export function organizationSchema() {
       availableLanguage: ['id'],
     },
     sameAs: site.sameAs,
+  };
+}
+
+export function websiteSchema() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: site.brand,
+    alternateName: site.legalName,
+    url: site.domain,
+    inLanguage: 'id-ID',
+    potentialAction: {
+      '@type': 'SearchAction',
+      target: {
+        '@type': 'EntryPoint',
+        urlTemplate: `${site.domain}/katalog/?q={search_term_string}`,
+      },
+      'query-input': 'required name=search_term_string',
+    },
   };
 }
 
@@ -73,7 +97,7 @@ export function faqSchema(faqs: { q: string; a: string }[]) {
 
 export function productSchema(p: {
   name: string; slug: string; desc: string; image: string[];
-  category?: string; brand?: string; code?: string;
+  category?: string; brand?: string; code?: string; standards?: string[];
 }) {
   return {
     '@context': 'https://schema.org',
@@ -85,15 +109,13 @@ export function productSchema(p: {
     brand: { '@type': 'Brand', name: site.productLine, parentOrganization: site.legalName },
     category: p.category,
     url: new URL(`/produk/${p.slug}/`, site.domain).href,
-    offers: {
-      '@type': 'Offer',
-      availability: 'https://schema.org/InStock',
-      priceCurrency: 'IDR',
-      price: '0',
-      priceValidUntil: '2027-12-31',
-      itemCondition: 'https://schema.org/NewCondition',
-      url: new URL(`/produk/${p.slug}/`, site.domain).href,
-    },
+    /* Harga B2B via penawaran — sengaja tanpa `offers` palsu (price 0)
+       agar tidak bertentangan dengan panduan structured data Google. */
+    additionalProperty: (p.standards ?? []).map((std) => ({
+      '@type': 'PropertyValue',
+      name: 'Standar acuan',
+      value: std,
+    })),
   };
 }
 

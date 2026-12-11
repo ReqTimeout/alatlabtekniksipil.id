@@ -13,7 +13,9 @@ export function getStaticPaths() {
 const { c } = Astro.props;
 const items = byCategory(c.id);
 const title = `${c.name} — ${items.length} Alat Uji`;
-const desc = `Katalog ${c.name}: ${items.slice(0, 6).map((p) => p.name).join(', ')} dan ${items.length} alat uji lainnya. Terstandar ASTM/AASHTO/SNI, dikirim seluruh Indonesia sejak ${site.since}.`;
+const desc = c.gallery
+  ? `Galeri alat uji pertambangan ${site.brand}: ball mill, jaw crusher, roll crusher, disc pulverizer, sample divider, dan sieve shaker. Konsultasi teknis gratis via WhatsApp.`
+  : `Katalog ${c.name} (${c.en}): ${items.slice(0, 6).map((p) => p.name).join(', ')} dan ${items.length} alat uji lainnya. Terstandar ASTM/AASHTO/SNI, dikirim seluruh Indonesia sejak ${site.since}.`;
 
 /* Copy pembuka per kategori — memuat kata kunci pencarian + manfaat, supaya
    halaman kategori bukan sekadar daftar foto tanpa konteks. */

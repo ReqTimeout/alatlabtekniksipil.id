@@ -8,8 +8,8 @@
 - [Alat Uji Aspal](https://alatlabtekniksipil.id/kategori/aspal/): Asphalt Equipment
 - [Alat Uji Beton](https://alatlabtekniksipil.id/kategori/beton/): Concrete Equipment
 - [Alat Uji Semen](https://alatlabtekniksipil.id/kategori/semen/): Cement Equipment
-- [Alat Umum Laboratorium](https://alatlabtekniksipil.id/kategori/alat-umum/): General Equipment
-- [Alat Lainnya](https://alatlabtekniksipil.id/kategori/lainnya/): Misc Equipment
+- [Alat Uji Umum Laboratorium](https://alatlabtekniksipil.id/kategori/alat-umum/): General Equipment
+- [Alat Uji Lainnya](https://alatlabtekniksipil.id/kategori/lainnya/): Misc Equipment
 - [Alat Uji Pertambangan](https://alatlabtekniksipil.id/kategori/pertambangan/): Mining Equipment
 
 ## Produk

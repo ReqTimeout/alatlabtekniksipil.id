@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
 import { buildMeta, type MetaInput } from '../lib/seo/meta';
-import { organizationSchema, localBusinessSchema, itemSchema } from '../lib/seo/schema';
+import { organizationSchema, websiteSchema, localBusinessSchema, itemSchema } from '../lib/seo/schema';
 import Header from '../components/layout/Header.astro';
 import CategoryNav from '../components/layout/CategoryNav.astro';
 import Footer from '../components/layout/Footer.astro';
@@ -16,7 +16,7 @@ interface Props extends MetaInput {
 
 const { schema = [], ...metaInput } = Astro.props;
 const meta = buildMeta(metaInput);
-const graph = itemSchema([organizationSchema(), ...(Astro.url.pathname === '/' ? [localBusinessSchema()] : []), ...schema]);
+const graph = itemSchema([organizationSchema(), websiteSchema(), ...(Astro.url.pathname === '/' ? [localBusinessSchema()] : []), ...schema]);
 const cats = categories.map((c) => ({ slug: c.slug, name: c.name }));
 /* Google Tag Manager — container default GTM-WW9274ZL.
    Bisa dioverride saat build: PUBLIC_GTM_ID=GTM-XXXX npx astro build

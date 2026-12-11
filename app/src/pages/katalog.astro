@@ -2,7 +2,7 @@
 import Layout from '../layouts/Base.astro';
 import { products, categories } from '../lib/products';
 import CatalogSearch from '../components/islands/CatalogSearch.svelte';
-import { breadcrumbSchema } from '../lib/seo/schema';
+import { breadcrumbSchema, collectionSchema } from '../lib/seo/schema';
 import { site } from '../data/site';
 import PageHero from '../components/layout/PageHero.astro';
 ---
@@ -11,7 +11,7 @@ import PageHero from '../components/layout/PageHero.astro';
   title={`Katalog ${products.length} Alat Uji Teknik Sipil`}
   description={`Cari ${products.length} alat uji laboratorium: tanah, agregat, aspal, beton, semen & alat umum. Filter kategori + pencarian instan. ${site.legalName} sejak ${site.since}.`}
   path="/katalog/"
-  schema={[breadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Katalog', path: '/katalog/' }])]}
+  schema={[breadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Katalog', path: '/katalog/' }]), collectionSchema('Katalog Alat Uji Teknik Sipil', '/katalog/', products)]}
 >
   <PageHero
     eyebrow="Katalog lengkap"

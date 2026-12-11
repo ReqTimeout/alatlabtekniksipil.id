@@ -12,8 +12,21 @@ export function getStaticPaths() {
 const { p } = Astro.props;
 const cat = categories.find((c) => c.id === p.category);
 const related = byCategory(p.category ?? '').filter((x) => x.slug !== p.slug).slice(0, 4);
-const title = p.name + (cat ? ` — ${cat.name}` : '');
-const desc = `${p.idTag ?? p.name}${p.code ? ` (${p.code})` : ''}. ${p.idDesc ?? p.descRaw.slice(0, 130)} ${cat ? `Supplier ${cat.name.toLowerCase()} ` : ''}${site.productLine} sejak ${site.since}. Tanya harga via WhatsApp.`;
+/* Judul produk: pastikan kata kunci "alat uji" selalu ada, juga saat nama
+   produk panjang (dipotong di buildTitle) — keyword ditaruh di depan. */
+const catShort: Record<string, string> = {
+  soil: 'Tanah', aggregate: 'Agregat', asphalt: 'Aspal', concrete: 'Beton',
+  cement: 'Semen', general: 'Laboratorium', misc: 'Lainnya', mining: 'Pertambangan',
+};
+const kwLabel = `Alat Uji ${catShort[p.category ?? ''] ?? 'Laboratorium'}`;
+const titleRaw = `${p.name} — ${kwLabel}`;
+const title = titleRaw.length > 41 ? `${kwLabel}: ${p.name}` : titleRaw;
+const catLabel = (catShort[p.category ?? ''] ?? 'Laboratorium').toLowerCase();
+/* Awali meta description dengan kata kunci — clamp 148 karakter memotong ekor,
+   jadi keyword harus ada di depan agar tidak hilang. */
+let lead = p.idTag ?? p.name;
+if (!/alat uji/i.test(lead)) lead = `Alat uji ${catLabel} — ${lead}`;
+const desc = `${lead}${p.code ? ` (${p.code})` : ''}. ${p.idDesc ?? p.descRaw.slice(0, 130)} Supplier ${site.productLine} sejak ${site.since}. Tanya harga via WhatsApp.`;
 const faqs = [
   { q: `Apa fungsi ${p.name}?`, a: p.idDesc || p.idTag || `Alat uji ${catName(p.category)} untuk kebutuhan laboratorium teknik sipil.` },
   ...(p.standards.length ? [{ q: `${p.name} mengacu standar apa?`, a: `Peralatan ini mengacu pada ${p.standards.join(' dan ')}.${p.purpose ? ` Acuan metode: ${p.purpose.replace(/\.\.?$/, '')}.` : ''}` }] : []),
@@ -22,7 +35,7 @@ const faqs = [
 ];
 ---
 
-<Layout title={title} description={desc} path={`/produk/${p.slug}/`} ogImage={p.image ?? '/og-image.jpg'} schema={[productSchema({ name: p.name, slug: p.slug, desc, image: p.image ? [new URL(p.image, site.domain).href] : [], category: cat?.name, code: p.code ?? undefined }), faqSchema(faqs), breadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Katalog', path: '/katalog/' }, ...(cat ? [{ name: cat.name, path: `/kategori/${cat.slug}/` }] : []), { name: p.name, path: `/produk/${p.slug}/` }])]}>
+<Layout title={title} description={desc} path={`/produk/${p.slug}/`} ogImage={p.image ?? '/og-image.jpg'} schema={[productSchema({ name: p.name, slug: p.slug, desc, image: p.image ? [new URL(p.image, site.domain).href] : [], category: cat?.name, code: p.code ?? undefined, standards: p.standards }), faqSchema(faqs), breadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Katalog', path: '/katalog/' }, ...(cat ? [{ name: cat.name, path: `/kategori/${cat.slug}/` }] : []), { name: p.name, path: `/produk/${p.slug}/` }])]}>
   <div class="mx-auto max-w-6xl px-4 py-6">
     <nav class="flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.16em] text-muted mb-6" aria-label="Breadcrumb">
       <a href="/" class="hover:text-merah-600">Home</a><ChevronRight size={13} />

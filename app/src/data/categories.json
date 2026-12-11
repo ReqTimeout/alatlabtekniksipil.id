@@ -32,13 +32,13 @@
  {
   "slug": "alat-umum",
   "id": "general",
-  "name": "Alat Umum Laboratorium",
+  "name": "Alat Uji Umum Laboratorium",
   "en": "General Equipment"
  },
  {
   "slug": "lainnya",
   "id": "misc",
-  "name": "Alat Lainnya",
+  "name": "Alat Uji Lainnya",
   "en": "Misc Equipment"
  },
  {
