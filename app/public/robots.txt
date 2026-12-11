@@ -1,3 +1,6 @@
+# robots.txt — alatlabtekniksipil.id
+# Semua mesin pencari & crawler AI diizinkan mengindeks konten publik.
+
 User-agent: *
 Allow: /
 
@@ -5,4 +8,50 @@ Allow: /
 Disallow: /_astro/
 Disallow: /api/
 
-Sitemap: https://alatlabtekniksipil.id/sitemap-0.xml
+# --- Mesin pencari AI / LLM (GEO) ---
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+Sitemap: https://alatlabtekniksipil.id/sitemap-index.xml

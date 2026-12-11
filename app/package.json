@@ -7,11 +7,15 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "node scripts/gen-llms.mjs && astro build && node scripts/generate-sitemaps.mjs && node scripts/seo-audit.mjs",
+    "build": "node scripts/gen-llms.mjs && astro build && node scripts/generate-sitemaps.mjs && node scripts/gen-rss.mjs && node scripts/seo-audit.mjs",
     "preview": "astro preview",
     "astro": "astro",
-    "seo-audit:strict": "node scripts/seo-audit.mjs --strict",
-    "llms": "node scripts/gen-llms.mjs"
+    "seo:sitemap": "node scripts/generate-sitemaps.mjs",
+    "seo:llms": "node scripts/gen-llms.mjs",
+    "seo:rss": "node scripts/gen-rss.mjs",
+    "seo:audit": "node scripts/seo-audit.mjs",
+    "seo:audit:strict": "node scripts/seo-audit.mjs --strict",
+    "seo:submit": "node scripts/indexnow.mjs"
   },
   "dependencies": {
     "@astrojs/svelte": "^9.1.6",

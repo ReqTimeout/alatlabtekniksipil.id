@@ -18,8 +18,11 @@ const llms = [
   ...products.map((p) => `- [${p.name}](${SITE}/produk/${p.slug}/)${p.code ? ` (${p.code})` : ''}${p.standards.length ? ` — ${p.standards.join(', ')}` : ''}`),
   '',
   '## Perusahaan',
-  `- [Profil](${SITE}/profil/) — berdiri 1991, 700+ klien, 3 agen (Malang, Cianjur, Surabaya)`,
+  `- [Profil](${SITE}/profil/) — PT. Mekanika Micasa Mesin, berdiri 1991, 700+ klien, 3 agen resmi (Jakarta, Cianjur, Jawa Timur)`,
   `- [Kontak](${SITE}/kontak/) — Jl. Raya Cimareme No.140, Ngamprah, Bandung Barat 40552`,
+  `- [Agen Jakarta](${SITE}/agen/jakarta/) — Global Teknik Pasundan, Jl. Klp. Hibrida Raya No.10, Duren Sawit, Jakarta Timur`,
+  `- [Agen Cianjur](${SITE}/agen/cianjur/) — Blue Warehouse G-77, Karang Tengah, Cianjur`,
+  `- [Agen Jawa Timur](${SITE}/agen/surabaya/) — Jl. Kalijudan No.164, Surabaya`,
 ].join('\n');
 
 fs.writeFileSync('public/llms.txt', llms);
