@@ -96,5 +96,88 @@ const googleAdsId = (import.meta.env.PUBLIC_GOOGLE_ADS_ID as string | undefined)
         addEventListener('resize', () => { clearTimeout(t); t = setTimeout(() => rails.forEach(sync), 120); });
       })();
     </script>
+
+    <!-- =========================================================
+         WhatsApp: konversi Google Ads + konteks halaman otomatis
+         1) Semua link wa.me otomatis diberi teks
+            "- saya sedang melihat (<URL halaman>)"
+         2) Klik link WA → kirim event konversi AW-18377273345, lalu buka WhatsApp
+         (hanya konversi yang dibatasi ke domain produksi; teks tetap jalan di mana pun)
+         ========================================================= -->
+    <script is:inline>
+      (() => {
+        const SEND_TO = 'AW-18377273345/3A6ECKnhqcodEIHg-7pE';
+        const PROD_HOSTS = ['alatlabtekniksipil.id', 'www.alatlabtekniksipil.id'];
+        const pageUrl = location.origin + location.pathname;
+
+        /* Tambahkan konteks halaman ke pesan WhatsApp (idempoten). */
+        const label = (el) => {
+          try {
+            const u = new URL(el.getAttribute('href'), location.origin);
+            if (!/wa\.me$/i.test(u.hostname)) return;
+            const text = u.searchParams.get('text') || 'Halo Alat Lab Teknik Sipil, saya ingin bertanya tentang alat uji…';
+            if (text.includes('saya sedang melihat')) return;
+            u.searchParams.set('text', text + '\n\n- saya sedang melihat (' + pageUrl + ')');
+            el.setAttribute('href', u.toString());
+          } catch (e) {}
+        };
+        const labelAll = () => document.querySelectorAll('a[href*="wa.me/"]').forEach(label);
+
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', labelAll, { once: true });
+        else labelAll();
+
+        /* Astro island (bottom nav, dll.) dirender belakangan — pantau perubahan DOM. */
+        new MutationObserver(labelAll).observe(document.body, { childList: true, subtree: true });
+
+        /* Definisi resmi dari Google (dipakai bila dipanggil manual). */
+        window.gtag_report_conversion = function (url) {
+          var callback = function () {
+            if (typeof url !== 'undefined') window.location = url;
+          };
+          if (typeof gtag === 'function') {
+            gtag('event', 'conversion', {
+              send_to: SEND_TO,
+              value: 1.0,
+              currency: 'IDR',
+              event_callback: callback,
+            });
+          } else {
+            callback();
+          }
+          return false;
+        };
+
+        /* Klik WA mana pun → konversi lalu buka WhatsApp (satu kali). */
+        document.addEventListener('click', (ev) => {
+          const a = ev.target.closest && ev.target.closest('a[href*="wa.me/"]');
+          if (!a) return;
+          if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.button !== 0) return;
+
+          const url = a.href;
+          const newTab = a.target === '_blank';
+          let done = false;
+          const go = () => {
+            if (done) return;
+            done = true;
+            if (newTab) window.open(url, '_blank', 'noopener');
+            else window.location.href = url;
+          };
+
+          if (typeof gtag !== 'function' || !PROD_HOSTS.includes(location.hostname)) {
+            return; /* biarkan perilaku default */
+          }
+
+          ev.preventDefault();
+          gtag('event', 'conversion', {
+            send_to: SEND_TO,
+            value: 1.0,
+            currency: 'IDR',
+            event_callback: go,
+          });
+          /* Jaring pengaman kalau gtag diblokir/event callback tidak jalan. */
+          setTimeout(go, 900);
+        }, { capture: true });
+      })();
+    </script>
   </body>
 </html>
