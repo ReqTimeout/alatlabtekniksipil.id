@@ -116,6 +116,62 @@
       "Pada pengujian semen, ketelitian penimbangan dan kebersihan alat gelas berpengaruh langsung pada hasil. Menyiapkan timbangan presisi dan wadah tertutup sejak awal membantu menjaga konsistensi antar pengujian.",
       "Untuk laboratorium yang menguji semen secara rutin, menyiapkan dua set cetakan dan wadah perendam membantu menjaga alur kerja saat jadwal pengujian padat. Mencatat identitas sampel dan waktu pengujian sejak awal juga memudahkan penelusuran bila ada hasil yang menyimpang."
      ]
+    },
+    {
+     "id": "prod-time-of-setting-of-hydraulic-cement-by-vicat-needle",
+     "h2": "Kelengkapan dan data teknis Time of Setting of Hydraulic Cement by Vicat Needle",
+     "tags": [
+      "praktik",
+      "spesifikasi",
+      "katalog"
+     ],
+     "paras": [
+      "Alat uji semen Vicat (Vicat apparatus) untuk menentukan konsistensi normal dan waktu ikat awal serta akhir semen hidraulik sesuai ASTM C-187/C-191 dan AASHTO T-129/T-133. Set lengkap berisi jarum awal, jarum akhir, cetak cincin kerucut, dan pelat kaca, sehingga pengendalian mutu semen dan uji aditif berjalan praktis.",
+      "Unit Time of Setting of Hydraulic Cement by Vicat Needle (kode CE-120) dipakai sesuai metode uji yang dirujuk. Acuan standar yang tercantum: ASTM C-187/C-191, AASHTO T-129/T-133. Data teknis yang tersedia: Dimension (l x w x h): 60 x 30 x 30 cm; Gross Weight: 8 kg.",
+      "Kelengkapan yang tercatat untuk set ini antara lain: Vicat Apparatus (1 Pc) — Cast alumunium frame, stainless steel rod 10 mm dia., 300 gr. weight with needle, 0-50 mm scale; Initial Needle (1 Pc) — Steel needle, 1 mm dia., with footing, brass thread; Final Needle (1 Pc) — Steel needle, 1 mm dia., brass thread; Conical Ring Mold (1 Pc) — 70 mm base dia., 60 mm top dia., 40 mm height; Glass Plate (1 Pc) — Glass, 10 mm thich, 12 x 12 cm. Daftar ini dipakai untuk memastikan set bisa langsung dioperasikan setelah tiba di laboratorium."
+     ]
+    },
+    {
+     "id": "prod-specific-gravity-of-hydraulic-cement-test",
+     "h2": "Kelengkapan dan data teknis Specific Gravity of Hydraulic Cement Test",
+     "tags": [
+      "praktik",
+      "spesifikasi",
+      "katalog"
+     ],
+     "paras": [
+      "Alat uji semen berat jenis hidraulik (specific gravity of hydraulic cement) menentukan berat jenis semen hidraulik sesuai ASTM C-188 dan AASHTO T-133. Flask Le Chatelier, kerosene, termometer, dan peralatan preparasi tersusun dalam satu set, sehingga data berat jenis semen siap dipakai untuk perhitungan campur beton.",
+      "Unit Specific Gravity of Hydraulic Cement Test (kode CE-110) dipakai sesuai metode uji yang dirujuk. Acuan standar yang tercantum: ASTM C-188, AASHTO T-133. Data teknis yang tersedia: Dimension (l x w x h): 20 x 20 x 30 cm; Gross Weight: 8 kg.",
+      "Kelengkapan yang tercatat untuk set ini antara lain: Le Chatelier Flask (1 Pc) — 250 ml cap., the neck graduated 0-1 ml and 15-24 ml; Kerosene (1 Ltr) — Deaired kerosene; Funnel (1 Pc) — Glass, narrow mouth; Wash Bottle (1 Pc) — Plastic, 250 ml capacity; Pipette (1 Pc) — Glass, 5 ml capacity; Thermometer (1 Pc) — Glass, 0-50 O C; Spatula (1 Pc) — 150 mm blade length; Soft Brush (1 Pc) — Round type. Daftar ini dipakai untuk memastikan set bisa langsung dioperasikan setelah tiba di laboratorium."
+     ]
+    },
+    {
+     "id": "prod-compressive-strength-of-hydraulic-cement-mortar",
+     "h2": "Kelengkapan dan data teknis Compressive Strength of Hydraulic Cement Mortar",
+     "tags": [
+      "praktik",
+      "spesifikasi",
+      "katalog"
+     ],
+     "paras": [
+      "Compressive Strength of Hydraulic Cement Mortar adalah alat uji semen untuk menentukan kuat tekan mortar semen hidrolik dengan spesimen kubus 2″ sesuai ASTM C-109. Satu set lengkap berisi cetakan semen, flow table, vernier caliper, tamper, dan alat bantu, sehingga pemeriksaan kuat tekan semen dapat dilakukan tuntas di laboratorium semen.",
+      "Unit Compressive Strength of Hydraulic Cement Mortar (kode CE-160) dipakai sesuai metode uji yang dirujuk. Acuan standar yang tercantum: ASTM C-109, AASHTO T-106. Data teknis yang tersedia: Dimension (l x w x h): 60 x 60 x 60 cm; Gross Weight: 50 kg.",
+      "Kelengkapan yang tercatat untuk set ini antara lain: Cement Cube Mold (1 Pc) — Cast iron, 3 gang, 2″ x 2″; Flow Table — Hand Operated; Vernier Caliper (1 Pc) — 300 mm capacity; Tamper (1 Pc) — Plastic, 1/2″ x 1″ face, 6″ strength; Glass Plate (1 Pc) — Glass, 10 mm thick, 30 x 30 cm; Graduated Cylinder (1 Pc) — 250 ml capacity; Scraper (1 Pc) — Plastic handle. Daftar ini dipakai untuk memastikan set bisa langsung dioperasikan setelah tiba di laboratorium."
+     ]
+    },
+    {
+     "id": "prod-compression-machine-3",
+     "h2": "Kelengkapan dan data teknis Compression Machine",
+     "tags": [
+      "praktik",
+      "spesifikasi",
+      "katalog"
+     ],
+     "paras": [
+      "Alat uji semen compression machine menentukan kuat tekan mortar semen untuk sampel kubus 2″ x 2″ x 2″ atau silinder diameter 2″ x tinggi 4″ sesuai ASTM C-109. Rangka baja, force gauge diameter 12″ yang terkalibrasi, serta hand operated hydraulic pump kapasitas 250 kN mendukung pembacaan tekan yang andal untuk kontrol mutu semen.",
+      "Unit Compression Machine (kode CE-175) dipakai sesuai metode uji yang dirujuk. Acuan standar yang tercantum: ASTM C-109. Data teknis yang tersedia: Dimension (l x w x h): 50 x 50 x 80 cm; Gross Weight: 150 kg.",
+      "Produk ini dikirim sesuai konfigurasi yang disepakati. Konfirmasi daftar kelengkapan dan aksesoris pendukung ke tim teknis sebelum memesan agar tidak ada komponen yang terlewat."
+     ]
     }
    ],
    "checklist": [
