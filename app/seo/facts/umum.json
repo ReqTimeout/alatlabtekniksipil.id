@@ -11,30 +11,103 @@
     "kalibrasi",
     "supplier alat uji"
    ],
+   "titleSuffix": "",
    "definition": "Menyiapkan laboratorium uji teknik sipil berarti menyusun daftar alat berdasarkan metode uji yang benar-benar dipakai proyek, memastikan setiap set lengkap dengan aksesoris, lalu merencanakan kalibrasi dan perawatan sejak awal. Laboratorium yang dirancang dari metode, bukan dari daftar belanja, biasanya lebih hemat dan lebih cepat beroperasi.",
    "sections": [
     {
+     "id": "umum1",
      "h2": "Mulai dari metode uji, bukan dari daftar alat",
+     "tags": [
+      "definisi",
+      "pengertian"
+     ],
      "paras": [
       "Langkah pertama adalah menuliskan metode uji yang akan dijalankan: pemadatan, CBR, Marshall, kuat tekan beton, waktu ikat semen, atau analisis gradasi. Setiap metode menuntut set alat, aksesoris, dan standar acuan tertentu yang tidak selalu bisa digantikan alat lain.",
       "Dari daftar metode itu, susun kebutuhan minimum untuk beroperasi, lalu kebutuhan tahap kedua. Laboratorium baru tidak harus membeli semua sekaligus; yang penting setiap paket yang dibeli sudah lengkap untuk satu metode.",
-      "Sertakan juga alat penunjang yang sering terlupakan: oven, timbangan, desikator, water bath, dan peralatan gelas. Tanpa penunjang ini, set utama tidak bisa menghasilkan data yang sah."
+      "Sertakan juga alat penunjang yang sering terlupakan: oven, timbangan, desikator, water bath, dan peralatan gelas. Tanpa penunjang ini, set utama tidak bisa menghasilkan data yang sah.",
+      "Pola yang berulang di banyak laboratorium: alat utama dibeli lebih dulu, penunjang menyusul, dan operasional tertunda. Menyusun daftar kebutuhan per metode—termasuk alat penunjang—membuat rencana pengadaan lebih realistis dan mudah dianggarkan bertahap."
      ]
     },
     {
+     "id": "umum2",
      "h2": "Kalibrasi, perawatan, dan dokumentasi",
+     "tags": [
+      "standar",
+      "acuan",
+      "praktik"
+     ],
      "paras": [
       "Instrumen ukur seperti proving ring, dial indicator, timbangan, dan termometer perlu kalibrasi berkala. Jadwal kalibrasi sebaiknya ditetapkan sejak alat diterima, lengkap dengan penyimpanan sertifikat.",
       "Perawatan sederhana memperpanjang umur alat: bersihkan cetakan setelah dipakai, simpan proving ring di tempat kering, dan hindari paparan panas langsung pada peralatan presisi.",
-      "Dokumentasi mutu laboratorium mencakup prosedur kerja, catatan kalibrasi, dan formulir hasil uji. Ketiganya yang diminta saat audit, akreditasi, atau verifikasi dari pemilik proyek."
+      "Dokumentasi mutu laboratorium mencakup prosedur kerja, catatan kalibrasi, dan formulir hasil uji. Ketiganya yang diminta saat audit, akreditasi, atau verifikasi dari pemilik proyek.",
+      "Pola yang berulang di banyak laboratorium: alat utama dibeli lebih dulu, penunjang menyusul, dan operasional tertunda. Menyusun daftar kebutuhan per metode—termasuk alat penunjang—membuat rencana pengadaan lebih realistis dan mudah dianggarkan bertahap."
      ]
     },
     {
+     "id": "umum3",
      "h2": "Pengadaan, pengiriman, dan dukungan teknis",
+     "tags": [
+      "praktik",
+      "alur",
+      "laboratorium"
+     ],
      "paras": [
       "Saat memilih supplier, pastikan spesifikasi mencantumkan nomor standar, bahan, dan kelengkapan. Alat tanpa keterangan standar sulit dipertanggungjawabkan dalam dokumen pengujian.",
       "Pengiriman alat laboratorium memerlukan pengemasan khusus: alat presisi, kaca, dan komponen berat dipisahkan, dengan penahan guncangan yang memadai. Ongkos kirim sebaiknya dikonfirmasi di awal bersama jadwal tiba.",
-      "Dukungan purna jual menentukan kecepatan operasional: ketersediaan aksesori pengganti, panduan pemakaian berbahasa Indonesia, dan tim teknis yang bisa dihubungi saat alat pertama kali dipasang."
+      "Dukungan purna jual menentukan kecepatan operasional: ketersediaan aksesori pengganti, panduan pemakaian berbahasa Indonesia, dan tim teknis yang bisa dihubungi saat alat pertama kali dipasang.",
+      "Pola yang berulang di banyak laboratorium: alat utama dibeli lebih dulu, penunjang menyusul, dan operasional tertunda. Menyusun daftar kebutuhan per metode—termasuk alat penunjang—membuat rencana pengadaan lebih realistis dan mudah dianggarkan bertahap."
+     ]
+    },
+    {
+     "id": "umum4",
+     "h2": "Standar dan acuan yang dipakai",
+     "tags": [
+      "standar",
+      "acuan"
+     ],
+     "paras": [
+      "Panduan ini merujuk pada: Daftar metode uji dan standar acuan proyek (ASTM/AASHTO/SNI); Jadwal kalibrasi instrumen ukur; Formulir hasil uji dan catatan mutu laboratorium.",
+      "Pola yang berulang di banyak laboratorium: alat utama dibeli lebih dulu, penunjang menyusul, dan operasional tertunda. Menyusun daftar kebutuhan per metode—termasuk alat penunjang—membuat rencana pengadaan lebih realistis dan mudah dianggarkan bertahap."
+     ]
+    },
+    {
+     "id": "umum5",
+     "h2": "Kesalahan yang sering terjadi",
+     "tags": [
+      "masalah",
+      "mitos"
+     ],
+     "paras": [
+      "Menyusun daftar alat dari katalog, bukan dari metode uji; Menunda kalibrasi sampai alat dipakai rutin; Tidak menyiapkan alat penunjang seperti oven dan timbangan; Mengabaikan pengemasan khusus saat pengiriman alat presisi.",
+      "Pola yang berulang di banyak laboratorium: alat utama dibeli lebih dulu, penunjang menyusul, dan operasional tertunda. Menyusun daftar kebutuhan per metode—termasuk alat penunjang—membuat rencana pengadaan lebih realistis dan mudah dianggarkan bertahap."
+     ]
+    },
+    {
+     "id": "umum-s1",
+     "h2": "Memilih supplier dan menyusun anggaran pengadaan",
+     "tags": [
+      "praktik",
+      "memilih"
+     ],
+     "paras": [
+      "Bandingkan penawaran berdasarkan metode yang didukung, kelengkapan set, dan standar acuan — bukan hanya harga. Penawaran murah tanpa aksesori bisa lebih mahal setelah komponen pelengkap dibeli terpisah.",
+      "Susun anggaran bertahap: prioritas pertama untuk metode yang paling sering dipakai, lalu perluasan sesuai kebutuhan proyek. Cara ini membuat laboratorium bisa mulai beroperasi tanpa menunggu seluruh anggaran terkumpul.",
+      "Mintakan spesifikasi tertulis yang mencantumkan nomor standar, bahan, dimensi, dan daftar kelengkapan. Dokumen ini yang dipakai saat membandingkan penawaran dan saat audit laboratorium.",
+      "Pola yang berulang di banyak laboratorium: alat utama dibeli lebih dulu, penunjang menyusul, dan operasional tertunda. Menyusun daftar kebutuhan per metode—termasuk alat penunjang—membuat rencana pengadaan lebih realistis dan mudah dianggarkan bertahap."
+     ]
+    },
+    {
+     "id": "umum-s2",
+     "h2": "Operasional laboratorium: kalibrasi dan mutu",
+     "tags": [
+      "perawatan",
+      "mutu"
+     ],
+     "paras": [
+      "Tetapkan jadwal kalibrasi untuk semua instrumen ukur dan simpan sertifikatnya. Laboratorium yang dokumen kalibrasinya rapi lebih mudah lolos audit dan verifikasi dari pemilik proyek.",
+      "Buat prosedur kerja tertulis untuk setiap metode, termasuk formulir hasil uji. Konsistensi prosedur adalah alasan utama mengapa dua laboratorium bisa menghasilkan angka berbeda untuk sampel yang sama.",
+      "Siapkan alat penunjang seperti oven, timbangan, dan desikator sejak awal. Tanpa penunjang, set alat utama tidak bisa menghasilkan data yang sah.",
+      "Pola yang berulang di banyak laboratorium: alat utama dibeli lebih dulu, penunjang menyusul, dan operasional tertunda. Menyusun daftar kebutuhan per metode—termasuk alat penunjang—membuat rencana pengadaan lebih realistis dan mudah dianggarkan bertahap."
      ]
     }
    ],
@@ -45,44 +118,52 @@
     "Rencana pengemasan dan pengiriman alat presisi",
     "Dukungan teknis purna jual yang jelas"
    ],
-   "faq": [
+   "whenToSee": "Laboratorium yang baik dibangun dari perencanaan metode, kelengkapan alat, dan disiplin kalibrasi. Ketiganya lebih menentukan daripada sekadar merek alat yang dibeli.",
+   "faqPool": [
     {
      "q": "Bagaimana cara memulai setup laboratorium uji teknik sipil?",
-     "a": "Mulai dari daftar metode uji yang akan dijalankan, susun kebutuhan minimum per metode beserta aksesorisnya, lalu rencanakan tahap berikutnya sesuai volume pekerjaan dan anggaran."
+     "a": "Mulai dari daftar metode uji yang akan dijalankan, susun kebutuhan minimum per metode beserta aksesorisnya, lalu rencanakan tahap berikutnya sesuai volume pekerjaan dan anggaran. Langkah praktisnya: susun daftar kebutuhan per metode uji, mintakan spesifikasi tertulis dengan nomor standar, lalu bandingkan penawaran berdasarkan kelengkapan—bukan hanya harga.",
+     "tags": [
+      "umum"
+     ]
     },
     {
      "q": "Berapa biaya menyiapkan laboratorium uji tanah?",
-     "a": "Biaya bergantung pada jumlah metode dan kapasitas alat. Karena itu penawaran diberikan setelah daftar metode disepakati; konsultasi awal dan penawaran resmi tidak dikenakan biaya."
+     "a": "Biaya bergantung pada jumlah metode dan kapasitas alat. Karena itu penawaran diberikan setelah daftar metode disepakati; konsultasi awal dan penawaran resmi tidak dikenakan biaya. Langkah praktisnya: susun daftar kebutuhan per metode uji, mintakan spesifikasi tertulis dengan nomor standar, lalu bandingkan penawaran berdasarkan kelengkapan—bukan hanya harga.",
+     "tags": [
+      "umum"
+     ]
     },
     {
      "q": "Apakah harga alat uji bisa dinegosiasi?",
-     "a": "Penawaran disusun berdasarkan tipe, kapasitas, dan kelengkapan set. Diskusikan kebutuhan dan anggaran dengan tim kami agar konfigurasi yang dipilih tetap memenuhi standar metode uji."
+     "a": "Penawaran disusun berdasarkan tipe, kapasitas, dan kelengkapan set. Diskusikan kebutuhan dan anggaran dengan tim kami agar konfigurasi yang dipilih tetap memenuhi standar metode uji. Langkah praktisnya: susun daftar kebutuhan per metode uji, mintakan spesifikasi tertulis dengan nomor standar, lalu bandingkan penawaran berdasarkan kelengkapan—bukan hanya harga.",
+     "tags": [
+      "umum"
+     ]
     },
     {
      "q": "Apakah alat dikirim ke luar Jawa?",
-     "a": "Ya. Alat laboratorium dikemas khusus dan dikirim ke seluruh Indonesia. Ongkos kirim serta estimasi waktu tiba dikonfirmasi sebelum transaksi."
+     "a": "Ya. Alat laboratorium dikemas khusus dan dikirim ke seluruh Indonesia. Ongkos kirim serta estimasi waktu tiba dikonfirmasi sebelum transaksi. Langkah praktisnya: susun daftar kebutuhan per metode uji, mintakan spesifikasi tertulis dengan nomor standar, lalu bandingkan penawaran berdasarkan kelengkapan—bukan hanya harga.",
+     "tags": [
+      "umum"
+     ]
     },
     {
      "q": "Seberapa sering alat laboratorium dikalibrasi?",
-     "a": "Interval kalibrasi mengikuti ketentuan internal laboratorium dan persyaratan standar mutu. Praktik umum adalah kalibrasi tahunan untuk instrumen ukur, dengan pemeriksaan antara bila ada kecurigaan penyimpangan."
+     "a": "Interval kalibrasi mengikuti ketentuan internal laboratorium dan persyaratan standar mutu. Praktik umum adalah kalibrasi tahunan untuk instrumen ukur, dengan pemeriksaan antara bila ada kecurigaan penyimpangan. Langkah praktisnya: susun daftar kebutuhan per metode uji, mintakan spesifikasi tertulis dengan nomor standar, lalu bandingkan penawaran berdasarkan kelengkapan—bukan hanya harga.",
+     "tags": [
+      "umum"
+     ]
     },
     {
      "q": "Apa yang membedakan supplier alat uji yang baik?",
-     "a": "Spesifikasi yang mencantumkan standar, kelengkapan aksesoris, kalibrasi yang jelas, pengemasan aman, dan tim teknis yang bisa dihubungi setelah pembelian."
+     "a": "Spesifikasi yang mencantumkan standar, kelengkapan aksesoris, kalibrasi yang jelas, pengemasan aman, dan tim teknis yang bisa dihubungi setelah pembelian. Langkah praktisnya: susun daftar kebutuhan per metode uji, mintakan spesifikasi tertulis dengan nomor standar, lalu bandingkan penawaran berdasarkan kelengkapan—bukan hanya harga.",
+     "tags": [
+      "umum"
+     ]
     }
    ],
-   "closing": "Laboratorium yang baik dibangun dari perencanaan metode, kelengkapan alat, dan disiplin kalibrasi. Ketiganya lebih menentukan daripada sekadar merek alat yang dibeli.",
-   "standards": [
-    "Daftar metode uji dan standar acuan proyek (ASTM/AASHTO/SNI)",
-    "Jadwal kalibrasi instrumen ukur",
-    "Formulir hasil uji dan catatan mutu laboratorium"
-   ],
-   "mistakes": [
-    "Menyusun daftar alat dari katalog, bukan dari metode uji",
-    "Menunda kalibrasi sampai alat dipakai rutin",
-    "Tidak menyiapkan alat penunjang seperti oven dan timbangan",
-    "Mengabaikan pengemasan khusus saat pengiriman alat presisi"
-   ]
+   "relatedPool": []
   }
  }
 }

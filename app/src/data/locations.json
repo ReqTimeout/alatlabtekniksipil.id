@@ -1,0 +1,20 @@
+[
+ {
+  "slug": "jakarta",
+  "name": "Agen Jakarta",
+  "address": "Global Teknik Pasundan, Jl. Klp. Hibrida Raya No.10 Blok AB, RT.8/RW.13, Pd. Klp., Kec. Duren Sawit, Kota Jakarta Timur, DKI Jakarta 13450",
+  "maps_url": "https://maps.app.goo.gl/pqmu1V7ZP3ZSPiBN8"
+ },
+ {
+  "slug": "cianjur",
+  "name": "Agen Cianjur",
+  "address": "BLUE WAREHOUSE G-77, Gunteng Karang Tengah, Cianjur, Jawa Barat",
+  "maps_url": ""
+ },
+ {
+  "slug": "surabaya",
+  "name": "Agen Jawa Timur",
+  "address": "Jl. Kalijudan No. 164, Surabaya, Jawa Timur",
+  "maps_url": ""
+ }
+]

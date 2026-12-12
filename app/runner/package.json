@@ -1,0 +1,13 @@
+{
+  "name": "sbdental-seo-runner",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "idle": "node runner/idle.mjs",
+    "daily": "node runner/daily.mjs",
+    "weekly": "node runner/weekly.mjs",
+    "status": "node seo/seo-status.mjs",
+    "dashboard": "node seo/dashboard.mjs"
+  }
+}

@@ -11,30 +11,103 @@
     "kuat tekan",
     "slump"
    ],
+   "titleSuffix": "",
    "definition": "Alat uji beton adalah perangkat yang dipakai memeriksa sifat beton segar dan beton keras: kelecakan (slump), suhu, kadar udara, berat isi, sampai kuat tekan benda uji silinder. Hasil pengujian ini menjadi dasar penerimaan mutu beton di proyek.",
    "sections": [
     {
+     "id": "beton1",
      "h2": "Uji beton segar: slump, suhu, kadar udara",
+     "tags": [
+      "definisi",
+      "pengertian"
+     ],
      "paras": [
       "Slump test (ASTM C143) mengukur kelecakan campuran sebagai indikator konsistensi. Nilai slump harus dibaca dan dicatat dengan prosedur standar agar bisa dibandingkan antar pengiriman.",
       "Suhu beton segar diperiksa dengan termometer yang sesuai. Suhu memengaruhi waktu pengikatan dan kekuatan akhir, sehingga banyak spesifikasi menetapkan batas suhu pada saat pengecoran.",
-      "Kadar udara campuran diukur dengan alat uji tekanan (ASTM C231) atau metode lain sesuai kebutuhan. Pada beton yang memakai aditif penarik udara, pemeriksaan ini penting untuk memastikan ketahanan terhadap siklus beku-cair sesuai rencana campuran."
+      "Kadar udara campuran diukur dengan alat uji tekanan (ASTM C231) atau metode lain sesuai kebutuhan. Pada beton yang memakai aditif penarik udara, pemeriksaan ini penting untuk memastikan ketahanan terhadap siklus beku-cair sesuai rencana campuran.",
+      "Pengalaman lapangan memperlihatkan bahwa penyimpangan hasil uji beton lebih sering berasal dari pembuatan dan perawatan benda uji daripada dari campurannya. Karena itu, melengkapi cetakan, alat capping, dan curing tank sebaiknya diprioritaskan bersama pembelian mesin tekan."
      ]
     },
     {
+     "id": "beton2",
      "h2": "Uji beton keras: kuat tekan dan perawatan benda uji",
+     "tags": [
+      "standar",
+      "acuan",
+      "praktik"
+     ],
      "paras": [
       "Kuat tekan beton diuji dengan compression machine sesuai ASTM C39. Benda uji silinder standar dibuat, dirawat (curing), lalu ditekan sampai runtuh pada umur yang ditentukan, umumnya 7 dan 28 hari.",
       "Kualitas hasil sangat bergantung pada perawatan benda uji: cetakan yang rapi, permukaan rata (capping atau grinding), dan kondisi curing yang terjaga. Kesalahan kecil di tahap ini bisa membuat hasil uji menyimpang jauh dari mutu beton sebenarnya.",
-      "Mesin uji harus mampu menahan beban sampai kapasitas yang dibutuhkan dan memiliki kalibrasi yang berlaku. Untuk beton mutu tinggi, pastikan kapasitas mesin dan pelat tekan sesuai dimensi benda uji."
+      "Mesin uji harus mampu menahan beban sampai kapasitas yang dibutuhkan dan memiliki kalibrasi yang berlaku. Untuk beton mutu tinggi, pastikan kapasitas mesin dan pelat tekan sesuai dimensi benda uji.",
+      "Pengalaman lapangan memperlihatkan bahwa penyimpangan hasil uji beton lebih sering berasal dari pembuatan dan perawatan benda uji daripada dari campurannya. Karena itu, melengkapi cetakan, alat capping, dan curing tank sebaiknya diprioritaskan bersama pembelian mesin tekan."
      ]
     },
     {
+     "id": "beton3",
      "h2": "Kontrol mutu lapangan versus laboratorium",
+     "tags": [
+      "praktik",
+      "alur",
+      "laboratorium"
+     ],
      "paras": [
       "Di lapangan, pengendalian mutu menitikberatkan pada konsistensi pengiriman: slump, suhu, dan waktu tempuh. Di laboratorium, fokusnya pada pembuatan benda uji yang representatif dan pengujian sesuai umur rencana.",
       "Alur yang rapi biasanya memakai formulir berisi identitas pengecoran, nomor benda uji, umur uji, dan hasil. Dokumentasi ini yang dipakai saat evaluasi mutu atau klaim pekerjaan.",
-      "Untuk pekerjaan besar, laboratorium membutuhkan curing tank, ruang perawatan dengan suhu terkendali, timbangan, dan set cetakan yang cukup. Kekurangan alat perawatan sering menjadi penyebab utama hasil uji tidak konsisten."
+      "Untuk pekerjaan besar, laboratorium membutuhkan curing tank, ruang perawatan dengan suhu terkendali, timbangan, dan set cetakan yang cukup. Kekurangan alat perawatan sering menjadi penyebab utama hasil uji tidak konsisten.",
+      "Pengalaman lapangan memperlihatkan bahwa penyimpangan hasil uji beton lebih sering berasal dari pembuatan dan perawatan benda uji daripada dari campurannya. Karena itu, melengkapi cetakan, alat capping, dan curing tank sebaiknya diprioritaskan bersama pembelian mesin tekan."
+     ]
+    },
+    {
+     "id": "beton4",
+     "h2": "Standar dan acuan yang dipakai",
+     "tags": [
+      "standar",
+      "acuan"
+     ],
+     "paras": [
+      "Panduan ini merujuk pada: ASTM C143 (slump); ASTM C39 (kuat tekan silinder); ASTM C231 (kadar udara metode tekanan); ASTM C31 / C192 (pembuatan & perawatan benda uji); ASTM C617 (capping benda uji); ASTM C1064 (suhu beton segar).",
+      "Pengalaman lapangan memperlihatkan bahwa penyimpangan hasil uji beton lebih sering berasal dari pembuatan dan perawatan benda uji daripada dari campurannya. Karena itu, melengkapi cetakan, alat capping, dan curing tank sebaiknya diprioritaskan bersama pembelian mesin tekan."
+     ]
+    },
+    {
+     "id": "beton5",
+     "h2": "Kesalahan yang sering terjadi",
+     "tags": [
+      "masalah",
+      "mitos"
+     ],
+     "paras": [
+      "Cetakan silinder tidak rapat sehingga benda uji tidak silindris; Tidak tersedia curing tank atau ruang perawatan; Permukaan benda uji tidak rata karena capping/grinding seadanya; Compression machine tidak dikalibrasi sesuai jadwal.",
+      "Pengalaman lapangan memperlihatkan bahwa penyimpangan hasil uji beton lebih sering berasal dari pembuatan dan perawatan benda uji daripada dari campurannya. Karena itu, melengkapi cetakan, alat capping, dan curing tank sebaiknya diprioritaskan bersama pembelian mesin tekan."
+     ]
+    },
+    {
+     "id": "beton-s1",
+     "h2": "Memilih kapasitas dan kelengkapan set beton",
+     "tags": [
+      "praktik",
+      "memilih"
+     ],
+     "paras": [
+      "Kapasitas compression machine harus melebihi perkiraan beban runtuh benda uji. Untuk beton mutu tinggi, kapasitas mesin dan ukuran pelat tekan perlu disesuaikan agar pengujian tidak terhenti di tengah jalan.",
+      "Set uji beton biasanya mencakup cetakan silinder, alat capping atau grinding, curing tank, slump set, termometer, dan alat uji kadar udara. Kekurangan alat perawatan benda uji sering membuat hasil uji tidak konsisten.",
+      "Untuk proyek dengan pengecoran rutin, jumlah cetakan dan kapasitas curing tank menentukan kelancaran alur. Hitung kebutuhan berdasarkan frekuensi pengecoran, bukan hanya berdasarkan jumlah jenis beton.",
+      "Pengalaman lapangan memperlihatkan bahwa penyimpangan hasil uji beton lebih sering berasal dari pembuatan dan perawatan benda uji daripada dari campurannya. Karena itu, melengkapi cetakan, alat capping, dan curing tank sebaiknya diprioritaskan bersama pembelian mesin tekan."
+     ]
+    },
+    {
+     "id": "beton-s2",
+     "h2": "Perawatan, kalibrasi, dan pengiriman alat beton",
+     "tags": [
+      "perawatan",
+      "pengiriman"
+     ],
+     "paras": [
+      "Bersihkan cetakan segera setelah benda uji dilepas dan lumasi sebelum dipakai kembali. Curing tank perlu dijaga kebersihan airnya dan suhunya sesuai ketentuan perawatan.",
+      "Kalibrasi compression machine wajib dijadwalkan; mesin yang tidak terkalibrasi membuat angka kuat tekan tidak bisa dipertanggungjawabkan. Simpan sertifikat kalibrasi bersama dokumen mutu laboratorium.",
+      "Pengiriman mesin uji memerlukan pengemasan khusus karena bobotnya besar. Konfirmasi metode pengangkatan dan penempatan di laboratorium sebelum alat tiba.",
+      "Pengalaman lapangan memperlihatkan bahwa penyimpangan hasil uji beton lebih sering berasal dari pembuatan dan perawatan benda uji daripada dari campurannya. Karena itu, melengkapi cetakan, alat capping, dan curing tank sebaiknya diprioritaskan bersama pembelian mesin tekan."
      ]
     }
    ],
@@ -45,47 +118,52 @@
     "Formulir identitas benda uji dan jadwal umur uji",
     "Ruang perawatan dengan suhu terjaga"
    ],
-   "faq": [
+   "whenToSee": "Mutu beton tidak hanya ditentukan oleh resep campuran, tetapi juga oleh cara benda uji dibuat, dirawat, dan diuji. Alat yang tepat membuat angka kuat tekan bisa dipercaya.",
+   "faqPool": [
     {
      "q": "Apa fungsi slump test pada beton?",
-     "a": "Mengukur kelecakan campuran beton segar sebagai indikator konsistensi sesuai ASTM C143, sehingga penyimpangan campuran bisa dideteksi sebelum pengecoran."
+     "a": "Mengukur kelecakan campuran beton segar sebagai indikator konsistensi sesuai ASTM C143, sehingga penyimpangan campuran bisa dideteksi sebelum pengecoran. Langkah praktisnya: siapkan cetakan, alat capping, dan curing tank sebaik mungkin sebelum menambah kapasitas mesin tekan, karena perawatan benda uji paling sering menjadi sumber variasi hasil.",
+     "tags": [
+      "umum"
+     ]
     },
     {
      "q": "Berapa umur uji kuat tekan beton?",
-     "a": "Umumnya benda uji diuji pada 7 dan 28 hari. Umur 28 hari dipakai sebagai acuan kuat tekan rencana, sedangkan 7 hari memberi gambaran awal pertumbuhan kekuatan."
+     "a": "Umumnya benda uji diuji pada 7 dan 28 hari. Umur 28 hari dipakai sebagai acuan kuat tekan rencana, sedangkan 7 hari memberi gambaran awal pertumbuhan kekuatan. Langkah praktisnya: siapkan cetakan, alat capping, dan curing tank sebaik mungkin sebelum menambah kapasitas mesin tekan, karena perawatan benda uji paling sering menjadi sumber variasi hasil.",
+     "tags": [
+      "umum"
+     ]
     },
     {
      "q": "Mengapa benda uji beton perlu curing?",
-     "a": "Perawatan menjaga kelembapan dan suhu benda uji agar hidrasi semen berjalan normal. Tanpa curing yang benar, hasil kuat tekan bisa lebih rendah dari mutu beton sebenarnya."
+     "a": "Perawatan menjaga kelembapan dan suhu benda uji agar hidrasi semen berjalan normal. Tanpa curing yang benar, hasil kuat tekan bisa lebih rendah dari mutu beton sebenarnya. Langkah praktisnya: siapkan cetakan, alat capping, dan curing tank sebaik mungkin sebelum menambah kapasitas mesin tekan, karena perawatan benda uji paling sering menjadi sumber variasi hasil.",
+     "tags": [
+      "umum"
+     ]
     },
     {
      "q": "Standar apa untuk uji kuat tekan beton?",
-     "a": "ASTM C39 adalah acuan umum untuk kuat tekan silinder. Spesifikasi proyek bisa menambahkan persyaratan pembuatan benda uji dan laju pembebanan."
+     "a": "ASTM C39 adalah acuan umum untuk kuat tekan silinder. Spesifikasi proyek bisa menambahkan persyaratan pembuatan benda uji dan laju pembebanan. Langkah praktisnya: siapkan cetakan, alat capping, dan curing tank sebaik mungkin sebelum menambah kapasitas mesin tekan, karena perawatan benda uji paling sering menjadi sumber variasi hasil.",
+     "tags": [
+      "umum"
+     ]
     },
     {
      "q": "Apa bedanya uji beton di lapangan dan laboratorium?",
-     "a": "Di lapangan diperiksa konsistensi pengiriman seperti slump, suhu, dan waktu. Di laboratorium dibuat dan dirawat benda uji, lalu diuji kuat tekan pada umur yang ditentukan."
+     "a": "Di lapangan diperiksa konsistensi pengiriman seperti slump, suhu, dan waktu. Di laboratorium dibuat dan dirawat benda uji, lalu diuji kuat tekan pada umur yang ditentukan. Langkah praktisnya: siapkan cetakan, alat capping, dan curing tank sebaik mungkin sebelum menambah kapasitas mesin tekan, karena perawatan benda uji paling sering menjadi sumber variasi hasil.",
+     "tags": [
+      "umum"
+     ]
     },
     {
      "q": "Apa yang harus ada dalam set uji beton?",
-     "a": "Compression machine terkalibrasi, cetakan silinder, alat capping atau grinding, curing tank, slump set, termometer, dan alat uji kadar udara bila campuran memakai aditif."
+     "a": "Compression machine terkalibrasi, cetakan silinder, alat capping atau grinding, curing tank, slump set, termometer, dan alat uji kadar udara bila campuran memakai aditif. Langkah praktisnya: siapkan cetakan, alat capping, dan curing tank sebaik mungkin sebelum menambah kapasitas mesin tekan, karena perawatan benda uji paling sering menjadi sumber variasi hasil.",
+     "tags": [
+      "umum"
+     ]
     }
    ],
-   "closing": "Mutu beton tidak hanya ditentukan oleh resep campuran, tetapi juga oleh cara benda uji dibuat, dirawat, dan diuji. Alat yang tepat membuat angka kuat tekan bisa dipercaya.",
-   "standards": [
-    "ASTM C143 (slump)",
-    "ASTM C39 (kuat tekan silinder)",
-    "ASTM C231 (kadar udara metode tekanan)",
-    "ASTM C31 / C192 (pembuatan & perawatan benda uji)",
-    "ASTM C617 (capping benda uji)",
-    "ASTM C1064 (suhu beton segar)"
-   ],
-   "mistakes": [
-    "Cetakan silinder tidak rapat sehingga benda uji tidak silindris",
-    "Tidak tersedia curing tank atau ruang perawatan",
-    "Permukaan benda uji tidak rata karena capping/grinding seadanya",
-    "Compression machine tidak dikalibrasi sesuai jadwal"
-   ]
+   "relatedPool": []
   }
  }
 }

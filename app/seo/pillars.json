@@ -1,0 +1,268 @@
+{
+ "_meta": {
+  "version": 1,
+  "note": "Bank keyword kurasi alatlabtekniksipil.id. Tuple = [keyword, intent, priority, angle]."
+ },
+ "pillars": {
+  "tanah": [
+   [
+    "alat uji tanah laboratorium",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji tanah",
+    "beli",
+    96,
+    "bisnis"
+   ],
+   [
+    "alat uji proctor tanah",
+    "beli",
+    94,
+    "bisnis"
+   ],
+   [
+    "cara uji proctor standar",
+    "info",
+    92,
+    "definisi"
+   ],
+   [
+    "alat uji cbr laboratorium",
+    "beli",
+    93,
+    "bisnis"
+   ],
+   [
+    "sand cone test alat",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "alat uji triaxial tanah",
+    "beli",
+    90,
+    "bisnis"
+   ],
+   [
+    "uji atterberg batas cair",
+    "info",
+    86,
+    "definisi"
+   ],
+   [
+    "alat sondir hydraulic",
+    "beli",
+    84,
+    "bisnis"
+   ],
+   [
+    "kalibrasi alat uji tanah",
+    "info",
+    82,
+    "definisi"
+   ]
+  ],
+  "aspal": [
+   [
+    "alat uji aspal marshall",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "jual marshall test set",
+    "beli",
+    95,
+    "bisnis"
+   ],
+   [
+    "alat uji titik lembek aspal",
+    "beli",
+    88,
+    "bisnis"
+   ],
+   [
+    "alat ekstraktor aspal",
+    "beli",
+    87,
+    "bisnis"
+   ],
+   [
+    "uji penetrasi aspal standar",
+    "info",
+    85,
+    "definisi"
+   ],
+   [
+    "mix design aspal perkerasan",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat uji viskositas aspal",
+    "beli",
+    80,
+    "bisnis"
+   ]
+  ],
+  "beton": [
+   [
+    "alat uji beton compression machine",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "jual alat uji kuat tekan beton",
+    "beli",
+    95,
+    "bisnis"
+   ],
+   [
+    "slump test beton alat",
+    "beli",
+    90,
+    "bisnis"
+   ],
+   [
+    "cara uji kuat tekan beton silinder",
+    "info",
+    89,
+    "definisi"
+   ],
+   [
+    "alat uji kadar udara beton",
+    "beli",
+    82,
+    "bisnis"
+   ],
+   [
+    "curing beton laboratorium",
+    "info",
+    78,
+    "definisi"
+   ]
+  ],
+  "semen": [
+   [
+    "alat uji semen vicat",
+    "beli",
+    92,
+    "bisnis"
+   ],
+   [
+    "uji waktu ikat semen",
+    "info",
+    88,
+    "definisi"
+   ],
+   [
+    "alat uji konsistensi normal semen",
+    "beli",
+    84,
+    "bisnis"
+   ],
+   [
+    "mortar mixer laboratorium",
+    "beli",
+    80,
+    "bisnis"
+   ]
+  ],
+  "agregat": [
+   [
+    "alat uji agregat sieve shaker",
+    "beli",
+    93,
+    "bisnis"
+   ],
+   [
+    "analisis gradasi agregat",
+    "info",
+    88,
+    "definisi"
+   ],
+   [
+    "ayakan agregat standar astm",
+    "beli",
+    86,
+    "bisnis"
+   ],
+   [
+    "uji bulk density agregat",
+    "info",
+    82,
+    "definisi"
+   ]
+  ],
+  "pertambangan": [
+   [
+    "alat uji pertambangan ball mill",
+    "beli",
+    90,
+    "bisnis"
+   ],
+   [
+    "jaw crusher laboratorium tambang",
+    "beli",
+    86,
+    "bisnis"
+   ],
+   [
+    "sample divider alat laboratorium",
+    "beli",
+    82,
+    "bisnis"
+   ]
+  ],
+  "umum": [
+   [
+    "setup laboratorium uji teknik sipil",
+    "info",
+    95,
+    "definisi"
+   ],
+   [
+    "daftar alat laboratorium teknik sipil",
+    "info",
+    94,
+    "definisi"
+   ],
+   [
+    "harga alat uji laboratorium",
+    "harga",
+    96,
+    "harga"
+   ],
+   [
+    "supplier alat uji teknik sipil",
+    "beli",
+    93,
+    "bisnis"
+   ],
+   [
+    "kalibrasi alat laboratorium teknik sipil",
+    "info",
+    88,
+    "definisi"
+   ],
+   [
+    "alat uji tanah aspal beton lengkap",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "pengiriman alat laboratorium ke seluruh indonesia",
+    "info",
+    84,
+    "definisi"
+   ]
+  ]
+ }
+}

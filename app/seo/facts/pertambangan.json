@@ -11,30 +11,103 @@
     "crusher",
     "sample preparation"
    ],
+   "titleSuffix": "",
    "definition": "Alat uji pertambangan dipakai menyiapkan sampel bijih dan bahan galian sebelum analisis laboratorium: pengecilan ukuran (crushing dan grinding), pembagian sampel (sample dividing), serta pengayakan. Persiapan sampel yang benar menentukan apakah kadar yang dilaporkan mewakili seluruh lot material.",
    "sections": [
     {
+     "id": "pertambangan1",
      "h2": "Pengecilan ukuran: jaw crusher dan roll crusher",
+     "tags": [
+      "definisi",
+      "pengertian"
+     ],
      "paras": [
       "Jaw crusher dipakai sebagai tahap pertama pengecilan ukuran batuan. Ukuran bukaan dan jenis jaw face memengaruhi ukuran produk yang dihasilkan serta laju pengolahan.",
       "Roll crusher dan double roll crusher menghasilkan produk yang lebih halus dengan distribusi ukuran lebih seragam. Pemilihan tahap crushing harus mempertimbangkan ukuran umpan dan target ukuran sampel.",
-      "Keselamatan kerja menjadi perhatian utama: gunakan alat pelindung diri, pastikan mesin tidak beroperasi tanpa penutup, dan bersihkan ruang crushing sebelum mengganti sampel."
+      "Keselamatan kerja menjadi perhatian utama: gunakan alat pelindung diri, pastikan mesin tidak beroperasi tanpa penutup, dan bersihkan ruang crushing sebelum mengganti sampel.",
+      "Di laboratorium tambang, keterwakilan sampel adalah kunci. Serangkaian alat crushing, grinding, dan splitting yang dijalankan konsisten membuat hasil analisis bisa dipertanggungjawabkan, sekaligus mengurangi pekerjaan ulang."
      ]
     },
     {
+     "id": "pertambangan2",
      "h2": "Grinding dan pulverizing sampel",
+     "tags": [
+      "standar",
+      "acuan",
+      "praktik"
+     ],
      "paras": [
       "Ball mill dan disc pulverizer dipakai untuk mengecilkan sampel hingga ukuran analisis. Lama penggilingan memengaruhi kehalusan dan homogenitas sampel.",
       "Kontaminasi antar sampel harus dicegah: bersihkan wadah dan bola penggiling di antara sampel, dan pisahkan alat untuk material yang berbeda bila memungkinkan.",
-      "Untuk sampel kecil, lab pulverizer atau grinding mill laboratorium lebih sesuai daripada ball mill produksi."
+      "Untuk sampel kecil, lab pulverizer atau grinding mill laboratorium lebih sesuai daripada ball mill produksi.",
+      "Di laboratorium tambang, keterwakilan sampel adalah kunci. Serangkaian alat crushing, grinding, dan splitting yang dijalankan konsisten membuat hasil analisis bisa dipertanggungjawabkan, sekaligus mengurangi pekerjaan ulang."
      ]
     },
     {
+     "id": "pertambangan3",
      "h2": "Sample dividing dan pengayakan",
+     "tags": [
+      "praktik",
+      "alur",
+      "laboratorium"
+     ],
      "paras": [
       "Sample divider (riffle splitter atau rotary sample divider) membagi sampel menjadi porsi representatif. Alat ini penting agar sampel yang dianalisis benar-benar mewakili lot material.",
       "Rotary sample divider memakai pembagian mekanis yang lebih konsisten untuk sampel dalam jumlah besar, sedangkan riffle splitter cocok untuk aliran material sederhana.",
-      "Sieve shaker dan ayakan standar dipakai untuk mengontrol ukuran butir hasil crushing maupun untuk analisis distribusi ukuran. Kombinasi preparasi yang benar membuat hasil laboratorium bisa dipercaya."
+      "Sieve shaker dan ayakan standar dipakai untuk mengontrol ukuran butir hasil crushing maupun untuk analisis distribusi ukuran. Kombinasi preparasi yang benar membuat hasil laboratorium bisa dipercaya.",
+      "Di laboratorium tambang, keterwakilan sampel adalah kunci. Serangkaian alat crushing, grinding, dan splitting yang dijalankan konsisten membuat hasil analisis bisa dipertanggungjawabkan, sekaligus mengurangi pekerjaan ulang."
+     ]
+    },
+    {
+     "id": "pertambangan4",
+     "h2": "Standar dan acuan yang dipakai",
+     "tags": [
+      "standar",
+      "acuan"
+     ],
+     "paras": [
+      "Panduan ini merujuk pada: Prosedur preparasi sampel laboratorium (crushing, grinding, splitting); Kontrol ukuran produk dengan ayakan standar; Pencatatan berat sampel sebelum dan sesudah tahap preparasi.",
+      "Di laboratorium tambang, keterwakilan sampel adalah kunci. Serangkaian alat crushing, grinding, dan splitting yang dijalankan konsisten membuat hasil analisis bisa dipertanggungjawabkan, sekaligus mengurangi pekerjaan ulang."
+     ]
+    },
+    {
+     "id": "pertambangan5",
+     "h2": "Kesalahan yang sering terjadi",
+     "tags": [
+      "masalah",
+      "mitos"
+     ],
+     "paras": [
+      "Kontaminasi antar sampel karena alat tidak dibersihkan; Bukaan crusher tidak sesuai ukuran umpan; Sampel tidak dibagi representatif sebelum analisis; Bekerja tanpa alat pelindung diri di area crushing.",
+      "Di laboratorium tambang, keterwakilan sampel adalah kunci. Serangkaian alat crushing, grinding, dan splitting yang dijalankan konsisten membuat hasil analisis bisa dipertanggungjawabkan, sekaligus mengurangi pekerjaan ulang."
+     ]
+    },
+    {
+     "id": "pertambangan-s1",
+     "h2": "Memilih kapasitas dan kelengkapan set tambang",
+     "tags": [
+      "praktik",
+      "memilih"
+     ],
+     "paras": [
+      "Ukuran bukaan crusher menentukan ukuran umpan yang bisa diproses. Sesuaikan tahap crushing dengan ukuran batuan yang datang dari lapangan dan target ukuran sampel untuk analisis.",
+      "Sample divider memastikan sampel yang dianalisis mewakili lot material. Pilih riffle splitter atau rotary divider sesuai volume dan sifat material yang ditangani.",
+      "Sieve shaker dan set ayakan dipakai untuk mengontrol ukuran hasil preparasi sekaligus menganalisis distribusi ukuran.",
+      "Di laboratorium tambang, keterwakilan sampel adalah kunci. Serangkaian alat crushing, grinding, dan splitting yang dijalankan konsisten membuat hasil analisis bisa dipertanggungjawabkan, sekaligus mengurangi pekerjaan ulang."
+     ]
+    },
+    {
+     "id": "pertambangan-s2",
+     "h2": "Perawatan, kalibrasi, dan pengiriman alat tambang",
+     "tags": [
+      "perawatan",
+      "pengiriman"
+     ],
+     "paras": [
+      "Bersihkan area crushing dan grinding di antara sampel untuk mencegah kontaminasi silang. Periksa komponen aus seperti jaw face dan bola penggiling secara berkala.",
+      "Pastikan alat pelindung diri tersedia dan prosedur keselamatan dijalankan saat mengoperasikan crusher dan mill.",
+      "Pengiriman mesin tambang memerlukan pengemasan dan penanganan khusus karena bobotnya besar. Konfirmasi metode pengangkatan sebelum alat tiba.",
+      "Di laboratorium tambang, keterwakilan sampel adalah kunci. Serangkaian alat crushing, grinding, dan splitting yang dijalankan konsisten membuat hasil analisis bisa dipertanggungjawabkan, sekaligus mengurangi pekerjaan ulang."
      ]
     }
    ],
@@ -45,44 +118,52 @@
     "Sieve shaker dan set ayakan standar",
     "Prosedur pembersihan untuk mencegah kontaminasi"
    ],
-   "faq": [
+   "whenToSee": "Hasil analisis tambang hanya sebaik persiapan sampelnya. Rangkaian alat yang tepat membuat sampel representatif dan data laboratorium bisa dipercaya.",
+   "faqPool": [
     {
      "q": "Mengapa sampel tambang perlu di-crushing?",
-     "a": "Untuk mengecilkan ukuran batuan agar sampel homogen dan siap dianalisis. Tanpa pengecilan yang benar, hasil analisis bisa tidak mewakili seluruh lot."
+     "a": "Untuk mengecilkan ukuran batuan agar sampel homogen dan siap dianalisis. Tanpa pengecilan yang benar, hasil analisis bisa tidak mewakili seluruh lot. Langkah praktisnya: bersihkan alat crushing dan grinding di antara sampel, pastikan pembagian sampel representatif, dan catat berat sampel di setiap tahap preparasi.",
+     "tags": [
+      "umum"
+     ]
     },
     {
      "q": "Apa fungsi sample divider?",
-     "a": "Membagi sampel besar menjadi porsi yang representatif secara konsisten, sehingga sampel yang dianalisis mewakili keseluruhan material yang diuji."
+     "a": "Membagi sampel besar menjadi porsi yang representatif secara konsisten, sehingga sampel yang dianalisis mewakili keseluruhan material yang diuji. Langkah praktisnya: bersihkan alat crushing dan grinding di antara sampel, pastikan pembagian sampel representatif, dan catat berat sampel di setiap tahap preparasi.",
+     "tags": [
+      "umum"
+     ]
     },
     {
      "q": "Berapa ukuran sampel yang ideal untuk analisis?",
-     "a": "Bergantung metode analisis dan jenis material. Yang penting adalah sampel diambil dan dibagi dengan alat yang tepat agar benar-benar representatif."
+     "a": "Bergantung metode analisis dan jenis material. Yang penting adalah sampel diambil dan dibagi dengan alat yang tepat agar benar-benar representatif. Langkah praktisnya: bersihkan alat crushing dan grinding di antara sampel, pastikan pembagian sampel representatif, dan catat berat sampel di setiap tahap preparasi.",
+     "tags": [
+      "umum"
+     ]
     },
     {
      "q": "Bagaimana mencegah kontaminasi antar sampel?",
-     "a": "Bersihkan alat crushing, grinding, dan wadah di antara sampel, serta simpan sampel dalam wadah tertutup berlabel lengkap."
+     "a": "Bersihkan alat crushing, grinding, dan wadah di antara sampel, serta simpan sampel dalam wadah tertutup berlabel lengkap. Langkah praktisnya: bersihkan alat crushing dan grinding di antara sampel, pastikan pembagian sampel representatif, dan catat berat sampel di setiap tahap preparasi.",
+     "tags": [
+      "umum"
+     ]
     },
     {
      "q": "Apa perbedaan jaw crusher dan roll crusher?",
-     "a": "Jaw crusher dipakai untuk pengecilan awal batuan berukuran besar, sedangkan roll crusher menghasilkan produk lebih halus dengan distribusi ukuran yang lebih seragam."
+     "a": "Jaw crusher dipakai untuk pengecilan awal batuan berukuran besar, sedangkan roll crusher menghasilkan produk lebih halus dengan distribusi ukuran yang lebih seragam. Langkah praktisnya: bersihkan alat crushing dan grinding di antara sampel, pastikan pembagian sampel representatif, dan catat berat sampel di setiap tahap preparasi.",
+     "tags": [
+      "umum"
+     ]
     },
     {
      "q": "Apakah alat tambang tersedia dalam paket lengkap?",
-     "a": "Bisa. Rangkaian crushing, grinding, sample dividing, dan pengayakan dapat disusun sesuai kebutuhan laboratorium dan jenis material yang diuji."
+     "a": "Bisa. Rangkaian crushing, grinding, sample dividing, dan pengayakan dapat disusun sesuai kebutuhan laboratorium dan jenis material yang diuji. Langkah praktisnya: bersihkan alat crushing dan grinding di antara sampel, pastikan pembagian sampel representatif, dan catat berat sampel di setiap tahap preparasi.",
+     "tags": [
+      "umum"
+     ]
     }
    ],
-   "closing": "Hasil analisis tambang hanya sebaik persiapan sampelnya. Rangkaian alat yang tepat membuat sampel representatif dan data laboratorium bisa dipercaya.",
-   "standards": [
-    "Prosedur preparasi sampel laboratorium (crushing, grinding, splitting)",
-    "Kontrol ukuran produk dengan ayakan standar",
-    "Pencatatan berat sampel sebelum dan sesudah tahap preparasi"
-   ],
-   "mistakes": [
-    "Kontaminasi antar sampel karena alat tidak dibersihkan",
-    "Bukaan crusher tidak sesuai ukuran umpan",
-    "Sampel tidak dibagi representatif sebelum analisis",
-    "Bekerja tanpa alat pelindung diri di area crushing"
-   ]
+   "relatedPool": []
   }
  }
 }

@@ -1,0 +1,2525 @@
+{
+  "_meta": {
+    "generatedAt": "2026-11-12T18:58:47.195Z",
+    "stats": {
+      "ok": 600,
+      "fail": 0,
+      "rate": 0,
+      "empty": 466
+    },
+    "areas": [
+      "bandung",
+      "cimahi",
+      "bekasi",
+      "depok",
+      "karawang",
+      "bandung barat",
+      "kabupaten bandung",
+      "arcamanik",
+      "sukajadi",
+      "cimahi tengah",
+      "beji",
+      "margahayu",
+      "bekasi timur",
+      "karawang barat",
+      "cimekar",
+      "cileunyi",
+      "cinunuk",
+      "bojongsoang",
+      "kopo",
+      "sayati"
+    ]
+  },
+  "items": [
+    {
+      "keyword": "harga pasang behel di cimahi",
+      "score": 109,
+      "source": "combo",
+      "seed": "pasang behel cimahi"
+    },
+    {
+      "keyword": "harga pasang behel di dokter gigi cimahi",
+      "score": 109,
+      "source": "combo",
+      "seed": "harga pasang behel cimahi"
+    },
+    {
+      "keyword": "harga pasang behel bekasi timur",
+      "score": 109,
+      "source": "combo",
+      "seed": "pasang behel bekasi"
+    },
+    {
+      "keyword": "harga pasang behel bekasi",
+      "score": 109,
+      "source": "combo",
+      "seed": "pasang behel bekasi"
+    },
+    {
+      "keyword": "harga pasang behel depok",
+      "score": 109,
+      "source": "combo",
+      "seed": "pasang behel depok"
+    },
+    {
+      "keyword": "harga pasang behel karawang",
+      "score": 109,
+      "source": "combo",
+      "seed": "pasang behel karawang"
+    },
+    {
+      "keyword": "harga pasang behel di dokter gigi karawang",
+      "score": 109,
+      "source": "combo",
+      "seed": "harga pasang behel karawang"
+    },
+    {
+      "keyword": "harga scaling gigi cimahi",
+      "score": 109,
+      "source": "combo",
+      "seed": "scaling gigi cimahi"
+    },
+    {
+      "keyword": "harga scaling gigi bekasi",
+      "score": 109,
+      "source": "combo",
+      "seed": "scaling gigi bekasi"
+    },
+    {
+      "keyword": "harga scaling gigi di klinik bekasi",
+      "score": 109,
+      "source": "combo",
+      "seed": "harga scaling gigi bekasi"
+    },
+    {
+      "keyword": "harga scaling gigi depok",
+      "score": 109,
+      "source": "combo",
+      "seed": "scaling gigi depok"
+    },
+    {
+      "keyword": "harga scaling gigi karawang",
+      "score": 109,
+      "source": "combo",
+      "seed": "scaling gigi karawang"
+    },
+    {
+      "keyword": "harga scaling gigi di karawang",
+      "score": 109,
+      "source": "combo",
+      "seed": "harga scaling gigi karawang"
+    },
+    {
+      "keyword": "harga bleaching gigi bekasi",
+      "score": 109,
+      "source": "combo",
+      "seed": "bleaching gigi bekasi"
+    },
+    {
+      "keyword": "harga bleaching gigi depok",
+      "score": 109,
+      "source": "combo",
+      "seed": "bleaching gigi depok"
+    },
+    {
+      "keyword": "harga bleaching gigi karawang",
+      "score": 109,
+      "source": "combo",
+      "seed": "bleaching gigi karawang"
+    },
+    {
+      "keyword": "harga tambal gigi cimahi",
+      "score": 109,
+      "source": "combo",
+      "seed": "tambal gigi cimahi"
+    },
+    {
+      "keyword": "harga tambal gigi bekasi",
+      "score": 109,
+      "source": "combo",
+      "seed": "tambal gigi bekasi"
+    },
+    {
+      "keyword": "biaya tambal gigi di bekasi",
+      "score": 109,
+      "source": "combo",
+      "seed": "tambal gigi bekasi"
+    },
+    {
+      "keyword": "harga tambal gigi depok",
+      "score": 109,
+      "source": "combo",
+      "seed": "tambal gigi depok"
+    },
+    {
+      "keyword": "harga tambal gigi karawang",
+      "score": 109,
+      "source": "combo",
+      "seed": "tambal gigi karawang"
+    },
+    {
+      "keyword": "harga cabut gigi di klinik depok",
+      "score": 109,
+      "source": "combo",
+      "seed": "harga klinik gigi depok"
+    },
+    {
+      "keyword": "harga cabut gigi di klinik karawang",
+      "score": 109,
+      "source": "combo",
+      "seed": "harga klinik gigi karawang"
+    },
+    {
+      "keyword": "harga dokter gigi di karawang",
+      "score": 109,
+      "source": "combo",
+      "seed": "harga dokter gigi karawang"
+    },
+    {
+      "keyword": "harga cabut gigi di cimahi",
+      "score": 109,
+      "source": "combo",
+      "seed": "cabut gigi cimahi"
+    },
+    {
+      "keyword": "harga cabut gigi bekasi",
+      "score": 109,
+      "source": "combo",
+      "seed": "cabut gigi bekasi"
+    },
+    {
+      "keyword": "harga cabut gigi bungsu bekasi",
+      "score": 109,
+      "source": "combo",
+      "seed": "cabut gigi bekasi"
+    },
+    {
+      "keyword": "biaya cabut gigi depok",
+      "score": 109,
+      "source": "combo",
+      "seed": "cabut gigi depok"
+    },
+    {
+      "keyword": "harga cabut gigi depok",
+      "score": 109,
+      "source": "combo",
+      "seed": "harga cabut gigi depok"
+    },
+    {
+      "keyword": "harga cabut gigi karawang",
+      "score": 109,
+      "source": "combo",
+      "seed": "cabut gigi karawang"
+    },
+    {
+      "keyword": "biaya cabut gigi bungsu karawang",
+      "score": 109,
+      "source": "combo",
+      "seed": "cabut gigi karawang"
+    },
+    {
+      "keyword": "harga cabut gigi di pdgi karawang",
+      "score": 109,
+      "source": "combo",
+      "seed": "harga cabut gigi karawang"
+    },
+    {
+      "keyword": "harga cabut gigi di arini karawang",
+      "score": 109,
+      "source": "combo",
+      "seed": "harga cabut gigi karawang"
+    },
+    {
+      "keyword": "harga pasang behel di bekasi",
+      "score": 109,
+      "source": "letters",
+      "seed": "harga pasang behel bekasi d"
+    },
+    {
+      "keyword": "harga pasang behel gigi di bekasi",
+      "score": 109,
+      "source": "letters",
+      "seed": "harga pasang behel bekasi g"
+    },
+    {
+      "keyword": "harga pasang behel di depok",
+      "score": 109,
+      "source": "letters",
+      "seed": "harga pasang behel depok d"
+    },
+    {
+      "keyword": "harga pasang behel di karawang",
+      "score": 109,
+      "source": "letters",
+      "seed": "harga pasang behel karawang d"
+    },
+    {
+      "keyword": "harga scaling gigi di cimahi",
+      "score": 109,
+      "source": "letters",
+      "seed": "harga scaling gigi cimahi d"
+    },
+    {
+      "keyword": "pasang behel murah cimahi",
+      "score": 103,
+      "source": "combo",
+      "seed": "pasang behel cimahi"
+    },
+    {
+      "keyword": "pasang behel murah di cimahi",
+      "score": 103,
+      "source": "combo",
+      "seed": "pasang behel cimahi"
+    },
+    {
+      "keyword": "pasang behel murah bekasi",
+      "score": 103,
+      "source": "combo",
+      "seed": "pasang behel bekasi"
+    },
+    {
+      "keyword": "pasang behel depok murah",
+      "score": 103,
+      "source": "combo",
+      "seed": "pasang behel depok"
+    },
+    {
+      "keyword": "pasang behel murah di karawang",
+      "score": 103,
+      "source": "combo",
+      "seed": "pasang behel karawang"
+    },
+    {
+      "keyword": "scaling gigi murah cimahi",
+      "score": 103,
+      "source": "combo",
+      "seed": "scaling gigi cimahi"
+    },
+    {
+      "keyword": "scaling gigi bekasi murah",
+      "score": 103,
+      "source": "combo",
+      "seed": "scaling gigi bekasi"
+    },
+    {
+      "keyword": "scaling gigi depok murah",
+      "score": 103,
+      "source": "combo",
+      "seed": "scaling gigi depok"
+    },
+    {
+      "keyword": "scaling gigi murah di karawang",
+      "score": 103,
+      "source": "combo",
+      "seed": "scaling gigi karawang"
+    },
+    {
+      "keyword": "bleaching gigi murah depok",
+      "score": 103,
+      "source": "combo",
+      "seed": "bleaching gigi depok"
+    },
+    {
+      "keyword": "tambal gigi murah cimahi",
+      "score": 103,
+      "source": "combo",
+      "seed": "tambal gigi cimahi"
+    },
+    {
+      "keyword": "tambal gigi murah bekasi",
+      "score": 103,
+      "source": "combo",
+      "seed": "tambal gigi bekasi"
+    },
+    {
+      "keyword": "tambal gigi murah di bekasi",
+      "score": 103,
+      "source": "combo",
+      "seed": "tambal gigi bekasi"
+    },
+    {
+      "keyword": "tambal gigi murah depok",
+      "score": 103,
+      "source": "combo",
+      "seed": "tambal gigi depok"
+    },
+    {
+      "keyword": "tambal gigi murah karawang",
+      "score": 103,
+      "source": "combo",
+      "seed": "tambal gigi karawang"
+    },
+    {
+      "keyword": "klinik gigi cimahi murah",
+      "score": 103,
+      "source": "combo",
+      "seed": "klinik gigi cimahi"
+    },
+    {
+      "keyword": "klinik gigi anak cimahi",
+      "score": 103,
+      "source": "combo",
+      "seed": "klinik gigi cimahi"
+    },
+    {
+      "keyword": "klinik gigi terdekat cimahi",
+      "score": 103,
+      "source": "combo",
+      "seed": "terdekat klinik gigi cimahi"
+    },
+    {
+      "keyword": "klinik gigi bekasi terdekat",
+      "score": 103,
+      "source": "combo",
+      "seed": "terdekat klinik gigi bekasi"
+    },
+    {
+      "keyword": "klinik gigi terdekat bekasi utara",
+      "score": 103,
+      "source": "combo",
+      "seed": "terdekat klinik gigi bekasi"
+    },
+    {
+      "keyword": "klinik gigi depok terdekat",
+      "score": 103,
+      "source": "combo",
+      "seed": "klinik gigi depok"
+    },
+    {
+      "keyword": "klinik gigi depok murah",
+      "score": 103,
+      "source": "combo",
+      "seed": "klinik gigi depok"
+    },
+    {
+      "keyword": "klinik gigi karawang murah",
+      "score": 103,
+      "source": "combo",
+      "seed": "klinik gigi karawang"
+    },
+    {
+      "keyword": "klinik gigi karawang terdekat",
+      "score": 103,
+      "source": "combo",
+      "seed": "terdekat klinik gigi karawang"
+    },
+    {
+      "keyword": "dokter gigi cimahi murah",
+      "score": 103,
+      "source": "combo",
+      "seed": "dokter gigi cimahi"
+    },
+    {
+      "keyword": "dokter gigi terdekat cimahi",
+      "score": 103,
+      "source": "combo",
+      "seed": "terdekat dokter gigi cimahi"
+    },
+    {
+      "keyword": "dokter gigi terdekat di cimahi",
+      "score": 103,
+      "source": "combo",
+      "seed": "terdekat dokter gigi cimahi"
+    },
+    {
+      "keyword": "dokter gigi terdekat desa kecamatan cimahi utara",
+      "score": 103,
+      "source": "combo",
+      "seed": "terdekat dokter gigi cimahi"
+    },
+    {
+      "keyword": "dokter gigi bekasi terdekat",
+      "score": 103,
+      "source": "combo",
+      "seed": "dokter gigi bekasi"
+    },
+    {
+      "keyword": "dokter gigi terdekat bekasi",
+      "score": 103,
+      "source": "combo",
+      "seed": "terdekat dokter gigi bekasi"
+    },
+    {
+      "keyword": "dokter gigi terdekat bekasi timur",
+      "score": 103,
+      "source": "combo",
+      "seed": "terdekat dokter gigi bekasi"
+    },
+    {
+      "keyword": "dokter gigi terdekat bekasi utara",
+      "score": 103,
+      "source": "combo",
+      "seed": "terdekat dokter gigi bekasi"
+    },
+    {
+      "keyword": "dokter gigi terdekat bekasi barat",
+      "score": 103,
+      "source": "combo",
+      "seed": "terdekat dokter gigi bekasi"
+    },
+    {
+      "keyword": "dokter gigi terdekat bekasi lumiere dental space foto",
+      "score": 103,
+      "source": "combo",
+      "seed": "terdekat dokter gigi bekasi"
+    },
+    {
+      "keyword": "dokter gigi terdekat setu bekasi",
+      "score": 103,
+      "source": "combo",
+      "seed": "terdekat dokter gigi bekasi"
+    },
+    {
+      "keyword": "dokter gigi depok murah",
+      "score": 103,
+      "source": "combo",
+      "seed": "dokter gigi depok"
+    },
+    {
+      "keyword": "dokter gigi terdekat depok",
+      "score": 103,
+      "source": "combo",
+      "seed": "terdekat dokter gigi depok"
+    },
+    {
+      "keyword": "dokter gigi karawang terdekat",
+      "score": 103,
+      "source": "combo",
+      "seed": "dokter gigi karawang"
+    },
+    {
+      "keyword": "dokter gigi karawang murah",
+      "score": 103,
+      "source": "combo",
+      "seed": "dokter gigi karawang"
+    },
+    {
+      "keyword": "dokter gigi anak karawang",
+      "score": 103,
+      "source": "combo",
+      "seed": "dokter gigi karawang"
+    },
+    {
+      "keyword": "dokter gigi terdekat karawang",
+      "score": 103,
+      "source": "combo",
+      "seed": "terdekat dokter gigi karawang"
+    },
+    {
+      "keyword": "dokter gigi anak bekasi timur",
+      "score": 103,
+      "source": "combo",
+      "seed": "dokter gigi bekasi timur"
+    },
+    {
+      "keyword": "dokter gigi anak primaya bekasi timur",
+      "score": 103,
+      "source": "combo",
+      "seed": "dokter gigi bekasi timur"
+    },
+    {
+      "keyword": "dokter gigi anak kec cikampek karawang jawa barat",
+      "score": 103,
+      "source": "combo",
+      "seed": "dokter gigi karawang barat"
+    },
+    {
+      "keyword": "dokter gigi anak karawang barat karawang jawa barat",
+      "score": 103,
+      "source": "combo",
+      "seed": "dokter gigi karawang barat"
+    },
+    {
+      "keyword": "cabut gigi murah cimahi",
+      "score": 103,
+      "source": "combo",
+      "seed": "cabut gigi cimahi"
+    },
+    {
+      "keyword": "cabut gigi murah bekasi",
+      "score": 103,
+      "source": "combo",
+      "seed": "cabut gigi bekasi"
+    },
+    {
+      "keyword": "cabut gigi bungsu murah bekasi",
+      "score": 103,
+      "source": "combo",
+      "seed": "cabut gigi bekasi"
+    },
+    {
+      "keyword": "cabut gigi murah depok",
+      "score": 103,
+      "source": "combo",
+      "seed": "cabut gigi depok"
+    },
+    {
+      "keyword": "cabut gigi bungsu murah di depok",
+      "score": 103,
+      "source": "combo",
+      "seed": "cabut gigi depok"
+    },
+    {
+      "keyword": "cabut gigi murah di karawang",
+      "score": 103,
+      "source": "combo",
+      "seed": "cabut gigi karawang"
+    },
+    {
+      "keyword": "dokter gigi anak di kopo bandung",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di bandung"
+    },
+    {
+      "keyword": "dokter gigi anak di cimahi",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di cimahi"
+    },
+    {
+      "keyword": "rekomendasi dokter gigi anak di cimahi",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di cimahi"
+    },
+    {
+      "keyword": "dokter gigi anak daerah cimahi",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di cimahi"
+    },
+    {
+      "keyword": "klinik gigi terdekat bekasi",
+      "score": 103,
+      "source": "generic",
+      "seed": "klinik gigi terdekat bekasi"
+    },
+    {
+      "keyword": "dokter gigi anak di bekasi",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di bekasi"
+    },
+    {
+      "keyword": "dokter gigi anak di bekasi timur",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di bekasi"
+    },
+    {
+      "keyword": "dokter gigi anak di bekasi utara",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di bekasi"
+    },
+    {
+      "keyword": "rekomendasi dokter gigi anak di bekasi",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di bekasi"
+    },
+    {
+      "keyword": "dokter spesialis gigi anak di bekasi",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di bekasi"
+    },
+    {
+      "keyword": "dokter gigi anak di galaxy bekasi",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di bekasi"
+    },
+    {
+      "keyword": "dokter gigi anak terbaik di bekasi",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di bekasi"
+    },
+    {
+      "keyword": "dokter gigi anak di hermina bekasi",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di bekasi"
+    },
+    {
+      "keyword": "dokter gigi anak di summarecon bekasi",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di bekasi"
+    },
+    {
+      "keyword": "klinik dokter gigi anak di bekasi",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di bekasi"
+    },
+    {
+      "keyword": "klinik gigi terdekat depok",
+      "score": 103,
+      "source": "generic",
+      "seed": "klinik gigi terdekat depok"
+    },
+    {
+      "keyword": "dokter gigi anak di depok",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di depok"
+    },
+    {
+      "keyword": "dokter gigi anak di depok yang bagus",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di depok"
+    },
+    {
+      "keyword": "dokter gigi anak di hermina depok",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di depok"
+    },
+    {
+      "keyword": "dokter gigi anak di sawangan depok",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di depok"
+    },
+    {
+      "keyword": "dokter spesialis gigi anak di depok",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di depok"
+    },
+    {
+      "keyword": "dokter gigi anak murah di depok",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di depok"
+    },
+    {
+      "keyword": "klinik dokter gigi anak di depok",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di depok"
+    },
+    {
+      "keyword": "dokter gigi anak terbaik di depok",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di depok"
+    },
+    {
+      "keyword": "dokter gigi anak kota depok jawa barat",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di depok"
+    },
+    {
+      "keyword": "dokter gigi anak primaya depok",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di depok"
+    },
+    {
+      "keyword": "klinik gigi terdekat karawang",
+      "score": 103,
+      "source": "generic",
+      "seed": "klinik gigi terdekat karawang"
+    },
+    {
+      "keyword": "dokter gigi anak di karawang",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di karawang"
+    },
+    {
+      "keyword": "dokter spesialis gigi anak di karawang",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di karawang"
+    },
+    {
+      "keyword": "rekomendasi dokter gigi anak di karawang",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di karawang"
+    },
+    {
+      "keyword": "dokter gigi anak terbaik di karawang",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di karawang"
+    },
+    {
+      "keyword": "jadwal dokter gigi anak di karawang",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di karawang"
+    },
+    {
+      "keyword": "dokter gigi anak mitra keluarga bekasi timur",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di bekasi timur"
+    },
+    {
+      "keyword": "jadwal dokter gigi anak primaya bekasi timur",
+      "score": 103,
+      "source": "generic",
+      "seed": "dokter gigi anak di bekasi timur"
+    },
+    {
+      "keyword": "dokter gigi terdekat edental pasang behel gigi bekasi timur",
+      "score": 95,
+      "source": "combo",
+      "seed": "terdekat pasang behel bekasi timur"
+    },
+    {
+      "keyword": "dokter gigi terdekat edental pasang behel gigi bekasi timur reviews",
+      "score": 95,
+      "source": "combo",
+      "seed": "terdekat pasang behel bekasi timur"
+    },
+    {
+      "keyword": "klinik gigi dentes depok klinik dokter gigi terdekat depok",
+      "score": 95,
+      "source": "generic",
+      "seed": "klinik gigi terdekat depok"
+    },
+    {
+      "keyword": "klinik gigi dentes depok klinik dokter gigi terdekat depok photos",
+      "score": 95,
+      "source": "generic",
+      "seed": "klinik gigi terdekat depok"
+    },
+    {
+      "keyword": "klinik gigi dentes depok klinik dokter gigi terdekat depok reviews",
+      "score": 95,
+      "source": "generic",
+      "seed": "klinik gigi terdekat depok"
+    },
+    {
+      "keyword": "pasang behel daerah cimahi",
+      "score": 91,
+      "source": "combo",
+      "seed": "pasang behel cimahi"
+    },
+    {
+      "keyword": "pasang behel gigi cimahi",
+      "score": 91,
+      "source": "combo",
+      "seed": "pasang behel cimahi"
+    },
+    {
+      "keyword": "tempat pasang behel di cimahi",
+      "score": 91,
+      "source": "combo",
+      "seed": "pasang behel cimahi"
+    },
+    {
+      "keyword": "pasang behel bekasi utara",
+      "score": 91,
+      "source": "combo",
+      "seed": "pasang behel bekasi"
+    },
+    {
+      "keyword": "pasang behel di bekasi",
+      "score": 91,
+      "source": "combo",
+      "seed": "pasang behel bekasi"
+    },
+    {
+      "keyword": "pasang behel daerah bekasi",
+      "score": 91,
+      "source": "combo",
+      "seed": "pasang behel bekasi"
+    },
+    {
+      "keyword": "pasang behel gigi bekasi",
+      "score": 91,
+      "source": "combo",
+      "seed": "pasang behel bekasi"
+    },
+    {
+      "keyword": "promo pasang behel bekasi",
+      "score": 91,
+      "source": "combo",
+      "seed": "pasang behel bekasi"
+    },
+    {
+      "keyword": "tempat pasang behel depok",
+      "score": 91,
+      "source": "combo",
+      "seed": "pasang behel depok"
+    },
+    {
+      "keyword": "rekomendasi pasang behel di depok",
+      "score": 91,
+      "source": "combo",
+      "seed": "pasang behel depok"
+    },
+    {
+      "keyword": "tempat pasang behel di karawang",
+      "score": 91,
+      "source": "combo",
+      "seed": "pasang behel karawang"
+    },
+    {
+      "keyword": "rekomendasi pasang behel di karawang",
+      "score": 91,
+      "source": "combo",
+      "seed": "pasang behel karawang"
+    },
+    {
+      "keyword": "klinik pasang behel di karawang",
+      "score": 91,
+      "source": "combo",
+      "seed": "pasang behel karawang"
+    },
+    {
+      "keyword": "promo scaling gigi cimahi",
+      "score": 91,
+      "source": "combo",
+      "seed": "scaling gigi cimahi"
+    },
+    {
+      "keyword": "scaling gigi cimahi kota cimahi jawa barat",
+      "score": 91,
+      "source": "combo",
+      "seed": "scaling gigi cimahi"
+    },
+    {
+      "keyword": "scaling gigi bekasi timur",
+      "score": 91,
+      "source": "combo",
+      "seed": "scaling gigi bekasi"
+    },
+    {
+      "keyword": "scaling gigi bekasi utara",
+      "score": 91,
+      "source": "combo",
+      "seed": "scaling gigi bekasi"
+    },
+    {
+      "keyword": "scaling gigi bekasi barat",
+      "score": 91,
+      "source": "combo",
+      "seed": "scaling gigi bekasi"
+    },
+    {
+      "keyword": "scaling gigi bekasi selatan",
+      "score": 91,
+      "source": "combo",
+      "seed": "scaling gigi bekasi"
+    },
+    {
+      "keyword": "promo scaling gigi bekasi",
+      "score": 91,
+      "source": "combo",
+      "seed": "scaling gigi bekasi"
+    },
+    {
+      "keyword": "scaling gigi galaxy bekasi",
+      "score": 91,
+      "source": "combo",
+      "seed": "scaling gigi bekasi"
+    },
+    {
+      "keyword": "scaling gigi summarecon bekasi",
+      "score": 91,
+      "source": "combo",
+      "seed": "scaling gigi bekasi"
+    },
+    {
+      "keyword": "promo scaling gigi depok",
+      "score": 91,
+      "source": "combo",
+      "seed": "scaling gigi depok"
+    },
+    {
+      "keyword": "scaling gigi sawangan depok",
+      "score": 91,
+      "source": "combo",
+      "seed": "scaling gigi depok"
+    },
+    {
+      "keyword": "scaling gigi kucing depok",
+      "score": 91,
+      "source": "combo",
+      "seed": "scaling gigi depok"
+    },
+    {
+      "keyword": "scaling gigi kota depok jawa barat",
+      "score": 91,
+      "source": "combo",
+      "seed": "scaling gigi depok"
+    },
+    {
+      "keyword": "scaling gigi termurah di depok",
+      "score": 91,
+      "source": "combo",
+      "seed": "scaling gigi depok"
+    },
+    {
+      "keyword": "promo scaling gigi karawang",
+      "score": 91,
+      "source": "combo",
+      "seed": "scaling gigi karawang"
+    },
+    {
+      "keyword": "scaling gigi kec cikampek karawang jawa barat",
+      "score": 91,
+      "source": "combo",
+      "seed": "scaling gigi karawang"
+    },
+    {
+      "keyword": "promo bleaching gigi bekasi",
+      "score": 91,
+      "source": "combo",
+      "seed": "bleaching gigi bekasi"
+    },
+    {
+      "keyword": "tambal gigi bekasi timur",
+      "score": 91,
+      "source": "combo",
+      "seed": "tambal gigi bekasi"
+    },
+    {
+      "keyword": "tambal gigi di bekasi",
+      "score": 91,
+      "source": "combo",
+      "seed": "tambal gigi bekasi"
+    },
+    {
+      "keyword": "promo tambal gigi bekasi",
+      "score": 91,
+      "source": "combo",
+      "seed": "tambal gigi bekasi"
+    },
+    {
+      "keyword": "tambal gigi daerah bekasi",
+      "score": 91,
+      "source": "combo",
+      "seed": "tambal gigi bekasi"
+    },
+    {
+      "keyword": "promo tambal gigi depok",
+      "score": 91,
+      "source": "combo",
+      "seed": "tambal gigi depok"
+    },
+    {
+      "keyword": "tambal gigi depan depok",
+      "score": 91,
+      "source": "combo",
+      "seed": "tambal gigi depok"
+    },
+    {
+      "keyword": "klinik gigi cimahi bpjs",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi cimahi"
+    },
+    {
+      "keyword": "klinik gigi cimahi sehat",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi cimahi"
+    },
+    {
+      "keyword": "klinik gigi padasuka cimahi",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi cimahi"
+    },
+    {
+      "keyword": "klinik gigi intan cimahi",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi cimahi"
+    },
+    {
+      "keyword": "klinik gigi sangkuriang cimahi",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi cimahi"
+    },
+    {
+      "keyword": "klinik gigi permata cimahi",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi cimahi"
+    },
+    {
+      "keyword": "klinik gigi bekasi timur",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi bekasi"
+    },
+    {
+      "keyword": "klinik gigi bekasi utara",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi bekasi"
+    },
+    {
+      "keyword": "klinik gigi depok 2",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi depok"
+    },
+    {
+      "keyword": "klinik gigi depok - sozo dental foto",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi depok"
+    },
+    {
+      "keyword": "klinik gigi depok - sozo dental ulasan",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi depok"
+    },
+    {
+      "keyword": "klinik gigi depok margonda",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi depok"
+    },
+    {
+      "keyword": "klinik gigi depok c",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi depok"
+    },
+    {
+      "keyword": "klinik gigi karawang - sozo dental",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi karawang"
+    },
+    {
+      "keyword": "klinik gigi karawang yang bisa pakai bpjs",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi karawang"
+    },
+    {
+      "keyword": "klinik gigi karawang kertabumi",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi karawang"
+    },
+    {
+      "keyword": "klinik gigi karawang sozo dental foto",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi karawang"
+    },
+    {
+      "keyword": "klinik gigi karawang sozo dental reviews",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi karawang"
+    },
+    {
+      "keyword": "klinik gigi karawang barat",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi karawang"
+    },
+    {
+      "keyword": "klinik gigi karawang timur",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi karawang"
+    },
+    {
+      "keyword": "klinik gigi karawang ainin dental care",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi karawang"
+    },
+    {
+      "keyword": "klinik gigi arcamanik bandung",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi arcamanik"
+    },
+    {
+      "keyword": "klinik gigi sukajadi bandung",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi sukajadi"
+    },
+    {
+      "keyword": "klinik gigi beji depok",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi beji"
+    },
+    {
+      "keyword": "klinik gigi margahayu raya bandung",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi margahayu"
+    },
+    {
+      "keyword": "klinik dokter gigi bekasi timur",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi bekasi timur"
+    },
+    {
+      "keyword": "klinik gigi primaya bekasi timur",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi bekasi timur"
+    },
+    {
+      "keyword": "klinik gigi dekat stasiun bekasi timur",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi bekasi timur"
+    },
+    {
+      "keyword": "klinik gigi karawang barat karawang jawa barat",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi karawang barat"
+    },
+    {
+      "keyword": "klinik gigi kec cikampek karawang jawa barat",
+      "score": 91,
+      "source": "combo",
+      "seed": "klinik gigi karawang barat"
+    },
+    {
+      "keyword": "dokter gigi cimahi - edental",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi cimahi"
+    },
+    {
+      "keyword": "dokter gigi cimahi kota cimahi jawa barat",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi cimahi"
+    },
+    {
+      "keyword": "dokter gigi cimahi utara",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi cimahi"
+    },
+    {
+      "keyword": "dokter gigi cimahi selatan",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi cimahi"
+    },
+    {
+      "keyword": "dokter gigi cimahi tengah",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi cimahi"
+    },
+    {
+      "keyword": "dokter gigi cimahi edental foto",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi cimahi"
+    },
+    {
+      "keyword": "dokter gigi cimahi edental ulasan",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi cimahi"
+    },
+    {
+      "keyword": "dokter gigi di cimahi yang bagus",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi cimahi"
+    },
+    {
+      "keyword": "dokter gigi bekasi timur",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi bekasi"
+    },
+    {
+      "keyword": "dokter gigi bekasi utara",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi bekasi"
+    },
+    {
+      "keyword": "dokter gigi bekasi barat",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi bekasi"
+    },
+    {
+      "keyword": "dokter gigi bekasi selatan",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi bekasi"
+    },
+    {
+      "keyword": "dokter gigi bekasi terbaik",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi bekasi"
+    },
+    {
+      "keyword": "dokter gigi bekasi baik dental",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi bekasi"
+    },
+    {
+      "keyword": "dokter gigi bekasi timur regency",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi bekasi"
+    },
+    {
+      "keyword": "dokter gigi depok 24 jam",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi depok"
+    },
+    {
+      "keyword": "dokter gigi depok - horizon dental care",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi depok"
+    },
+    {
+      "keyword": "dokter gigi depok yang bagus",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi depok"
+    },
+    {
+      "keyword": "dokter gigi depok timur",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi depok"
+    },
+    {
+      "keyword": "dokter gigi depok 2",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi depok"
+    },
+    {
+      "keyword": "dokter gigi depok margonda",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi depok"
+    },
+    {
+      "keyword": "dokter gigi depok terbaik",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi depok"
+    },
+    {
+      "keyword": "dokter gigi depok sanafa dental",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi depok"
+    },
+    {
+      "keyword": "dokter gigi karawang yang bagus",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi karawang"
+    },
+    {
+      "keyword": "dokter gigi karawang bpjs",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi karawang"
+    },
+    {
+      "keyword": "dokter gigi karawang timur",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi karawang"
+    },
+    {
+      "keyword": "dokter gigi karawang barat",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi karawang"
+    },
+    {
+      "keyword": "dokter gigi karawang jawa barat",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi karawang"
+    },
+    {
+      "keyword": "jadwal dokter gigi karawang",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi karawang"
+    },
+    {
+      "keyword": "dokter gigi kec arcamanik kota bandung",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi arcamanik"
+    },
+    {
+      "keyword": "dokter gigi sukajadi bandung",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi sukajadi"
+    },
+    {
+      "keyword": "dokter gigi beji depok",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi beji"
+    },
+    {
+      "keyword": "dokter gigi di margahayu raya bandung",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi margahayu"
+    },
+    {
+      "keyword": "dokter gigi primaya bekasi timur",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi bekasi timur"
+    },
+    {
+      "keyword": "dokter gigi siloam bekasi timur",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi bekasi timur"
+    },
+    {
+      "keyword": "dokter gigi mitra bekasi timur",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi bekasi timur"
+    },
+    {
+      "keyword": "dokter gigi mitra keluarga bekasi timur",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi bekasi timur"
+    },
+    {
+      "keyword": "dokter gigi kec cikampek karawang jawa barat",
+      "score": 91,
+      "source": "combo",
+      "seed": "dokter gigi karawang barat"
+    },
+    {
+      "keyword": "cabut gigi bungsu cimahi",
+      "score": 91,
+      "source": "combo",
+      "seed": "cabut gigi cimahi"
+    },
+    {
+      "keyword": "cabut gigi bungsu bekasi",
+      "score": 91,
+      "source": "combo",
+      "seed": "cabut gigi bekasi"
+    },
+    {
+      "keyword": "cabut gigi geraham bekasi",
+      "score": 91,
+      "source": "combo",
+      "seed": "cabut gigi bekasi"
+    },
+    {
+      "keyword": "cabut gigi bungsu depok",
+      "score": 91,
+      "source": "combo",
+      "seed": "cabut gigi depok"
+    },
+    {
+      "keyword": "cabut gigi bungsu karawang",
+      "score": 91,
+      "source": "combo",
+      "seed": "cabut gigi karawang"
+    },
+    {
+      "keyword": "klinik gigi bekasi summarecon - sozo dental kota bekasi",
+      "score": 83,
+      "source": "combo",
+      "seed": "klinik gigi bekasi"
+    },
+    {
+      "keyword": "klinik gigi bekasi - four dental jatisampurna kota bekasi",
+      "score": 83,
+      "source": "combo",
+      "seed": "klinik gigi bekasi"
+    },
+    {
+      "keyword": "dokter gigi bekasi - klinik gigi baik kabupaten bekasi",
+      "score": 83,
+      "source": "combo",
+      "seed": "dokter gigi bekasi"
+    },
+    {
+      "keyword": "pasang behel cimahi",
+      "score": 81,
+      "source": "combo",
+      "seed": "pasang behel cimahi"
+    },
+    {
+      "keyword": "pasang behel bekasi",
+      "score": 81,
+      "source": "combo",
+      "seed": "pasang behel bekasi"
+    },
+    {
+      "keyword": "pasang behel depok",
+      "score": 81,
+      "source": "combo",
+      "seed": "pasang behel depok"
+    },
+    {
+      "keyword": "pasang behel karawang",
+      "score": 81,
+      "source": "combo",
+      "seed": "pasang behel karawang"
+    },
+    {
+      "keyword": "scaling gigi cimahi",
+      "score": 81,
+      "source": "combo",
+      "seed": "scaling gigi cimahi"
+    },
+    {
+      "keyword": "scaling gigi bekasi",
+      "score": 81,
+      "source": "combo",
+      "seed": "scaling gigi bekasi"
+    },
+    {
+      "keyword": "scaling gigi depok",
+      "score": 81,
+      "source": "combo",
+      "seed": "scaling gigi depok"
+    },
+    {
+      "keyword": "scaling gigi karawang",
+      "score": 81,
+      "source": "combo",
+      "seed": "scaling gigi karawang"
+    },
+    {
+      "keyword": "bleaching gigi cimahi",
+      "score": 81,
+      "source": "combo",
+      "seed": "bleaching gigi cimahi"
+    },
+    {
+      "keyword": "bleaching gigi bekasi",
+      "score": 81,
+      "source": "combo",
+      "seed": "bleaching gigi bekasi"
+    },
+    {
+      "keyword": "bleaching gigi depok",
+      "score": 81,
+      "source": "combo",
+      "seed": "bleaching gigi depok"
+    },
+    {
+      "keyword": "bleaching gigi karawang",
+      "score": 81,
+      "source": "combo",
+      "seed": "bleaching gigi karawang"
+    },
+    {
+      "keyword": "tambal gigi cimahi",
+      "score": 81,
+      "source": "combo",
+      "seed": "tambal gigi cimahi"
+    },
+    {
+      "keyword": "tambal gigi bekasi",
+      "score": 81,
+      "source": "combo",
+      "seed": "tambal gigi bekasi"
+    },
+    {
+      "keyword": "tambal gigi depok",
+      "score": 81,
+      "source": "combo",
+      "seed": "tambal gigi depok"
+    },
+    {
+      "keyword": "tambal gigi karawang",
+      "score": 81,
+      "source": "combo",
+      "seed": "tambal gigi karawang"
+    },
+    {
+      "keyword": "klinik gigi cimahi",
+      "score": 81,
+      "source": "combo",
+      "seed": "klinik gigi cimahi"
+    },
+    {
+      "keyword": "klinik gigi bekasi",
+      "score": 81,
+      "source": "combo",
+      "seed": "klinik gigi bekasi"
+    },
+    {
+      "keyword": "klinik gigi depok",
+      "score": 81,
+      "source": "combo",
+      "seed": "klinik gigi depok"
+    },
+    {
+      "keyword": "klinik gigi karawang",
+      "score": 81,
+      "source": "combo",
+      "seed": "klinik gigi karawang"
+    },
+    {
+      "keyword": "dokter gigi cimahi",
+      "score": 81,
+      "source": "combo",
+      "seed": "dokter gigi cimahi"
+    },
+    {
+      "keyword": "dokter gigi bekasi",
+      "score": 81,
+      "source": "combo",
+      "seed": "dokter gigi bekasi"
+    },
+    {
+      "keyword": "dokter gigi depok",
+      "score": 81,
+      "source": "combo",
+      "seed": "dokter gigi depok"
+    },
+    {
+      "keyword": "dokter gigi karawang",
+      "score": 81,
+      "source": "combo",
+      "seed": "dokter gigi karawang"
+    },
+    {
+      "keyword": "cabut gigi cimahi",
+      "score": 81,
+      "source": "combo",
+      "seed": "cabut gigi cimahi"
+    },
+    {
+      "keyword": "cabut gigi bekasi",
+      "score": 81,
+      "source": "combo",
+      "seed": "cabut gigi bekasi"
+    },
+    {
+      "keyword": "cabut gigi depok",
+      "score": 81,
+      "source": "combo",
+      "seed": "cabut gigi depok"
+    },
+    {
+      "keyword": "cabut gigi karawang",
+      "score": 81,
+      "source": "combo",
+      "seed": "cabut gigi karawang"
+    },
+    {
+      "keyword": "harga pasang behel gigi murah di bandung",
+      "score": 76,
+      "source": "combo",
+      "seed": "harga pasang behel bandung"
+    },
+    {
+      "keyword": "harga dokter gigi anak bandung",
+      "score": 76,
+      "source": "combo",
+      "seed": "harga dokter gigi bandung"
+    },
+    {
+      "keyword": "harga cabut gigi anak di bandung",
+      "score": 76,
+      "source": "combo",
+      "seed": "harga cabut gigi bandung"
+    },
+    {
+      "keyword": "dokter gigi anak arcamanik",
+      "score": 67,
+      "source": "combo",
+      "seed": "dokter gigi arcamanik"
+    },
+    {
+      "keyword": "dokter gigi anak hermina arcamanik",
+      "score": 67,
+      "source": "combo",
+      "seed": "dokter gigi arcamanik"
+    },
+    {
+      "keyword": "dokter gigi terdekat sukajadi",
+      "score": 67,
+      "source": "combo",
+      "seed": "dokter gigi sukajadi"
+    },
+    {
+      "keyword": "dokter gigi anak di hermina arcamanik",
+      "score": 67,
+      "source": "generic",
+      "seed": "dokter gigi anak di arcamanik"
+    },
+    {
+      "keyword": "harga pasang behel bandung",
+      "score": 64,
+      "source": "combo",
+      "seed": "harga pasang behel bandung"
+    },
+    {
+      "keyword": "harga pasang behel rskgm bandung",
+      "score": 64,
+      "source": "combo",
+      "seed": "harga pasang behel bandung"
+    },
+    {
+      "keyword": "harga pasang behel di bandung dental center",
+      "score": 64,
+      "source": "combo",
+      "seed": "harga pasang behel bandung"
+    },
+    {
+      "keyword": "harga pasang behel di casadienta bandung",
+      "score": 64,
+      "source": "combo",
+      "seed": "harga pasang behel bandung"
+    },
+    {
+      "keyword": "harga pasang behel di dokter gigi bandung",
+      "score": 64,
+      "source": "combo",
+      "seed": "harga pasang behel bandung"
+    },
+    {
+      "keyword": "harga pasang behel di rskgm bandung",
+      "score": 64,
+      "source": "combo",
+      "seed": "harga pasang behel bandung"
+    },
+    {
+      "keyword": "scaling gigi bandung harga",
+      "score": 64,
+      "source": "combo",
+      "seed": "scaling gigi bandung"
+    },
+    {
+      "keyword": "harga scaling gigi bandung",
+      "score": 64,
+      "source": "combo",
+      "seed": "harga scaling gigi bandung"
+    },
+    {
+      "keyword": "harga scaling gigi di bandung",
+      "score": 64,
+      "source": "combo",
+      "seed": "harga scaling gigi bandung"
+    },
+    {
+      "keyword": "harga scaling gigi di rskgm bandung",
+      "score": 64,
+      "source": "combo",
+      "seed": "harga scaling gigi bandung"
+    },
+    {
+      "keyword": "harga scaling gigi di klinik bandung",
+      "score": 64,
+      "source": "combo",
+      "seed": "harga scaling gigi bandung"
+    },
+    {
+      "keyword": "bleaching gigi bandung harga",
+      "score": 64,
+      "source": "combo",
+      "seed": "bleaching gigi bandung"
+    },
+    {
+      "keyword": "harga bleaching gigi bandung",
+      "score": 64,
+      "source": "combo",
+      "seed": "harga bleaching gigi bandung"
+    },
+    {
+      "keyword": "tambal gigi bandung harga",
+      "score": 64,
+      "source": "combo",
+      "seed": "tambal gigi bandung"
+    },
+    {
+      "keyword": "harga tambal gigi bandung",
+      "score": 64,
+      "source": "combo",
+      "seed": "harga tambal gigi bandung"
+    },
+    {
+      "keyword": "harga tambal gigi di rskgm bandung",
+      "score": 64,
+      "source": "combo",
+      "seed": "harga tambal gigi bandung"
+    },
+    {
+      "keyword": "harga tambal gigi permanen di bandung",
+      "score": 64,
+      "source": "combo",
+      "seed": "harga tambal gigi bandung"
+    },
+    {
+      "keyword": "harga tambal gigi depan di bandung",
+      "score": 64,
+      "source": "combo",
+      "seed": "harga tambal gigi bandung"
+    },
+    {
+      "keyword": "harga tambal gigi berlubang di bandung",
+      "score": 64,
+      "source": "combo",
+      "seed": "harga tambal gigi bandung"
+    },
+    {
+      "keyword": "harga tambal gigi di klinik bandung",
+      "score": 64,
+      "source": "combo",
+      "seed": "harga tambal gigi bandung"
+    },
+    {
+      "keyword": "harga cabut gigi di klinik bandung",
+      "score": 64,
+      "source": "combo",
+      "seed": "harga klinik gigi bandung"
+    },
+    {
+      "keyword": "harga dokter gigi bandung",
+      "score": 64,
+      "source": "combo",
+      "seed": "harga dokter gigi bandung"
+    },
+    {
+      "keyword": "harga cabut gigi bandung",
+      "score": 64,
+      "source": "combo",
+      "seed": "cabut gigi bandung"
+    },
+    {
+      "keyword": "harga cabut gigi bungsu bandung",
+      "score": 64,
+      "source": "combo",
+      "seed": "harga cabut gigi bandung"
+    },
+    {
+      "keyword": "harga cabut gigi di rskgm bandung",
+      "score": 64,
+      "source": "combo",
+      "seed": "harga cabut gigi bandung"
+    },
+    {
+      "keyword": "harga cabut gigi berlubang di bandung",
+      "score": 64,
+      "source": "combo",
+      "seed": "harga cabut gigi bandung"
+    },
+    {
+      "keyword": "harga cabut gigi geraham di bandung",
+      "score": 64,
+      "source": "combo",
+      "seed": "harga cabut gigi bandung"
+    },
+    {
+      "keyword": "harga cabut gigi bungsu di rskgm bandung",
+      "score": 64,
+      "source": "combo",
+      "seed": "harga cabut gigi bandung"
+    },
+    {
+      "keyword": "biaya perawatan saluran akar gigi di rskgm bandung",
+      "score": 64,
+      "source": "generic",
+      "seed": "biaya perawatan gigi di bandung"
+    },
+    {
+      "keyword": "pasang behel bandung murah",
+      "score": 58,
+      "source": "combo",
+      "seed": "pasang behel bandung"
+    },
+    {
+      "keyword": "scaling gigi bandung murah",
+      "score": 58,
+      "source": "combo",
+      "seed": "scaling gigi bandung"
+    },
+    {
+      "keyword": "scaling gigi bandung terdekat",
+      "score": 58,
+      "source": "combo",
+      "seed": "scaling gigi bandung"
+    },
+    {
+      "keyword": "bleaching gigi murah bandung",
+      "score": 58,
+      "source": "combo",
+      "seed": "bleaching gigi bandung"
+    },
+    {
+      "keyword": "tambal gigi bandung murah",
+      "score": 58,
+      "source": "combo",
+      "seed": "tambal gigi bandung"
+    },
+    {
+      "keyword": "klinik gigi bandung terdekat",
+      "score": 58,
+      "source": "combo",
+      "seed": "klinik gigi bandung"
+    },
+    {
+      "keyword": "klinik gigi bandung murah",
+      "score": 58,
+      "source": "combo",
+      "seed": "klinik gigi bandung"
+    },
+    {
+      "keyword": "dokter gigi bandung terdekat",
+      "score": 58,
+      "source": "combo",
+      "seed": "dokter gigi bandung"
+    },
+    {
+      "keyword": "dokter gigi bandung murah",
+      "score": 58,
+      "source": "combo",
+      "seed": "dokter gigi bandung"
+    },
+    {
+      "keyword": "dokter gigi terdekat bandung barat",
+      "score": 58,
+      "source": "combo",
+      "seed": "terdekat dokter gigi bandung"
+    },
+    {
+      "keyword": "dokter gigi anak terdekat bandung",
+      "score": 58,
+      "source": "combo",
+      "seed": "terdekat dokter gigi bandung"
+    },
+    {
+      "keyword": "dokter gigi terdekat 24 jam bandung",
+      "score": 58,
+      "source": "combo",
+      "seed": "terdekat dokter gigi bandung"
+    },
+    {
+      "keyword": "cabut gigi bandung murah",
+      "score": 58,
+      "source": "combo",
+      "seed": "cabut gigi bandung"
+    },
+    {
+      "keyword": "klinik gigi terdekat bandung",
+      "score": 58,
+      "source": "generic",
+      "seed": "klinik gigi terdekat bandung"
+    },
+    {
+      "keyword": "klinik gigi bandung buka minggu",
+      "score": 58,
+      "source": "generic",
+      "seed": "klinik gigi buka minggu bandung"
+    },
+    {
+      "keyword": "dokter gigi anak di bandung",
+      "score": 58,
+      "source": "generic",
+      "seed": "dokter gigi anak di bandung"
+    },
+    {
+      "keyword": "dokter gigi anak di bandung yang murah",
+      "score": 58,
+      "source": "generic",
+      "seed": "dokter gigi anak di bandung"
+    },
+    {
+      "keyword": "dokter gigi anak di bandung timur",
+      "score": 58,
+      "source": "generic",
+      "seed": "dokter gigi anak di bandung"
+    },
+    {
+      "keyword": "dokter gigi anak di bandung yang bagus",
+      "score": 58,
+      "source": "generic",
+      "seed": "dokter gigi anak di bandung"
+    },
+    {
+      "keyword": "rekomendasi dokter gigi anak di bandung",
+      "score": 58,
+      "source": "generic",
+      "seed": "dokter gigi anak di bandung"
+    },
+    {
+      "keyword": "dokter gigi anak terbaik di bandung",
+      "score": 58,
+      "source": "generic",
+      "seed": "dokter gigi anak di bandung"
+    },
+    {
+      "keyword": "dokter gigi anak bagus di bandung",
+      "score": 58,
+      "source": "generic",
+      "seed": "dokter gigi anak di bandung"
+    },
+    {
+      "keyword": "klinik dokter gigi anak di bandung",
+      "score": 58,
+      "source": "generic",
+      "seed": "dokter gigi anak di bandung"
+    },
+    {
+      "keyword": "dokter gigi anak kabupaten bandung jawa barat",
+      "score": 58,
+      "source": "generic",
+      "seed": "dokter gigi anak di bandung barat"
+    },
+    {
+      "keyword": "klinik gigi margahayu raya",
+      "score": 55,
+      "source": "combo",
+      "seed": "klinik gigi margahayu"
+    },
+    {
+      "keyword": "dokter gigi hermina arcamanik",
+      "score": 55,
+      "source": "combo",
+      "seed": "dokter gigi arcamanik"
+    },
+    {
+      "keyword": "jadwal dokter gigi hermina arcamanik",
+      "score": 55,
+      "source": "combo",
+      "seed": "dokter gigi arcamanik"
+    },
+    {
+      "keyword": "dokter gigi sukajadi batam",
+      "score": 55,
+      "source": "combo",
+      "seed": "dokter gigi sukajadi"
+    },
+    {
+      "keyword": "dokter gigi di sukajadi pekanbaru",
+      "score": 55,
+      "source": "combo",
+      "seed": "dokter gigi sukajadi"
+    },
+    {
+      "keyword": "dokter gigi beji tulungagung",
+      "score": 55,
+      "source": "combo",
+      "seed": "dokter gigi beji"
+    },
+    {
+      "keyword": "dokter gigi beji pasuruan",
+      "score": 55,
+      "source": "combo",
+      "seed": "dokter gigi beji"
+    },
+    {
+      "keyword": "dokter gigi cangkring malang beji",
+      "score": 55,
+      "source": "combo",
+      "seed": "dokter gigi beji"
+    },
+    {
+      "keyword": "dokter gigi margahayu raya",
+      "score": 55,
+      "source": "combo",
+      "seed": "dokter gigi margahayu"
+    },
+    {
+      "keyword": "dokter gigi margahayu permai",
+      "score": 55,
+      "source": "combo",
+      "seed": "dokter gigi margahayu"
+    },
+    {
+      "keyword": "pasang behel bandung berapa harganya",
+      "score": 46,
+      "source": "combo",
+      "seed": "pasang behel bandung"
+    },
+    {
+      "keyword": "pasang behel bandung 100 ribu",
+      "score": 46,
+      "source": "combo",
+      "seed": "pasang behel bandung"
+    },
+    {
+      "keyword": "pasang behel daerah bandung",
+      "score": 46,
+      "source": "combo",
+      "seed": "pasang behel bandung"
+    },
+    {
+      "keyword": "promo pasang behel bandung",
+      "score": 46,
+      "source": "combo",
+      "seed": "pasang behel bandung"
+    },
+    {
+      "keyword": "rekomendasi pasang behel bandung",
+      "score": 46,
+      "source": "combo",
+      "seed": "pasang behel bandung"
+    },
+    {
+      "keyword": "pasang behel rskgm bandung",
+      "score": 46,
+      "source": "combo",
+      "seed": "pasang behel bandung"
+    },
+    {
+      "keyword": "pasang behel gratis bandung",
+      "score": 46,
+      "source": "combo",
+      "seed": "pasang behel bandung"
+    },
+    {
+      "keyword": "scaling gigi bandung timur",
+      "score": 46,
+      "source": "combo",
+      "seed": "scaling gigi bandung"
+    },
+    {
+      "keyword": "scaling gigi bandung promo",
+      "score": 46,
+      "source": "combo",
+      "seed": "scaling gigi bandung"
+    },
+    {
+      "keyword": "scaling gigi bandung bpjs",
+      "score": 46,
+      "source": "combo",
+      "seed": "scaling gigi bandung"
+    },
+    {
+      "keyword": "scaling gigi bandung berapa",
+      "score": 46,
+      "source": "combo",
+      "seed": "scaling gigi bandung"
+    },
+    {
+      "keyword": "scaling gigi kucing bandung",
+      "score": 46,
+      "source": "combo",
+      "seed": "scaling gigi bandung"
+    },
+    {
+      "keyword": "scaling gigi anjing bandung",
+      "score": 46,
+      "source": "combo",
+      "seed": "scaling gigi bandung"
+    },
+    {
+      "keyword": "promo bleaching gigi bandung",
+      "score": 46,
+      "source": "combo",
+      "seed": "bleaching gigi bandung"
+    },
+    {
+      "keyword": "tambal gigi depan bandung",
+      "score": 46,
+      "source": "combo",
+      "seed": "tambal gigi bandung"
+    },
+    {
+      "keyword": "promo tambal gigi bandung",
+      "score": 46,
+      "source": "combo",
+      "seed": "tambal gigi bandung"
+    },
+    {
+      "keyword": "tambal gigi estetik bandung",
+      "score": 46,
+      "source": "combo",
+      "seed": "tambal gigi bandung"
+    },
+    {
+      "keyword": "rekomendasi tambal gigi bandung",
+      "score": 46,
+      "source": "combo",
+      "seed": "tambal gigi bandung"
+    },
+    {
+      "keyword": "tambal gigi berlubang bandung",
+      "score": 46,
+      "source": "combo",
+      "seed": "tambal gigi bandung"
+    },
+    {
+      "keyword": "tambal gigi bpjs bandung",
+      "score": 46,
+      "source": "combo",
+      "seed": "tambal gigi bandung"
+    },
+    {
+      "keyword": "klinik gigi bandung timur",
+      "score": 46,
+      "source": "combo",
+      "seed": "klinik gigi bandung"
+    },
+    {
+      "keyword": "klinik gigi bandung bpjs",
+      "score": 46,
+      "source": "combo",
+      "seed": "klinik gigi bandung"
+    },
+    {
+      "keyword": "klinik gigi bandung barat",
+      "score": 46,
+      "source": "combo",
+      "seed": "klinik gigi bandung barat"
+    },
+    {
+      "keyword": "klinik gigi kabupaten bandung jawa barat",
+      "score": 46,
+      "source": "combo",
+      "seed": "klinik gigi bandung barat"
+    },
+    {
+      "keyword": "klinik gigi bandung kota bandung jawa barat",
+      "score": 46,
+      "source": "combo",
+      "seed": "klinik gigi bandung barat"
+    },
+    {
+      "keyword": "klinik gigi majalaya kabupaten bandung jawa barat",
+      "score": 46,
+      "source": "combo",
+      "seed": "klinik gigi bandung barat"
+    },
+    {
+      "keyword": "klinik gigi bandung prime dental indonesia kabupaten bandung",
+      "score": 46,
+      "source": "combo",
+      "seed": "klinik gigi kabupaten bandung"
+    },
+    {
+      "keyword": "klinik dokter gigi karana dental clinic kabupaten bandung",
+      "score": 46,
+      "source": "combo",
+      "seed": "klinik gigi kabupaten bandung"
+    },
+    {
+      "keyword": "dokter gigi bandung dan harganya",
+      "score": 46,
+      "source": "combo",
+      "seed": "dokter gigi bandung"
+    },
+    {
+      "keyword": "dokter gigi bandung barat",
+      "score": 46,
+      "source": "combo",
+      "seed": "dokter gigi bandung"
+    },
+    {
+      "keyword": "dokter gigi bandung timur",
+      "score": 46,
+      "source": "combo",
+      "seed": "dokter gigi bandung"
+    },
+    {
+      "keyword": "dokter gigi bandung bpjs",
+      "score": 46,
+      "source": "combo",
+      "seed": "dokter gigi bandung"
+    },
+    {
+      "keyword": "dokter gigi bandung 24 jam",
+      "score": 46,
+      "source": "combo",
+      "seed": "dokter gigi bandung"
+    },
+    {
+      "keyword": "dokter gigi bandung terbaik",
+      "score": 46,
+      "source": "combo",
+      "seed": "dokter gigi bandung"
+    },
+    {
+      "keyword": "dokter gigi cipeundeuy bandung barat",
+      "score": 46,
+      "source": "combo",
+      "seed": "dokter gigi bandung barat"
+    },
+    {
+      "keyword": "dokter gigi batujajar bandung barat",
+      "score": 46,
+      "source": "combo",
+      "seed": "dokter gigi bandung barat"
+    },
+    {
+      "keyword": "dokter gigi di lembang bandung barat",
+      "score": 46,
+      "source": "combo",
+      "seed": "dokter gigi bandung barat"
+    },
+    {
+      "keyword": "dokter gigi di cililin bandung barat",
+      "score": 46,
+      "source": "combo",
+      "seed": "dokter gigi bandung barat"
+    },
+    {
+      "keyword": "dokter gigi andika kabupaten bandung barat",
+      "score": 46,
+      "source": "combo",
+      "seed": "dokter gigi bandung barat"
+    },
+    {
+      "keyword": "dokter gigi kabupaten bandung jawa barat",
+      "score": 46,
+      "source": "combo",
+      "seed": "dokter gigi bandung barat"
+    },
+    {
+      "keyword": "dokter gigi bandung kota bandung jawa barat",
+      "score": 46,
+      "source": "combo",
+      "seed": "dokter gigi bandung barat"
+    },
+    {
+      "keyword": "dokter gigi majalaya kabupaten bandung jawa barat",
+      "score": 46,
+      "source": "combo",
+      "seed": "dokter gigi bandung barat"
+    },
+    {
+      "keyword": "dokter gigi kabupaten bandung",
+      "score": 46,
+      "source": "combo",
+      "seed": "dokter gigi kabupaten bandung"
+    },
+    {
+      "keyword": "dokter gigi lembang kabupaten bandung barat jawa barat",
+      "score": 46,
+      "source": "combo",
+      "seed": "dokter gigi kabupaten bandung"
+    },
+    {
+      "keyword": "dokter gigi ciwidey kabupaten bandung jawa barat",
+      "score": 46,
+      "source": "combo",
+      "seed": "dokter gigi kabupaten bandung"
+    },
+    {
+      "keyword": "dokter gigi soreang kabupaten bandung jawa barat",
+      "score": 46,
+      "source": "combo",
+      "seed": "dokter gigi kabupaten bandung"
+    },
+    {
+      "keyword": "dokter gigi katapang kabupaten bandung jawa barat",
+      "score": 46,
+      "source": "combo",
+      "seed": "dokter gigi kabupaten bandung"
+    },
+    {
+      "keyword": "dokter gigi banjaran kabupaten bandung jawa barat",
+      "score": 46,
+      "source": "combo",
+      "seed": "dokter gigi kabupaten bandung"
+    },
+    {
+      "keyword": "dokter gigi ciparay kabupaten bandung jawa barat",
+      "score": 46,
+      "source": "combo",
+      "seed": "dokter gigi kabupaten bandung"
+    },
+    {
+      "keyword": "cabut gigi bungsu bandung",
+      "score": 46,
+      "source": "combo",
+      "seed": "cabut gigi bandung"
+    },
+    {
+      "keyword": "cabut gigi bpjs bandung",
+      "score": 46,
+      "source": "combo",
+      "seed": "cabut gigi bandung"
+    },
+    {
+      "keyword": "cabut gigi gratis bandung",
+      "score": 46,
+      "source": "combo",
+      "seed": "cabut gigi bandung"
+    },
+    {
+      "keyword": "dokter cabut gigi bandung",
+      "score": 46,
+      "source": "combo",
+      "seed": "cabut gigi bandung"
+    },
+    {
+      "keyword": "promo cabut gigi bandung",
+      "score": 46,
+      "source": "combo",
+      "seed": "cabut gigi bandung"
+    },
+    {
+      "keyword": "klinik cabut gigi bandung",
+      "score": 46,
+      "source": "combo",
+      "seed": "cabut gigi bandung"
+    },
+    {
+      "keyword": "scaling gigi arcamanik",
+      "score": 45,
+      "source": "combo",
+      "seed": "scaling gigi arcamanik"
+    },
+    {
+      "keyword": "klinik gigi arcamanik",
+      "score": 45,
+      "source": "combo",
+      "seed": "klinik gigi arcamanik"
+    },
+    {
+      "keyword": "klinik gigi sukajadi",
+      "score": 45,
+      "source": "combo",
+      "seed": "klinik gigi sukajadi"
+    },
+    {
+      "keyword": "klinik gigi beji",
+      "score": 45,
+      "source": "combo",
+      "seed": "klinik gigi beji"
+    },
+    {
+      "keyword": "klinik gigi margahayu",
+      "score": 45,
+      "source": "combo",
+      "seed": "klinik gigi margahayu"
+    },
+    {
+      "keyword": "dokter gigi arcamanik",
+      "score": 45,
+      "source": "combo",
+      "seed": "dokter gigi arcamanik"
+    },
+    {
+      "keyword": "dokter gigi sukajadi",
+      "score": 45,
+      "source": "combo",
+      "seed": "dokter gigi sukajadi"
+    },
+    {
+      "keyword": "dokter gigi beji",
+      "score": 45,
+      "source": "combo",
+      "seed": "dokter gigi beji"
+    },
+    {
+      "keyword": "dokter gigi margahayu",
+      "score": 45,
+      "source": "combo",
+      "seed": "dokter gigi margahayu"
+    },
+    {
+      "keyword": "dokter gigi bandungan kabupaten semarang jawa tengah",
+      "score": 40,
+      "source": "combo",
+      "seed": "dokter gigi kabupaten bandung"
+    },
+    {
+      "keyword": "klinik gigi bandung buah batu - sozo dental kota bandung",
+      "score": 38,
+      "source": "combo",
+      "seed": "klinik gigi bandung"
+    },
+    {
+      "keyword": "klinik gigi gracia dental care bandung kabupaten bandung barat",
+      "score": 38,
+      "source": "combo",
+      "seed": "klinik gigi bandung barat"
+    },
+    {
+      "keyword": "klinik gigi bandung prime dental indonesia kabupaten bandung reviews",
+      "score": 38,
+      "source": "combo",
+      "seed": "klinik gigi kabupaten bandung"
+    },
+    {
+      "keyword": "klinik dokter gigi karana dental clinic kabupaten bandung reviews",
+      "score": 38,
+      "source": "combo",
+      "seed": "klinik gigi kabupaten bandung"
+    },
+    {
+      "keyword": "pasang behel bandung",
+      "score": 36,
+      "source": "combo",
+      "seed": "pasang behel bandung"
+    },
+    {
+      "keyword": "scaling gigi bandung",
+      "score": 36,
+      "source": "combo",
+      "seed": "scaling gigi bandung"
+    },
+    {
+      "keyword": "bleaching gigi bandung",
+      "score": 36,
+      "source": "combo",
+      "seed": "bleaching gigi bandung"
+    },
+    {
+      "keyword": "tambal gigi bandung",
+      "score": 36,
+      "source": "combo",
+      "seed": "tambal gigi bandung"
+    },
+    {
+      "keyword": "klinik gigi bandung",
+      "score": 36,
+      "source": "combo",
+      "seed": "klinik gigi bandung"
+    },
+    {
+      "keyword": "dokter gigi bandung",
+      "score": 36,
+      "source": "combo",
+      "seed": "dokter gigi bandung"
+    },
+    {
+      "keyword": "cabut gigi bandung",
+      "score": 36,
+      "source": "combo",
+      "seed": "cabut gigi bandung"
+    },
+    {
+      "keyword": "dokter gigi bandungan",
+      "score": 30,
+      "source": "combo",
+      "seed": "dokter gigi bandung"
+    }
+  ]
+}

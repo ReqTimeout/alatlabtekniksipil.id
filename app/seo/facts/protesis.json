@@ -1,0 +1,341 @@
+{
+  "_meta": {
+    "pilar": "protesis"
+  },
+  "pool": {
+    "protesis": {
+      "money": "/layanan/konsultasi-dokter-gigi-profesional",
+      "category": "Prostodontics",
+      "tags": [
+        "gigi palsu",
+        "crown",
+        "jembatan gigi",
+        "gigi ompong"
+      ],
+      "titleSuffix": "Panduan dari SB Dental",
+      "definition": "Prostodontics adalah bidang perawatan yang menggantikan gigi yang hilang atau memperbaiki bentuk gigi yang rusak, umumnya dengan gigi palsu, crown, atau jembatan. Tujuannya mengembalikan kemampuan mengunyah, menjaga susunan gigi di sekitarnya tetap stabil, dan mengembalikan penampilan. Pilihan bentuk penggantinya ditentukan dari jumlah gigi yang hilang, kondisi gigi penyangga, dan kebiasaan perawatan pasien.",
+      "sections": [
+        {
+          "id": "pr1",
+          "h2": "Jenis pengganti gigi dan perbedaannya",
+          "tags": [
+            "definisi",
+            "bandingan"
+          ],
+          "paras": [
+            "Gigi palsu lepasan bisa diangkat dan dipasang sendiri oleh pasien. Cocok untuk menggantikan beberapa gigi sekaligus atau bahkan seluruh rahang, dan pengerjaannya relatif lebih ringkas. Kekurangannya adalah ada bagian tertentu yang perlu membiasakan diri, terutama saat mengunyah dan berbicara pada awal pemakaian.",
+            "Jembatan bekerja dengan menumpang pada gigi sebelah kosong; gigi di kedua sisinya dikurasi lalu mahkota pengganti dipasang di atasnya sehingga satu gigi yang hilang tertambat di antara keduanya. Konstruksi ini permanen dan tidak perlu dilepas, namun memerlukan gigi penyangga yang sehat.",
+            "Mahkota dipakai ketika struktur gigi tersisa sudah lemah, misalnya setelah perawatan saluran akar atau gigi yang patah besar. Mahkota menutupi sisa gigi dan mengembalikan bentuknya supaya tidak mudah retak lagi. Bahan yang dipilih disesuaikan dengan posisi gigi dan kebutuhan kekuatannya.",
+            "Pilihan di antaranya bergantung pada jumlah gigi yang hilang, kondisi gusi, kemampuan merawat, dan pertimbangan biaya. Dokter akan menjelaskan opsi yang tersedia setelah menilai kondisi mulut, termasuk apa konsekuensi masing-masing pilihan bagi gigi sekitarnya."
+          ]
+        },
+        {
+          "id": "pr2",
+          "h2": "Mengapa gigi ompong perlu segera diganti",
+          "tags": [
+            "gejala",
+            "mitos"
+          ],
+          "paras": [
+            "Gigi yang hilang meninggalkan ruang yang secara bertahap diisi oleh pergeseran. Gigi sebelahnya bisa condong ke arah kosong, sementara gigi di rahang berlawanan tumbuh turun lebih jauh karena tidak lagi menemukan lawan untuk mengunyah. Perubahan ini berlangsung pelan dan sering tidak disadari.",
+            "Akibatnya pola mengunyah bergeser ke sisi lain, sehingga satu sisi bekerja lebih berat. Lama-kelamaan keluhan bisa berupa ketegangan pada sendi rahang atau rasa lelah saat makan. Selain itu sela yang tercipta membuat sisa makanan lebih mudah terjepit dan sulit dibersihkan.",
+            "Pada anak, menjaga gigi susu yang masih berperan menjaga ruang bagi gigi tetap. Pada dewasa, penggantian bertujuan menahan pergeseran tersebut. Makin cepat diganti setelah kehilangan, makin sedikit perbaikan tambahan yang perlu dilakukan.",
+            "Anggapan bahwa gigi ompong di bagian belakang tidak perlu diganti karena tidak terlihat adalah kesalahpahaman. Geraham berperan besar dalam mengunyah, dan kehilangannya menggeser beban ke gigi lain yang tidak dirancang untuk itu. Fungsi tetap perlu dipulihkan meski tidak terlihat dari luar."
+          ]
+        },
+        {
+          "id": "pr3",
+          "h2": "Kondisi yang perlu disiapkan sebelum pemasangan",
+          "tags": [
+            "howto",
+            "pasca"
+          ],
+          "paras": [
+            "Gusi dan gigi yang tersisa harus sehat lebih dulu. Gigi yang berlubang atau peradangan gusi perlu diselesaikan karena pemasangan di atas kondisi yang bermasalah membuat hasilnya cepat bermasalah. Persiapan ini biasanya menjadi bagian dari rencana perawatannya.",
+            "Ukuran dan bentuk ruang yang kosong ikut menentukan. Dokter mengukur kondisi gusi dan rahang karena dasar tempat gigi palsu bertumpu harus rata dan nyaman. Gusi yang belum stabil setelah pencabutan perlu menunggu sampai bentuknya kembali wajar sebelum ukuran final diambil.",
+            "Pada kasus jembatan, gigi penyangga dinilai kelayakannya lebih dulu. Gigi yang perlu diobati dulu atau yang terlalu lemah akan memengaruhi pilihan desainnya. Dokter akan menjelaskan kalau ada alternatif lain yang lebih menahan gigi tetap di tempatnya.",
+            "Pemeriksaan awal juga menilai kebiasaan yang memengaruhi hasil seperti merokok, kebersihan mulut, dan kebiasaan menggigit. Menyampaikan hal ini dengan jujur membantu dokter memilih bahan dan desain yang paling sesuai dengan kondisi harian Anda."
+          ]
+        },
+        {
+          "id": "pr4",
+          "h2": "Perawatan setelah gigi palsu terpasang",
+          "tags": [
+            "howto",
+            "pasca",
+            "frekuensi"
+          ],
+          "paras": [
+            "Masa penyesuaian pada awalnya memerlukan kesabaran. Mengunyah pelan, memulai dengan makanan yang lunak, dan berlatih berbicara membantu lidah dan pipi beradaptasi. Rasa tidak nyaman ringan pada hari-hari pertama adalah hal yang lazim dan biasanya membaik seiring pemakaian.",
+            "Kebersihan tetap dijaga meski giginya bisa dilepas. Gigi palsu disikat dengan cara khusus dan ruang di bawahnya perlu dibersihkan karena sisa makanan berkumpul di sana. Gigi asli yang tersisa ikut dibersihkan menyeluruh karena justru bagian ini yang menentukan apakah tumpuannya tetap sehat.",
+            "Kalau ada titik yang terasa menekan atau melukai, segera dikembalikan untuk disesuaikan. Menahan rasa tidak nyaman terlalu lama menyebabkan luka dan justru membuat pemakaiannya dihentikan. Penyesuaian biasanya ringan dan cepat selesai.",
+            "Kunjungan rutin tetap diperlukan untuk memantau kondisi gusi di bawahnya dan apakah ukurannya perlu disesuaikan. Rahang dan gusi mengalami perubahan pelan seiring waktu, sehingga gigi palsu yang awalnya pas bisa memerlukan penyesuaian setelah dipakai cukup lama."
+          ]
+        },
+        {
+          "id": "pr5",
+          "h2": "Cara memilih opsi yang paling sesuai",
+          "tags": [
+            "howto",
+            "untuk-siapa"
+          ],
+          "paras": [
+            "Mulai dari jumlah gigi yang hilang dan kondisi sisanya. Kalau hanya satu gigi dan penyangganya sehat, opsi permanen biasanya lebih nyaman karena tidak perlu dilepas. Kalau yang hilang banyak atau penyangga terbatas, lepasan sering kali lebih praktis dan lebih ringan biayanya.",
+            "Pertimbangkan kemampuan merawat. Opsi permanen menuntut kebersihan yang konsisten di area yang sulit dijangkau, sementara lepasan justru memungkinkan pembersihan menyeluruh dengan cara dilepas. Menyesuaikan pilihan dengan kebiasaan harian menghasilkan hasil yang lebih bertahan.",
+            "Usia dan kondisi kesehatan juga berperan. Untuk anak atau lansia, pertimbangannya bisa berbeda karena faktor pertumbuhan atau kemampuan merawat. Dokter akan menyesuaikan rekomendasinya dengan keadaan tersebut, bukan hanya dengan kondisi giginya.",
+            "Yang paling penting adalah memahami konsekuensi tiap pilihan sebelum memutuskan, termasuk berapa lama prosesnya, apa yang perlu dirawat, dan apa yang terjadi kalau tidak diganti. Setelah itu keputusannya jadi lebih tenang dan lebih sesuai dengan ekspektasi Anda."
+          ]
+        },
+        {
+          "id": "x06",
+          "h2": "Komplikasi prostesis yang perlu ditangani",
+          "tags": [
+            "gejala",
+            "howto",
+            "pasca"
+          ],
+          "paras": [
+            "Rasa tidak nyaman setelah pemasangan prostesis tidak selalu menunjukkan kerusakan alat. Gesekan pada gusi, nyeri saat mengunyah, dan suara yang berubah dapat muncul pada tahap awal. Gejala seperti pembengkaran, luka kecil, atau ketidakmampuan memakai prostesis secara optimal perlu dicatat. Pasien perlu mencatat sejak kapan keluhan muncul dan aktivitas yang memicukannya sebelum pemeriksaan bersama dokter gigi.",
+            "Kesulitan yang menetap perlu dinilai berdasarkan lokasi, waktu kemunculan, dan hubungan dengan pemakaian prostesis. Nyeri akibat gesekan biasanya lebih jelas ketika alat menekan gusi atau digunakan lama. Perubahan gigit dapat terjadi karena posisi prostesis belum sesuai, sementara penyusutan gusi dapat membuat prostesis yang sebelumnya nyaman menjadi longgar. Dokter gigi dapat melakukan pemeriksaan, penyesuaian, atau perbaikan sesuai penyebabnya. Menempelkan bahan perekat sendiri dapat menutup masalah tanpa memperbaiki posisi prostesis.",
+            "Tanda yang memerlukan perhatian segera meliputi nyeri hebat yang terus berlanjut, pembengkaran wajah, demam, atau nanah di sekitar gusi. Prostesis yang patah atau lepas total perlu ditangani agar tidak melukai jaringan dan mengganggu makan. Pasien sebaiknya menghubungi klinik untuk pemeriksaan, bukan menunggu sampai keluhan memberat. Riwayat diabetes, gangguan perdarahan, atau kondisi yang melemahkan pertahanan tubuh juga menjadi pertimbangan dalam menentukan prioritas pemeriksaan."
+          ]
+        },
+        {
+          "id": "x07",
+          "h2": "Kesehatan gusi menentukan daya tahan prostesis",
+          "tags": [
+            "definisi",
+            "gejala",
+            "howto",
+            "pasca"
+          ],
+          "paras": [
+            "Kesehatan gusi dan jaringan penyangga menjadi fondasi yang menentukan stabilitas prostesis. Peradangan gusi dapat menyebabkan jaringan membengkak, mudah berdarah, dan kurang nyaman saat memakai alat. Ketika jaringan penyangga berubah bentuk karena penyusutan tulang, prostesis dapat bergeser, menjadi longgar, atau menekan area tertentu. Karena itu, kondisi gusi sebelum dan sesudah pemasangan perlu dipantau, bukan hanya disesuaikan secara mekanis.",
+            "Gejala yang menunjukkan adanya masalah pada jaringan penyangga perlu dibedakan dari keluhan akibat prostesis yang kurang pas. Gusi yang mudah berdarah saat menyikat, tetap bengkak, atau sering berbau dapat berkaitan dengan timbunan karang gigi. Gigi yang mulai goyang juga dapat berkaitan dengan berkurangnya penyangga tulang, meskipun penyebab lain perlu diperiksa. Tanda ini membuat pemeriksaan gusi dan pemeriksaan prostesis perlu dilakukan secara terpisah namun bersamaan.",
+            "Upaya menjaga kesehatan gusi selama memakai prostesis membantu mengurangi radang dan menjaga kekencocokan alat. Sikat gigi dua kali sehari, gunakan benang gigi atau alat membersihkan sela, dan bersihkan prostesis sesuai petunjuk dokter gigi. Timbunan plak dan karang dapat memicu peradangan, sehingga pemeriksaan rutin perlu dilanjutkan setelah pemasangan. Dokter gigi dapat menyesuaikan rencana pembersihan bila gusi tetap meradang atau terasa tidak nyaman."
+          ]
+        },
+        {
+          "id": "x08",
+          "h2": "Faktor yang memengaruhi biaya prostesis",
+          "tags": [
+            "harga",
+            "bandingan",
+            "bisnis"
+          ],
+          "paras": [
+            "Biaya prostesis dipengaruhi oleh jumlah gigi yang hilang, kondisi jaringan pendukung, kebutuhan perawatan awal, dan tingkat kompleksitas pengerjaan. Material yang dipilih, proses laboratorium, serta waktu yang dibutuhkan untuk penyesuaian juga berperan. Perbandingan biaya hanya bermakna apabila cakupan perawatan, bahan, dan perawatan lanjutan setara. Karena itu, keputusan sebaiknya didasarkan pada pemeriksaan langsung dan rincian layanan, bukan sekadar nilai yang tertera di daftar.",
+            "Rincian yang perlu ditanyakan mencakup pemeriksaan awal, perawatan jaringan gusi atau gigi yang tersisa, pembuatan cetakan, penyesuaian, dan kunjungan kontrol. Sebagian tindakan persiapan dapat memengaruhi pilihan prostesis dan nilai akhirnya. Karena itu, tanyakan apakah biaya yang ditawarkan sudah mencakup seluruh tahap atau hanya pembuatan prostesis, agar perbandingannya jelas. Tanyakan juga kemungkinan penyesuaian tambahan jika jaringan mulut berubah.",
+            "Biaya yang rendah belum tentu berarti biaya total paling rendah. Material, presisi pembuatan, kemampuan diperbaiki, serta kebutuhan perawatan lanjutan dapat memengaruhi umur pakai dan biaya berikutnya. Pilihan yang sangat ekonomis berisiko menambah pengeluaran jika sering memerlukan penyesuaian atau penggantian. Karena itu, nilai layanan sebaiknya dinilai dari kesesuaian kebutuhan, mutu bahan, dan rencana perawatan yang jelas."
+          ]
+        },
+        {
+          "id": "x09",
+          "h2": "Dampak psikologis memakai prostesis",
+          "tags": [
+            "untuk-siapa",
+            "gejala"
+          ],
+          "paras": [
+            "Memasang prostesis dapat menimbulkan perubahan pada cara bicara, ekspresi wajah, dan kebiasaan mengunyah. Sebagian orang mengalami rasa tidak nyaman atau kurang yakin pada awal pemakaian, terutama saat berkomunikasi di ruang publik. Penyesuaian biasanya berlangsung bertahap dan perlu disertai latihan berbicara serta pemeriksaan ulang oleh klinikus. Gejala yang menetap setelah masa penyesuaian perlu dibedakan dari masalah yang mengganggu fungsi sehari-hari.",
+            "Harapan yang tidak realistis dapat meningkatkan ketidakpuasan setelah pemasangan. Dalam konsultasi, klinikus perlu menyepakati tujuan fungsional dan estetik, menjelaskan keterbatasan setiap desain, serta memberi ruang bagi pasien untuk menyampaikan kekhawatiran. Fokus pada kebutuhan sehari-hari dan persepsi tentang kemampuan diri biasanya lebih membantu daripada tuntutan hasil yang mutlak, agar keputusan dapat diambil secara bersama dan realistis.",
+            "Dampak sosial dapat muncul ketika pasien menghindari percakapan, tersipu, atau mengubah pilihan makanan karena kurang yakin. Dukungan dari keluarga, latihan bertahap, dan konsultasi lanjutan dapat membantu proses adaptasi. Penyesuaian yang dilakukan bersama klinikus perlu dievaluasi secara berkala agar ketidaknyamanan tidak terus mengganggu bicara dan aktivitas harian. Jika kecemasan tetap mengganggu aktivitas, klinikus dapat menilai kebutuhan dukungan psikologis tanpa mengabaikan pemeriksaan kondisi prostesis."
+          ]
+        },
+        {
+          "id": "x10",
+          "h2": "Tahapan pembuatan prostesis dari pemeriksaan hingga pemasangan",
+          "tags": [
+            "howto",
+            "definisi",
+            "frekuensi"
+          ],
+          "paras": [
+            "Tahap pertama pembuatan prostesis adalah pemeriksaan menyeluruh terhadap gigi yang tersisa, gusi, dan jaringan pendukung di sekitarnya. Dokter gigi mencatat riwayat kesehatan umum, keluhan pengunyahan, serta kebiasaan seperti menggemeretakkan gigi. Foto rontgen diperlukan bila ada gigi yang meragukan atau dugaan sisa akar. Dari data ini disusun rencana perawatan, termasuk tindakan pendahuluan yang harus selesai sebelum cetakan dibuat.",
+            "Setelah mulut dinyatakan siap, dokter mengambil cetakan rahang atas dan bawah untuk menghasilkan model kerja dari gips. Catatan hubungan gigitan dan pemilihan warna gigi dilakukan pada kunjungan yang sama atau berikutnya. Model tersebut dikirim ke laboratorium gigi, tempat kerangka dan susunan gigi tiruan dikerjakan. Pada gigi tiruan lepasan, tahap uji coba lilin memungkinkan bentuk dan posisi gigi diperiksa sebelum diproses menjadi bahan akhir.",
+            "Pemasangan bukan akhir dari rangkaian perawatan. Dokter memeriksa titik tekan pada gusi, kestabilan prostesis, dan keseimbangan kontak gigitan, lalu melakukan penyesuaian seperlunya. Kunjungan kontrol biasanya dijadwalkan dalam beberapa hari pertama, kemudian pada interval yang lebih panjang sesuai kondisi mulut. Jumlah kunjungan keseluruhan bergantung pada jenis prostesis dan banyaknya persiapan awal, sehingga jadwal sebaiknya dibicarakan sejak awal agar pasien dapat mengatur waktu."
+          ]
+        },
+        {
+          "id": "x11",
+          "h2": "Masa pakai prostesis dan tanda perlu penggantian",
+          "tags": [
+            "frekuensi",
+            "gejala",
+            "bandingan"
+          ],
+          "paras": [
+            "Prostesis tidak dirancang untuk dipakai selamanya tanpa perubahan. Bahan akrilik dapat mengalami keausan pada permukaan kunyah, sementara warna gigi tiruan bisa berubah seiring kebiasaan minum teh, kopi, atau merokok. Tulang rahang juga terus berubah bentuk setelah gigi hilang, sehingga permukaan dalam gigi tiruan perlahan tidak lagi sejajar dengan gusi. Karena itu masa pakai bersifat individual dan sulit ditentukan hanya dari jumlah tahun.",
+            "Tanda perlunya evaluasi antara lain gigi tiruan terasa longgar, mudah bergeser saat berbicara, atau sering menimbulkan luka tekan yang berulang. Pasien kadang mulai mengandalkan perekat gigi tiruan agar prostesis bertahan, padahal sebelumnya tidak diperlukan. Retakan pada basis, gigi tiruan yang patah, serta makanan yang mudah terselip juga menjadi petunjuk. Pada crown dan jembatan, keluhan berupa rasa ngilu di tepi gusi atau gigitan yang terasa berubah perlu diperiksa.",
+            "Tidak semua keluhan berarti prostesis harus dibuat ulang. Pelapisan ulang permukaan dalam atau penggantian basis dapat memperbaiki kesesuaian pada gigi tiruan yang bahannya masih baik, sedangkan penggantian menyeluruh dipertimbangkan bila kerangka rusak atau susunan gigi sudah tidak sesuai dengan rahang. Pemeriksaan berkala membantu memisahkan kedua kebutuhan tersebut lebih dini. Menunda evaluasi berisiko membuat penyesuaian sederhana berkembang menjadi perbaikan yang lebih rumit dan lebih lama."
+          ]
+        },
+        {
+          "id": "x12",
+          "h2": "Adaptasi bicara dan mengunyah setelah memakai prostesis",
+          "tags": [
+            "howto",
+            "gejala",
+            "untuk-siapa"
+          ],
+          "paras": [
+            "Minggu pertama memakai prostesis baru biasanya terasa paling menantang karena lidah, pipi, dan bibir perlu mengenali bentuk baru di dalam mulut. Produksi air liur dapat meningkat sementara dan suara tertentu terdengar kurang jelas. Kondisi ini umumnya mereda seiring otot mulut beradaptasi. Membaca nyaring beberapa menit setiap hari membantu lidah menemukan posisi yang tepat untuk mengucapkan huruf s, f, dan v.",
+            "Latihan makan sebaiknya dimulai dari makanan bertekstur lunak yang dipotong kecil, lalu ditingkatkan bertahap sesuai kenyamanan. Mengunyah menggunakan sisi kanan dan kiri secara bergantian membantu menjaga gigi palsu tetap stabil dan mencegah tekanan menumpuk pada satu sisi gusi. Makanan sangat lengket atau keras sebaiknya dihindari pada tahap awal. Menggigit apel atau roti keras langsung dengan gigi depan juga perlu ditunda sampai rasa percaya diri muncul.",
+            "Sebagian keluhan wajar pada masa adaptasi, tetapi nyeri yang menetap, luka pada gusi, atau prostesis yang bergoyang saat bicara menandakan perlunya penyesuaian oleh dokter gigi. Bunyi berdecak ketika berbicara dan pengucapan yang tidak membaik setelah beberapa minggu juga layak dievaluasi. Pasien yang pekerjaannya banyak menuntut berbicara di depan umum sebaiknya menyampaikan hal ini sejak awal agar bentuk dan ketebalan prostesis dirancang lebih cermat."
+          ]
+        },
+        {
+          "id": "x13",
+          "h2": "Relining dan penyesuaian ulang gigi palsu",
+          "tags": [
+            "definisi",
+            "gejala",
+            "frekuensi",
+            "howto"
+          ],
+          "paras": [
+            "Relining adalah prosedur melapisi ulang permukaan dalam gigi palsu lepasan dengan bahan baru agar kembali rapat mengikuti bentuk gusi dan tulang rahang yang berubah. Berbeda dengan pembuatan gigi palsu baru, susunan gigi dan tampilan luar tetap dipertahankan sehingga pasien tidak perlu beradaptasi dari nol. Bila seluruh bagian basis diganti sementara gigi pada prostesis dipertahankan, prosedurnya disebut rebasing dan dikerjakan di laboratorium.",
+            "Tanda bahwa pelapisan ulang perlu dipertimbangkan antara lain gigi palsu terasa longgar, mudah terlepas saat mengunyah, makanan sering terselip di bawah basis, atau muncul titik nyeri baru padahal sebelumnya nyaman. Penyusutan tulang rahang berlangsung perlahan setelah gigi dicabut, sehingga kecocokan prostesis dapat berubah meski perawatannya baik. Pemeriksaan berkala, umumnya sekitar satu kali setahun, membantu dokter menilai kapan penyesuaian diperlukan sebelum keluhan mengganggu aktivitas harian.",
+            "Prosesnya diawali dengan pemeriksaan jaringan mulut, lalu cetakan diambil menggunakan basis gigi palsu yang lama sebagai sendok cetak pribadi. Bahan pelapis dapat bersifat keras untuk pemakaian jangka panjang atau lunak sementara bila gusi sedang iritasi dan perlu ditenangkan. Setelah pemasangan, gigitan diperiksa ulang agar tekanan tersebar merata. Mengganjal sendiri bagian yang longgar dengan kapas atau menambahkan lem sembarangan justru berisiko memperburuk ketidaksesuaian dan melukai gusi."
+          ]
+        },
+        {
+          "id": "x14",
+          "h2": "Material prostesis dan karakteristik penggunaannya",
+          "tags": [
+            "definisi",
+            "bandingan",
+            "untuk-siapa"
+          ],
+          "paras": [
+            "Material prostesis adalah bahan yang digunakan untuk membuat bagian pengganti gigi beserta basis yang menempel pada gusi. Pilihan bahan mencakup akrilik, porselen, logam, zirkonia, serta resin termoplastik yang lebih lentur. Setiap material memiliki sifat berbeda dalam hal kekuatan, berat, ketahanan terhadap noda, dan kemudahan perbaikan. Dokter gigi memilih bahan berdasarkan lokasi gigi yang hilang, jumlah gigi pengganti, serta kondisi jaringan pendukung di mulut.",
+            "Akrilik relatif ringan dan mudah disesuaikan bila ada perubahan pada gusi, sehingga sering dipakai untuk gigi palsu lepasan. Porselen memberi tampilan menyerupai enamel alami, namun lebih keras dan dapat mengikis gigi lawan bila kontak kunyah tidak seimbang. Logam dan zirkonia umumnya dipilih untuk crown atau jembatan karena kuat menahan beban kunyah. Bahan lentur terasa nyaman bagi sebagian orang, tetapi lebih sulit diperbaiki ketika longgar.",
+            "Pemilihan material juga mempertimbangkan kebiasaan pasien, misalnya kecenderungan menggertakkan gigi saat tidur atau riwayat gigi palsu patah. Pasien dengan ruang gusi terbatas atau tulang rahang yang sudah menipis mungkin memerlukan desain berbeda agar prostesis tidak mudah goyah. Alergi terhadap logam tertentu perlu disampaikan sejak awal pemeriksaan. Diskusi terbuka mengenai kelebihan dan keterbatasan tiap bahan membantu menetapkan rencana yang realistis."
+          ]
+        },
+        {
+          "id": "x15",
+          "h2": "Perbedaan prostesis rahang atas dan rahang bawah",
+          "tags": [
+            "definisi",
+            "gejala",
+            "bandingan"
+          ],
+          "paras": [
+            "Prostesis rahang atas dan rahang bawah bekerja pada kondisi anatomi yang tidak sama. Rahang atas memiliki langit-langit yang luas sehingga gigi palsu memperoleh permukaan penopang lebih besar dan cenderung lebih stabil. Rahang bawah hanya menyediakan area berbentuk tapal kuda dengan tulang yang lebih mudah menyusut. Perbedaan ini menjelaskan mengapa keluhan gigi palsu bawah longgar lebih sering terdengar dibandingkan keluhan pada gigi palsu atas.",
+            "Gerakan lidah dan pipi di rahang bawah lebih aktif, sehingga tepi prostesis mudah terangkat ketika berbicara atau menelan. Pasien dapat merasakan gigi palsu bawah bergeser, muncul titik lecet di sepanjang gusi, atau rasa tidak stabil saat mengunyah makanan kenyal. Pada rahang atas, keluhan lebih sering berupa rasa penuh di langit-langit, perubahan pengucapan, atau mual pada masa awal pemakaian.",
+            "Karena itu, desain kedua rahang jarang identik. Prostesis bawah sering dibuat lebih ramping dengan tepi yang mengikuti gerakan otot, sedangkan prostesis atas memanfaatkan penopang langit-langit bila diperlukan. Pada sisa tulang bawah yang sangat tipis, dokter dapat mendiskusikan opsi penambah kestabilan seperti implan penjangkar. Kontrol berkala penting karena penyusutan tulang berlangsung berbeda kecepatannya pada tiap rahang dan memengaruhi kecocokan prostesis."
+          ]
+        },
+        {
+          "id": "x16",
+          "h2": "Prostesis segera setelah pencabutan gigi",
+          "tags": [
+            "definisi",
+            "howto",
+            "pasca"
+          ],
+          "paras": [
+            "Prostesis segera adalah gigi tiruan yang dipasang pada hari yang sama dengan pencabutan gigi, sehingga rongga mulut tidak dibiarkan kosong selama masa penyembuhan. Cetakan dibuat sebelum gigi dicabut, lalu teknisi memperkirakan bentuk gusi setelah pencabutan. Pendekatan ini berbeda dari prostesis konvensional yang dibuat setelah luka gusi menutup dan tulang alveolar mengalami penyusutan awal, biasanya beberapa bulan setelah pencabutan.",
+            "Pada kunjungan pemasangan, dokter mencabut gigi yang tersisa, memasang prostesis, lalu memeriksa titik tekan serta gigitan. Prostesis awal berfungsi seperti pelindung luka yang membantu menjaga bekuan darah dan membatasi perdarahan. Pasien umumnya dianjurkan memakai gigi tiruan terus pada hari pertama, kemudian melepasnya untuk pembersihan sesuai jadwal kontrol. Bengkak ringan dan rasa tidak nyaman wajar terjadi pada beberapa hari awal penyembuhan.",
+            "Karena tulang dan gusi terus menyusut selama penyembuhan, kesesuaian prostesis segera akan berkurang dalam beberapa bulan. Kontrol berkala diperlukan untuk penyesuaian permukaan dalam, dan pada banyak kasus dibuat ulang prostesis definitif setelah jaringan stabil. Dokter akan menjelaskan sejak awal bahwa gigi tiruan segera bersifat transisi, sehingga pasien menyiapkan waktu serta rencana perawatan lanjutan sebelum memutuskan menjalani pencabutan dan pemasangan sekaligus."
+          ]
+        },
+        {
+          "id": "x17",
+          "h2": "Pengaruh kebiasaan menggertakkan gigi pada prostesis",
+          "tags": [
+            "gejala",
+            "mitos",
+            "howto"
+          ],
+          "paras": [
+            "Menggertakkan atau menggesekkan gigi tanpa sadar, dikenal sebagai bruksisme, memberi beban berlebih pada gigi tiruan maupun gigi penyangga. Kebiasaan ini dapat terjadi saat tidur maupun ketika berkonsentrasi, dan sering tidak disadari penderitanya. Tanda yang biasa dilaporkan meliputi bunyi gesekan gigi, pegal pada rahang saat bangun, sakit kepala di area pelipis, serta permukaan gigi tiruan yang tampak lebih cepat rata dibanding pemakai lain.",
+            "Anggapan bahwa gigi tiruan tidak terpengaruh kebiasaan menggertakkan gigi kurang tepat, karena beban berulang tetap diteruskan ke gusi dan tulang penyangga. Pada gigi tiruan sebagian, tekanan berlebih dapat melonggarkan klamer serta mempercepat penyusutan tulang di bawah pelana. Melepas gigi tiruan saat tidur memberi istirahat pada jaringan, namun tidak menyelesaikan kebiasaan itu sendiri, sehingga sumber beban tetap perlu dinilai bersama dokter gigi.",
+            "Penanganan biasanya dimulai dari pemeriksaan pola keausan gigi, kondisi otot rahang, dan sendi temporomandibula. Dokter dapat menyarankan pelindung gigi malam untuk pemakaian tertentu, pengaturan jadwal kontrol yang lebih rapat, serta pemilihan material dan desain yang sesuai beban. Mengelola stres, membatasi kafein menjelang tidur, dan memperbaiki posisi tidur dapat membantu. Setiap keluhan bunyi gesekan atau nyeri rahang sebaiknya disampaikan saat kontrol."
+          ]
+        }
+      ],
+      "checklist": [
+        "Sebutkan obat dan kondisi kesehatan yang sedang dijalani",
+        "Datang dengan kondisi mulut yang sudah dibersihkan sebelum pengambilan ukuran",
+        "Sampaikan bagian yang terasa menekan begitu ada, jangan ditunda",
+        "Rencanakan kontrol setelah masa penyesuaian untuk penyesuaian lanjutan"
+      ],
+      "whenToSee": "Periksa kalau ada gigi yang hilang dan belum diganti, gigi yang patah besar, mahkota lama yang terasa goyang atau terasa lebih tinggi dari gigi sebelah, serta luka berulang pada area yang sama karena gigi tiruan. Untuk yang sudah terpasang, kontrol rutin tetap perlu karena bentuk gusi berubah pelan seiring waktu.",
+      "faqPool": [
+        {
+          "q": "Apa perbedaan gigi palsu lepasan dan tetap?",
+          "a": "Lepasan bisa diangkat dan dibersihkan sendiri, cocok untuk kehilangan banyak gigi atau sebagai pilihan awal. Tetap dipasang permanen dan tidak perlu dilepas, namun memerlukan gigi penyangga yang sehat. Pilihannya disesuaikan jumlah gigi hilang, kondisi penyangga, dan kebiasaan merawat.",
+          "tags": [
+            "bandingan",
+            "definisi"
+          ]
+        },
+        {
+          "q": "Berapa lama gigi palsu bisa dipakai?",
+          "a": "Bergantung pada bahan, kebersihan, dan perubahan bentuk gusi di bawahnya. Gusi terus berubah pelan seiring waktu sehingga sewaktu-waktu memerlukan penyesuaian. Pemeriksaan rutin memantau hal tersebut supaya tetap nyaman digunakan.",
+          "tags": [
+            "frekuensi"
+          ]
+        },
+        {
+          "q": "Gigi ompong harus segera diganti tidak?",
+          "a": "Sebaiknya iya. Ruang yang kosong membuat gigi sebelah condong dan gigi di rahang berlawanan turun, sementara beban kunyah bergeser ke sisi lain. Makin cepat diganti, makin sedikit perbaikan tambahan yang perlu dilakukan nantinya.",
+          "tags": [
+            "mitos",
+            "gejala"
+          ]
+        },
+        {
+          "q": "Cara merawat gigi palsu bagaimana?",
+          "a": "Dibersihkan setiap hari dengan cara yang sesuai jenisnya, dan ruang di bawahnya wajib dibersihkan karena sisa makanan berkumpul di sana. Gigi asli yang tersisa juga disikat menyeluruh karena bagian inilah yang menentukan kesehatan tumpuannya.",
+          "tags": [
+            "howto"
+          ]
+        },
+        {
+          "q": "Berapa biaya gigi palsu?",
+          "a": "Biayanya bergantung pada jenis, jumlah gigi yang diganti, dan bahan yang dipilih. Angka pastinya baru bisa diberikan setelah kondisi mulut diperiksa. Hubungi klinik untuk informasi harga terbaru sesuai rencana perawatan Anda.",
+          "tags": [
+            "harga"
+          ]
+        },
+        {
+          "q": "Apakah gigi palsu membuat mulut tidak nyaman terus?",
+          "a": "Pada hari-hari pertama memang ada masa penyesuaian yang bisa terasa asing. Rasa tidak nyaman ringan umumnya membaik seiring pemakaian. Kalau ada titik yang terasa menekan atau melukai, segera dibawa untuk disesuaikan supaya tidak berlanjut.",
+          "tags": [
+            "mitos",
+            "pasca"
+          ]
+        },
+        {
+          "q": "Perbedaan crown dan jembatan gigi apa?",
+          "a": "Mahkota menutupi sisa satu gigi yang sudah lemah untuk mengembalikan bentuknya. Jembatan menggantikan satu gigi yang hilang dengan bertumpu pada gigi di kedua sisinya. Keduanya dipakai pada situasi berbeda dan kadang dipakai bersama dalam satu rencana perawatan.",
+          "tags": [
+            "bandingan"
+          ]
+        },
+        {
+          "q": "Cara atasi gigi copot mendadak bagaimana?",
+          "a": "Pegang bagian mahkotanya, bilas pelan bila kotor, lalu simpan dalam susu atau air liur supaya tetap lembap. Kalau bisa, masukkan kembali ke lubangnya tanpa dipaksa. Segera menuju klinik karena waktu sangat menentukan hasil penyimpanannya.",
+          "tags": [
+            "howto"
+          ]
+        },
+        {
+          "q": "Gigi palsu untuk lansia apakah bisa?",
+          "a": "Bisa, dan pilihannya disesuaikan dengan kemampuan merawat serta kondisi gusi. Untuk sebagian lansia, lepasan lebih praktis karena memungkinkan pembersihan menyeluruh. Dokter akan menimbang kondisi kesehatan menyertai sebelum merekomendasikan.",
+          "tags": [
+            "untuk-siapa"
+          ]
+        }
+      ],
+      "relatedPool": [
+        "tambal-gigi-jenis-dan-kapan-perlu",
+        "gigi-sensitif-penyebab-dan-perawatan",
+        "panduan-scaling-gigi"
+      ]
+    }
+  }
+}

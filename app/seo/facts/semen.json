@@ -11,30 +11,103 @@
     "vicat",
     "mortar"
    ],
+   "titleSuffix": "",
    "definition": "Alat uji semen dipakai menentukan sifat semen hidraulik: konsistensi normal, waktu ikat awal dan akhir, kekekalan volume, berat jenis, serta kekuatan mortar. Data ini menjadi dasar penerimaan semen di proyek dan pencampuran beton.",
    "sections": [
     {
+     "id": "semen1",
      "h2": "Konsistensi normal dan waktu ikat dengan Vicat",
+     "tags": [
+      "definisi",
+      "pengertian"
+     ],
      "paras": [
       "Konsistensi normal semen diuji dengan Vicat apparatus mengikuti ASTM C187. Pasta semen dengan kadar air tertentu diuji penetrasinya sampai diperoleh kondisi acuan untuk uji waktu ikat.",
       "Waktu ikat awal dan akhir diukur dengan ASTM C191 memakai jarum Vicat. Batas waktu ikat penting agar beton punya waktu kerja yang cukup namun tetap mengeras sesuai jadwal pengecoran.",
-      "Suhu ruang dan kelembapan saat pengujian memengaruhi hasil. Karena itu ruang uji sebaiknya dikondisikan dan alat dibersihkan di antara pengujian."
+      "Suhu ruang dan kelembapan saat pengujian memengaruhi hasil. Karena itu ruang uji sebaiknya dikondisikan dan alat dibersihkan di antara pengujian.",
+      "Pada pengujian semen, ketelitian penimbangan dan kebersihan alat gelas berpengaruh langsung pada hasil. Menyiapkan timbangan presisi dan wadah tertutup sejak awal membantu menjaga konsistensi antar pengujian."
      ]
     },
     {
+     "id": "semen2",
      "h2": "Berat jenis dan kekekalan volume",
+     "tags": [
+      "standar",
+      "acuan",
+      "praktik"
+     ],
      "paras": [
       "Berat jenis semen diukur dengan Le Chatelier flask atau density bottle sesuai ASTM C188. Nilai ini dipakai dalam perhitungan komposisi campuran.",
       "Kekekalan volume (soundness) diperiksa untuk memastikan semen tidak mengalami pengembangan berlebih setelah mengeras. Metode yang umum dipakai adalah uji autoclave atau Le Chatelier sesuai standar yang dirujuk.",
-      "Untuk pekerjaan yang membutuhkan data kekuatan, dibuat mortar sesuai ASTM C109 lalu diuji kuat tekannya pada umur tertentu. Hasilnya menjadi indikasi awal kualitas semen."
+      "Untuk pekerjaan yang membutuhkan data kekuatan, dibuat mortar sesuai ASTM C109 lalu diuji kuat tekannya pada umur tertentu. Hasilnya menjadi indikasi awal kualitas semen.",
+      "Pada pengujian semen, ketelitian penimbangan dan kebersihan alat gelas berpengaruh langsung pada hasil. Menyiapkan timbangan presisi dan wadah tertutup sejak awal membantu menjaga konsistensi antar pengujian."
      ]
     },
     {
+     "id": "semen3",
      "h2": "Peralatan pendukung uji semen",
+     "tags": [
+      "praktik",
+      "alur",
+      "laboratorium"
+     ],
      "paras": [
       "Selain Vicat, laboratorium membutuhkan mixer mortar, cetakan kubus, meja alir (flow table) bila diperlukan, timbangan presisi, dan oven. Kualitas pencampuran sangat memengaruhi hasil uji.",
       "Air dan bahan harus ditimbang dengan teliti, karena penyimpangan kecil pada rasio air-semen dapat mengubah konsistensi dan waktu ikat secara signifikan.",
-      "Alat gelas seperti Le Chatelier flask mudah pecah; penyimpanan dan pengemasan yang benar diperlukan agar tidak sering diganti."
+      "Alat gelas seperti Le Chatelier flask mudah pecah; penyimpanan dan pengemasan yang benar diperlukan agar tidak sering diganti.",
+      "Pada pengujian semen, ketelitian penimbangan dan kebersihan alat gelas berpengaruh langsung pada hasil. Menyiapkan timbangan presisi dan wadah tertutup sejak awal membantu menjaga konsistensi antar pengujian."
+     ]
+    },
+    {
+     "id": "semen4",
+     "h2": "Standar dan acuan yang dipakai",
+     "tags": [
+      "standar",
+      "acuan"
+     ],
+     "paras": [
+      "Panduan ini merujuk pada: ASTM C187 (konsistensi normal); ASTM C191 (waktu ikat Vicat); ASTM C188 (berat jenis semen); ASTM C109 (kuat tekan mortar); ASTM C151 (autoclave soundness).",
+      "Pada pengujian semen, ketelitian penimbangan dan kebersihan alat gelas berpengaruh langsung pada hasil. Menyiapkan timbangan presisi dan wadah tertutup sejak awal membantu menjaga konsistensi antar pengujian."
+     ]
+    },
+    {
+     "id": "semen5",
+     "h2": "Kesalahan yang sering terjadi",
+     "tags": [
+      "masalah",
+      "mitos"
+     ],
+     "paras": [
+      "Jarum Vicat kotor atau bengkok sehingga penetrasi tidak akurat; Air dan bahan tidak ditimbang presisi; Suhu ruang uji tidak stabil; Flask Le Chatelier tidak diperiksa kondisinya.",
+      "Pada pengujian semen, ketelitian penimbangan dan kebersihan alat gelas berpengaruh langsung pada hasil. Menyiapkan timbangan presisi dan wadah tertutup sejak awal membantu menjaga konsistensi antar pengujian."
+     ]
+    },
+    {
+     "id": "semen-s1",
+     "h2": "Memilih kapasitas dan kelengkapan set semen",
+     "tags": [
+      "praktik",
+      "memilih"
+     ],
+     "paras": [
+      "Alat Vicat perlu lengkap dengan jarum awal dan akhir serta cetakan kerucut. Tanpa kelengkapan itu, uji konsistensi dan waktu ikat tidak bisa dijalankan sesuai prosedur.",
+      "Untuk pengujian mortar, sediakan mixer, cetakan kubus, dan alat perawatan. Kapasitas mixer disesuaikan dengan jumlah benda uji yang rutin dibuat.",
+      "Alat gelas seperti Le Chatelier flask mudah pecah, sehingga perlu penyimpanan yang aman dan cadangan bila memungkinkan.",
+      "Pada pengujian semen, ketelitian penimbangan dan kebersihan alat gelas berpengaruh langsung pada hasil. Menyiapkan timbangan presisi dan wadah tertutup sejak awal membantu menjaga konsistensi antar pengujian."
+     ]
+    },
+    {
+     "id": "semen-s2",
+     "h2": "Perawatan, kalibrasi, dan pengiriman alat semen",
+     "tags": [
+      "perawatan",
+      "pengiriman"
+     ],
+     "paras": [
+      "Bersihkan jarum Vicat dan cetakan setelah dipakai agar semen yang mengeras tidak mengubah dimensi alat. Simpan alat gelas di tempat yang tidak mudah terbentur.",
+      "Timbangan dan oven perlu dikalibrasi karena rasio air-semen sangat sensitif terhadap ketelitian penimbangan.",
+      "Pengiriman alat gelas memerlukan bantalan tambahan. Periksa kondisi kemasan saat tiba sebelum alat dipakai.",
+      "Pada pengujian semen, ketelitian penimbangan dan kebersihan alat gelas berpengaruh langsung pada hasil. Menyiapkan timbangan presisi dan wadah tertutup sejak awal membantu menjaga konsistensi antar pengujian."
      ]
     }
    ],
@@ -45,46 +118,52 @@
     "Timbangan presisi dan oven stabil",
     "Standar ASTM/AASHTO/SNI tercantum"
    ],
-   "faq": [
+   "whenToSee": "Uji semen memastikan bahan dasar beton memenuhi syarat sebelum masuk campuran. Alat yang terkalibrasi dan prosedur yang konsisten membuat hasilnya bisa dipertanggungjawabkan.",
+   "faqPool": [
     {
      "q": "Apa fungsi Vicat apparatus?",
-     "a": "Menentukan konsistensi normal dan waktu ikat semen hidraulik sesuai ASTM C187 dan C191, sehingga semen bisa dinilai kesesuaiannya sebelum dipakai di campuran."
+     "a": "Menentukan konsistensi normal dan waktu ikat semen hidraulik sesuai ASTM C187 dan C191, sehingga semen bisa dinilai kesesuaiannya sebelum dipakai di campuran. Langkah praktisnya: timbang air dan bahan dengan teliti, bersihkan jarum Vicat sebelum dipakai, dan jaga suhu ruang uji tetap stabil sepanjang pengujian.",
+     "tags": [
+      "umum"
+     ]
     },
     {
      "q": "Mengapa waktu ikat semen penting?",
-     "a": "Waktu ikat menentukan berapa lama beton bisa dikerjakan sebelum mengeras. Waktu ikat yang menyimpang dari spesifikasi dapat mengganggu jadwal pengecoran dan mutu beton."
+     "a": "Waktu ikat menentukan berapa lama beton bisa dikerjakan sebelum mengeras. Waktu ikat yang menyimpang dari spesifikasi dapat mengganggu jadwal pengecoran dan mutu beton. Langkah praktisnya: timbang air dan bahan dengan teliti, bersihkan jarum Vicat sebelum dipakai, dan jaga suhu ruang uji tetap stabil sepanjang pengujian.",
+     "tags": [
+      "umum"
+     ]
     },
     {
      "q": "Bagaimana berat jenis semen diukur?",
-     "a": "Memakai Le Chatelier flask atau density bottle sesuai ASTM C188. Hasilnya dipakai dalam perhitungan komposisi campuran dan kontrol konsistensi produk."
+     "a": "Memakai Le Chatelier flask atau density bottle sesuai ASTM C188. Hasilnya dipakai dalam perhitungan komposisi campuran dan kontrol konsistensi produk. Langkah praktisnya: timbang air dan bahan dengan teliti, bersihkan jarum Vicat sebelum dipakai, dan jaga suhu ruang uji tetap stabil sepanjang pengujian.",
+     "tags": [
+      "umum"
+     ]
     },
     {
      "q": "Apakah uji semen harus dilakukan di ruang khusus?",
-     "a": "Idealnya ya. Suhu dan kelembapan yang stabil membuat hasil Vicat lebih konsisten dan dapat dibandingkan antar pengujian."
+     "a": "Idealnya ya. Suhu dan kelembapan yang stabil membuat hasil Vicat lebih konsisten dan dapat dibandingkan antar pengujian. Langkah praktisnya: timbang air dan bahan dengan teliti, bersihkan jarum Vicat sebelum dipakai, dan jaga suhu ruang uji tetap stabil sepanjang pengujian.",
+     "tags": [
+      "umum"
+     ]
     },
     {
      "q": "Apa itu kekekalan volume semen?",
-     "a": "Sifat semen untuk tidak mengalami pengembangan berlebih setelah mengeras, diperiksa dengan uji soundness seperti autoclave atau Le Chatelier sesuai standar acuan."
+     "a": "Sifat semen untuk tidak mengalami pengembangan berlebih setelah mengeras, diperiksa dengan uji soundness seperti autoclave atau Le Chatelier sesuai standar acuan. Langkah praktisnya: timbang air dan bahan dengan teliti, bersihkan jarum Vicat sebelum dipakai, dan jaga suhu ruang uji tetap stabil sepanjang pengujian.",
+     "tags": [
+      "umum"
+     ]
     },
     {
      "q": "Apa saja isi set uji semen?",
-     "a": "Vicat apparatus lengkap dengan jarum, cetakan, pelat kaca, Le Chatelier flask, mortar mixer, cetakan kubus, timbangan, dan oven."
+     "a": "Vicat apparatus lengkap dengan jarum, cetakan, pelat kaca, Le Chatelier flask, mortar mixer, cetakan kubus, timbangan, dan oven. Langkah praktisnya: timbang air dan bahan dengan teliti, bersihkan jarum Vicat sebelum dipakai, dan jaga suhu ruang uji tetap stabil sepanjang pengujian.",
+     "tags": [
+      "umum"
+     ]
     }
    ],
-   "closing": "Uji semen memastikan bahan dasar beton memenuhi syarat sebelum masuk campuran. Alat yang terkalibrasi dan prosedur yang konsisten membuat hasilnya bisa dipertanggungjawabkan.",
-   "standards": [
-    "ASTM C187 (konsistensi normal)",
-    "ASTM C191 (waktu ikat Vicat)",
-    "ASTM C188 (berat jenis semen)",
-    "ASTM C109 (kuat tekan mortar)",
-    "ASTM C151 (autoclave soundness)"
-   ],
-   "mistakes": [
-    "Jarum Vicat kotor atau bengkok sehingga penetrasi tidak akurat",
-    "Air dan bahan tidak ditimbang presisi",
-    "Suhu ruang uji tidak stabil",
-    "Flask Le Chatelier tidak diperiksa kondisinya"
-   ]
+   "relatedPool": []
   }
  }
 }

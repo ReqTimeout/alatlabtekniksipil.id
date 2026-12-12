@@ -6,3 +6,6 @@ dist
 app/alatlab-dist.zip
 .DS_Store
 vision/
+
+# data runner lokal (state/queue/draft)
+app/data/

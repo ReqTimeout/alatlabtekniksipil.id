@@ -1,7 +1,6 @@
 {
  "_meta": {
-  "pilar": "tanah",
-  "catatan": "Semua klaim mengacu ASTM/AASHTO/SNI; tanpa harga & tanpa angka karangan."
+  "pilar": "tanah"
  },
  "pool": {
   "tanah": {
@@ -12,30 +11,103 @@
     "mekanika tanah",
     "laboratorium"
    ],
+   "titleSuffix": "",
    "definition": "Alat uji tanah adalah perangkat laboratorium dan lapangan yang dipakai mengukur sifat fisik dan mekanik tanah, mulai dari kadar air, berat jenis, batas Atterberg, pemadatan, daya dukung, sampai kuat geser. Hasil pengujian inilah yang menjadi dasar desain pondasi, timbunan, dan perkerasan jalan.",
    "sections": [
     {
+     "id": "tanah1",
      "h2": "Standar dan metode uji tanah yang umum dipakai",
+     "tags": [
+      "definisi",
+      "pengertian"
+     ],
      "paras": [
       "Metode paling sering diminta di proyek jalan adalah uji pemadatan Proctor: ASTM D698 untuk Standard Proctor dan ASTM D1557 untuk Modified Proctor, dengan padanan SNI. Hasilnya berupa kurva hubungan kadar air dan berat volume kering yang menentukan kadar air optimum untuk pemadatan lapangan.",
       "Untuk daya dukung, laboratorium memakai uji CBR (ASTM D1883/AASHTO T193), sedangkan kepadatan lapangan diperiksa dengan sand cone (ASTM D1556/AASHTO T191) atau alat sejenis. Klasifikasi tanah memakai analisis saringan (ASTM C136), berat jenis (ASTM D854), dan batas Atterberg (ASTM D4318).",
-      "Bila pekerjaan menuntut parameter kekuatan dan deformasi, dipakai uji triaxial (ASTM D2850 untuk unconsolidated undrained dan ASTM D4767 untuk consolidated undrained) serta uji konsolidasi (ASTM D2435). Pemilihan metode harus mengikuti spesifikasi proyek, bukan sekadar kebiasaan laboratorium."
+      "Bila pekerjaan menuntut parameter kekuatan dan deformasi, dipakai uji triaxial (ASTM D2850 untuk unconsolidated undrained dan ASTM D4767 untuk consolidated undrained) serta uji konsolidasi (ASTM D2435). Pemilihan metode harus mengikuti spesifikasi proyek, bukan sekadar kebiasaan laboratorium.",
+      "Dalam praktiknya, keputusan pengadaan paling sering berhenti pada dua hal: apakah alat benar-benar bisa menjalankan metode yang dipakai proyek, dan apakah aksesorinya lengkap saat tiba. Menuliskan kedua hal itu di daftar kebutuhan sejak awal membuat proses penawaran lebih cepat dan menghindarkan pembelian ulang komponen yang seharusnya sudah termasuk."
      ]
     },
     {
+     "id": "tanah2",
      "h2": "Dari sampel lapangan sampai parameter desain",
+     "tags": [
+      "standar",
+      "acuan",
+      "praktik"
+     ],
      "paras": [
       "Alur kerja dimulai dari pengambilan sampel yang mewakili: sampel terganggu untuk klasifikasi dan pemadatan, sampel tidak terganggu untuk uji kekuatan dan konsolidasi. Setiap sampel dicatat lokasi, kedalaman, dan kondisi saat diambil agar hasilnya bisa ditafsirkan benar.",
       "Kadar air diukur dengan oven pada suhu standar (ASTM D2216) sebelum pengujian lain, karena hampir semua parameter tanah dinyatakan dalam kondisi kadar air tertentu. Pengeringan yang terlalu panas dapat merusak sifat tanah tertentu, sehingga suhu dan waktu harus mengikuti prosedur.",
-      "Setelah data terkumpul, hasil tiap uji dibandingkan dengan spesifikasi: kepadatan lapangan terhadap kepadatan laboratorium, CBR terhadap syarat perkerasan, dan kuat geser terhadap analisis stabilitas. Alat yang terkalibrasi dan prosedur yang konsisten membuat angka-angka ini bisa dipertanggungjawabkan saat audit mutu."
+      "Setelah data terkumpul, hasil tiap uji dibandingkan dengan spesifikasi: kepadatan lapangan terhadap kepadatan laboratorium, CBR terhadap syarat perkerasan, dan kuat geser terhadap analisis stabilitas. Alat yang terkalibrasi dan prosedur yang konsisten membuat angka-angka ini bisa dipertanggungjawabkan saat audit mutu.",
+      "Dalam praktiknya, keputusan pengadaan paling sering berhenti pada dua hal: apakah alat benar-benar bisa menjalankan metode yang dipakai proyek, dan apakah aksesorinya lengkap saat tiba. Menuliskan kedua hal itu di daftar kebutuhan sejak awal membuat proses penawaran lebih cepat dan menghindarkan pembelian ulang komponen yang seharusnya sudah termasuk."
      ]
     },
     {
+     "id": "tanah3",
      "h2": "Memilih set alat tanah sesuai kebutuhan laboratorium",
+     "tags": [
+      "praktik",
+      "alur",
+      "laboratorium"
+     ],
      "paras": [
       "Laboratorium baru biasanya memulai dari paket dasar: oven, timbangan, saringan, alat Atterberg, Proctor set, dan CBR lab. Setelah volume pengujian naik, barulah ditambah triaxial, konsolidasi, dan alat lapangan seperti sand cone serta sondir.",
       "Yang sering terlewat adalah aksesoris: cetakan (mold), palu pemadat, extruder, kertas saring, dan pelat alas. Ketiadaan satu aksesori bisa membuat set mahal tidak bisa dipakai, jadi daftar kelengkapan harus dicek terhadap metode yang akan dijalankan.",
-      "Kalibrasi dan perawatan juga menentukan: proving ring, dial indicator, dan timbangan perlu dikalibrasi berkala. Saat memilih supplier, pastikan standar acuan tercantum jelas, aksesoris lengkap, dan ada dukungan teknis saat alat pertama kali dipasang."
+      "Kalibrasi dan perawatan juga menentukan: proving ring, dial indicator, dan timbangan perlu dikalibrasi berkala. Saat memilih supplier, pastikan standar acuan tercantum jelas, aksesoris lengkap, dan ada dukungan teknis saat alat pertama kali dipasang.",
+      "Dalam praktiknya, keputusan pengadaan paling sering berhenti pada dua hal: apakah alat benar-benar bisa menjalankan metode yang dipakai proyek, dan apakah aksesorinya lengkap saat tiba. Menuliskan kedua hal itu di daftar kebutuhan sejak awal membuat proses penawaran lebih cepat dan menghindarkan pembelian ulang komponen yang seharusnya sudah termasuk."
+     ]
+    },
+    {
+     "id": "tanah4",
+     "h2": "Standar dan acuan yang dipakai",
+     "tags": [
+      "standar",
+      "acuan"
+     ],
+     "paras": [
+      "Panduan ini merujuk pada: ASTM D698 (Standard Proctor); ASTM D1557 (Modified Proctor); ASTM D1883 / AASHTO T193 (CBR laboratorium); ASTM D1556 / AASHTO T191 (sand cone); ASTM C136 (analisis saringan); ASTM D4318 (batas Atterberg); ASTM D854 (berat jenis); ASTM D2216 (kadar air); ASTM D2850 & D4767 (triaxial); ASTM D2435 (konsolidasi).",
+      "Dalam praktiknya, keputusan pengadaan paling sering berhenti pada dua hal: apakah alat benar-benar bisa menjalankan metode yang dipakai proyek, dan apakah aksesorinya lengkap saat tiba. Menuliskan kedua hal itu di daftar kebutuhan sejak awal membuat proses penawaran lebih cepat dan menghindarkan pembelian ulang komponen yang seharusnya sudah termasuk."
+     ]
+    },
+    {
+     "id": "tanah5",
+     "h2": "Kesalahan yang sering terjadi",
+     "tags": [
+      "masalah",
+      "mitos"
+     ],
+     "paras": [
+      "Membeli mesin utama tanpa mold, palu pemadat, dan extruder; Belum menyiapkan oven kadar air sebelum mengejar jadwal uji; Mengabaikan kalibrasi proving ring dan dial indicator; Memilih kapasitas alat tanpa mencocokkan dengan volume dan jenis sampel.",
+      "Dalam praktiknya, keputusan pengadaan paling sering berhenti pada dua hal: apakah alat benar-benar bisa menjalankan metode yang dipakai proyek, dan apakah aksesorinya lengkap saat tiba. Menuliskan kedua hal itu di daftar kebutuhan sejak awal membuat proses penawaran lebih cepat dan menghindarkan pembelian ulang komponen yang seharusnya sudah termasuk."
+     ]
+    },
+    {
+     "id": "tanah-s1",
+     "h2": "Memilih kapasitas dan kelengkapan set alat tanah",
+     "tags": [
+      "praktik",
+      "memilih"
+     ],
+     "paras": [
+      "Kapasitas alat mengikuti volume pengujian dan ukuran sampel yang rutin ditangani. Laboratorium dengan pengujian sedikit bisa memakai peralatan manual, sedangkan laboratorium proyek dengan antrean sampel padat biasanya membutuhkan alat dengan mekanisme yang lebih cepat dan konsisten.",
+      "Kelengkapan set sama pentingnya dengan mesin utama. Set Proctor tanpa mold, palu, dan extruder tidak bisa dipakai; set CBR tanpa cetakan dan pelat alas juga tidak menghasilkan data. Periksa daftar komponen terhadap metode yang akan dijalankan sebelum menyetujui pembelian.",
+      "Untuk pekerjaan lapangan, alat seperti sand cone dan sondir perlu dicek kelengkapannya: corong, pelat alas, botol pasir, serta aksesori pendorong. Kekurangan satu komponen kecil sering membuat jadwal pengujian lapangan tertunda.",
+      "Dalam praktiknya, keputusan pengadaan paling sering berhenti pada dua hal: apakah alat benar-benar bisa menjalankan metode yang dipakai proyek, dan apakah aksesorinya lengkap saat tiba. Menuliskan kedua hal itu di daftar kebutuhan sejak awal membuat proses penawaran lebih cepat dan menghindarkan pembelian ulang komponen yang seharusnya sudah termasuk."
+     ]
+    },
+    {
+     "id": "tanah-s2",
+     "h2": "Perawatan, kalibrasi, dan pengiriman alat tanah",
+     "tags": [
+      "perawatan",
+      "pengiriman"
+     ],
+     "paras": [
+      "Perawatan rutin memperpanjang umur alat: bersihkan cetakan dan pelat setelah dipakai, keringkan komponen logam sebelum disimpan, dan hindari paparan air pada bagian yang mudah berkarat.",
+      "Kalibrasi berlaku untuk instrumen ukur seperti proving ring, dial indicator, timbangan, dan oven. Jadwalkan kalibrasi sejak alat diterima dan simpan sertifikatnya untuk keperluan audit mutu.",
+      "Pengiriman alat laboratorium memerlukan pengemasan khusus: komponen berat dan alat presisi dipisahkan, dengan penahan guncangan yang memadai. Konfirmasi ongkos kirim dan estimasi tiba sebelum transaksi agar tidak ada kejutan.",
+      "Dalam praktiknya, keputusan pengadaan paling sering berhenti pada dua hal: apakah alat benar-benar bisa menjalankan metode yang dipakai proyek, dan apakah aksesorinya lengkap saat tiba. Menuliskan kedua hal itu di daftar kebutuhan sejak awal membuat proses penawaran lebih cepat dan menghindarkan pembelian ulang komponen yang seharusnya sudah termasuk."
      ]
     }
    ],
@@ -46,51 +118,52 @@
     "Kalibrasi proving ring dan dial indicator tersedia",
     "Packing khusus alat laboratorium untuk pengiriman"
    ],
-   "faq": [
+   "whenToSee": "Menentukan alat uji tanah bukan soal membeli sebanyak mungkin, tetapi memastikan setiap metode yang dipakai proyek punya set yang lengkap, terstandar, dan terkalibrasi.",
+   "faqPool": [
     {
      "q": "Apa saja alat uji tanah dasar untuk laboratorium baru?",
-     "a": "Biasanya dimulai dari oven, timbangan, saringan, alat batas Atterberg, set Proctor, dan CBR laboratorium. Setelah itu ditambah triaxial, konsolidasi, serta alat lapangan seperti sand cone."
+     "a": "Biasanya dimulai dari oven, timbangan, saringan, alat batas Atterberg, set Proctor, dan CBR laboratorium. Setelah itu ditambah triaxial, konsolidasi, serta alat lapangan seperti sand cone. Sebagai langkah praktis, cocokkan daftar metode uji proyek dengan kelengkapan set sebelum meminta penawaran, lalu tanyakan jadwal kalibrasi instrumen ukurnya.",
+     "tags": [
+      "umum"
+     ]
     },
     {
      "q": "Apa perbedaan Standard dan Modified Proctor?",
-     "a": "Keduanya mengukur hubungan kadar air dan berat volume kering. Standard Proctor (ASTM D698) memakai energi pemadatan lebih rendah; Modified Proctor (ASTM D1557) memakai energi lebih tinggi untuk kondisi beban yang lebih berat."
+     "a": "Keduanya mengukur hubungan kadar air dan berat volume kering. Standard Proctor (ASTM D698) memakai energi pemadatan lebih rendah; Modified Proctor (ASTM D1557) memakai energi lebih tinggi untuk kondisi beban yang lebih berat. Sebagai langkah praktis, cocokkan daftar metode uji proyek dengan kelengkapan set sebelum meminta penawaran, lalu tanyakan jadwal kalibrasi instrumen ukurnya.",
+     "tags": [
+      "umum"
+     ]
     },
     {
      "q": "Apakah alat uji tanah harus dikalibrasi?",
-     "a": "Ya. Proving ring, dial indicator, timbangan, dan oven perlu dikalibrasi berkala agar hasil pengujian sah dan bisa dipertanggungjawabkan saat audit mutu atau verifikasi standar."
+     "a": "Ya. Proving ring, dial indicator, timbangan, dan oven perlu dikalibrasi berkala agar hasil pengujian sah dan bisa dipertanggungjawabkan saat audit mutu atau verifikasi standar. Sebagai langkah praktis, cocokkan daftar metode uji proyek dengan kelengkapan set sebelum meminta penawaran, lalu tanyakan jadwal kalibrasi instrumen ukurnya.",
+     "tags": [
+      "umum"
+     ]
     },
     {
      "q": "Berapa lama pengujian Proctor di laboratorium?",
-     "a": "Tergantung jumlah titik dan kondisi sampel. Umumnya satu set kurva pemadatan bisa diselesaikan dalam hitungan jam sampai satu hari kerja, termasuk pengeringan dan penimbangan bertahap."
+     "a": "Tergantung jumlah titik dan kondisi sampel. Umumnya satu set kurva pemadatan bisa diselesaikan dalam hitungan jam sampai satu hari kerja, termasuk pengeringan dan penimbangan bertahap. Sebagai langkah praktis, cocokkan daftar metode uji proyek dengan kelengkapan set sebelum meminta penawaran, lalu tanyakan jadwal kalibrasi instrumen ukurnya.",
+     "tags": [
+      "umum"
+     ]
     },
     {
      "q": "Apakah CBR laboratorium bisa menggantikan CBR lapangan?",
-     "a": "Tidak sepenuhnya. CBR laboratorium mengukur daya dukung sampel yang dipadatkan di cetakan dengan kondisi terkontrol, sedangkan CBR lapangan mengukur kondisi aktual. Keduanya dipakai untuk keperluan berbeda."
+     "a": "Tidak sepenuhnya. CBR laboratorium mengukur daya dukung sampel yang dipadatkan di cetakan dengan kondisi terkontrol, sedangkan CBR lapangan mengukur kondisi aktual. Keduanya dipakai untuk keperluan berbeda. Sebagai langkah praktis, cocokkan daftar metode uji proyek dengan kelengkapan set sebelum meminta penawaran, lalu tanyakan jadwal kalibrasi instrumen ukurnya.",
+     "tags": [
+      "umum"
+     ]
     },
     {
      "q": "Bagaimana cara memastikan alat uji tanah sesuai standar proyek?",
-     "a": "Minta halaman spesifikasi yang mencantumkan nomor standar, cek kelengkapan aksesori terhadap metode uji, dan verifikasi sertifikat kalibrasi untuk instrumen ukur seperti proving ring dan dial indicator."
+     "a": "Minta halaman spesifikasi yang mencantumkan nomor standar, cek kelengkapan aksesori terhadap metode uji, dan verifikasi sertifikat kalibrasi untuk instrumen ukur seperti proving ring dan dial indicator. Sebagai langkah praktis, cocokkan daftar metode uji proyek dengan kelengkapan set sebelum meminta penawaran, lalu tanyakan jadwal kalibrasi instrumen ukurnya.",
+     "tags": [
+      "umum"
+     ]
     }
    ],
-   "closing": "Menentukan alat uji tanah bukan soal membeli sebanyak mungkin, tetapi memastikan setiap metode yang dipakai proyek punya set yang lengkap, terstandar, dan terkalibrasi.",
-   "standards": [
-    "ASTM D698 (Standard Proctor)",
-    "ASTM D1557 (Modified Proctor)",
-    "ASTM D1883 / AASHTO T193 (CBR laboratorium)",
-    "ASTM D1556 / AASHTO T191 (sand cone)",
-    "ASTM C136 (analisis saringan)",
-    "ASTM D4318 (batas Atterberg)",
-    "ASTM D854 (berat jenis)",
-    "ASTM D2216 (kadar air)",
-    "ASTM D2850 & D4767 (triaxial)",
-    "ASTM D2435 (konsolidasi)"
-   ],
-   "mistakes": [
-    "Membeli mesin utama tanpa mold, palu pemadat, dan extruder",
-    "Belum menyiapkan oven kadar air sebelum mengejar jadwal uji",
-    "Mengabaikan kalibrasi proving ring dan dial indicator",
-    "Memilih kapasitas alat tanpa mencocokkan dengan volume dan jenis sampel"
-   ]
+   "relatedPool": []
   }
  }
 }

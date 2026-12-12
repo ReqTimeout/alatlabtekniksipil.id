@@ -4,7 +4,7 @@ import { glob } from 'astro/loaders';
 
 /* Koleksi blog: file MDX di src/content/blog/ — dihasilkan pipeline seo/ (review-first). */
 const blog = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/blog' }),
+  loader: glob({ pattern: '**/*.mdx', base: './src/content/blog' }),
   schema: z.object({
     title: z.string(),
     description: z.string().max(170),

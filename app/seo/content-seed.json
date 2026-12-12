@@ -1,0 +1,7 @@
+{
+ "_meta": {
+  "version": 2,
+  "note": "Seed eksplisit kosong: artikel dirakit dari pool fakta (seo/facts/*.json)."
+ },
+ "seeds": {}
+}
