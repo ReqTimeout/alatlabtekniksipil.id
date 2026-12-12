@@ -108,6 +108,12 @@
     "bisnis"
    ],
    [
+    "jual proctor",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
     "jual alat uji cbr",
     "beli",
     98,
@@ -120,13 +126,31 @@
     "bisnis"
    ],
    [
+    "jual sand cone",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
     "jual alat uji triaxial",
     "beli",
     98,
     "bisnis"
    ],
    [
+    "jual triaxial",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
     "jual alat uji atterberg",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual atterberg",
     "beli",
     98,
     "bisnis"
@@ -144,7 +168,19 @@
     "bisnis"
    ],
    [
+    "jual konsolidasi",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
     "jual alat uji unconfined compression",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual unconfined compression",
     "beli",
     98,
     "bisnis"
@@ -156,7 +192,19 @@
     "bisnis"
    ],
    [
+    "jual direct shear",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
     "jual alat uji berat jenis tanah",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual berat jenis tanah",
     "beli",
     98,
     "bisnis"
@@ -168,7 +216,19 @@
     "bisnis"
    ],
    [
+    "jual kadar air tanah",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
     "jual alat uji hand bor",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual hand bor",
     "beli",
     98,
     "bisnis"
@@ -180,13 +240,31 @@
     "bisnis"
    ],
    [
+    "jual dutch cone",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
     "jual alat uji liquid limit",
     "beli",
     98,
     "bisnis"
    ],
    [
+    "jual liquid limit",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
     "jual alat uji berat jenis agregat",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual berat jenis agregat",
     "beli",
     98,
     "bisnis"
@@ -204,7 +282,19 @@
     "bisnis"
    ],
    [
+    "jual alat proctor",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
     "supplier alat uji cbr",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "jual alat cbr",
     "beli",
     97,
     "bisnis"
@@ -216,7 +306,19 @@
     "bisnis"
    ],
    [
+    "jual alat sand cone",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
     "supplier alat uji triaxial",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "jual alat triaxial",
     "beli",
     97,
     "bisnis"
@@ -228,7 +330,19 @@
     "bisnis"
    ],
    [
+    "jual alat atterberg",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
     "supplier alat uji sondir",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "jual alat sondir",
     "beli",
     97,
     "bisnis"
@@ -240,7 +354,19 @@
     "bisnis"
    ],
    [
+    "jual alat konsolidasi",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
     "supplier alat uji unconfined compression",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "jual alat unconfined compression",
     "beli",
     97,
     "bisnis"
@@ -252,7 +378,19 @@
     "bisnis"
    ],
    [
+    "jual alat direct shear",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
     "supplier alat uji berat jenis tanah",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "jual alat berat jenis tanah",
     "beli",
     97,
     "bisnis"
@@ -264,7 +402,19 @@
     "bisnis"
    ],
    [
+    "jual alat kadar air tanah",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
     "supplier alat uji hand bor",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "jual alat hand bor",
     "beli",
     97,
     "bisnis"
@@ -276,13 +426,31 @@
     "bisnis"
    ],
    [
+    "jual alat dutch cone",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
     "supplier alat uji liquid limit",
     "beli",
     97,
     "bisnis"
    ],
    [
+    "jual alat liquid limit",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
     "supplier alat uji berat jenis agregat",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "jual alat berat jenis agregat",
     "beli",
     97,
     "bisnis"
@@ -297,6 +465,1446 @@
     "jual alat uji laboratorium tanah",
     "beli",
     94,
+    "bisnis"
+   ],
+   [
+    "harga alat uji proctor bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji proctor jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji proctor surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji proctor cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji proctor malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji cbr bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji cbr jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji cbr surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji cbr cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji cbr malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji sand cone bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji sand cone jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji sand cone surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji sand cone cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji sand cone malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji triaxial bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji triaxial jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji triaxial surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji triaxial cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji triaxial malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji atterberg bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji atterberg jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji atterberg surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji atterberg cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji atterberg malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji sondir bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji sondir jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji sondir surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji sondir cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji sondir malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji konsolidasi bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji konsolidasi jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji konsolidasi surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji konsolidasi cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji konsolidasi malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji unconfined compression bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji unconfined compression jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji unconfined compression surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji unconfined compression cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji unconfined compression malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji direct shear bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji direct shear jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji direct shear surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji direct shear cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji direct shear malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji berat jenis tanah bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji berat jenis tanah jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji berat jenis tanah surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji berat jenis tanah cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji berat jenis tanah malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji kadar air tanah bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji kadar air tanah jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji kadar air tanah surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji kadar air tanah cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji kadar air tanah malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji hand bor bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji hand bor jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji hand bor surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji hand bor cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji hand bor malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji dutch cone bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji dutch cone jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji dutch cone surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji dutch cone cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji dutch cone malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji liquid limit bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji liquid limit jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji liquid limit surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji liquid limit cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji liquid limit malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji berat jenis agregat bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji berat jenis agregat jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji berat jenis agregat surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji berat jenis agregat cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji berat jenis agregat malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji tanah bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji tanah jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji tanah surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji tanah cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji tanah malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "jual alat uji proctor bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji proctor bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji proctor jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji proctor jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji proctor surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji proctor surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji proctor cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji proctor cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji proctor malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji proctor malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji cbr bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji cbr bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji cbr jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji cbr jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji cbr surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji cbr surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji cbr cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji cbr cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji cbr malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji cbr malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji sand cone bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji sand cone bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji sand cone jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji sand cone jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji sand cone surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji sand cone surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji sand cone cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji sand cone cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji sand cone malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji sand cone malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji triaxial bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji triaxial bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji triaxial jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji triaxial jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji triaxial surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji triaxial surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji triaxial cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji triaxial cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji triaxial malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji triaxial malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji atterberg bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji atterberg bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji atterberg jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji atterberg jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji atterberg surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji atterberg surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji atterberg cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji atterberg cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji atterberg malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji atterberg malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji sondir bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji sondir bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji sondir jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji sondir jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji sondir surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji sondir surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji sondir cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji sondir cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji sondir malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji sondir malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji konsolidasi bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji konsolidasi bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji konsolidasi jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji konsolidasi jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji konsolidasi surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji konsolidasi surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji konsolidasi cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji konsolidasi cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji konsolidasi malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji konsolidasi malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji unconfined compression bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji unconfined compression bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji unconfined compression jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji unconfined compression jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji unconfined compression surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji unconfined compression surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji unconfined compression cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji unconfined compression cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji unconfined compression malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji unconfined compression malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji direct shear bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji direct shear bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji direct shear jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji direct shear jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji direct shear surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji direct shear surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji direct shear cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji direct shear cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji direct shear malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji direct shear malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji berat jenis tanah bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji berat jenis tanah bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji berat jenis tanah jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji berat jenis tanah jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji berat jenis tanah surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji berat jenis tanah surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji berat jenis tanah cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji berat jenis tanah cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji berat jenis tanah malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji berat jenis tanah malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji kadar air tanah bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji kadar air tanah bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji kadar air tanah jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji kadar air tanah jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji kadar air tanah surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji kadar air tanah surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji kadar air tanah cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji kadar air tanah cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji kadar air tanah malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji kadar air tanah malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji hand bor bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji hand bor bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji hand bor jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji hand bor jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji hand bor surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji hand bor surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji hand bor cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji hand bor cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji hand bor malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji hand bor malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji dutch cone bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji dutch cone bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji dutch cone jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji dutch cone jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji dutch cone surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji dutch cone surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji dutch cone cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji dutch cone cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji dutch cone malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji dutch cone malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji liquid limit bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji liquid limit bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji liquid limit jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji liquid limit jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji liquid limit surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji liquid limit surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji liquid limit cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji liquid limit cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji liquid limit malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji liquid limit malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji berat jenis agregat bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji berat jenis agregat bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji berat jenis agregat jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji berat jenis agregat jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji berat jenis agregat surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji berat jenis agregat surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji berat jenis agregat cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji berat jenis agregat cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji berat jenis agregat malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji berat jenis agregat malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji tanah bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji tanah bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji tanah jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji tanah jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji tanah surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji tanah surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji tanah cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji tanah cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji tanah malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji tanah malang",
+    "beli",
+    91,
     "bisnis"
    ],
    [
@@ -796,6 +2404,612 @@
     "info",
     80,
     "definisi"
+   ],
+   [
+    "sand cone test adalah",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "sand cone adalah",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "sand cone test untuk apa",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "sand cone test",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "sand cone test set",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "sand cone lpa",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "sand cone untuk apa",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "sand cone set",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "sand cone agregat",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "uji triaxial",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "uji triaxial tanah",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "uji triaxial uu",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "uji triaxial uu adalah",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "uji triaxial cu",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "uji triaxial adalah",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "uji triaxial untuk apa",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "uji triaxial uu cu cd",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "uji triaxial test",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "uji proctor standar",
+    "info",
+    78,
+    "definisi"
+   ],
+   [
+    "uji proctor standar adalah",
+    "info",
+    78,
+    "definisi"
+   ],
+   [
+    "uji proctor standar dan modifikasi",
+    "info",
+    78,
+    "definisi"
+   ],
+   [
+    "alat uji proctor bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji proctor jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji proctor surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji proctor cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji proctor malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji cbr bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji cbr jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji cbr surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji cbr cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji cbr malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji sand cone bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji sand cone jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji sand cone surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji sand cone cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji sand cone malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji triaxial bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji triaxial jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji triaxial surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji triaxial cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji triaxial malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji atterberg bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji atterberg jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji atterberg surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji atterberg cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji atterberg malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji sondir bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji sondir jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji sondir surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji sondir cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji sondir malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji konsolidasi bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji konsolidasi jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji konsolidasi surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji konsolidasi cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji konsolidasi malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji unconfined compression bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji unconfined compression jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji unconfined compression surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji unconfined compression cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji unconfined compression malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji direct shear bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji direct shear jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji direct shear surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji direct shear cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji direct shear malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji berat jenis tanah bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji berat jenis tanah jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji berat jenis tanah surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji berat jenis tanah cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji berat jenis tanah malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji kadar air tanah bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji kadar air tanah jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji kadar air tanah surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji kadar air tanah cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji kadar air tanah malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji hand bor bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji hand bor jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji hand bor surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji hand bor cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji hand bor malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji dutch cone bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji dutch cone jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji dutch cone surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji dutch cone cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji dutch cone malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji liquid limit bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji liquid limit jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji liquid limit surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji liquid limit cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji liquid limit malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji berat jenis agregat bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji berat jenis agregat jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji berat jenis agregat surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji berat jenis agregat cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji berat jenis agregat malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji tanah bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji tanah jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji tanah surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji tanah cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji tanah malang",
+    "info",
+    76,
+    "definisi"
    ]
   ],
   "aspal": [
@@ -854,7 +3068,19 @@
     "bisnis"
    ],
    [
+    "jual marshall",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
     "jual alat uji ekstraktor aspal",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual ekstraktor aspal",
     "beli",
     98,
     "bisnis"
@@ -866,7 +3092,19 @@
     "bisnis"
    ],
    [
+    "jual penetrasi aspal",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
     "jual alat uji titik lembek aspal",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual titik lembek aspal",
     "beli",
     98,
     "bisnis"
@@ -878,13 +3116,31 @@
     "bisnis"
    ],
    [
+    "jual viskositas aspal",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
     "jual alat uji saybolt",
     "beli",
     98,
     "bisnis"
    ],
    [
+    "jual saybolt",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
     "jual alat uji flash point aspal",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual flash point aspal",
     "beli",
     98,
     "bisnis"
@@ -902,7 +3158,19 @@
     "bisnis"
    ],
    [
+    "jual alat marshall",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
     "supplier alat uji ekstraktor aspal",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "jual alat ekstraktor aspal",
     "beli",
     97,
     "bisnis"
@@ -914,7 +3182,19 @@
     "bisnis"
    ],
    [
+    "jual alat penetrasi aspal",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
     "supplier alat uji titik lembek aspal",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "jual alat titik lembek aspal",
     "beli",
     97,
     "bisnis"
@@ -926,7 +3206,19 @@
     "bisnis"
    ],
    [
+    "jual alat viskositas aspal",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
     "supplier alat uji saybolt",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "jual alat saybolt",
     "beli",
     97,
     "bisnis"
@@ -938,9 +3230,735 @@
     "bisnis"
    ],
    [
+    "jual alat flash point aspal",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
     "supplier alat uji aspal",
     "beli",
     97,
+    "bisnis"
+   ],
+   [
+    "harga alat uji marshall bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji marshall jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji marshall surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji marshall cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji marshall malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji ekstraktor aspal bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji ekstraktor aspal jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji ekstraktor aspal surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji ekstraktor aspal cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji ekstraktor aspal malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji penetrasi aspal bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji penetrasi aspal jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji penetrasi aspal surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji penetrasi aspal cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji penetrasi aspal malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji titik lembek aspal bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji titik lembek aspal jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji titik lembek aspal surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji titik lembek aspal cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji titik lembek aspal malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji viskositas aspal bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji viskositas aspal jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji viskositas aspal surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji viskositas aspal cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji viskositas aspal malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji saybolt bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji saybolt jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji saybolt surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji saybolt cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji saybolt malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji flash point aspal bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji flash point aspal jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji flash point aspal surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji flash point aspal cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji flash point aspal malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji aspal bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji aspal jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji aspal surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji aspal cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji aspal malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "jual alat uji marshall bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji marshall bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji marshall jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji marshall jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji marshall surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji marshall surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji marshall cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji marshall cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji marshall malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji marshall malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji ekstraktor aspal bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji ekstraktor aspal bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji ekstraktor aspal jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji ekstraktor aspal jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji ekstraktor aspal surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji ekstraktor aspal surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji ekstraktor aspal cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji ekstraktor aspal cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji ekstraktor aspal malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji ekstraktor aspal malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji penetrasi aspal bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji penetrasi aspal bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji penetrasi aspal jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji penetrasi aspal jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji penetrasi aspal surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji penetrasi aspal surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji penetrasi aspal cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji penetrasi aspal cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji penetrasi aspal malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji penetrasi aspal malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji titik lembek aspal bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji titik lembek aspal bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji titik lembek aspal jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji titik lembek aspal jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji titik lembek aspal surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji titik lembek aspal surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji titik lembek aspal cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji titik lembek aspal cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji titik lembek aspal malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji titik lembek aspal malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji viskositas aspal bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji viskositas aspal bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji viskositas aspal jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji viskositas aspal jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji viskositas aspal surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji viskositas aspal surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji viskositas aspal cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji viskositas aspal cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji viskositas aspal malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji viskositas aspal malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji saybolt bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji saybolt bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji saybolt jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji saybolt jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji saybolt surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji saybolt surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji saybolt cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji saybolt cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji saybolt malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji saybolt malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji flash point aspal bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji flash point aspal bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji flash point aspal jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji flash point aspal jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji flash point aspal surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji flash point aspal surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji flash point aspal cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji flash point aspal cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji flash point aspal malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji flash point aspal malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji aspal bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji aspal bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji aspal jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji aspal jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji aspal surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji aspal surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji aspal cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji aspal cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji aspal malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji aspal malang",
+    "beli",
+    91,
     "bisnis"
    ],
    [
@@ -1230,6 +4248,246 @@
     "info",
     80,
     "definisi"
+   ],
+   [
+    "alat uji marshall bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji marshall jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji marshall surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji marshall cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji marshall malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji ekstraktor aspal bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji ekstraktor aspal jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji ekstraktor aspal surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji ekstraktor aspal cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji ekstraktor aspal malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji penetrasi aspal bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji penetrasi aspal jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji penetrasi aspal surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji penetrasi aspal cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji penetrasi aspal malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji titik lembek aspal bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji titik lembek aspal jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji titik lembek aspal surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji titik lembek aspal cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji titik lembek aspal malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji viskositas aspal bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji viskositas aspal jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji viskositas aspal surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji viskositas aspal cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji viskositas aspal malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji saybolt bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji saybolt jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji saybolt surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji saybolt cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji saybolt malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji flash point aspal bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji flash point aspal jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji flash point aspal surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji flash point aspal cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji flash point aspal malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji aspal bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji aspal jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji aspal surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji aspal cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji aspal malang",
+    "info",
+    76,
+    "definisi"
    ]
   ],
   "beton": [
@@ -1276,7 +4534,19 @@
     "bisnis"
    ],
    [
+    "jual compression machine",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
     "jual alat uji slump test",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual slump test",
     "beli",
     98,
     "bisnis"
@@ -1288,13 +4558,31 @@
     "bisnis"
    ],
    [
+    "jual curing beton",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
     "jual alat uji kadar udara beton",
     "beli",
     98,
     "bisnis"
    ],
    [
+    "jual kadar udara beton",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
     "jual alat uji uji lentur beton",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual uji lentur beton",
     "beli",
     98,
     "bisnis"
@@ -1312,7 +4600,19 @@
     "bisnis"
    ],
    [
+    "jual alat compression machine",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
     "supplier alat uji slump test",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "jual alat slump test",
     "beli",
     97,
     "bisnis"
@@ -1324,13 +4624,31 @@
     "bisnis"
    ],
    [
+    "jual alat curing beton",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
     "supplier alat uji kadar udara beton",
     "beli",
     97,
     "bisnis"
    ],
    [
+    "jual alat kadar udara beton",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
     "supplier alat uji uji lentur beton",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "jual alat uji lentur beton",
     "beli",
     97,
     "bisnis"
@@ -1363,6 +4681,546 @@
     "jual alat uji kuat tekan beton",
     "beli",
     94,
+    "bisnis"
+   ],
+   [
+    "harga alat uji compression machine bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji compression machine jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji compression machine surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji compression machine cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji compression machine malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji slump test bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji slump test jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji slump test surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji slump test cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji slump test malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji curing beton bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji curing beton jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji curing beton surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji curing beton cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji curing beton malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji kadar udara beton bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji kadar udara beton jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji kadar udara beton surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji kadar udara beton cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji kadar udara beton malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji uji lentur beton bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji uji lentur beton jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji uji lentur beton surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji uji lentur beton cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji uji lentur beton malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji beton bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji beton jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji beton surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji beton cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji beton malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "jual alat uji compression machine bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji compression machine bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji compression machine jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji compression machine jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji compression machine surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji compression machine surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji compression machine cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji compression machine cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji compression machine malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji compression machine malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji slump test bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji slump test bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji slump test jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji slump test jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji slump test surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji slump test surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji slump test cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji slump test cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji slump test malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji slump test malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji curing beton bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji curing beton bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji curing beton jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji curing beton jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji curing beton surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji curing beton surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji curing beton cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji curing beton cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji curing beton malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji curing beton malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji kadar udara beton bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji kadar udara beton bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji kadar udara beton jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji kadar udara beton jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji kadar udara beton surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji kadar udara beton surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji kadar udara beton cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji kadar udara beton cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji kadar udara beton malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji kadar udara beton malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji uji lentur beton bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji uji lentur beton bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji uji lentur beton jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji uji lentur beton jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji uji lentur beton surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji uji lentur beton surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji uji lentur beton cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji uji lentur beton cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji uji lentur beton malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji uji lentur beton malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji beton bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji beton bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji beton jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji beton jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji beton surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji beton surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji beton cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji beton cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji beton malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji beton malang",
+    "beli",
+    91,
     "bisnis"
    ],
    [
@@ -1550,6 +5408,240 @@
     "info",
     80,
     "definisi"
+   ],
+   [
+    "slump test beton",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "slump test fisioterapi",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "slump test untuk apa",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "slump test k300",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "slump test k250",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "slump test beton adalah",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "slump test set",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "slump test beton k250",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "slump test fc 30",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji compression machine bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji compression machine jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji compression machine surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji compression machine cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji compression machine malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji slump test bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji slump test jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji slump test surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji slump test cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji slump test malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji curing beton bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji curing beton jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji curing beton surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji curing beton cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji curing beton malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji kadar udara beton bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji kadar udara beton jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji kadar udara beton surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji kadar udara beton cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji kadar udara beton malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji uji lentur beton bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji uji lentur beton jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji uji lentur beton surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji uji lentur beton cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji uji lentur beton malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji beton bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji beton jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji beton surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji beton cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji beton malang",
+    "info",
+    76,
+    "definisi"
    ]
   ],
   "semen": [
@@ -1596,13 +5688,31 @@
     "bisnis"
    ],
    [
+    "jual mortar mixer",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
     "jual alat uji waktu ikat semen",
     "beli",
     98,
     "bisnis"
    ],
    [
+    "jual waktu ikat semen",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
     "jual alat uji konsistensi semen",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual konsistensi semen",
     "beli",
     98,
     "bisnis"
@@ -1620,7 +5730,19 @@
     "bisnis"
    ],
    [
+    "jual alat vicat",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
     "supplier alat uji mortar mixer",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "jual alat mortar mixer",
     "beli",
     97,
     "bisnis"
@@ -1632,7 +5754,19 @@
     "bisnis"
    ],
    [
+    "jual alat waktu ikat semen",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
     "supplier alat uji konsistensi semen",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "jual alat konsistensi semen",
     "beli",
     97,
     "bisnis"
@@ -1641,6 +5775,456 @@
     "supplier alat uji semen",
     "beli",
     97,
+    "bisnis"
+   ],
+   [
+    "harga alat uji vicat bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji vicat jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji vicat surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji vicat cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji vicat malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji mortar mixer bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji mortar mixer jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji mortar mixer surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji mortar mixer cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji mortar mixer malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji waktu ikat semen bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji waktu ikat semen jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji waktu ikat semen surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji waktu ikat semen cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji waktu ikat semen malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji konsistensi semen bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji konsistensi semen jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji konsistensi semen surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji konsistensi semen cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji konsistensi semen malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji semen bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji semen jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji semen surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji semen cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji semen malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "jual alat uji vicat bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji vicat bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji vicat jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji vicat jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji vicat surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji vicat surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji vicat cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji vicat cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji vicat malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji vicat malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji mortar mixer bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji mortar mixer bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji mortar mixer jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji mortar mixer jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji mortar mixer surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji mortar mixer surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji mortar mixer cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji mortar mixer cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji mortar mixer malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji mortar mixer malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji waktu ikat semen bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji waktu ikat semen bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji waktu ikat semen jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji waktu ikat semen jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji waktu ikat semen surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji waktu ikat semen surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji waktu ikat semen cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji waktu ikat semen cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji waktu ikat semen malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji waktu ikat semen malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji konsistensi semen bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji konsistensi semen bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji konsistensi semen jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji konsistensi semen jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji konsistensi semen surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji konsistensi semen surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji konsistensi semen cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji konsistensi semen cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji konsistensi semen malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji konsistensi semen malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji semen bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji semen bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji semen jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji semen jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji semen surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji semen surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji semen cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji semen cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji semen malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji semen malang",
+    "beli",
+    91,
     "bisnis"
    ],
    [
@@ -1756,6 +6340,162 @@
     "info",
     80,
     "definisi"
+   ],
+   [
+    "uji vicat adalah",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji vicat bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji vicat jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji vicat surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji vicat cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji vicat malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji mortar mixer bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji mortar mixer jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji mortar mixer surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji mortar mixer cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji mortar mixer malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji waktu ikat semen bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji waktu ikat semen jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji waktu ikat semen surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji waktu ikat semen cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji waktu ikat semen malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji konsistensi semen bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji konsistensi semen jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji konsistensi semen surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji konsistensi semen cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji konsistensi semen malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji semen bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji semen jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji semen surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji semen cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji semen malang",
+    "info",
+    76,
+    "definisi"
    ]
   ],
   "agregat": [
@@ -1796,7 +6536,19 @@
     "bisnis"
    ],
    [
+    "jual sieve shaker",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
     "jual alat uji ayakan agregat",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual ayakan agregat",
     "beli",
     98,
     "bisnis"
@@ -1808,7 +6560,19 @@
     "bisnis"
    ],
    [
+    "jual los angeles",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
     "jual alat uji bulk density agregat",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual bulk density agregat",
     "beli",
     98,
     "bisnis"
@@ -1826,7 +6590,19 @@
     "bisnis"
    ],
    [
+    "jual alat sieve shaker",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
     "supplier alat uji ayakan agregat",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "jual alat ayakan agregat",
     "beli",
     97,
     "bisnis"
@@ -1838,7 +6614,19 @@
     "bisnis"
    ],
    [
+    "jual alat los angeles",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
     "supplier alat uji bulk density agregat",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "jual alat bulk density agregat",
     "beli",
     97,
     "bisnis"
@@ -1854,6 +6642,456 @@
     "harga",
     95,
     "harga"
+   ],
+   [
+    "harga alat uji sieve shaker bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji sieve shaker jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji sieve shaker surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji sieve shaker cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji sieve shaker malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji ayakan agregat bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji ayakan agregat jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji ayakan agregat surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji ayakan agregat cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji ayakan agregat malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji los angeles bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji los angeles jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji los angeles surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji los angeles cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji los angeles malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji bulk density agregat bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji bulk density agregat jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji bulk density agregat surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji bulk density agregat cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji bulk density agregat malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji agregat bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji agregat jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji agregat surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji agregat cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji agregat malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "jual alat uji sieve shaker bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji sieve shaker bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji sieve shaker jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji sieve shaker jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji sieve shaker surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji sieve shaker surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji sieve shaker cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji sieve shaker cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji sieve shaker malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji sieve shaker malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji ayakan agregat bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji ayakan agregat bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji ayakan agregat jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji ayakan agregat jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji ayakan agregat surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji ayakan agregat surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji ayakan agregat cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji ayakan agregat cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji ayakan agregat malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji ayakan agregat malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji los angeles bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji los angeles bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji los angeles jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji los angeles jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji los angeles surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji los angeles surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji los angeles cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji los angeles cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji los angeles malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji los angeles malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji bulk density agregat bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji bulk density agregat bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji bulk density agregat jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji bulk density agregat jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji bulk density agregat surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji bulk density agregat surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji bulk density agregat cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji bulk density agregat cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji bulk density agregat malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji bulk density agregat malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji agregat bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji agregat bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji agregat jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji agregat jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji agregat surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji agregat surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji agregat cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji agregat cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji agregat malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji agregat malang",
+    "beli",
+    91,
+    "bisnis"
    ],
    [
     "cara uji sieve shaker",
@@ -1980,6 +7218,210 @@
     "info",
     80,
     "definisi"
+   ],
+   [
+    "sieve shaker",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "sieve shaker adalah",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "sieve shaker jurnal",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "sieve shaker fungsi",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "sieve shaker machine",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "sieve shaker retsch",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "sieve shaker manual",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "sieve shaker retsch as 200",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "sieve shaker biobase",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji sieve shaker bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji sieve shaker jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji sieve shaker surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji sieve shaker cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji sieve shaker malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji ayakan agregat bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji ayakan agregat jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji ayakan agregat surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji ayakan agregat cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji ayakan agregat malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji los angeles bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji los angeles jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji los angeles surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji los angeles cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji los angeles malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji bulk density agregat bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji bulk density agregat jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji bulk density agregat surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji bulk density agregat cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji bulk density agregat malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji agregat bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji agregat jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji agregat surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji agregat cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji agregat malang",
+    "info",
+    76,
+    "definisi"
    ]
   ],
   "pertambangan": [
@@ -2026,7 +7468,19 @@
     "bisnis"
    ],
    [
+    "jual jaw crusher",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
     "jual alat uji ball mill",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual ball mill",
     "beli",
     98,
     "bisnis"
@@ -2038,13 +7492,31 @@
     "bisnis"
    ],
    [
+    "jual pulverizer",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
     "jual alat uji sample divider",
     "beli",
     98,
     "bisnis"
    ],
    [
+    "jual sample divider",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
     "jual alat uji rotary sample divider",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual rotary sample divider",
     "beli",
     98,
     "bisnis"
@@ -2062,7 +7534,19 @@
     "bisnis"
    ],
    [
+    "jual alat jaw crusher",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
     "supplier alat uji ball mill",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "jual alat ball mill",
     "beli",
     97,
     "bisnis"
@@ -2074,7 +7558,19 @@
     "bisnis"
    ],
    [
+    "jual alat pulverizer",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
     "supplier alat uji sample divider",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "jual alat sample divider",
     "beli",
     97,
     "bisnis"
@@ -2086,9 +7582,555 @@
     "bisnis"
    ],
    [
+    "jual alat rotary sample divider",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
     "supplier alat uji pertambangan",
     "beli",
     97,
+    "bisnis"
+   ],
+   [
+    "harga alat uji jaw crusher bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji jaw crusher jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji jaw crusher surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji jaw crusher cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji jaw crusher malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji ball mill bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji ball mill jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji ball mill surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji ball mill cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji ball mill malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji pulverizer bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji pulverizer jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji pulverizer surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji pulverizer cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji pulverizer malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji sample divider bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji sample divider jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji sample divider surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji sample divider cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji sample divider malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji rotary sample divider bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji rotary sample divider jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji rotary sample divider surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji rotary sample divider cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji rotary sample divider malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji pertambangan bandung",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji pertambangan jakarta",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji pertambangan surabaya",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji pertambangan cianjur",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "harga alat uji pertambangan malang",
+    "harga",
+    93,
+    "harga"
+   ],
+   [
+    "jual alat uji jaw crusher bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji jaw crusher bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji jaw crusher jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji jaw crusher jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji jaw crusher surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji jaw crusher surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji jaw crusher cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji jaw crusher cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji jaw crusher malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji jaw crusher malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji ball mill bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji ball mill bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji ball mill jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji ball mill jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji ball mill surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji ball mill surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji ball mill cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji ball mill cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji ball mill malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji ball mill malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji pulverizer bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji pulverizer bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji pulverizer jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji pulverizer jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji pulverizer surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji pulverizer surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji pulverizer cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji pulverizer cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji pulverizer malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji pulverizer malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji sample divider bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji sample divider bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji sample divider jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji sample divider jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji sample divider surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji sample divider surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji sample divider cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji sample divider cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji sample divider malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji sample divider malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji rotary sample divider bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji rotary sample divider bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji rotary sample divider jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji rotary sample divider jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji rotary sample divider surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji rotary sample divider surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji rotary sample divider cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji rotary sample divider cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji rotary sample divider malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji rotary sample divider malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji pertambangan bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji pertambangan bandung",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji pertambangan jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji pertambangan jakarta",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji pertambangan surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji pertambangan surabaya",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji pertambangan cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji pertambangan cianjur",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "jual alat uji pertambangan malang",
+    "beli",
+    91,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji pertambangan malang",
+    "beli",
+    91,
     "bisnis"
    ],
    [
@@ -2227,6 +8269,198 @@
     "standar uji rotary sample divider",
     "info",
     80,
+    "definisi"
+   ],
+   [
+    "jaw crusher laboratorium",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "ball mill laboratorium",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji jaw crusher bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji jaw crusher jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji jaw crusher surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji jaw crusher cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji jaw crusher malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji ball mill bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji ball mill jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji ball mill surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji ball mill cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji ball mill malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji pulverizer bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji pulverizer jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji pulverizer surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji pulverizer cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji pulverizer malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji sample divider bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji sample divider jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji sample divider surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji sample divider cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji sample divider malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji rotary sample divider bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji rotary sample divider jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji rotary sample divider surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji rotary sample divider cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji rotary sample divider malang",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji pertambangan bandung",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji pertambangan jakarta",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji pertambangan surabaya",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji pertambangan cianjur",
+    "info",
+    76,
+    "definisi"
+   ],
+   [
+    "alat uji pertambangan malang",
+    "info",
+    76,
     "definisi"
    ]
   ],
@@ -2415,6 +8649,54 @@
     "timbangan analitik",
     "info",
     82,
+    "definisi"
+   ],
+   [
+    "kalibrasi alat laboratorium adalah",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "kalibrasi alat laboratorium pdf",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "kalibrasi alat laboratorium bertujuan untuk",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "kalibrasi alat laboratorium jurnal",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "kalibrasi alat laboratorium kesehatan",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "kalibrasi alat laboratorium kimia",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "sop kalibrasi alat laboratorium",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji teknik sipil",
+    "info",
+    80,
     "definisi"
    ]
   ]

@@ -21,7 +21,7 @@ const ROOT = new URL('../', import.meta.url).pathname;
 const read = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
 const ARGS = process.argv.slice(2);
 const NO_SUGGEST = ARGS.includes('--no-suggest');
-const MAX = Number((ARGS.find((a) => a.startsWith('--max=')) || '').split('=')[1]) || 400;
+const MAX = Number((ARGS.find((a) => a.startsWith('--max=')) || '').split('=')[1]) || 1500;
 
 const products = read('src/data/products.json');
 const copy = read('src/data/copy-id.json');
@@ -145,6 +145,15 @@ for (const [pillar, list] of Object.entries(EQUIP)) {
     add(`alat ${eq} laboratorium`, 'katalog', 1);
     add(`cara uji ${eq}`, 'katalog', 1);
     add(`standar uji ${eq}`, 'katalog');
+    add(`jual ${eq}`, 'katalog', 2);
+    add(`jual alat ${eq}`, 'katalog', 1);
+    /* varian semua kota */
+    for (const c of CITY) {
+      add(`alat uji ${eq} ${c}`, 'kota', -6);
+      add(`jual alat uji ${eq} ${c}`, 'kota', -5);
+      add(`harga alat uji ${eq} ${c}`, 'kota', -4);
+      add(`supplier alat uji ${eq} ${c}`, 'kota', -5);
+    }
   }
 }
 /* 2) kategori × intent */
@@ -155,6 +164,12 @@ for (const [pillar, phrase] of Object.entries(CAT_PHRASE)) {
   add(`supplier ${phrase}`, 'kategori', 1);
   add(`${phrase} laboratorium`, 'kategori');
   add(`paket ${phrase}`, 'kategori');
+  for (const c of CITY) {
+    add(`${phrase} ${c}`, 'kota', -6);
+    add(`jual ${phrase} ${c}`, 'kota', -5);
+    add(`supplier ${phrase} ${c}`, 'kota', -5);
+    add(`harga ${phrase} ${c}`, 'kota', -4);
+  }
 }
 add('alat laboratorium teknik sipil', 'kategori', 2);
 add('supplier alat uji teknik sipil', 'kategori', 3);
