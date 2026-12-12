@@ -1,355 +1,373 @@
 {
-  "_meta": {
-    "pilar": "anak"
-  },
-  "pool": {
-    "anak": {
-      "money": "/layanan/konsultasi-dokter-gigi-profesional",
-      "category": "Kesehatan Gigi Anak",
-      "tags": [
-        "gigi anak",
-        "dokter gigi anak",
-        "gigi susu",
-        "perawatan anak"
-      ],
-      "titleSuffix": "Panduan dari SB Dental",
-      "definition": "Perawatan gigi anak mencakup pencegahan, pemantauan pertumbuhan gigi, dan penanganan masalah pada gigi susu maupun gigi tetap. Gigi susu punya peran ganda: mengunyah dan berbicara, sekaligus menjaga ruang bagi gigi tetap yang akan tumbuh di belakangnya. Karena itu merawat gigi susu bukan sekadar menunda masalah, melainkan menjaga ruang supaya gigi tetap nanti tumbuh pada tempatnya.",
-      "sections": [
-        {
-          "id": "an1",
-          "h2": "Kapan anak mulai perlu dibawa ke dokter gigi",
-          "tags": [
-            "howto",
-            "definisi"
-          ],
-          "paras": [
-            "Pemeriksaan pertama sebaiknya dilakukan sejak gigi susu mulai tumbuh, atau setidaknya pada tahun pertama kehidupan. Tujuannya belum tentu tindakan; sering kali hanya pemantauan dan edukasi untuk orang tua mengenai cara membersihkan, kebiasaan makan, serta kebiasaan yang berisiko seperti tertidur dengan botol berisi minuman manis.",
-            "Kunjungan awal yang tenang membantu anak membentuk asosiasi positif terhadap klinik. Anak yang datang pertama kali hanya saat sudah sakit biasanya lebih sulit bekerja sama pada kunjungan berikutnya. Dengan datang tanpa keluhan, dokter bisa menjelaskan perlahan sambil memeriksa tanpa tekanan waktu.",
-            "Dokter juga akan memeriksa apakah pertumbuhan gigi berjalan normal, apakah ada lubang mulai terbentuk, dan bagaimana kebiasaan seperti jempol atau pengguna dot memengaruhi susunan. Deteksi sedini ini memberi banyak pilihan penanganan sebelum masalahnya berat.",
-            "Frekuensi berikutnya disesuaikan dengan risiko masing-masing anak. Anak yang rawan berlubang atau punya sela gigi rapat memerlukan kontrol lebih sering dibanding anak yang kebersihannya sudah baik. Dokter akan menjelaskan jadwalnya setelah menilai kondisi mulutnya."
-          ]
-        },
-        {
-          "id": "an2",
-          "h2": "Cara membersihkan gigi anak sesuai usia",
-          "tags": [
-            "howto"
-          ],
-          "paras": [
-            "Sebelum gigi tumbuh, gusi bisa dibersihkan dengan kain lembut atau sikat khusus bayi. Begitu gigi pertama muncul, mulailah memakai sikat berbulu sangat lembut dengan jumlah pasta gigi yang kecil. Pada usia ini anak belum mampu menyikat sendiri dengan cermat, sehingga orang tua perlu menyelesaikannya setelah anak mencoba.",
-            "Sampai usia tertentu pasta gigi berfluoride dipakai dalam jumlah sedikit dan dianjurkan tidak tertelan. Setelah anak mampu berkumur dan meludah dengan baik, jumlahnya bisa disesuaikan. Yang sering terlewat adalah permukaan bagian dalam gigi depan dan geraham yang baru tumbuh karena anak cenderung hanya menyikat bagian yang terlihat.",
-            "Anak yang sudah cukup besar bisa diperkenalkan pada benang gigi untuk sela yang rapat. Kalau sela masih terlalu rapat untuk dijangkau, pembersihan dengan sikat sela bisa menjadi alternatif. Sela yang rapat justru paling berisiko berlubang karena menyikat biasa tidak menjangkaunya.",
-            "Kebiasaan dikerjakan bersama lebih efektif daripada sekadar instruksi. Menyikat berurutan sambil menjelaskan bagian mana yang dibersihkan membantu anak memahami tujuannya. Frekuensi dua kali sehari, termasuk sebelum tidur, adalah bagian yang paling tidak boleh dilewatkan karena produksi air liur berkurang saat tidur."
-          ]
-        },
-        {
-          "id": "an3",
-          "h2": "Gigi susu dan perannya pada gigi tetap",
-          "tags": [
-            "definisi",
-            "bandingan"
-          ],
-          "paras": [
-            "Gigi susu mulai tumbul pada usia awal dan digantikan secara bertahap. Setiap gigi susu memiliki gigi tetap yang sedang berkembang di bawahnya. Gigi susu berperan menjaga ruang tersebut supaya gigi tetap keluar pada posisi yang benar saat waktunya tumbuh.",
-            "Kalau gigi susu hilang terlalu cepat akibat kerusakan berat, ruangnya bisa menyempit. Gigi tetap yang tumbuh kemudian tidak punya cukup tempat sehingga menyebabkan kepadatan atau gigi tumbuh di luar jalur. Untuk itu menambal gigi susu yang rusak bertujuan menahan ruang, bukan sekadar menyelamatkan gigi susunya.",
-            "Urutan tanggal juga perlu dipantau. Umumnya gigi seri bawah tumbuh lebih dulu pada usia tertentu, diikuti gigi geraham susu. Ketidakkeluaran pada satu area tertentu atau tanggalnya jauh berbeda dari sisi lain bisa menandakan ada hal yang perlu diperiksa lebih lanjut.",
-            "Yang sering membingungkan orang tua adalah gigi tetap yang terlihat lebih kuning dibanding gigi susu di sebelahnya. Perbedaan itu normal karena enamel gigi tetap memang lebih transparan sehingga dentin di bawahnya lebih terlihat, bukan tanda giginya lebih kotor."
-          ]
-        },
-        {
-          "id": "an4",
-          "h2": "Lubang pada gigi susu: apa yang sering disalahpahami",
-          "tags": [
-            "mitos",
-            "gejala"
-          ],
-          "paras": [
-            "Anggapan bahwa gigi susu tidak perlu ditambal karena nanti juga tanggal adalah salah satu kesalahpahaman paling umum. Gigi susu yang berlubang bisa menimbulkan nyeri sehingga anak sulit makan, menyebar ke gigi tetap di sekitarnya, dan mengganggu ruang yang harusnya dijaga sampai gigi pengganti tumbuh.",
-            "Lubang pada anak berkembang relatif cepat karena lapisan gigi lebih tipis. Dari lubang kecil, kondisi bisa sampai ke saraf dalam waktu yang lebih singkat dibanding pada dewasa. Karena itu menunda perawatan berisiko mengubah penanganannya menjadi lebih panjang.",
-            "Cara mengetahuinya bukan hanya dari nyeri. Tanda awalnya bisa berupa bau mulut yang menetap, anak lebih sering mengunyah di satu sisi, atau bercak gelap pada lekukan gigi geraham. Beberapa anak tidak mengeluh sampai infeksinya lanjut.",
-            "Yang membuatnya lebih sulit, gigi geraham susu belakang biasanya terakhir tanggal sehingga masih dipakai bertahun-tahun. Merawatnya sampai waktu tanggalnya wajar adalah bagian dari menjaga ruang bagi gigi tetap yang tumbuh di belakangnya."
-          ]
-        },
-        {
-          "id": "an5",
-          "h2": "Mengatasi rasa takut saat anak harus ke dokter gigi",
-          "tags": [
-            "howto",
-            "untuk-siapa"
-          ],
-          "paras": [
-            "Persiapan di rumah berpengaruh besar. Menjelaskan apa yang akan terjadi dengan bahasa sederhana dan tanpa kata-kata yang menakutkan membantu anak memproses pengalamannya. Menghindari cerita buruk tentang dokter gigi dari orang dewasa juga penting karena anak mudah menangkap kekhawatiran tersebut.",
-            "Datang saat tidak ada keluhan memudahkan proses adaptasi. Kunjungan pertama bisa saja hanya berkenalan dan melihat ruangan tanpa tindakan. Anak yang membangun hubungan positif lebih dulu biasanya bekerja sama lebih baik ketika kelak memerlukan perawatan yang sesungguhnya.",
-            "Selama di klinik, bahasa dan tempo menentukan. Dokter yang menjelaskan langkah demi langkah dengan kalimat pendek dan memberi jeda memberi anak kendali atas situasinya. Memakai kata netral untuk setiap alat mengurangi kekhawatiran dibanding memberi nama yang menakutkan.",
-            "Kalau anak sudah pernah punya pengalaman tidak menyenangkan, sampaikan hal itu kepada dokter. Informasi tersebut mempengaruhi cara pendekatan yang dipakai. Sering kali yang dibutuhkan hanyalah waktu lebih dan urutan yang berbeda, bukan mengulang pengalaman yang sama."
-          ]
-        },
-        {
-          "id": "x06",
-          "h2": "Pola makan dan risiko gigi rusak",
-          "tags": [
-            "definisi",
-            "howto",
-            "gejala"
-          ],
-          "paras": [
-            "Pola makan menjadi bagian penting dari kesehatan gigi anak. Frekuensi konsumsi gula dan asam dapat meningkatkan risiko karies, terutama jika makanan atau minuman tersebut bertahan lama di mulut. Mengatur jenis makanan, waktu konsumsi, dan pilihan camilan membantu menjaga permukaan gigi tetap bersih. Anak juga perlu dibiasakan minum air putih dan berkumur setelah makan. Minuman manis sebaiknya dibatasi, terutama menjelang tidur, agar tidak berada lama di permukaan gigi.",
-            "Orang tua dapat memisahkan waktu makan utama dan camilan agar anak tidak terus-menerus mengunyah makanan yang mengandung gula. Cemilan yang mudah lengket, seperti roti manis atau kue basah, sebaiknya diberikan bersama makanan lain dan giginya dibersihkan setelahnya. Buah utuh umumnya lebih sesuai daripada minuman kemasan, sedangkan susu atau air putih dapat menjadi pilihan utama pada waktu camilan.",
-            "Tanda awal kerusakan gigi tidak selalu disertai rasa sakit. Bercak putih atau cokelat pada gigi, sensitif terhadap dingin atau panas, serta sakit saat mengunyah dapat menjadi alasan untuk melakukan pemeriksaan langsung. Jika anak mengalami pembengkakan di pipi, nanah, atau demam, orang tua perlu segera mencari penanganan medis. Pemeriksaan membantu menentukan kerusakan yang masih dapat ditangani dengan kebiasaan yang tepat atau perlu diobati."
-          ]
-        },
-        {
-          "id": "x07",
-          "h2": "Penerapan fluoride untuk gigi anak",
-          "tags": [
-            "definisi",
-            "howto",
-            "mitos"
-          ],
-          "paras": [
-            "Fluoride adalah bahan mineral yang membantu permukaan gigi menjadi lebih tahan terhadap asam. Pada anak, penggunaannya dapat berupa pasta gigi berfluoride, lapisan fluoride yang diaplikasi klinisi, atau air fluoride sesuai kebutuhan lokal. Pilih pasta sesuai usia dan kemampuan menelan, lalu awasi jumlah pasta agar tidak ditelan secara berlebihan. Setelah menyikat, hindari memberi makanan atau minuman, terutama menjelang tidur.",
-            "Pada klinik, lapisan fluoride dapat diaplikasi pada permukaan gigi setelah sisa-sisa gigi dibersihkan. Anak biasanya diminta tidak makan atau minum selama periode yang ditentukan klinisi. Di rumah, sapuan pasta diberikan oleh orang tua, lalu gigi disikat dengan gerakan lembut dari tulang gusi menuju ujung gigi. Gunakan sikat berukuran kecil dan ujungnya berbentuk bulan sabit untuk menjangkau bagian dalam serta luar.",
-            "Pemantauan oleh dokter gigi dapat membantu menentukan apakah anak memerlukan fluoride tambahan, terutama bila risiko kerusakan gigi meningkat karena kebiasaan konsumsi makanan bergula sering. Fluoride bukan pengganti kebiasaan menyikat dan pemeriksaan klinis. Jangan gunakan pasta gigi orang dewasa untuk anak, dan hindari produk yang berbahaya bila tertelan. Kondisi medis khusus perlu dibicarakan lebih dahulu agar pilihan perawatan sesuai."
-          ]
-        },
-        {
-          "id": "x08",
-          "h2": "Kebiasaan jari dan dot pada anak",
-          "tags": [
-            "howto",
-            "gejala",
-            "mitos"
-          ],
-          "paras": [
-            "Mengisap jari atau menggunakan dot dapat memengaruhi posisi gigi dan rahang jika berlangsung terus-menerus pada masa pertumbuhan. Risiko lebih berkaitan dengan durasi, frekuensi, dan kebiasaan yang bertahan lama. Pemeriksaan mulut membantu membedakan kebiasaan yang masih wajar dari perubahan yang perlu ditangani, tanpa langsung menyalahkan anak. Karena kebiasaan ini dapat menjadi sumber rasa aman, pendekatannya perlu lembut dan terarah.",
-            "Tanda yang perlu dicermati meliputi gigi depan yang maju, celah saat gigi depan tertutup, kesulitan mengunyah, dan kemiringan gigitan. Keluhan dapat menjadi bahan konsultasi dengan dokter gigi sebab perubahan ringan masih perlu diamati. Jika gigitan sangat tidak simetris atau anak merasa tidak nyaman, pemeriksaan segera merupakan pilihan yang tepat. Gejala seperti ini sebaiknya diperiksa langsung oleh dokter gigi.",
-            "Penghentian kebiasaan dapat dilakukan bertahap dengan memuji upaya, memberi hadiah pada episode yang berhasil, dan mengalihkan perhatian ke kegiatan lain. Untuk dot, orang tua perlu memastikan ukuran sesuai, memeriksa apakah ada bagian yang robek, dan tidak memberikannya makanan manis. Jika kebiasaan sulit dihentikan atau disertai kelainan rahang, konsultasikan langkah yang tepat kepada dokter gigi atau dokter anak."
-          ]
-        },
-        {
-          "id": "x09",
-          "h2": "Urutan tumbuh gigi susu dan pergantiannya",
-          "tags": [
-            "definisi",
-            "gejala",
-            "frekuensi"
-          ],
-          "paras": [
-            "Gigi susu umumnya mulai muncul pada usia sekitar enam hingga dua belas bulan, diawali gigi seri bawah, lalu menyusul gigi seri atas, gigi geraham kecil, taring, dan geraham kedua. Seluruh gigi susu biasanya lengkap menjelang usia tiga tahun. Urutan ini menjadi acuan sederhana bagi orang tua untuk memantau apakah pertumbuhan gigi anak berjalan sesuai tahap usianya, meski variasi antar anak tetap wajar.",
-            "Masa pergantian umumnya dimulai sekitar usia enam tahun dan berlanjut hingga awal masa remaja. Anak mungkin mengeluh gusi terasa gatal, gigi goyang, atau sedikit nyeri saat mengunyah. Kondisi ini biasanya wajar, namun pemeriksaan diperlukan bila gigi tetap sudah tumbuh sementara gigi susu belum tanggal, gigi goyang disertai bengkak, atau anak mengeluh nyeri berkepanjangan yang mengganggu makan dan tidur. Dokter gigi akan menilai posisi gigi dan ruang yang tersedia.",
-            "Pemantauan pertumbuhan gigi sebaiknya dilakukan secara berkala, umumnya setiap enam bulan sekali atau sesuai arahan dokter gigi. Pada kunjungan tersebut, dokter mencatat jumlah gigi yang sudah tumbuh, posisi gigi, kebersihan mulut, serta kecukupan ruang untuk gigi tetap. Bila ditemukan tanda gigi berjejal atau rahang tidak simetris, evaluasi lanjutan dapat direncanakan lebih awal agar penanganan tidak menumpuk di kemudian hari."
-          ]
-        },
-        {
-          "id": "x10",
-          "h2": "Penanganan gigi anak yang cedera akibat benturan",
-          "tags": [
-            "gejala",
-            "howto",
-            "pasca"
-          ],
-          "paras": [
-            "Cedera gigi pada anak sering terjadi saat belajar berjalan, bermain, bersepeda, atau berolahraga. Bentuknya beragam, mulai dari gigi terdorong masuk ke gusi, gigi goyang atau bergeser posisi, mahkota patah sebagian, hingga gigi lepas seluruhnya. Luka pada bibir dan gusi sering menyertai. Karena tampilan luar bisa terlihat ringan, pemeriksaan tetap diperlukan untuk menilai kondisi akar dan jaringan penyangga gigi.",
-            "Langkah awal di rumah adalah menenangkan anak, membersihkan area mulut dengan air bersih atau kasa lembut, dan menempelkan kompres dingin dari luar untuk mengurangi bengkak. Bila gigi tetap lepas seluruhnya, pegang bagian mahkota, jangan menggosok akar, lalu simpan dalam susu cair atau larutan saline dan segera bawa ke dokter gigi. Gigi susu yang lepas tidak dipasang kembali karena berisiko mengganggu benih gigi tetap.",
-            "Setelah penanganan awal, gigi yang pernah cedera perlu dipantau dalam beberapa kunjungan lanjutan karena perubahan bisa muncul belakangan. Tanda yang perlu diperhatikan antara lain gigi berubah warna menjadi lebih gelap, keluhan ngilu saat makan, benjolan kecil pada gusi, atau bengkak yang berulang. Sementara itu, pilih makanan lunak, jaga kebersihan dengan sikat berbulu lembut, dan pertimbangkan pelindung gigi saat anak berolahraga."
-          ]
-        },
-        {
-          "id": "x11",
-          "h2": "Sealant gigi geraham anak sebagai lapisan pelindung",
-          "tags": [
-            "definisi",
-            "howto",
-            "frekuensi"
-          ],
-          "paras": [
-            "Sealant adalah lapisan tipis berbahan resin yang dialirkan ke lekukan permukaan kunyah gigi geraham, lalu dikeraskan dengan cahaya khusus. Lekukan pada geraham sering lebih sempit daripada bulu sikat, sehingga sisa makanan dan plak mudah tertinggal di dasarnya. Dengan menutup celah tersebut, permukaan gigi menjadi lebih rata dan lebih mudah dibersihkan anak saat menyikat gigi sehari-hari. Sealant bukan tambalan dan tidak menggantikan sikat gigi maupun pasta gigi berfluoride.",
-            "Prosedurnya umumnya tidak menimbulkan nyeri karena jaringan gigi tidak dibor. Dokter gigi membersihkan permukaan kunyah terlebih dahulu, mengeringkan area dengan kapas atau penyerap saliva, lalu menyiapkan permukaan agar sealant melekat. Bahan dioleskan tipis, diratakan ke dalam lekukan, dan dikeraskan memakai lampu curing. Setelah itu gigitan anak diperiksa supaya lapisan tidak terasa mengganjal. Satu gigi biasanya hanya memerlukan beberapa menit pengerjaan. Keberhasilan sangat bergantung pada area yang tetap kering selama pemasangan.",
-            "Lapisan sealant dapat aus atau terkelupas sebagian seiring pemakaian, sehingga kondisinya ikut diperiksa setiap kali anak kontrol. Bagian yang hilang bisa ditambah kembali tanpa mengulang seluruh prosedur. Waktu pemasangan biasanya dipilih ketika geraham tetap sudah tumbuh sempurna dan permukaan kunyahnya masih sehat. Dokter gigi menimbang kedalaman lekukan, kebersihan mulut, serta riwayat lubang anak sebelum menyarankan tindakan ini sebagai pelengkap perawatan pencegahan lain."
-          ]
-        },
-        {
-          "id": "x12",
-          "h2": "Pencabutan gigi susu dan alat penjaga ruang",
-          "tags": [
-            "definisi",
-            "bandingan",
-            "pasca"
-          ],
-          "paras": [
-            "Gigi susu yang hilang jauh sebelum waktunya, misalnya karena kerusakan luas atau benturan, dapat membuat gigi di sebelahnya bergeser ke arah ruang kosong. Pergeseran ini mempersempit tempat bagi gigi tetap yang belum tumbuh. Alat penjaga ruang atau space maintainer dipasang untuk mempertahankan lebar celah tersebut sampai gigi tetap siap muncul, sehingga arah tumbuhnya lebih terjaga. Tidak setiap pencabutan gigi susu memerlukan alat ini.",
-            "Pilihan alat bergantung pada jumlah gigi yang hilang, lokasi, dan usia anak. Bentuk sederhana berupa cincin logam dengan kawat penahan dipasang melekat pada gigi belakang, sementara versi lepasan mirip plat kecil yang bisa dilepas saat menyikat gigi. Alat lepasan menuntut kedisiplinan pemakaian, sedangkan yang melekat tidak bergantung pada ingatan anak. Dokter gigi menilai foto rontgen dan tahap tumbuh gigi tetap sebelum menentukan bentuk yang sesuai.",
-            "Setelah pencabutan, anak dianjurkan menggigit kasa sesuai instruksi dan memilih makanan lunak pada hari pertama. Bila alat penjaga ruang dipasang, area di sekitar kawat dan cincin perlu disikat teliti karena sisa makanan mudah menyangkut. Makanan lengket dan sangat keras sebaiknya dibatasi agar alat tidak longgar. Kontrol berkala diperlukan untuk memantau keutuhan alat, dan alat dilepas ketika gigi tetap penggantinya mulai tampak tumbuh."
-          ]
-        },
-        {
-          "id": "x13",
-          "h2": "Perawatan gigi anak dengan kebutuhan khusus",
-          "tags": [
-            "untuk-siapa",
-            "howto",
-            "frekuensi"
-          ],
-          "paras": [
-            "Anak dengan kebutuhan khusus mencakup kondisi seperti autisme, gangguan pemrosesan sensorik, hambatan intelektual, keterbatasan gerak, atau kelainan bawaan pada area mulut. Kelompok ini tetap memerlukan pemeriksaan gigi berkala, namun pendekatannya perlu disesuaikan dengan kemampuan komunikasi dan toleransi anak terhadap sentuhan. Dokter gigi biasanya menggali informasi dari orang tua mengenai rutinitas harian, cara anak merespons suara, cahaya, serta benda asing di dalam mulut.",
-            "Persiapan di rumah membantu kunjungan berjalan lebih tenang. Orang tua dapat membiasakan anak membuka mulut di depan cermin, memperdengarkan suara sikat gigi elektrik, atau memainkan alat bantu visual berisi urutan pemeriksaan. Jadwal kunjungan sebaiknya dipilih saat anak paling nyaman, misalnya setelah tidur cukup. Membawa benda kesayangan dan memberi tahu petugas tentang pemicu ketidaknyamanan membuat tim klinik dapat menyesuaikan tempo tindakan.",
-            "Tindakan dibuat bertahap, dimulai dari pemeriksaan singkat tanpa alat berputar, lalu meningkat sesuai kerja sama anak. Bila anak belum mampu menerima perawatan di kursi gigi sementara kondisinya mendesak, dokter dapat mendiskusikan pilihan penatalaksanaan lain termasuk tindakan dengan sedasi atau rujukan ke fasilitas yang memadai. Interval kontrol umumnya lebih rapat daripada anak lain, karena kebersihan mulut di rumah sering membutuhkan bantuan penuh."
-          ]
-        },
-        {
-          "id": "x14",
-          "h2": "Perawatan saraf dan mahkota pada gigi susu",
-          "tags": [
-            "gejala",
-            "bandingan",
-            "pasca"
-          ],
-          "paras": [
-            "Ketika lubang gigi susu sudah mencapai lapisan dentin dalam atau mendekati ruang saraf, tambalan biasa tidak selalu cukup. Tanda yang sering muncul berupa nyeri saat mengunyah, ngilu berkepanjangan terhadap minuman dingin, gigi tampak keunguan, atau benjolan kecil pada gusi di dekat akar. Dokter gigi menilai kedalaman kerusakan melalui pemeriksaan klinis dan foto rontgen untuk melihat kondisi jaringan penyangga serta benih gigi tetap.",
-            "Perawatan saraf gigi susu berbeda dari gigi tetap karena akar gigi susu akan terserap secara alami. Pada kasus terbatas, dokter hanya mengangkat jaringan saraf di bagian mahkota dan mempertahankan jaringan akar yang masih sehat. Bila infeksi sudah meluas, seluruh isi ruang saraf dibersihkan lalu diisi bahan yang dapat terserap. Pilihan tindakan ditentukan oleh tingkat infeksi, sisa struktur gigi, dan perkiraan waktu pergantian gigi.",
-            "Gigi susu yang kehilangan banyak struktur menjadi rapuh, sehingga dokter sering menyarankan mahkota siap pakai berbahan logam atau zirkonia untuk menutup seluruh permukaan. Setelah perawatan, anak dianjurkan menghindari makanan lengket dan keras pada sisi tersebut selama beberapa hari, sementara rasa tidak nyaman ringan biasanya mereda bertahap. Kontrol lanjutan penting untuk memastikan tidak ada infeksi berulang dan gigi tetap tumbuh pada jalurnya."
-          ]
-        },
-        {
-          "id": "x15",
-          "h2": "Karies botol susu pada bayi dan balita",
-          "tags": [
-            "definisi",
-            "gejala",
-            "howto",
-            "mitos"
-          ],
-          "paras": [
-            "Karies botol susu adalah kerusakan gigi yang muncul cepat pada gigi depan atas bayi dan balita, biasanya terkait kebiasaan minum susu atau cairan manis dari botol menjelang tidur. Saat anak tertidur, aliran ludah berkurang sehingga sisa cairan menempel lebih lama di permukaan gigi. Tanda awalnya berupa garis atau bercak putih kusam di dekat garis gusi, lalu berubah kecokelatan dan berlubang.",
-            "Pencegahan bertumpu pada pengaturan waktu minum, bukan menghentikan susu secara mendadak. Berikan botol hanya pada waktu makan atau sebelum tidur dengan jarak waktu, lalu bersihkan gigi dan gusi memakai kain lembut atau sikat gigi bayi berbulu halus. Hindari mengisi botol dengan teh manis, sirup, atau susu kental manis. Setelah usia satu tahun, perkenalkan gelas biasa agar anak tidak menggigit dot sepanjang malam.",
-            "Anggapan bahwa gigi susu akan tanggal sendiri sehingga tidak perlu dirawat sering membuat kerusakan meluas sampai anak mengeluh nyeri atau gusi bengkak. Padahal infeksi pada gigi depan dapat mengganggu makan, tidur, dan berat badan. Dokter gigi akan menilai tingkat kerusakan, lalu memilih antara perbaikan sederhana, perawatan saraf gigi susu, atau pencabutan bila gigi sudah tidak dapat dipertahankan, disertai pengaturan kebiasaan minum di rumah."
-          ]
-        },
-        {
-          "id": "x16",
-          "h2": "Evaluasi pertumbuhan rahang dan gigi berjejal sejak dini",
-          "tags": [
-            "definisi",
-            "gejala",
-            "untuk-siapa",
-            "bandingan"
-          ],
-          "paras": [
-            "Evaluasi pertumbuhan rahang adalah pemeriksaan untuk melihat apakah lengkung gigi anak cukup menampung gigi tetap yang akan tumbuh. Pada masa gigi bercampur, sekitar usia enam sampai dua belas tahun, gigi susu dan gigi tetap berada bersama di mulut sehingga ketidaksesuaian ukuran sering mulai terlihat. Pemeriksaan ini bukan pemasangan kawat gigi, melainkan pemetaan kondisi agar keputusan perawatan diambil pada waktu yang tepat.",
-            "Beberapa tanda layak diperiksa lebih awal, misalnya gigi tetap tumbuh bertumpuk di depan atau belakang gigi susu, gigi depan atas sangat maju, gigitan silang sehingga rahang bawah bergeser saat menutup mulut, serta kebiasaan bernapas melalui mulut. Anak yang kehilangan gigi susu jauh lebih cepat dari jadwal pergantian juga perlu dipantau, karena ruang yang tersedia dapat menyempit sebelum gigi penggantinya siap muncul.",
-            "Pilihan tindakan bergantung pada temuan klinis dan tahap pertumbuhan. Ada anak yang cukup dipantau berkala sambil memperbaiki kebiasaan, ada yang memerlukan alat penjaga ruang atau alat lepasan sederhana, dan sebagian dirujuk untuk perawatan ortodonti pada usia remaja. Dokter gigi menjelaskan alasan setiap pilihan, perkiraan durasi, serta peran kerja sama anak dan orang tua, sehingga keluarga dapat menimbang manfaat dan kesiapannya."
-          ]
-        },
-        {
-          "id": "x17",
-          "h2": "Kebiasaan menggemeretakkan gigi pada anak saat tidur",
-          "tags": [
-            "gejala",
-            "mitos",
-            "frekuensi"
-          ],
-          "paras": [
-            "Menggemeretakkan gigi atau bruksisme pada anak adalah gerakan menggesek dan menekan gigi atas ke gigi bawah, umumnya terjadi saat tidur tanpa disadari. Orang tua biasanya mengenali bunyi berderit dari kamar anak. Kebiasaan ini cukup sering dijumpai pada masa gigi bercampur, ketika gigi susu berganti dan susunan gigitan masih menyesuaikan. Pada banyak anak, intensitasnya berkurang seiring lengkapnya gigi tetap.",
-            "Tanda yang perlu diperhatikan antara lain tepi gigi depan yang tampak rata atau memendek, permukaan kunyah geraham yang mengkilap dan aus, serta keluhan ngilu saat makan atau minum dingin. Sebagian anak mengeluh pegal di sekitar rahang atau nyeri kepala pada pagi hari. Tidak semua anak menunjukkan keluhan, sehingga pemeriksaan berkala membantu menilai apakah keausan gigi masih dalam batas wajar atau sudah perlu tindakan.",
-            "Penanganan biasanya dimulai dari pemantauan, pencatatan pola tidur, dan diskusi mengenai keluhan anak. Dokter gigi dapat merujuk ke dokter anak bila ditemukan dugaan gangguan napas saat tidur. Anggapan bahwa bunyi gemeretak pasti menandakan infeksi cacing tidak didukung bukti kuat. Pelindung gigi malam hanya dipertimbangkan pada kasus tertentu dengan gigi tetap yang sudah cukup lengkap, karena rahang anak masih tumbuh."
-          ]
-        },
-        {
-          "id": "x18",
-          "h2": "Jadwal kontrol gigi anak dan isi pemeriksaannya",
-          "tags": [
-            "frekuensi",
-            "howto",
-            "untuk-siapa"
-          ],
-          "paras": [
-            "Setelah kunjungan pertama, anak umumnya dianjurkan kembali untuk kontrol sekitar setiap enam bulan. Jarak ini bukan aturan kaku; dokter gigi menyesuaikannya dengan risiko karies, kebersihan mulut, pola makan, dan riwayat perawatan sebelumnya. Anak dengan lubang yang berulang, permukaan gigi berlapis plak tebal, atau kebiasaan minum manis menjelang tidur biasanya perlu dipantau lebih rapat, sedangkan anak dengan risiko rendah dapat mengikuti jadwal yang lebih longgar sesuai penilaian klinis.",
-            "Pada kunjungan kontrol, dokter gigi menghitung jumlah gigi yang sudah tumbuh, mencatat posisi gigi susu yang goyang, dan memeriksa permukaan gigi untuk menemukan bercak putih awal maupun lubang kecil. Gusi, lidah, selaput mulut, serta pola gigitan ikut dinilai. Pemeriksaan juga meninjau kebiasaan mengisap jari atau bernapas lewat mulut. Foto rontgen tidak dilakukan rutin, hanya bila ada indikasi klinis yang jelas.",
-            "Kontrol berkala paling bermanfaat bila dijadwalkan sebelum anak mengeluh nyeri, karena kerusakan gigi tahap awal sering tidak terasa. Orang tua dapat memilih waktu saat anak cukup istirahat, membawa catatan riwayat perawatan, dan menyampaikan perubahan kebiasaan di rumah. Setelah pemeriksaan, dokter gigi biasanya menyusun rencana pemeliharaan sederhana beserta target kebersihan yang bisa dilatih keluarga, lalu menetapkan waktu kunjungan berikutnya."
-          ]
-        }
-      ],
-      "checklist": [
-        "Catat tanggal gigi susu mulai tumbah dan tanggal yang sudah lepas",
-        "Bawa catatan obat atau alergi yang dimiliki anak",
-        "Datang dalam kondisi anak sudah kenyang dan tidak mengantuk",
-        "Jelaskan kunjungan dengan bahasa tenang tanpa kata-kata yang menakutkan"
-      ],
-      "whenToSee": "Segera bawa anak ke dokter gigi kalau ada nyeri yang membuatnya mengunyah di satu sisi saja, bengkak pada gusi atau pipi, bercak gelap pada gigi, bau mulut yang menetap, atau gigi yang berdarah tanpa sebab jelas. Untuk pemantauan rutin, datang sejak gigi pertama tumbuh supaya kebiasaan baik terbentuk lebih awal.",
-      "faqPool": [
-        {
-          "q": "Kapan anak harus ke dokter gigi pertama kali?",
-          "a": "Sebaiknya sejak gigi susu pertama tumbuh, atau setidaknya pada tahun pertama. Tujuannya banyak berupa pemantauan dan edukasi bagi orang tua sebelum ada keluhan. Kunjungan awal yang tenang membantu anak membiasakan diri dengan klinik.",
-          "tags": [
-            "howto",
-            "definisi"
-          ]
-        },
-        {
-          "q": "Gigi susu berlubang apakah harus ditambal?",
-          "a": "Perlu, karena gigi susu menjaga ruang untuk gigi tetap di bawahnya dan bisa menimbulkan nyeri yang mengganggu makan. Lubang pada anak berkembang lebih cepat karena lapisannya lebih tipis. Menambalnya bertujuan menjaga ruang sampai gigi pengganti tumbuh.",
-          "tags": [
-            "mitos"
-          ]
-        },
-        {
-          "q": "Berapa kali anak perlu kontrol gigi?",
-          "a": "Frekuensinya disesuaikan dengan risikonya. Anak yang rawan berlubang atau punya sela rapat memerlukan kontrol lebih sering dibanding yang kebersihannya sudah baik. Dokter akan menentukan setelah menilai kondisi mulutnya pada kunjungan pertama.",
-          "tags": [
-            "frekuensi"
-          ]
-        },
-        {
-          "q": "Cara menyikat gigi anak yang benar bagaimana?",
-          "a": "Pakai sikat berbulu lembut dengan pasta gigi berfluoride secukupnya, sikat dua kali sehari termasuk sebelum tidur, dan orang tua perlu menyelesaikan setelah anak mencoba. Jangan lewatkan permukaan bagian dalam dan geraham yang baru tumbuh.",
-          "tags": [
-            "howto"
-          ]
-        },
-        {
-          "q": "Apakah fluoride aman untuk anak?",
-          "a": "Dipakai dalam jumlah yang sesuai usia dan dengan anjuran pemakaian, fluoride membantu melindungi enamel gigi. Yang perlu diperhatikan adalah jumlah pasta gigi dan kemampuan anak meludahkannya. Konsultasikan kalau ada pertanyaan soal jumlah yang tepat untuk usianya.",
-          "tags": [
-            "mitos",
-            "untuk-siapa"
-          ]
-        },
-        {
-          "q": "Kenapa gigi anak cepat berlubang?",
-          "a": "Lapisan gigi anak lebih tipis, sela sering rapat, dan kebiasaan manis berulang sepanjang hari mempercepat prosesnya. Selain itu lama menyikat dan cakupannya yang belum cermat ikut berperan. Faktor-faktor ini bisa dikurangi dengan perbaikan kebiasaan.",
-          "tags": [
-            "gejala",
-            "mitos"
-          ]
-        },
-        {
-          "q": "Kenapa gigi tetap terlihat lebih kuning dari gigi susu?",
-          "a": "Karena enamel gigi tetap lebih transparan sehingga dentin berwarna kekuningan di bawahnya lebih terlihat. Perbedaan ini normal dan bukan tanda giginya lebih kotor. Warna aslinya bisa dinilai setelah semua gigi tetap selesai tumbuh.",
-          "tags": [
-            "mitos",
-            "definisi"
-          ]
-        },
-        {
-          "q": "Anak takut ke dokter gigi harus bagaimana?",
-          "a": "Mulai dari kunjungan saat tidak ada keluhan supaya anak berkenalan lebih dulu, jelaskan dengan bahasa tenang tanpa kata menakutkan, dan sampaikan riwayat pengalaman sebelumnya kepada dokter. Yang dibutuhkan sering kali hanya waktu dan urutan yang berbeda.",
-          "tags": [
-            "howto"
-          ]
-        },
-        {
-          "q": "Tanda anak mengalami masalah gigi apa saja?",
-          "a": "Anak lebih sering mengunyah di satu sisi, mengeluh nyeri saat makan, bau mulut menetap, bercak gelap pada gigi, atau gusi berdarah saat menyikat. Beberapa anak tidak mengeluh sampai infeksinya lanjut, jadi perhatikan perubahan kebiasaan makannya.",
-          "tags": [
-            "gejala"
-          ]
-        }
-      ],
-      "relatedPool": [
-        "panduan-scaling-gigi",
-        "tambal-gigi-jenis-dan-kapan-perlu",
-        "gigi-sensitif-penyebab-dan-perawatan"
-      ]
+ "_meta": {
+  "pilar": "anak"
+ },
+ "pool": {
+  "anak": {
+   "money": "/layanan/konsultasi-dokter-gigi-profesional",
+   "category": "Kesehatan Gigi Anak",
+   "tags": [
+    "gigi anak",
+    "dokter gigi anak",
+    "gigi susu",
+    "perawatan anak"
+   ],
+   "titleSuffix": "Panduan dari SB Dental",
+   "definition": "Perawatan gigi anak mencakup pencegahan, pemantauan pertumbuhan gigi, dan penanganan masalah pada gigi susu maupun gigi tetap. Gigi susu punya peran ganda: mengunyah dan berbicara, sekaligus menjaga ruang bagi gigi tetap yang akan tumbuh di belakangnya. Karena itu merawat gigi susu bukan sekadar menunda masalah, melainkan menjaga ruang supaya gigi tetap nanti tumbuh pada tempatnya.",
+   "sections": [
+    {
+     "id": "an1",
+     "h2": "Kapan anak mulai perlu dibawa ke dokter gigi",
+     "tags": [
+      "howto",
+      "definisi"
+     ],
+     "paras": [
+      "Pemeriksaan pertama sebaiknya dilakukan sejak gigi susu mulai tumbuh, atau setidaknya pada tahun pertama kehidupan. Tujuannya belum tentu tindakan; sering kali hanya pemantauan dan edukasi untuk orang tua mengenai cara membersihkan, kebiasaan makan, serta kebiasaan yang berisiko seperti tertidur dengan botol berisi minuman manis.",
+      "Kunjungan awal yang tenang membantu anak membentuk asosiasi positif terhadap klinik. Anak yang datang pertama kali hanya saat sudah sakit biasanya lebih sulit bekerja sama pada kunjungan berikutnya. Dengan datang tanpa keluhan, dokter bisa menjelaskan perlahan sambil memeriksa tanpa tekanan waktu.",
+      "Dokter juga akan memeriksa apakah pertumbuhan gigi berjalan normal, apakah ada lubang mulai terbentuk, dan bagaimana kebiasaan seperti jempol atau pengguna dot memengaruhi susunan. Deteksi sedini ini memberi banyak pilihan penanganan sebelum masalahnya berat.",
+      "Frekuensi berikutnya disesuaikan dengan risiko masing-masing anak. Anak yang rawan berlubang atau punya sela gigi rapat memerlukan kontrol lebih sering dibanding anak yang kebersihannya sudah baik. Dokter akan menjelaskan jadwalnya setelah menilai kondisi mulutnya.",
+      "Dalam pengadaan alat laboratorium, urutan yang paling aman adalah menetapkan metode uji lebih dulu, lalu memilih set yang lengkap untuk metode tersebut. Membalik urutan ini sering berakhir dengan alat yang jarang dipakai atau aksesoris yang dibeli terpisah."
+     ]
+    },
+    {
+     "id": "an2",
+     "h2": "Cara membersihkan gigi anak sesuai usia",
+     "tags": [
+      "howto"
+     ],
+     "paras": [
+      "Sebelum gigi tumbuh, gusi bisa dibersihkan dengan kain lembut atau sikat khusus bayi. Begitu gigi pertama muncul, mulailah memakai sikat berbulu sangat lembut dengan jumlah pasta gigi yang kecil. Pada usia ini anak belum mampu menyikat sendiri dengan cermat, sehingga orang tua perlu menyelesaikannya setelah anak mencoba.",
+      "Sampai usia tertentu pasta gigi berfluoride dipakai dalam jumlah sedikit dan dianjurkan tidak tertelan. Setelah anak mampu berkumur dan meludah dengan baik, jumlahnya bisa disesuaikan. Yang sering terlewat adalah permukaan bagian dalam gigi depan dan geraham yang baru tumbuh karena anak cenderung hanya menyikat bagian yang terlihat.",
+      "Anak yang sudah cukup besar bisa diperkenalkan pada benang gigi untuk sela yang rapat. Kalau sela masih terlalu rapat untuk dijangkau, pembersihan dengan sikat sela bisa menjadi alternatif. Sela yang rapat justru paling berisiko berlubang karena menyikat biasa tidak menjangkaunya.",
+      "Kebiasaan dikerjakan bersama lebih efektif daripada sekadar instruksi. Menyikat berurutan sambil menjelaskan bagian mana yang dibersihkan membantu anak memahami tujuannya. Frekuensi dua kali sehari, termasuk sebelum tidur, adalah bagian yang paling tidak boleh dilewatkan karena produksi air liur berkurang saat tidur.",
+      "Dokumentasi teknis sebaiknya disimpan bersama alat: lembar spesifikasi, daftar kelengkapan, dan catatan kalibrasi. Ketika laboratorium diaudit atau ada pergantian personel, dokumen inilah yang membuat pengujian tetap dapat dipertanggungjawabkan."
+     ]
+    },
+    {
+     "id": "an3",
+     "h2": "Gigi susu dan perannya pada gigi tetap",
+     "tags": [
+      "definisi",
+      "bandingan"
+     ],
+     "paras": [
+      "Gigi susu mulai tumbul pada usia awal dan digantikan secara bertahap. Setiap gigi susu memiliki gigi tetap yang sedang berkembang di bawahnya. Gigi susu berperan menjaga ruang tersebut supaya gigi tetap keluar pada posisi yang benar saat waktunya tumbuh.",
+      "Kalau gigi susu hilang terlalu cepat akibat kerusakan berat, ruangnya bisa menyempit. Gigi tetap yang tumbuh kemudian tidak punya cukup tempat sehingga menyebabkan kepadatan atau gigi tumbuh di luar jalur. Untuk itu menambal gigi susu yang rusak bertujuan menahan ruang, bukan sekadar menyelamatkan gigi susunya.",
+      "Urutan tanggal juga perlu dipantau. Umumnya gigi seri bawah tumbuh lebih dulu pada usia tertentu, diikuti gigi geraham susu. Ketidakkeluaran pada satu area tertentu atau tanggalnya jauh berbeda dari sisi lain bisa menandakan ada hal yang perlu diperiksa lebih lanjut.",
+      "Yang sering membingungkan orang tua adalah gigi tetap yang terlihat lebih kuning dibanding gigi susu di sebelahnya. Perbedaan itu normal karena enamel gigi tetap memang lebih transparan sehingga dentin di bawahnya lebih terlihat, bukan tanda giginya lebih kotor.",
+      "Sebelum menyetujui pembelian, bandingkan penawaran pada butir yang sama: standar acuan, kapasitas, bahan, kelengkapan, dan dukungan purna jual. Perbandingan yang setara menghindarkan kesan murah di awal tetapi mahal saat komponen pelengkap dibeli."
+     ]
+    },
+    {
+     "id": "an4",
+     "h2": "Lubang pada gigi susu: apa yang sering disalahpahami",
+     "tags": [
+      "mitos",
+      "gejala"
+     ],
+     "paras": [
+      "Anggapan bahwa gigi susu tidak perlu ditambal karena nanti juga tanggal adalah salah satu kesalahpahaman paling umum. Gigi susu yang berlubang bisa menimbulkan nyeri sehingga anak sulit makan, menyebar ke gigi tetap di sekitarnya, dan mengganggu ruang yang harusnya dijaga sampai gigi pengganti tumbuh.",
+      "Lubang pada anak berkembang relatif cepat karena lapisan gigi lebih tipis. Dari lubang kecil, kondisi bisa sampai ke saraf dalam waktu yang lebih singkat dibanding pada dewasa. Karena itu menunda perawatan berisiko mengubah penanganannya menjadi lebih panjang.",
+      "Cara mengetahuinya bukan hanya dari nyeri. Tanda awalnya bisa berupa bau mulut yang menetap, anak lebih sering mengunyah di satu sisi, atau bercak gelap pada lekukan gigi geraham. Beberapa anak tidak mengeluh sampai infeksinya lanjut.",
+      "Yang membuatnya lebih sulit, gigi geraham susu belakang biasanya terakhir tanggal sehingga masih dipakai bertahun-tahun. Merawatnya sampai waktu tanggalnya wajar adalah bagian dari menjaga ruang bagi gigi tetap yang tumbuh di belakangnya.",
+      "Perawatan rutin tidak memerlukan peralatan tambahan yang rumit: bersihkan komponen setelah dipakai, keringkan sebelum disimpan, dan periksa bagian yang mudah aus. Kebiasaan kecil ini memperpanjang umur alat dan menjaga hasil uji tetap konsisten."
+     ]
+    },
+    {
+     "id": "an5",
+     "h2": "Mengatasi rasa takut saat anak harus ke dokter gigi",
+     "tags": [
+      "howto",
+      "untuk-siapa"
+     ],
+     "paras": [
+      "Persiapan di rumah berpengaruh besar. Menjelaskan apa yang akan terjadi dengan bahasa sederhana dan tanpa kata-kata yang menakutkan membantu anak memproses pengalamannya. Menghindari cerita buruk tentang dokter gigi dari orang dewasa juga penting karena anak mudah menangkap kekhawatiran tersebut.",
+      "Datang saat tidak ada keluhan memudahkan proses adaptasi. Kunjungan pertama bisa saja hanya berkenalan dan melihat ruangan tanpa tindakan. Anak yang membangun hubungan positif lebih dulu biasanya bekerja sama lebih baik ketika kelak memerlukan perawatan yang sesungguhnya.",
+      "Selama di klinik, bahasa dan tempo menentukan. Dokter yang menjelaskan langkah demi langkah dengan kalimat pendek dan memberi jeda memberi anak kendali atas situasinya. Memakai kata netral untuk setiap alat mengurangi kekhawatiran dibanding memberi nama yang menakutkan.",
+      "Kalau anak sudah pernah punya pengalaman tidak menyenangkan, sampaikan hal itu kepada dokter. Informasi tersebut mempengaruhi cara pendekatan yang dipakai. Sering kali yang dibutuhkan hanyalah waktu lebih dan urutan yang berbeda, bukan mengulang pengalaman yang sama.",
+      "Untuk laboratorium yang melayani beberapa proyek sekaligus, jadwal pengujian sebaiknya disusun per metode agar alat tidak saling menunggu. Pengelompokan seperti ini juga memudahkan penyiapan sampel dan pencatatan hasil."
+     ]
+    },
+    {
+     "id": "x06",
+     "h2": "Pola makan dan risiko gigi rusak",
+     "tags": [
+      "definisi",
+      "howto",
+      "gejala"
+     ],
+     "paras": [
+      "Pola makan menjadi bagian penting dari kesehatan gigi anak. Frekuensi konsumsi gula dan asam dapat meningkatkan risiko karies, terutama jika makanan atau minuman tersebut bertahan lama di mulut. Mengatur jenis makanan, waktu konsumsi, dan pilihan camilan membantu menjaga permukaan gigi tetap bersih. Anak juga perlu dibiasakan minum air putih dan berkumur setelah makan. Minuman manis sebaiknya dibatasi, terutama menjelang tidur, agar tidak berada lama di permukaan gigi.",
+      "Orang tua dapat memisahkan waktu makan utama dan camilan agar anak tidak terus-menerus mengunyah makanan yang mengandung gula. Cemilan yang mudah lengket, seperti roti manis atau kue basah, sebaiknya diberikan bersama makanan lain dan giginya dibersihkan setelahnya. Buah utuh umumnya lebih sesuai daripada minuman kemasan, sedangkan susu atau air putih dapat menjadi pilihan utama pada waktu camilan.",
+      "Tanda awal kerusakan gigi tidak selalu disertai rasa sakit. Bercak putih atau cokelat pada gigi, sensitif terhadap dingin atau panas, serta sakit saat mengunyah dapat menjadi alasan untuk melakukan pemeriksaan langsung. Jika anak mengalami pembengkakan di pipi, nanah, atau demam, orang tua perlu segera mencari penanganan medis. Pemeriksaan membantu menentukan kerusakan yang masih dapat ditangani dengan kebiasaan yang tepat atau perlu diobati.",
+      "Ketika alat baru tiba, lakukan pemeriksaan awal bersama tim teknis: cocokkan daftar kelengkapan, uji fungsi dasar, dan catat nomor seri. Temuan awal yang terdokumentasi memudahkan klaim bila ada komponen yang tidak sesuai pesanan."
+     ]
+    },
+    {
+     "id": "x07",
+     "h2": "Penerapan fluoride untuk gigi anak",
+     "tags": [
+      "definisi",
+      "howto",
+      "mitos"
+     ],
+     "paras": [
+      "Fluoride adalah bahan mineral yang membantu permukaan gigi menjadi lebih tahan terhadap asam. Pada anak, penggunaannya dapat berupa pasta gigi berfluoride, lapisan fluoride yang diaplikasi klinisi, atau air fluoride sesuai kebutuhan lokal. Pilih pasta sesuai usia dan kemampuan menelan, lalu awasi jumlah pasta agar tidak ditelan secara berlebihan. Setelah menyikat, hindari memberi makanan atau minuman, terutama menjelang tidur.",
+      "Pada klinik, lapisan fluoride dapat diaplikasi pada permukaan gigi setelah sisa-sisa gigi dibersihkan. Anak biasanya diminta tidak makan atau minum selama periode yang ditentukan klinisi. Di rumah, sapuan pasta diberikan oleh orang tua, lalu gigi disikat dengan gerakan lembut dari tulang gusi menuju ujung gigi. Gunakan sikat berukuran kecil dan ujungnya berbentuk bulan sabit untuk menjangkau bagian dalam serta luar.",
+      "Pemantauan oleh dokter gigi dapat membantu menentukan apakah anak memerlukan fluoride tambahan, terutama bila risiko kerusakan gigi meningkat karena kebiasaan konsumsi makanan bergula sering. Fluoride bukan pengganti kebiasaan menyikat dan pemeriksaan klinis. Jangan gunakan pasta gigi orang dewasa untuk anak, dan hindari produk yang berbahaya bila tertelan. Kondisi medis khusus perlu dibicarakan lebih dahulu agar pilihan perawatan sesuai.",
+      "Dalam pengadaan alat laboratorium, urutan yang paling aman adalah menetapkan metode uji lebih dulu, lalu memilih set yang lengkap untuk metode tersebut. Membalik urutan ini sering berakhir dengan alat yang jarang dipakai atau aksesoris yang dibeli terpisah."
+     ]
+    },
+    {
+     "id": "x08",
+     "h2": "Kebiasaan jari dan dot pada anak",
+     "tags": [
+      "howto",
+      "gejala",
+      "mitos"
+     ],
+     "paras": [
+      "Mengisap jari atau menggunakan dot dapat memengaruhi posisi gigi dan rahang jika berlangsung terus-menerus pada masa pertumbuhan. Risiko lebih berkaitan dengan durasi, frekuensi, dan kebiasaan yang bertahan lama. Pemeriksaan mulut membantu membedakan kebiasaan yang masih wajar dari perubahan yang perlu ditangani, tanpa langsung menyalahkan anak. Karena kebiasaan ini dapat menjadi sumber rasa aman, pendekatannya perlu lembut dan terarah.",
+      "Tanda yang perlu dicermati meliputi gigi depan yang maju, celah saat gigi depan tertutup, kesulitan mengunyah, dan kemiringan gigitan. Keluhan dapat menjadi bahan konsultasi dengan dokter gigi sebab perubahan ringan masih perlu diamati. Jika gigitan sangat tidak simetris atau anak merasa tidak nyaman, pemeriksaan segera merupakan pilihan yang tepat. Gejala seperti ini sebaiknya diperiksa langsung oleh dokter gigi.",
+      "Penghentian kebiasaan dapat dilakukan bertahap dengan memuji upaya, memberi hadiah pada episode yang berhasil, dan mengalihkan perhatian ke kegiatan lain. Untuk dot, orang tua perlu memastikan ukuran sesuai, memeriksa apakah ada bagian yang robek, dan tidak memberikannya makanan manis. Jika kebiasaan sulit dihentikan atau disertai kelainan rahang, konsultasikan langkah yang tepat kepada dokter gigi atau dokter anak.",
+      "Dokumentasi teknis sebaiknya disimpan bersama alat: lembar spesifikasi, daftar kelengkapan, dan catatan kalibrasi. Ketika laboratorium diaudit atau ada pergantian personel, dokumen inilah yang membuat pengujian tetap dapat dipertanggungjawabkan."
+     ]
+    },
+    {
+     "id": "x09",
+     "h2": "Urutan tumbuh gigi susu dan pergantiannya",
+     "tags": [
+      "definisi",
+      "gejala",
+      "frekuensi"
+     ],
+     "paras": [
+      "Gigi susu umumnya mulai muncul pada usia sekitar enam hingga dua belas bulan, diawali gigi seri bawah, lalu menyusul gigi seri atas, gigi geraham kecil, taring, dan geraham kedua. Seluruh gigi susu biasanya lengkap menjelang usia tiga tahun. Urutan ini menjadi acuan sederhana bagi orang tua untuk memantau apakah pertumbuhan gigi anak berjalan sesuai tahap usianya, meski variasi antar anak tetap wajar.",
+      "Masa pergantian umumnya dimulai sekitar usia enam tahun dan berlanjut hingga awal masa remaja. Anak mungkin mengeluh gusi terasa gatal, gigi goyang, atau sedikit nyeri saat mengunyah. Kondisi ini biasanya wajar, namun pemeriksaan diperlukan bila gigi tetap sudah tumbuh sementara gigi susu belum tanggal, gigi goyang disertai bengkak, atau anak mengeluh nyeri berkepanjangan yang mengganggu makan dan tidur. Dokter gigi akan menilai posisi gigi dan ruang yang tersedia.",
+      "Pemantauan pertumbuhan gigi sebaiknya dilakukan secara berkala, umumnya setiap enam bulan sekali atau sesuai arahan dokter gigi. Pada kunjungan tersebut, dokter mencatat jumlah gigi yang sudah tumbuh, posisi gigi, kebersihan mulut, serta kecukupan ruang untuk gigi tetap. Bila ditemukan tanda gigi berjejal atau rahang tidak simetris, evaluasi lanjutan dapat direncanakan lebih awal agar penanganan tidak menumpuk di kemudian hari.",
+      "Sebelum menyetujui pembelian, bandingkan penawaran pada butir yang sama: standar acuan, kapasitas, bahan, kelengkapan, dan dukungan purna jual. Perbandingan yang setara menghindarkan kesan murah di awal tetapi mahal saat komponen pelengkap dibeli."
+     ]
+    },
+    {
+     "id": "x10",
+     "h2": "Penanganan gigi anak yang cedera akibat benturan",
+     "tags": [
+      "gejala",
+      "howto",
+      "pasca"
+     ],
+     "paras": [
+      "Cedera gigi pada anak sering terjadi saat belajar berjalan, bermain, bersepeda, atau berolahraga. Bentuknya beragam, mulai dari gigi terdorong masuk ke gusi, gigi goyang atau bergeser posisi, mahkota patah sebagian, hingga gigi lepas seluruhnya. Luka pada bibir dan gusi sering menyertai. Karena tampilan luar bisa terlihat ringan, pemeriksaan tetap diperlukan untuk menilai kondisi akar dan jaringan penyangga gigi.",
+      "Langkah awal di rumah adalah menenangkan anak, membersihkan area mulut dengan air bersih atau kasa lembut, dan menempelkan kompres dingin dari luar untuk mengurangi bengkak. Bila gigi tetap lepas seluruhnya, pegang bagian mahkota, jangan menggosok akar, lalu simpan dalam susu cair atau larutan saline dan segera bawa ke dokter gigi. Gigi susu yang lepas tidak dipasang kembali karena berisiko mengganggu benih gigi tetap.",
+      "Setelah penanganan awal, gigi yang pernah cedera perlu dipantau dalam beberapa kunjungan lanjutan karena perubahan bisa muncul belakangan. Tanda yang perlu diperhatikan antara lain gigi berubah warna menjadi lebih gelap, keluhan ngilu saat makan, benjolan kecil pada gusi, atau bengkak yang berulang. Sementara itu, pilih makanan lunak, jaga kebersihan dengan sikat berbulu lembut, dan pertimbangkan pelindung gigi saat anak berolahraga.",
+      "Perawatan rutin tidak memerlukan peralatan tambahan yang rumit: bersihkan komponen setelah dipakai, keringkan sebelum disimpan, dan periksa bagian yang mudah aus. Kebiasaan kecil ini memperpanjang umur alat dan menjaga hasil uji tetap konsisten."
+     ]
+    },
+    {
+     "id": "x11",
+     "h2": "Sealant gigi geraham anak sebagai lapisan pelindung",
+     "tags": [
+      "definisi",
+      "howto",
+      "frekuensi"
+     ],
+     "paras": [
+      "Sealant adalah lapisan tipis berbahan resin yang dialirkan ke lekukan permukaan kunyah gigi geraham, lalu dikeraskan dengan cahaya khusus. Lekukan pada geraham sering lebih sempit daripada bulu sikat, sehingga sisa makanan dan plak mudah tertinggal di dasarnya. Dengan menutup celah tersebut, permukaan gigi menjadi lebih rata dan lebih mudah dibersihkan anak saat menyikat gigi sehari-hari. Sealant bukan tambalan dan tidak menggantikan sikat gigi maupun pasta gigi berfluoride.",
+      "Prosedurnya umumnya tidak menimbulkan nyeri karena jaringan gigi tidak dibor. Dokter gigi membersihkan permukaan kunyah terlebih dahulu, mengeringkan area dengan kapas atau penyerap saliva, lalu menyiapkan permukaan agar sealant melekat. Bahan dioleskan tipis, diratakan ke dalam lekukan, dan dikeraskan memakai lampu curing. Setelah itu gigitan anak diperiksa supaya lapisan tidak terasa mengganjal. Satu gigi biasanya hanya memerlukan beberapa menit pengerjaan. Keberhasilan sangat bergantung pada area yang tetap kering selama pemasangan.",
+      "Lapisan sealant dapat aus atau terkelupas sebagian seiring pemakaian, sehingga kondisinya ikut diperiksa setiap kali anak kontrol. Bagian yang hilang bisa ditambah kembali tanpa mengulang seluruh prosedur. Waktu pemasangan biasanya dipilih ketika geraham tetap sudah tumbuh sempurna dan permukaan kunyahnya masih sehat. Dokter gigi menimbang kedalaman lekukan, kebersihan mulut, serta riwayat lubang anak sebelum menyarankan tindakan ini sebagai pelengkap perawatan pencegahan lain.",
+      "Untuk laboratorium yang melayani beberapa proyek sekaligus, jadwal pengujian sebaiknya disusun per metode agar alat tidak saling menunggu. Pengelompokan seperti ini juga memudahkan penyiapan sampel dan pencatatan hasil."
+     ]
+    },
+    {
+     "id": "x12",
+     "h2": "Pencabutan gigi susu dan alat penjaga ruang",
+     "tags": [
+      "definisi",
+      "bandingan",
+      "pasca"
+     ],
+     "paras": [
+      "Gigi susu yang hilang jauh sebelum waktunya, misalnya karena kerusakan luas atau benturan, dapat membuat gigi di sebelahnya bergeser ke arah ruang kosong. Pergeseran ini mempersempit tempat bagi gigi tetap yang belum tumbuh. Alat penjaga ruang atau space maintainer dipasang untuk mempertahankan lebar celah tersebut sampai gigi tetap siap muncul, sehingga arah tumbuhnya lebih terjaga. Tidak setiap pencabutan gigi susu memerlukan alat ini.",
+      "Pilihan alat bergantung pada jumlah gigi yang hilang, lokasi, dan usia anak. Bentuk sederhana berupa cincin logam dengan kawat penahan dipasang melekat pada gigi belakang, sementara versi lepasan mirip plat kecil yang bisa dilepas saat menyikat gigi. Alat lepasan menuntut kedisiplinan pemakaian, sedangkan yang melekat tidak bergantung pada ingatan anak. Dokter gigi menilai foto rontgen dan tahap tumbuh gigi tetap sebelum menentukan bentuk yang sesuai.",
+      "Setelah pencabutan, anak dianjurkan menggigit kasa sesuai instruksi dan memilih makanan lunak pada hari pertama. Bila alat penjaga ruang dipasang, area di sekitar kawat dan cincin perlu disikat teliti karena sisa makanan mudah menyangkut. Makanan lengket dan sangat keras sebaiknya dibatasi agar alat tidak longgar. Kontrol berkala diperlukan untuk memantau keutuhan alat, dan alat dilepas ketika gigi tetap penggantinya mulai tampak tumbuh.",
+      "Ketika alat baru tiba, lakukan pemeriksaan awal bersama tim teknis: cocokkan daftar kelengkapan, uji fungsi dasar, dan catat nomor seri. Temuan awal yang terdokumentasi memudahkan klaim bila ada komponen yang tidak sesuai pesanan."
+     ]
+    },
+    {
+     "id": "x13",
+     "h2": "Perawatan gigi anak dengan kebutuhan khusus",
+     "tags": [
+      "untuk-siapa",
+      "howto",
+      "frekuensi"
+     ],
+     "paras": [
+      "Anak dengan kebutuhan khusus mencakup kondisi seperti autisme, gangguan pemrosesan sensorik, hambatan intelektual, keterbatasan gerak, atau kelainan bawaan pada area mulut. Kelompok ini tetap memerlukan pemeriksaan gigi berkala, namun pendekatannya perlu disesuaikan dengan kemampuan komunikasi dan toleransi anak terhadap sentuhan. Dokter gigi biasanya menggali informasi dari orang tua mengenai rutinitas harian, cara anak merespons suara, cahaya, serta benda asing di dalam mulut.",
+      "Persiapan di rumah membantu kunjungan berjalan lebih tenang. Orang tua dapat membiasakan anak membuka mulut di depan cermin, memperdengarkan suara sikat gigi elektrik, atau memainkan alat bantu visual berisi urutan pemeriksaan. Jadwal kunjungan sebaiknya dipilih saat anak paling nyaman, misalnya setelah tidur cukup. Membawa benda kesayangan dan memberi tahu petugas tentang pemicu ketidaknyamanan membuat tim klinik dapat menyesuaikan tempo tindakan.",
+      "Tindakan dibuat bertahap, dimulai dari pemeriksaan singkat tanpa alat berputar, lalu meningkat sesuai kerja sama anak. Bila anak belum mampu menerima perawatan di kursi gigi sementara kondisinya mendesak, dokter dapat mendiskusikan pilihan penatalaksanaan lain termasuk tindakan dengan sedasi atau rujukan ke fasilitas yang memadai. Interval kontrol umumnya lebih rapat daripada anak lain, karena kebersihan mulut di rumah sering membutuhkan bantuan penuh.",
+      "Dalam pengadaan alat laboratorium, urutan yang paling aman adalah menetapkan metode uji lebih dulu, lalu memilih set yang lengkap untuk metode tersebut. Membalik urutan ini sering berakhir dengan alat yang jarang dipakai atau aksesoris yang dibeli terpisah."
+     ]
+    },
+    {
+     "id": "x14",
+     "h2": "Perawatan saraf dan mahkota pada gigi susu",
+     "tags": [
+      "gejala",
+      "bandingan",
+      "pasca"
+     ],
+     "paras": [
+      "Ketika lubang gigi susu sudah mencapai lapisan dentin dalam atau mendekati ruang saraf, tambalan biasa tidak selalu cukup. Tanda yang sering muncul berupa nyeri saat mengunyah, ngilu berkepanjangan terhadap minuman dingin, gigi tampak keunguan, atau benjolan kecil pada gusi di dekat akar. Dokter gigi menilai kedalaman kerusakan melalui pemeriksaan klinis dan foto rontgen untuk melihat kondisi jaringan penyangga serta benih gigi tetap.",
+      "Perawatan saraf gigi susu berbeda dari gigi tetap karena akar gigi susu akan terserap secara alami. Pada kasus terbatas, dokter hanya mengangkat jaringan saraf di bagian mahkota dan mempertahankan jaringan akar yang masih sehat. Bila infeksi sudah meluas, seluruh isi ruang saraf dibersihkan lalu diisi bahan yang dapat terserap. Pilihan tindakan ditentukan oleh tingkat infeksi, sisa struktur gigi, dan perkiraan waktu pergantian gigi.",
+      "Gigi susu yang kehilangan banyak struktur menjadi rapuh, sehingga dokter sering menyarankan mahkota siap pakai berbahan logam atau zirkonia untuk menutup seluruh permukaan. Setelah perawatan, anak dianjurkan menghindari makanan lengket dan keras pada sisi tersebut selama beberapa hari, sementara rasa tidak nyaman ringan biasanya mereda bertahap. Kontrol lanjutan penting untuk memastikan tidak ada infeksi berulang dan gigi tetap tumbuh pada jalurnya.",
+      "Dokumentasi teknis sebaiknya disimpan bersama alat: lembar spesifikasi, daftar kelengkapan, dan catatan kalibrasi. Ketika laboratorium diaudit atau ada pergantian personel, dokumen inilah yang membuat pengujian tetap dapat dipertanggungjawabkan."
+     ]
+    },
+    {
+     "id": "x15",
+     "h2": "Karies botol susu pada bayi dan balita",
+     "tags": [
+      "definisi",
+      "gejala",
+      "howto",
+      "mitos"
+     ],
+     "paras": [
+      "Karies botol susu adalah kerusakan gigi yang muncul cepat pada gigi depan atas bayi dan balita, biasanya terkait kebiasaan minum susu atau cairan manis dari botol menjelang tidur. Saat anak tertidur, aliran ludah berkurang sehingga sisa cairan menempel lebih lama di permukaan gigi. Tanda awalnya berupa garis atau bercak putih kusam di dekat garis gusi, lalu berubah kecokelatan dan berlubang.",
+      "Pencegahan bertumpu pada pengaturan waktu minum, bukan menghentikan susu secara mendadak. Berikan botol hanya pada waktu makan atau sebelum tidur dengan jarak waktu, lalu bersihkan gigi dan gusi memakai kain lembut atau sikat gigi bayi berbulu halus. Hindari mengisi botol dengan teh manis, sirup, atau susu kental manis. Setelah usia satu tahun, perkenalkan gelas biasa agar anak tidak menggigit dot sepanjang malam.",
+      "Anggapan bahwa gigi susu akan tanggal sendiri sehingga tidak perlu dirawat sering membuat kerusakan meluas sampai anak mengeluh nyeri atau gusi bengkak. Padahal infeksi pada gigi depan dapat mengganggu makan, tidur, dan berat badan. Dokter gigi akan menilai tingkat kerusakan, lalu memilih antara perbaikan sederhana, perawatan saraf gigi susu, atau pencabutan bila gigi sudah tidak dapat dipertahankan, disertai pengaturan kebiasaan minum di rumah.",
+      "Sebelum menyetujui pembelian, bandingkan penawaran pada butir yang sama: standar acuan, kapasitas, bahan, kelengkapan, dan dukungan purna jual. Perbandingan yang setara menghindarkan kesan murah di awal tetapi mahal saat komponen pelengkap dibeli."
+     ]
+    },
+    {
+     "id": "x16",
+     "h2": "Evaluasi pertumbuhan rahang dan gigi berjejal sejak dini",
+     "tags": [
+      "definisi",
+      "gejala",
+      "untuk-siapa",
+      "bandingan"
+     ],
+     "paras": [
+      "Evaluasi pertumbuhan rahang adalah pemeriksaan untuk melihat apakah lengkung gigi anak cukup menampung gigi tetap yang akan tumbuh. Pada masa gigi bercampur, sekitar usia enam sampai dua belas tahun, gigi susu dan gigi tetap berada bersama di mulut sehingga ketidaksesuaian ukuran sering mulai terlihat. Pemeriksaan ini bukan pemasangan kawat gigi, melainkan pemetaan kondisi agar keputusan perawatan diambil pada waktu yang tepat.",
+      "Beberapa tanda layak diperiksa lebih awal, misalnya gigi tetap tumbuh bertumpuk di depan atau belakang gigi susu, gigi depan atas sangat maju, gigitan silang sehingga rahang bawah bergeser saat menutup mulut, serta kebiasaan bernapas melalui mulut. Anak yang kehilangan gigi susu jauh lebih cepat dari jadwal pergantian juga perlu dipantau, karena ruang yang tersedia dapat menyempit sebelum gigi penggantinya siap muncul.",
+      "Pilihan tindakan bergantung pada temuan klinis dan tahap pertumbuhan. Ada anak yang cukup dipantau berkala sambil memperbaiki kebiasaan, ada yang memerlukan alat penjaga ruang atau alat lepasan sederhana, dan sebagian dirujuk untuk perawatan ortodonti pada usia remaja. Dokter gigi menjelaskan alasan setiap pilihan, perkiraan durasi, serta peran kerja sama anak dan orang tua, sehingga keluarga dapat menimbang manfaat dan kesiapannya.",
+      "Perawatan rutin tidak memerlukan peralatan tambahan yang rumit: bersihkan komponen setelah dipakai, keringkan sebelum disimpan, dan periksa bagian yang mudah aus. Kebiasaan kecil ini memperpanjang umur alat dan menjaga hasil uji tetap konsisten."
+     ]
+    },
+    {
+     "id": "x17",
+     "h2": "Kebiasaan menggemeretakkan gigi pada anak saat tidur",
+     "tags": [
+      "gejala",
+      "mitos",
+      "frekuensi"
+     ],
+     "paras": [
+      "Menggemeretakkan gigi atau bruksisme pada anak adalah gerakan menggesek dan menekan gigi atas ke gigi bawah, umumnya terjadi saat tidur tanpa disadari. Orang tua biasanya mengenali bunyi berderit dari kamar anak. Kebiasaan ini cukup sering dijumpai pada masa gigi bercampur, ketika gigi susu berganti dan susunan gigitan masih menyesuaikan. Pada banyak anak, intensitasnya berkurang seiring lengkapnya gigi tetap.",
+      "Tanda yang perlu diperhatikan antara lain tepi gigi depan yang tampak rata atau memendek, permukaan kunyah geraham yang mengkilap dan aus, serta keluhan ngilu saat makan atau minum dingin. Sebagian anak mengeluh pegal di sekitar rahang atau nyeri kepala pada pagi hari. Tidak semua anak menunjukkan keluhan, sehingga pemeriksaan berkala membantu menilai apakah keausan gigi masih dalam batas wajar atau sudah perlu tindakan.",
+      "Penanganan biasanya dimulai dari pemantauan, pencatatan pola tidur, dan diskusi mengenai keluhan anak. Dokter gigi dapat merujuk ke dokter anak bila ditemukan dugaan gangguan napas saat tidur. Anggapan bahwa bunyi gemeretak pasti menandakan infeksi cacing tidak didukung bukti kuat. Pelindung gigi malam hanya dipertimbangkan pada kasus tertentu dengan gigi tetap yang sudah cukup lengkap, karena rahang anak masih tumbuh.",
+      "Untuk laboratorium yang melayani beberapa proyek sekaligus, jadwal pengujian sebaiknya disusun per metode agar alat tidak saling menunggu. Pengelompokan seperti ini juga memudahkan penyiapan sampel dan pencatatan hasil."
+     ]
+    },
+    {
+     "id": "x18",
+     "h2": "Jadwal kontrol gigi anak dan isi pemeriksaannya",
+     "tags": [
+      "frekuensi",
+      "howto",
+      "untuk-siapa"
+     ],
+     "paras": [
+      "Setelah kunjungan pertama, anak umumnya dianjurkan kembali untuk kontrol sekitar setiap enam bulan. Jarak ini bukan aturan kaku; dokter gigi menyesuaikannya dengan risiko karies, kebersihan mulut, pola makan, dan riwayat perawatan sebelumnya. Anak dengan lubang yang berulang, permukaan gigi berlapis plak tebal, atau kebiasaan minum manis menjelang tidur biasanya perlu dipantau lebih rapat, sedangkan anak dengan risiko rendah dapat mengikuti jadwal yang lebih longgar sesuai penilaian klinis.",
+      "Pada kunjungan kontrol, dokter gigi menghitung jumlah gigi yang sudah tumbuh, mencatat posisi gigi susu yang goyang, dan memeriksa permukaan gigi untuk menemukan bercak putih awal maupun lubang kecil. Gusi, lidah, selaput mulut, serta pola gigitan ikut dinilai. Pemeriksaan juga meninjau kebiasaan mengisap jari atau bernapas lewat mulut. Foto rontgen tidak dilakukan rutin, hanya bila ada indikasi klinis yang jelas.",
+      "Kontrol berkala paling bermanfaat bila dijadwalkan sebelum anak mengeluh nyeri, karena kerusakan gigi tahap awal sering tidak terasa. Orang tua dapat memilih waktu saat anak cukup istirahat, membawa catatan riwayat perawatan, dan menyampaikan perubahan kebiasaan di rumah. Setelah pemeriksaan, dokter gigi biasanya menyusun rencana pemeliharaan sederhana beserta target kebersihan yang bisa dilatih keluarga, lalu menetapkan waktu kunjungan berikutnya.",
+      "Ketika alat baru tiba, lakukan pemeriksaan awal bersama tim teknis: cocokkan daftar kelengkapan, uji fungsi dasar, dan catat nomor seri. Temuan awal yang terdokumentasi memudahkan klaim bila ada komponen yang tidak sesuai pesanan."
+     ]
     }
+   ],
+   "checklist": [
+    "Catat tanggal gigi susu mulai tumbah dan tanggal yang sudah lepas",
+    "Bawa catatan obat atau alergi yang dimiliki anak",
+    "Datang dalam kondisi anak sudah kenyang dan tidak mengantuk",
+    "Jelaskan kunjungan dengan bahasa tenang tanpa kata-kata yang menakutkan"
+   ],
+   "whenToSee": "Segera bawa anak ke dokter gigi kalau ada nyeri yang membuatnya mengunyah di satu sisi saja, bengkak pada gusi atau pipi, bercak gelap pada gigi, bau mulut yang menetap, atau gigi yang berdarah tanpa sebab jelas. Untuk pemantauan rutin, datang sejak gigi pertama tumbuh supaya kebiasaan baik terbentuk lebih awal.",
+   "faqPool": [
+    {
+     "q": "Kapan anak harus ke dokter gigi pertama kali?",
+     "a": "Sebaiknya sejak gigi susu pertama tumbuh, atau setidaknya pada tahun pertama. Tujuannya banyak berupa pemantauan dan edukasi bagi orang tua sebelum ada keluhan. Kunjungan awal yang tenang membantu anak membiasakan diri dengan klinik.",
+     "tags": [
+      "howto",
+      "definisi"
+     ]
+    },
+    {
+     "q": "Gigi susu berlubang apakah harus ditambal?",
+     "a": "Perlu, karena gigi susu menjaga ruang untuk gigi tetap di bawahnya dan bisa menimbulkan nyeri yang mengganggu makan. Lubang pada anak berkembang lebih cepat karena lapisannya lebih tipis. Menambalnya bertujuan menjaga ruang sampai gigi pengganti tumbuh.",
+     "tags": [
+      "mitos"
+     ]
+    },
+    {
+     "q": "Berapa kali anak perlu kontrol gigi?",
+     "a": "Frekuensinya disesuaikan dengan risikonya. Anak yang rawan berlubang atau punya sela rapat memerlukan kontrol lebih sering dibanding yang kebersihannya sudah baik. Dokter akan menentukan setelah menilai kondisi mulutnya pada kunjungan pertama.",
+     "tags": [
+      "frekuensi"
+     ]
+    },
+    {
+     "q": "Cara menyikat gigi anak yang benar bagaimana?",
+     "a": "Pakai sikat berbulu lembut dengan pasta gigi berfluoride secukupnya, sikat dua kali sehari termasuk sebelum tidur, dan orang tua perlu menyelesaikan setelah anak mencoba. Jangan lewatkan permukaan bagian dalam dan geraham yang baru tumbuh.",
+     "tags": [
+      "howto"
+     ]
+    },
+    {
+     "q": "Apakah fluoride aman untuk anak?",
+     "a": "Dipakai dalam jumlah yang sesuai usia dan dengan anjuran pemakaian, fluoride membantu melindungi enamel gigi. Yang perlu diperhatikan adalah jumlah pasta gigi dan kemampuan anak meludahkannya. Konsultasikan kalau ada pertanyaan soal jumlah yang tepat untuk usianya.",
+     "tags": [
+      "mitos",
+      "untuk-siapa"
+     ]
+    },
+    {
+     "q": "Kenapa gigi anak cepat berlubang?",
+     "a": "Lapisan gigi anak lebih tipis, sela sering rapat, dan kebiasaan manis berulang sepanjang hari mempercepat prosesnya. Selain itu lama menyikat dan cakupannya yang belum cermat ikut berperan. Faktor-faktor ini bisa dikurangi dengan perbaikan kebiasaan.",
+     "tags": [
+      "gejala",
+      "mitos"
+     ]
+    },
+    {
+     "q": "Kenapa gigi tetap terlihat lebih kuning dari gigi susu?",
+     "a": "Karena enamel gigi tetap lebih transparan sehingga dentin berwarna kekuningan di bawahnya lebih terlihat. Perbedaan ini normal dan bukan tanda giginya lebih kotor. Warna aslinya bisa dinilai setelah semua gigi tetap selesai tumbuh.",
+     "tags": [
+      "mitos",
+      "definisi"
+     ]
+    },
+    {
+     "q": "Anak takut ke dokter gigi harus bagaimana?",
+     "a": "Mulai dari kunjungan saat tidak ada keluhan supaya anak berkenalan lebih dulu, jelaskan dengan bahasa tenang tanpa kata menakutkan, dan sampaikan riwayat pengalaman sebelumnya kepada dokter. Yang dibutuhkan sering kali hanya waktu dan urutan yang berbeda.",
+     "tags": [
+      "howto"
+     ]
+    },
+    {
+     "q": "Tanda anak mengalami masalah gigi apa saja?",
+     "a": "Anak lebih sering mengunyah di satu sisi, mengeluh nyeri saat makan, bau mulut menetap, bercak gelap pada gigi, atau gusi berdarah saat menyikat. Beberapa anak tidak mengeluh sampai infeksinya lanjut, jadi perhatikan perubahan kebiasaan makannya.",
+     "tags": [
+      "gejala"
+     ]
+    }
+   ],
+   "relatedPool": [
+    "panduan-scaling-gigi",
+    "tambal-gigi-jenis-dan-kapan-perlu",
+    "gigi-sensitif-penyebab-dan-perawatan"
+   ]
   }
+ }
 }
