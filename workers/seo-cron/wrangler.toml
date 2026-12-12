@@ -1,0 +1,10 @@
+name = "seo-cron-alatlab"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[triggers]
+# Harian 02:00 UTC (09:00 WIB)
+crons = ["0 2 * * *"]
+
+[vars]
+SITE = "https://alatlabtekniksipil.id"
