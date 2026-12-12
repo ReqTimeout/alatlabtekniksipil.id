@@ -47,6 +47,30 @@ function runLint(dir) {
   });
 }
 
+/** Trigger build Cloudflare Pages via API (webhook GitHub tidak wajib). */
+async function triggerPagesBuild(log) {
+  if (!CFG.cfToken || !CFG.cfAccountId) return null;
+  try {
+    const r = await fetch(
+      `https://api.cloudflare.com/client/v4/accounts/${CFG.cfAccountId}/pages/projects/${CFG.cfPagesProject}/deployments`,
+      {
+        method: "POST",
+        headers: { Authorization: `Bearer ${CFG.cfToken}`, "Content-Type": "application/json" },
+        body: JSON.stringify({ branch: CFG.ghBranch || "main" }),
+      }
+    );
+    const j = await r.json().catch(() => ({}));
+    if (j?.success) {
+      log(`build Pages dipicu (${j.result.short_id}) → menunggu antrean/build`);
+      return j.result.short_id;
+    }
+    log(`trigger build gagal HTTP ${r.status}`);
+  } catch (e) {
+    log(`trigger build error: ${String(e).slice(0, 80)}`);
+  }
+  return null;
+}
+
 async function waitLive(url, { timeoutMs = 5 * 60 * 1000, intervalMs = 10_000 } = {}) {
   const deadline = Date.now() + timeoutMs;
   let lastStatus = 0;
@@ -182,6 +206,9 @@ async function tick() {
 
   const url = row.url || `https://${CFG.siteHost}/blog/${row.slug}/`;
   log("push OK →", url);
+
+  // 4b) picu build Pages lewat API (tidak bergantung webhook GitHub)
+  await triggerPagesBuild(log);
 
   // 5) tunggu CF Pages selesai build
   const live = await waitLive(url);
