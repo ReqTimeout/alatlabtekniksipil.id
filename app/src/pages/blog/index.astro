@@ -1,15 +1,16 @@
 ---
 import Layout from '../../layouts/Base.astro';
 import { site } from '../../data/site';
+import { getCollection } from 'astro:content';
 import { byCategory } from '../../lib/products';
 import { BookOpen, ArrowRight } from '@lucide/astro';
 import PageHero from '../../components/layout/PageHero.astro';
 
-const guides = [
-  { t: 'Panduan memilih alat uji tanah untuk lab baru', p: '/panduan/' },
-  { t: 'Perbedaan Standard vs Modified Proctor', p: '/panduan/' },
-  { t: 'Kalibrasi alat uji: jadwal & standarnya', p: '/panduan/' },
-];
+const posts = (await getCollection('blog', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const fmt = (d: Date) =>
+  new Intl.DateTimeFormat('id-ID', { day: 'numeric', month: 'short', year: 'numeric' }).format(d);
+
 ---
 
 <Layout
@@ -27,21 +28,33 @@ const guides = [
   />
 
   <div class="mx-auto max-w-6xl px-4 py-11">
-    <div class="rounded-xl border-2 border-dashed border-border p-10 text-center mb-12">
-      <BookOpen size={34} class="mx-auto text-muted mb-3" />
-      <h2 class="font-heading font-bold text-xl">Pustaka artikel sedang kami susun</h2>
-      <p class="text-muted text-[14px] mt-2 max-w-md mx-auto">Sementara itu, jelajahi {byCategory('soil').length + byCategory('asphalt').length + byCategory('concrete').length}+ produk di katalog atau tanyakan langsung ke tim teknis kami.</p>
-      <a href="/katalog/" class="inline-flex items-center gap-2 mt-5 bg-merah-600 text-white font-bold rounded-pill px-6 py-3 hover:bg-merah-700 transition-colors">Buka Katalog <ArrowRight size={16} /></a>
-    </div>
-
-    <h2 class="font-heading font-bold text-2xl mb-5">Rencana seri panduan</h2>
-    <div class="grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-5">
-      {guides.map((g) => (
-        <div class="rounded-xl border border-border p-5">
-          <h3 class="font-heading font-bold text-[15px] leading-snug">{g.t}</h3>
-          <p class="text-[12px] text-muted mt-2">Segera terbit</p>
-        </div>
-      ))}
-    </div>
+    {posts.length > 0 ? (
+      <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 list-none p-0 m-0">
+        {posts.map((post) => (
+          <li class="min-w-0">
+            <article class="lift h-full flex flex-col rounded-xl border border-border bg-paper overflow-hidden hover:border-merah-600/40 hover:shadow-lg transition-all">
+              <a href={`/blog/${post.id}/`} class="block p-5 flex-1">
+                <p class="font-mono text-[9.5px] uppercase tracking-[0.14em] text-muted flex items-center gap-2">
+                  <BookOpen size={12} /> {post.data.category ?? 'Panduan'}
+                </p>
+                <h2 class="font-heading font-bold text-[16px] leading-snug mt-2 hover:text-merah-700 transition-colors">{post.data.title}</h2>
+                <p class="text-[12.5px] text-ink-700 leading-relaxed mt-2 line-clamp-3">{post.data.description}</p>
+              </a>
+              <div class="px-5 pb-4 mt-auto flex items-center justify-between gap-2 border-t border-border pt-3">
+                <span class="font-mono text-[10px] text-muted">{fmt(post.data.pubDate)}</span>
+                <span class="inline-flex items-center gap-1 font-mono text-[10px] font-bold uppercase tracking-wider text-merah-600">Baca <ArrowRight size={12} /></span>
+              </div>
+            </article>
+          </li>
+        ))}
+      </ul>
+    ) : (
+      <div class="rounded-xl border-2 border-dashed border-border p-10 text-center">
+        <BookOpen size={34} class="mx-auto text-muted mb-3" />
+        <h2 class="font-heading font-bold text-xl">Pustaka artikel sedang kami susun</h2>
+        <p class="text-muted text-[14px] mt-2 max-w-md mx-auto">Sementara itu, jelajahi {byCategory('soil').length + byCategory('asphalt').length + byCategory('concrete').length}+ produk di katalog atau tanyakan langsung ke tim teknis kami.</p>
+        <a href="/katalog/" class="inline-flex items-center gap-2 mt-5 bg-merah-600 text-white font-bold rounded-pill px-6 py-3 hover:bg-merah-700 transition-colors">Buka Katalog <ArrowRight size={16} /></a>
+      </div>
+    )}
   </div>
 </Layout>

@@ -1,0 +1,92 @@
+{
+ "_meta": {
+  "pilar": "aspal"
+ },
+ "pool": {
+  "aspal": {
+   "money": "/kategori/aspal/",
+   "category": "Alat Uji Aspal",
+   "tags": [
+    "alat uji aspal",
+    "marshall",
+    "perkerasan"
+   ],
+   "definition": "Alat uji aspal adalah perangkat laboratorium yang dipakai mengukur sifat campuran dan bahan bitumen: stabilitas dan kelelehan campuran, penetrasi, titik lembek, viskositas, titik nyala, sampai kadar aspal dalam campuran. Data ini menjadi dasar desain campuran (mix design) dan kontrol mutu perkerasan jalan.",
+   "sections": [
+    {
+     "h2": "Uji Marshall dan desain campuran",
+     "paras": [
+      "Uji Marshall mengukur stabilitas dan flow benda uji silinder campuran bitumin yang dibebani pada suhu standar 60 derajat Celsius. Prosedur pembuatan benda uji mengikuti ASTM D6926, sedangkan pengujian stabilitas dan flow mengikuti ASTM D6927 dengan padanan AASHTO T245.",
+      "Dari serangkaian kadar aspal yang berbeda, laboratorium menyusun kurva yang menunjukkan kadar aspal optimum untuk kepadatan, stabilitas, flow, rongga udara (VIM), dan rongga antar agregat (VMA) yang memenuhi spesifikasi.",
+      "Hasil uji Marshall dipakai untuk menyetujui job mix formula sebelum produksi. Karena itu konsistensi suhu, jumlah tumbukan pemadatan, dan kalibrasi proving ring pada alat Marshall sangat menentukan apakah hasil laboratorium bisa direproduksi di lapangan."
+     ]
+    },
+    {
+     "h2": "Uji sifat bitumen: penetrasi, titik lembek, viskositas",
+     "paras": [
+      "Penetrasi aspal (ASTM D5) mengukur kekerasan bitumen pada suhu dan beban tertentu. Angka penetrasi membantu mengklasifikasikan tingkat kekerasan aspal dan memprediksi perilakunya pada suhu layanan.",
+      "Titik lembek metode ring and ball (ASTM D36) menunjukkan suhu ketika bitumen mencapai tingkat kelembekan tertentu. Uji ini penting untuk material yang terpapar suhu tinggi, misalnya pada campuran panas dan iklim tropis.",
+      "Viskositas aspal diukur dengan viskometer standar, misalnya Saybolt (ASTM D88) atau metode lain sesuai spesifikasi. Untuk aspal yang dipanaskan, titik nyala dan titik bakar (ASTM D92, Cleveland open cup) diperiksa sebagai bagian dari keselamatan kerja dan kendali mutu."
+     ]
+    },
+    {
+     "h2": "Kontrol mutu harian di laboratorium aspal",
+     "paras": [
+      "Selain Marshall, laboratorium biasanya memeriksa kadar aspal campuran melalui ekstraksi (ASTM D2172) dan menganalisis gradasi agregat hasil ekstraksi untuk memastikan campuran sesuai resep.",
+      "Untuk pengujian yang reprodusibel, perhatikan rantai timbang dan suhu: timbangan dengan ketelitian memadai, oven yang stabil, water bath Marshall pada suhu 60 derajat, dan termometer terkalibrasi.",
+      "Alat bantu seperti mold, palu pemadat, extruder, flow meter, dan water bath termasuk kelengkapan wajib. Paket yang tidak lengkap sering membuat jadwal pengujian tertunda meski mesin utama sudah tersedia."
+     ]
+    }
+   ],
+   "checklist": [
+    "Mesin Marshall lengkap dengan proving ring dan flow meter",
+    "Mold, palu pemadat, dan extruder sesuai standar",
+    "Water bath stabil pada suhu uji 60 derajat Celsius",
+    "Alat penetrasi, ring and ball, dan viskometer tersedia",
+    "Nomor standar ASTM/AASHTO tercantum di spesifikasi"
+   ],
+   "faq": [
+    {
+     "q": "Apa fungsi alat Marshall test?",
+     "a": "Mengukur stabilitas dan flow campuran aspal pada suhu 60 derajat Celsius untuk menentukan kadar aspal optimum dan memverifikasi campuran memenuhi spesifikasi perkerasan."
+    },
+    {
+     "q": "Standar apa yang dipakai untuk uji Marshall?",
+     "a": "Pembuatan benda uji mengikuti ASTM D6926, pengujian stabilitas dan flow ASTM D6927, dengan padanan AASHTO T245. Spesifikasi proyek biasanya merujuk salah satunya."
+    },
+    {
+     "q": "Mengapa uji titik lembek penting untuk aspal?",
+     "a": "Titik lembek menunjukkan suhu saat bitumen mulai melunak. Di iklim panas, data ini membantu memilih aspal yang tidak mudah berubah bentuk saat terpapar suhu tinggi."
+    },
+    {
+     "q": "Apakah laboratorium aspal perlu water bath?",
+     "a": "Ya. Benda uji Marshall harus dikondisikan pada suhu 60 derajat Celsius sebelum diuji, sehingga water bath dengan kontrol suhu stabil termasuk kelengkapan wajib."
+    },
+    {
+     "q": "Bagaimana cara memeriksa kadar aspal dalam campuran?",
+     "a": "Kadar aspal diperiksa melalui proses ekstraksi sesuai ASTM D2172, lalu gradasi agregat hasil ekstraksi dianalisis untuk dibandingkan dengan job mix formula."
+    },
+    {
+     "q": "Apa yang harus dicek saat membeli set Marshall?",
+     "a": "Kelengkapan mesin, proving ring, flow meter, mold, palu pemadat, extruder, dan water bath. Pastikan juga standar acuan dan layanan kalibrasi tersedia."
+    }
+   ],
+   "closing": "Kualitas perkerasan dimulai dari data laboratorium yang konsisten. Set aspal yang lengkap dan terkalibrasi membuat job mix formula bisa dipertanggungjawabkan sampai tahap produksi.",
+   "standards": [
+    "ASTM D6926 (pembuatan benda uji Marshall)",
+    "ASTM D6927 / AASHTO T245 (stabilitas & flow)",
+    "ASTM D5 (penetrasi aspal)",
+    "ASTM D36 (titik lembek ring and ball)",
+    "ASTM D88 (viskositas Saybolt)",
+    "ASTM D92 (titik nyala Cleveland open cup)",
+    "ASTM D2172 (ekstraksi kadar aspal)"
+   ],
+   "mistakes": [
+    "Water bath tidak stabil pada suhu uji 60 derajat Celsius",
+    "Mold atau palu pemadat tidak sesuai standar",
+    "Tidak menyiapkan proving ring cadangan untuk verifikasi",
+    "Mengabaikan suhu pencampuran dan waktu pengujian"
+   ]
+  }
+ }
+}

@@ -119,6 +119,30 @@ export function productSchema(p: {
   };
 }
 
+export function articleSchema(p: {
+  title: string; description: string; slug: string;
+  pubDate: Date; updated?: Date; image: string; category?: string;
+}) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: p.title,
+    description: p.description,
+    image: [new URL(p.image, site.domain).href],
+    datePublished: new Date(p.pubDate).toISOString(),
+    dateModified: new Date(p.updated ?? p.pubDate).toISOString(),
+    inLanguage: 'id-ID',
+    articleSection: p.category,
+    author: { '@type': 'Organization', name: site.legalName, url: site.domain },
+    publisher: {
+      '@type': 'Organization',
+      name: site.legalName,
+      logo: { '@type': 'ImageObject', url: site.domain + '/emblem.png', width: 253, height: 253 },
+    },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': new URL(`/blog/${p.slug}/`, site.domain).href },
+  };
+}
+
 export function collectionSchema(name: string, path: string, products: { name: string; slug: string }[]) {
   return {
     '@context': 'https://schema.org',

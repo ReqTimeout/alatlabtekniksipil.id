@@ -1,0 +1,51 @@
+{
+ "items": [
+  { "keyword": "alat uji tanah laboratorium", "pillar": "tanah", "intent": "beli", "priority": 98, "money": "/kategori/tanah/" },
+  { "keyword": "jual alat uji tanah", "pillar": "tanah", "intent": "beli", "priority": 96, "money": "/katalog/" },
+  { "keyword": "alat uji proctor tanah", "pillar": "tanah", "intent": "beli", "priority": 94, "money": "/produk/compaction-test-set/" },
+  { "keyword": "cara uji proctor standar", "pillar": "tanah", "intent": "info", "priority": 92, "money": "/produk/compaction-test-set/" },
+  { "keyword": "alat uji cbr laboratorium", "pillar": "tanah", "intent": "beli", "priority": 93, "money": "/produk/laboratory-cbr-test-set/" },
+  { "keyword": "sand cone test alat", "pillar": "tanah", "intent": "beli", "priority": 91, "money": "/produk/sand-cone-test-set/" },
+  { "keyword": "alat uji triaxial tanah", "pillar": "tanah", "intent": "beli", "priority": 90, "money": "/kategori/tanah/" },
+  { "keyword": "uji atterberg batas cair", "pillar": "tanah", "intent": "info", "priority": 86, "money": "/kategori/tanah/" },
+  { "keyword": "alat sondir hydraulic", "pillar": "tanah", "intent": "beli", "priority": 84, "money": "/produk/sondir-hydraulic-10-ton/" },
+  { "keyword": "kalibrasi alat uji tanah", "pillar": "tanah", "intent": "info", "priority": 82, "money": "/kontak/" },
+
+  { "keyword": "alat uji aspal marshall", "pillar": "aspal", "intent": "beli", "priority": 97, "money": "/produk/marshall-test-set/" },
+  { "keyword": "jual marshall test set", "pillar": "aspal", "intent": "beli", "priority": 95, "money": "/produk/marshall-test-set/" },
+  { "keyword": "alat uji titik lembek aspal", "pillar": "aspal", "intent": "beli", "priority": 88, "money": "/produk/softening-point-test-set/" },
+  { "keyword": "alat ekstraktor aspal", "pillar": "aspal", "intent": "beli", "priority": 87, "money": "/kategori/aspal/" },
+  { "keyword": "uji penetrasi aspal standar", "pillar": "aspal", "intent": "info", "priority": 85, "money": "/kategori/aspal/" },
+  { "keyword": "mix design aspal perkerasan", "pillar": "aspal", "intent": "info", "priority": 83, "money": "/kategori/aspal/" },
+  { "keyword": "alat uji viskositas aspal", "pillar": "aspal", "intent": "beli", "priority": 80, "money": "/kategori/aspal/" },
+
+  { "keyword": "alat uji beton compression machine", "pillar": "beton", "intent": "beli", "priority": 97, "money": "/kategori/beton/" },
+  { "keyword": "jual alat uji kuat tekan beton", "pillar": "beton", "intent": "beli", "priority": 95, "money": "/kategori/beton/" },
+  { "keyword": "slump test beton alat", "pillar": "beton", "intent": "beli", "priority": 90, "money": "/kategori/beton/" },
+  { "keyword": "cara uji kuat tekan beton silinder", "pillar": "beton", "intent": "info", "priority": 89, "money": "/kategori/beton/" },
+  { "keyword": "alat uji kadar udara beton", "pillar": "beton", "intent": "beli", "priority": 82, "money": "/kategori/beton/" },
+  { "keyword": "curing beton laboratorium", "pillar": "beton", "intent": "info", "priority": 78, "money": "/kategori/beton/" },
+
+  { "keyword": "alat uji semen vicat", "pillar": "semen", "intent": "beli", "priority": 92, "money": "/produk/time-of-setting-of-hydraulic-cement-by-vicat-needle/" },
+  { "keyword": "uji waktu ikat semen", "pillar": "semen", "intent": "info", "priority": 88, "money": "/kategori/semen/" },
+  { "keyword": "alat uji konsistensi normal semen", "pillar": "semen", "intent": "beli", "priority": 84, "money": "/kategori/semen/" },
+  { "keyword": "mortar mixer laboratorium", "pillar": "semen", "intent": "beli", "priority": 80, "money": "/kategori/semen/" },
+
+  { "keyword": "alat uji agregat sieve shaker", "pillar": "agregat", "intent": "beli", "priority": 93, "money": "/kategori/agregat/" },
+  { "keyword": "analisis gradasi agregat", "pillar": "agregat", "intent": "info", "priority": 88, "money": "/kategori/agregat/" },
+  { "keyword": "ayakan agregat standar astm", "pillar": "agregat", "intent": "beli", "priority": 86, "money": "/produk/brass-round-sieve/" },
+  { "keyword": "uji bulk density agregat", "pillar": "agregat", "intent": "info", "priority": 82, "money": "/kategori/agregat/" },
+
+  { "keyword": "alat uji pertambangan ball mill", "pillar": "pertambangan", "intent": "beli", "priority": 90, "money": "/kategori/pertambangan/" },
+  { "keyword": "jaw crusher laboratorium tambang", "pillar": "pertambangan", "intent": "beli", "priority": 86, "money": "/kategori/pertambangan/" },
+  { "keyword": "sample divider alat laboratorium", "pillar": "pertambangan", "intent": "beli", "priority": 82, "money": "/kategori/pertambangan/" },
+
+  { "keyword": "setup laboratorium uji teknik sipil", "pillar": "umum", "intent": "info", "priority": 95, "money": "/kontak/" },
+  { "keyword": "daftar alat laboratorium teknik sipil", "pillar": "umum", "intent": "info", "priority": 94, "money": "/katalog/" },
+  { "keyword": "harga alat uji laboratorium", "pillar": "umum", "intent": "harga", "priority": 96, "money": "/kontak/" },
+  { "keyword": "supplier alat uji teknik sipil", "pillar": "umum", "intent": "beli", "priority": 93, "money": "/profil/" },
+  { "keyword": "kalibrasi alat laboratorium teknik sipil", "pillar": "umum", "intent": "info", "priority": 88, "money": "/kontak/" },
+  { "keyword": "alat uji tanah aspal beton lengkap", "pillar": "umum", "intent": "beli", "priority": 91, "money": "/katalog/" },
+  { "keyword": "pengiriman alat laboratorium ke seluruh indonesia", "pillar": "umum", "intent": "info", "priority": 84, "money": "/kontak/" }
+ ]
+}

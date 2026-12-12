@@ -15,7 +15,13 @@
     "seo:rss": "node scripts/gen-rss.mjs",
     "seo:audit": "node scripts/seo-audit.mjs",
     "seo:audit:strict": "node scripts/seo-audit.mjs --strict",
-    "seo:submit": "node scripts/indexnow.mjs"
+    "seo:submit": "node scripts/indexnow.mjs",
+    "seo:queue": "node seo/queue.mjs",
+    "seo:gen": "node seo/generate.mjs",
+    "seo:publish": "node seo/publish.mjs",
+    "seo:lint": "node seo/lint.mjs",
+    "seo:status": "node seo/status.mjs",
+    "blog:list": "node seo/queue.mjs list"
   },
   "dependencies": {
     "@astrojs/svelte": "^9.1.6",

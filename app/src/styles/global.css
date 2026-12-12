@@ -466,3 +466,40 @@ a:hover .logo-mark, a:focus-visible .logo-mark { transform: rotate(-6deg) scale(
 @media (prefers-reduced-motion: reduce) {
   .float-slow, .pop-in { animation: none; }
 }
+
+/* =========================================================
+   ARTIKEL BLOG (konten hasil pipeline seo/)
+   ========================================================= */
+.prose-blog { font-size: 0.9375rem; line-height: 1.75; color: var(--color-ink-700); }
+.prose-blog > *:first-child { margin-top: 0; }
+.prose-blog h2 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.35rem;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  color: var(--color-ink);
+  margin: 2.2rem 0 0.7rem;
+  padding-top: 0.2rem;
+  border-top: 2px solid var(--color-ink);
+}
+.prose-blog h3 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.02rem;
+  line-height: 1.4;
+  color: var(--color-ink);
+  margin: 1.5rem 0 0.5rem;
+}
+.prose-blog p { margin: 0 0 1rem; }
+.prose-blog ul { margin: 0 0 1.25rem 1.15rem; padding: 0; }
+.prose-blog li { margin-bottom: 0.45rem; }
+.prose-blog li::marker { color: var(--color-merah-600); }
+.prose-blog a { color: var(--color-merah-700); text-decoration: underline; text-underline-offset: 2px; }
+.prose-blog a:hover { color: var(--color-merah-600); }
+.prose-blog strong { color: var(--color-ink); font-weight: 700; }
+@media (min-width: 768px) {
+  .prose-blog { font-size: 1rem; }
+  .prose-blog h2 { font-size: 1.6rem; }
+  .prose-blog h3 { font-size: 1.1rem; }
+}
