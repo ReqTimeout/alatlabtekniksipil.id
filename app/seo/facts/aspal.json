@@ -333,6 +333,84 @@
       "Sebelum meninggalkan workshop, unit Benkleman Beam diperiksa fungsi dan kelengkapannya. Pemeriksaan ini penting karena satu aksesoris yang kurang dapat membuat jadwal pengujian tertunda meski alat utama sudah tersedia di laboratorium.",
       "Agar hasil pengujian konsisten, instrumen ukur pada set ini perlu dijadwalkan kalibrasi secara berkala. Simpan sertifikat kalibrasi bersama dokumen mutu laboratorium supaya siap saat audit atau verifikasi dari pemilik proyek."
      ]
+    },
+    {
+     "id": "ma-mar",
+     "h2": "Uji Marshall campuran aspal",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Uji Marshall mengukur stabilitas dan kelelehan benda uji silinder campuran bitumen pada suhu uji standar. Hasilnya dipakai untuk menentukan kadar aspal optimum.",
+      "Benda uji dibuat dengan jumlah tumbukan tertentu, lalu dikondisikan di water bath sebelum ditekan pada mesin Marshall.",
+      "Konsistensi suhu, jumlah tumbukan, dan kalibrasi proving ring menentukan apakah data laboratorium dapat direproduksi di lapangan."
+     ]
+    },
+    {
+     "id": "ma-eks",
+     "h2": "Ekstraksi kadar aspal",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Ekstraksi memisahkan aspal dari agregat dalam campuran untuk mengetahui kadar aspal aktual dan gradasi agregat hasil ekstraksi.",
+      "Pelarut dan alat ekstraktor dipakai sesuai prosedur, lalu agregat dikeringkan dan dianalisis gradasinya.",
+      "Hasil ekstraksi dibandingkan dengan job mix formula untuk memastikan campuran sesuai resep sebelum diterima."
+     ]
+    },
+    {
+     "id": "ma-pen",
+     "h2": "Uji penetrasi aspal",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Uji penetrasi mengukur kekerasan bitumen dengan memasukkan jarum pada suhu dan beban tertentu selama waktu tertentu.",
+      "Nilai penetrasi membantu mengklasifikasikan tingkat kekerasan aspal dan memperkirakan perilakunya pada suhu layanan.",
+      "Suhu ruang dan waktu pembebanan harus dikendalikan agar hasil antar pengujian konsisten."
+     ]
+    },
+    {
+     "id": "ma-tl",
+     "h2": "Uji titik lembek aspal",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Titik lembek metode ring and ball menunjukkan suhu ketika bitumen mencapai tingkat kelembekan tertentu.",
+      "Dua cincin berisi aspal dipanaskan bersama bola standar, dan suhu saat bola menyentuh pelat bawah dicatat.",
+      "Data ini penting untuk memilih aspal yang sesuai iklim, terutama pada daerah dengan suhu permukaan tinggi."
+     ]
+    },
+    {
+     "id": "ma-vis",
+     "h2": "Uji viskositas aspal",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Viskositas mengukur kekentalan aspal pada suhu tertentu, misalnya dengan viskometer Saybolt atau metode lain sesuai spesifikasi.",
+      "Waktu alir dicatat pada suhu yang dikendalikan, lalu dikonversi menjadi nilai viskositas sesuai standar.",
+      "Nilai viskositas dipakai pada perencanaan pencampuran dan pemompaan aspal di unit produksi."
+     ]
+    },
+    {
+     "id": "ma-fl",
+     "h2": "Uji titik nyala aspal",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Titik nyala mengukur suhu terendah ketika uap aspal dapat menyala saat diberi sumber api, umumnya dengan Cleveland open cup.",
+      "Pengujian dilakukan dengan pemanasan bertahap dan pengamatan nyala pada interval tertentu.",
+      "Data ini menjadi bagian dari keselamatan kerja dan kendali mutu bahan bitumen yang dipanaskan."
+     ]
     }
    ],
    "checklist": [

@@ -285,6 +285,84 @@
       "Sebelum meninggalkan workshop, unit Air Content of Fresh Mixed Concrete diperiksa fungsi dan kelengkapannya. Pemeriksaan ini penting karena satu aksesoris yang kurang dapat membuat jadwal pengujian tertunda meski alat utama sudah tersedia di laboratorium.",
       "Agar hasil pengujian konsisten, instrumen ukur pada set ini perlu dijadwalkan kalibrasi secara berkala. Simpan sertifikat kalibrasi bersama dokumen mutu laboratorium supaya siap saat audit atau verifikasi dari pemilik proyek."
      ]
+    },
+    {
+     "id": "mb-sl",
+     "h2": "Uji slump beton segar",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Slump test mengukur kelecakan campuran beton segar sebagai indikator konsistensi. Nilai slump dibaca dari penurunan kerucut setelah cetakan diangkat.",
+      "Pengujian dilakukan segera setelah campuran tiba, dengan prosedur pengangkatan yang konsisten agar hasil dapat dibandingkan.",
+      "Slump membantu mendeteksi penyimpangan campuran sebelum pengecoran, meski tidak menggantikan pengujian kuat tekan."
+     ]
+    },
+    {
+     "id": "mb-kt",
+     "h2": "Uji kuat tekan beton",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Kuat tekan diuji dengan menekan benda uji silinder sampai runtuh pada umur yang ditentukan, umumnya 7 dan 28 hari.",
+      "Permukaan benda uji harus rata, baik dengan capping maupun grinding, agar beban tersebar merata.",
+      "Hasil kuat tekan menjadi dasar penerimaan mutu beton, sehingga kalibrasi mesin dan perawatan benda uji wajib dijaga."
+     ]
+    },
+    {
+     "id": "mb-ku",
+     "h2": "Uji kadar udara beton",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Kadar udara campuran diukur untuk memastikan kandungan udara sesuai rencana, terutama pada beton dengan aditif penarik udara.",
+      "Metode tekanan memanfaatkan perubahan volume akibat tekanan untuk menghitung persentase udara dalam campuran.",
+      "Pemeriksaan ini membantu menjaga ketahanan beton terhadap siklus beku-cair sesuai rencana campuran."
+     ]
+    },
+    {
+     "id": "mb-cur",
+     "h2": "Perawatan benda uji beton",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Perawatan (curing) menjaga kelembapan dan suhu benda uji agar hidrasi semen berjalan normal sampai umur uji.",
+      "Benda uji disimpan di curing tank atau ruang perawatan dengan kondisi yang dikendalikan, dan dicatat waktu serta suhunya.",
+      "Tanpa perawatan yang benar, kuat tekan yang terukur bisa lebih rendah dari mutu beton sebenarnya."
+     ]
+    },
+    {
+     "id": "mb-len",
+     "h2": "Uji lentur beton",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Uji lentur mengukur kekuatan beton terhadap momen lentur dengan membebani balok pada posisi tertentu.",
+      "Benda uji balok dibuat dan dirawat dengan prosedur yang sama seperti benda uji tekan.",
+      "Hasil uji lentur dipakai untuk keperluan desain khusus, misalnya perkerasan kaku, dan membutuhkan mesin serta tumpuan yang tepat."
+     ]
+    },
+    {
+     "id": "mb-suhu",
+     "h2": "Suhu beton segar",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Suhu beton segar diukur dengan termometer yang sesuai segera setelah campuran tiba di lokasi.",
+      "Suhu memengaruhi waktu pengikatan dan kekuatan akhir, sehingga banyak spesifikasi menetapkan batas suhu saat pengecoran.",
+      "Pencatatan suhu bersama slump membantu menilai konsistensi pengiriman antar truk."
+     ]
     }
    ],
    "checklist": [

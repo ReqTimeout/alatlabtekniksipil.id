@@ -180,6 +180,45 @@
       "Sebelum meninggalkan workshop, unit Compression Machine diperiksa fungsi dan kelengkapannya. Pemeriksaan ini penting karena satu aksesoris yang kurang dapat membuat jadwal pengujian tertunda meski alat utama sudah tersedia di laboratorium.",
       "Agar hasil pengujian konsisten, instrumen ukur pada set ini perlu dijadwalkan kalibrasi secara berkala. Simpan sertifikat kalibrasi bersama dokumen mutu laboratorium supaya siap saat audit atau verifikasi dari pemilik proyek."
      ]
+    },
+    {
+     "id": "ms-kn",
+     "h2": "Konsistensi normal semen",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Konsistensi normal ditentukan dengan Vicat apparatus untuk memperoleh kadar air acuan pada pasta semen.",
+      "Pasta dibuat dengan kadar air tertentu, lalu penetrasi jarum diamati sampai diperoleh kondisi yang disyaratkan.",
+      "Nilai ini menjadi dasar pengujian waktu ikat, sehingga penimbangan air harus teliti."
+     ]
+    },
+    {
+     "id": "ms-wi",
+     "h2": "Waktu ikat semen",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Waktu ikat awal dan akhir diukur dengan jarum Vicat pada pasta semen dengan konsistensi normal.",
+      "Pengujian mencatat waktu sampai jarum tidak lagi menembus pasta sesuai kriteria standar.",
+      "Data waktu ikat penting agar beton punya waktu kerja cukup namun tetap mengeras sesuai jadwal pengecoran."
+     ]
+    },
+    {
+     "id": "ms-bj",
+     "h2": "Berat jenis semen",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Berat jenis semen diukur dengan Le Chatelier flask atau density bottle sesuai prosedur standar.",
+      "Sampel ditimbang dan volumenya ditentukan dari kenaikan cairan di dalam labu.",
+      "Nilai berat jenis dipakai dalam perhitungan komposisi campuran dan kontrol konsistensi produk."
+     ]
     }
    ],
    "checklist": [

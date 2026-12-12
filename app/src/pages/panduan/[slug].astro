@@ -1,0 +1,129 @@
+---
+import Layout from '../../layouts/Base.astro';
+import { categories, byCategory, catName } from '../../lib/products';
+import { breadcrumbSchema, faqSchema, collectionSchema } from '../../lib/seo/schema';
+import { site, waLink } from '../../data/site';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { MessageCircle, Check, ArrowRight } from '@lucide/astro';
+import PageHero from '../../components/layout/PageHero.astro';
+
+export function getStaticPaths() {
+  return categories.map((c) => ({ params: { slug: c.slug }, props: { c } }));
+}
+
+const { c } = Astro.props;
+const items = byCategory(c.id);
+
+/* Pool fakta (sumber kanonik konten) — dibaca saat build. */
+let pool: any = null;
+try {
+  const d = JSON.parse(readFileSync(join(process.cwd(), 'seo/facts', `${c.id}.json`), 'utf8'));
+  pool = d.pool?.[c.id] ?? null;
+} catch {}
+
+const definition = pool?.definition ?? `Panduan ${c.name} untuk laboratorium teknik sipil.`;
+const sections = (pool?.sections ?? []).slice(0, 4);
+const checklist = pool?.checklist ?? [];
+const faqs = (pool?.faqPool ?? []).slice(0, 5).map((f: any) => ({ q: f.q, a: f.a }));
+
+const contoh = items.slice(0, 6);
+const title = `Panduan ${c.name} — Standar, Metode & Cara Memilih`;
+const desc = `${c.name}: ${items.length} alat uji, standar ASTM/AASHTO/SNI, metode pengujian, dan panduan memilih. Dari ${site.legalName} sejak ${site.since}.`;
+---
+
+<Layout
+  title={title}
+  description={desc}
+  path={`/panduan/${c.slug}/`}
+  schema={[
+    breadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Panduan', path: '/panduan/' }, { name: c.name, path: `/panduan/${c.slug}/` }]),
+    collectionSchema(c.name, `/panduan/${c.slug}/`, items),
+    ...(faqs.length ? [faqSchema(faqs)] : []),
+  ]}
+>
+  <PageHero
+    eyebrow={`Panduan · ${c.en}`}
+    title={`Panduan ${c.name}`}
+    desc={`Standar acuan, metode pengujian, dan cara memilih ${c.name.toLowerCase()} untuk laboratorium Anda.`}
+    img={items[0]?.image ?? '/images/foto/workshop-2.webp'}
+    crumbs={[{ name: 'Home', href: '/' }, { name: 'Panduan', href: `/panduan/${c.slug}/` }, { name: c.name, href: `/panduan/${c.slug}/` }]}
+  />
+
+  <article class="mx-auto max-w-6xl px-4 py-8 md:py-12">
+    <div class="grid lg:grid-cols-[minmax(0,1fr)_19rem] gap-8 lg:gap-12 items-start">
+      <div>
+        <p class="eyebrow text-merah-600 mb-2.5">Definisi</p>
+        <p class="text-[15px] md:text-[16px] leading-relaxed text-ink-700">{definition}</p>
+
+        {sections.map((s: any) => (
+          <section class="mt-8">
+            <h2 class="display-2 text-[1.35rem] md:text-[1.6rem]">{s.h2}</h2>
+            <span class="title-rule"></span>
+            <div class="mt-3 space-y-3 text-[14.5px] leading-relaxed text-ink-700">
+              {s.paras.map((p: string) => <p>{p}</p>)}
+            </div>
+          </section>
+        ))}
+
+        {checklist.length > 0 && (
+          <section class="mt-8">
+            <h2 class="display-2 text-[1.35rem] md:text-[1.6rem]">Yang perlu dicek sebelum membeli</h2>
+            <span class="title-rule"></span>
+            <ul class="mt-3 space-y-2">
+              {checklist.map((x: string) => (
+                <li class="flex items-start gap-2 text-[14px] text-ink-700"><Check size={15} class="text-teal-600 shrink-0 mt-0.5" />{x}</li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        {faqs.length > 0 && (
+          <section class="mt-9" aria-labelledby="faq-hub">
+            <p class="eyebrow text-merah-600 mb-2">Pertanyaan umum</p>
+            <h2 id="faq-hub" class="display-2 text-[1.35rem] md:text-[1.6rem]">Seputar {c.name}</h2>
+            <span class="title-rule"></span>
+            <div class="grid md:grid-cols-2 gap-3 mt-4">
+              {faqs.map((f: any, i: number) => (
+                <details class="reveal rounded-lg border border-border bg-paper p-4" open={i === 0}>
+                  <summary class="font-semibold text-[13.5px] cursor-pointer select-none">{f.q}</summary>
+                  <p class="mt-2 text-[12.5px] text-muted leading-relaxed">{f.a}</p>
+                </details>
+              ))}
+            </div>
+          </section>
+        )}
+      </div>
+
+      <aside class="space-y-4 lg:sticky lg:top-24">
+        <div class="rounded-xl border border-border bg-cream p-5">
+          <p class="eyebrow text-merah-600 mb-2">Konsultasi</p>
+          <h2 class="font-heading font-bold text-[15.5px] leading-snug">Ceritakan metode uji Anda</h2>
+          <p class="text-[12.5px] text-ink-700 leading-relaxed mt-1.5">Tim teknis bantu menyusun daftar alat, standar acuan, dan estimasi anggaran.</p>
+          <a href={waLink(`Halo, saya ingin konsultasi ${c.name.toLowerCase()} untuk laboratorium saya.`)} class="press mt-4 flex items-center justify-center gap-2 bg-wa text-white font-bold rounded-pill py-3 hover:bg-wa-dark transition-colors text-[13.5px]" data-wa-cta="hub">
+            <MessageCircle size={16} /> Tanya via WhatsApp
+          </a>
+        </div>
+
+        {contoh.length > 0 && (
+          <div class="rounded-xl border border-border p-5">
+            <p class="eyebrow text-merah-600 mb-2">Contoh unit</p>
+            <ul class="space-y-2.5">
+              {contoh.map((p) => (
+                <li>
+                  <a href={`/produk/${p.slug}/`} class="group flex items-start justify-between gap-2 text-[13px] font-semibold hover:text-merah-700 transition-colors">
+                    <span>{p.name}</span>
+                    <ArrowRight size={13} class="shrink-0 mt-0.5 opacity-50 group-hover:translate-x-0.5 transition-transform" />
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <a href={`/kategori/${c.slug}/`} class="mt-3 inline-flex items-center gap-1.5 font-mono text-[10.5px] font-bold uppercase tracking-wider text-merah-600 hover:text-merah-700">
+              Lihat {items.length} alat <ArrowRight size={12} />
+            </a>
+          </div>
+        )}
+      </aside>
+    </div>
+  </article>
+</Layout>

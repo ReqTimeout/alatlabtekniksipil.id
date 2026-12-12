@@ -12,8 +12,8 @@
 
 import { CFG } from "../runner/lib/config.mjs";
 
-export const PUBLISH_START_HOUR = 9; // WIB
-export const PUBLISH_END_HOUR = 16; // WIB (inklusif → 8 slot)
+export const PUBLISH_START_HOUR = 8; // WIB (slot pertama 08:00)
+export const PUBLISH_END_HOUR = 15; // WIB (inklusif → 8 slot: 08:00–15:00)
 export const SLOTS_PER_DAY = PUBLISH_END_HOUR - PUBLISH_START_HOUR + 1; // 8
 
 const TZ = CFG.tz || "Asia/Jakarta";

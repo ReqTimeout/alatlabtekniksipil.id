@@ -308,6 +308,71 @@
       "Sebelum meninggalkan workshop, unit Aggregate Impact Test diperiksa fungsi dan kelengkapannya. Pemeriksaan ini penting karena satu aksesoris yang kurang dapat membuat jadwal pengujian tertunda meski alat utama sudah tersedia di laboratorium.",
       "Agar hasil pengujian konsisten, instrumen ukur pada set ini perlu dijadwalkan kalibrasi secara berkala. Simpan sertifikat kalibrasi bersama dokumen mutu laboratorium supaya siap saat audit atau verifikasi dari pemilik proyek."
      ]
+    },
+    {
+     "id": "mg-gr",
+     "h2": "Analisis gradasi agregat",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Analisis gradasi memakai rangkaian ayakan standar untuk menentukan distribusi ukuran butir agregat halus dan kasar.",
+      "Sampel dikeringkan dan ditimbang sebelum disaring, lalu berat tertahan tiap ayakan dicatat.",
+      "Kurva gradasi dipakai untuk menilai kesesuaian agregat terhadap spesifikasi campuran beton atau perkerasan."
+     ]
+    },
+    {
+     "id": "mg-bj",
+     "h2": "Berat jenis dan penyerapan agregat",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Berat jenis agregat diukur dengan membandingkan berat di udara dan berat di air, sedangkan penyerapan dari selisih berat kering dan jenuh.",
+      "Agregat kasar dan halus memakai prosedur berbeda sesuai ukuran butir.",
+      "Nilai berat jenis dan penyerapan dipakai untuk koreksi proporsi campuran terhadap kondisi agregat di lapangan."
+     ]
+    },
+    {
+     "id": "mg-bi",
+     "h2": "Berat isi agregat",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Berat isi mengukur massa agregat per satuan volume pada kondisi longgar atau padat.",
+      "Pengukuran memakai wadah dengan volume diketahui, lalu agregat diisi sesuai prosedur dan ditimbang.",
+      "Data ini membantu perencanaan penyimpanan, pengangkutan, dan proporsi campuran."
+     ]
+    },
+    {
+     "id": "mg-la",
+     "h2": "Keausan agregat (Los Angeles)",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Uji Los Angeles mengukur ketahanan agregat terhadap tumbukan dan gesekan dengan bola baja di dalam drum berputar.",
+      "Persentase kehilangan berat setelah sejumlah putaran menunjukkan tingkat keausan agregat.",
+      "Nilai keausan dipakai untuk menilai kelayakan agregat pada campuran yang menuntut ketahanan tinggi."
+     ]
+    },
+    {
+     "id": "mg-lu",
+     "h2": "Kadar lumpur agregat",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Kadar lumpur menunjukkan kandungan butir halus yang lolos pencucian pada agregat.",
+      "Sampel dicuci, dikeringkan, lalu ditimbang untuk menghitung selisih berat.",
+      "Agregat dengan kadar lumpur tinggi dapat menurunkan kekuatan dan daya tahan campuran."
+     ]
     }
    ],
    "checklist": [

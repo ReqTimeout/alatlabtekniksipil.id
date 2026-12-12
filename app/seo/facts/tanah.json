@@ -509,6 +509,136 @@
       "Sebelum meninggalkan workshop, unit Compaction Test Set diperiksa fungsi dan kelengkapannya. Pemeriksaan ini penting karena satu aksesoris yang kurang dapat membuat jadwal pengujian tertunda meski alat utama sudah tersedia di laboratorium.",
       "Agar hasil pengujian konsisten, instrumen ukur pada set ini perlu dijadwalkan kalibrasi secara berkala. Simpan sertifikat kalibrasi bersama dokumen mutu laboratorium supaya siap saat audit atau verifikasi dari pemilik proyek."
      ]
+    },
+    {
+     "id": "mt-ka",
+     "h2": "Uji kadar air tanah",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Kadar air tanah diukur dengan mengeringkan sampel di oven pada suhu standar sampai berat konstan. Selisih berat sebelum dan sesudah pengeringan dibandingkan dengan berat kering untuk memperoleh persentase kadar air.",
+      "Pengeringan dilakukan setelah sampel ditimbang dan dicatat identitasnya. Suhu dan waktu pengeringan mengikuti prosedur standar agar hasil antar pengujian dapat dibandingkan.",
+      "Kadar air menjadi dasar hampir semua pengujian tanah lain, sehingga alat oven, timbangan, dan wadah tertutup harus siap sebelum pengujian dimulai."
+     ]
+    },
+    {
+     "id": "mt-bj",
+     "h2": "Uji berat jenis tanah",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Berat jenis tanah menunjukkan perbandingan berat butiran terhadap berat air pada volume yang sama. Pengujian memakai piknometer atau labu ukur bersama penangas dan timbangan presisi.",
+      "Udara yang terperangkap di dalam sampel harus dihilangkan, misalnya dengan pemanasan atau vakum, agar volume butiran terukur benar.",
+      "Nilai berat jenis dipakai dalam perhitungan porositas, angka pori, dan klasifikasi tanah, sehingga ketelitian penimbangan sangat menentukan."
+     ]
+    },
+    {
+     "id": "mt-at",
+     "h2": "Uji batas Atterberg",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Batas Atterberg mencakup batas cair, batas plastis, dan batas susut yang menggambarkan perilaku tanah pada berbagai kadar air. Pengujian memakai alat batas cair, alur, dan cetakan tanah.",
+      "Batas cair ditentukan dari jumlah ketukan sampai alur menutup pada panjang tertentu, sedangkan batas plastis dari kadar air saat tanah mulai retak ketika digulung.",
+      "Hasil batas Atterberg dipakai untuk klasifikasi tanah dan memperkirakan perilaku tanah saat basah, sehingga konsistensi prosedur antar analis perlu dijaga."
+     ]
+    },
+    {
+     "id": "mt-sar",
+     "h2": "Analisis saringan tanah",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Analisis saringan memisahkan butiran tanah berdasarkan ukuran dengan rangkaian ayakan standar. Hasilnya berupa kurva distribusi ukuran butir.",
+      "Untuk tanah halus, analisis saringan dilengkapi hidrometer agar butiran yang lebih kecil dari ayakan terkecil tetap terukur.",
+      "Data gradasi dipakai dalam klasifikasi tanah dan perencanaan campuran, serta menjadi dasar pemilihan metode pemadatan dan pengujian kekuatan."
+     ]
+    },
+    {
+     "id": "mt-proc",
+     "h2": "Uji pemadatan Proctor",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Uji Proctor menentukan hubungan kadar air dan berat volume kering tanah yang dipadatkan dengan energi tertentu. Hasilnya berupa kurva pemadatan dan kadar air optimum.",
+      "Standard Proctor memakai energi lebih rendah, sedangkan Modified Proctor memakai energi lebih tinggi untuk kondisi beban yang lebih berat.",
+      "Kadar air optimum dan berat volume kering maksimum menjadi acuan pengendalian pemadatan di lapangan, sehingga cetakan, palu, dan oven harus siap."
+     ]
+    },
+    {
+     "id": "mt-cbr",
+     "h2": "Uji CBR laboratorium",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Uji CBR mengukur daya dukung tanah dengan menekan piston ke sampel yang dipadatkan di dalam cetakan. Hasil dinyatakan sebagai persentase terhadap material standar.",
+      "Sampel biasanya dipadatkan pada kadar air optimum hasil uji Proctor, lalu direndam atau diuji langsung sesuai kebutuhan desain.",
+      "Nilai CBR dipakai untuk perencanaan perkerasan dan penilaian daya dukung, sehingga kalibrasi proving ring dan dial indicator penting."
+     ]
+    },
+    {
+     "id": "mt-sc",
+     "h2": "Sand cone di lapangan",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Sand cone mengukur kepadatan tanah di lapangan dengan membandingkan berat tanah yang diambil dari lubang uji terhadap volume lubang yang diukur memakai pasir standar.",
+      "Lubang dibuat pada permukaan yang sudah dipadatkan, lalu pasir dialirkan dari corong untuk mengisi lubang sampai penuh.",
+      "Hasilnya dibandingkan dengan kepadatan laboratorium untuk menilai tingkat pemadatan, sehingga kondisi pasir dan alat harus konsisten."
+     ]
+    },
+    {
+     "id": "mt-tri",
+     "h2": "Uji triaxial",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Uji triaxial menentukan parameter kekuatan dan deformasi tanah dengan memberi tekanan pengurung pada sampel silinder sebelum dibebani aksial.",
+      "Variasi pengujian mencakup unconsolidated undrained, consolidated undrained, dan consolidated drained sesuai kondisi drainase yang ingin diamati.",
+      "Data triaxial dipakai untuk analisis stabilitas lereng dan daya dukung, sehingga persiapan sampel dan tekanan sel harus tercatat rapi."
+     ]
+    },
+    {
+     "id": "mt-kons",
+     "h2": "Uji konsolidasi",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Uji konsolidasi mengukur penurunan tanah akibat beban dalam kondisi drainase aksial. Sampel dibebani bertahap dan penurunan dicatat terhadap waktu.",
+      "Konsolidometer, batu berpori, dan dial indicator dipakai untuk memperoleh parameter seperti indeks pemampatan dan koefisien konsolidasi.",
+      "Hasil uji menjadi dasar perkiraan penurunan bangunan dan timbunan, sehingga kondisi sampel tidak terganggu sangat menentukan."
+     ]
+    },
+    {
+     "id": "mt-sondir",
+     "h2": "Sondir dan SPT",
+     "tags": [
+      "praktik",
+      "metode"
+     ],
+     "paras": [
+      "Sondir menekan konus ke dalam tanah untuk mengukur tahanan ujung dan gesekan selimut, sedangkan Standard Penetration Test mengukur jumlah pukulan untuk penetrasi tertentu.",
+      "Keduanya termasuk pengujian lapangan yang memberi gambaran stratigrafi dan kepadatan tanah secara relatif cepat.",
+      "Data sondir dan SPT dipakai untuk verifikasi kondisi lapangan dan perencanaan pondasi, sehingga kalibrasi dan prosedur pemukulan harus konsisten."
+     ]
     }
    ],
    "checklist": [
