@@ -1,12 +1,192 @@
 {
  "_meta": {
-  "version": 1,
-  "note": "Bank keyword kurasi alatlabtekniksipil.id. Tuple = [keyword, intent, priority, angle]."
+  "version": 2,
+  "note": "Bank kurasi hasil mining."
  },
  "pillars": {
   "tanah": [
    [
-    "alat uji tanah laboratorium",
+    "harga alat uji proctor",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji cbr",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji sand cone",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji triaxial",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji atterberg",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji sondir",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji konsolidasi",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji unconfined compression",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji direct shear",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji berat jenis tanah",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji kadar air tanah",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji hand bor",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji dutch cone",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji liquid limit",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji berat jenis agregat",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji tanah",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "jual alat uji proctor",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji cbr",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji sand cone",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji triaxial",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji atterberg",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji sondir",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji konsolidasi",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji unconfined compression",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji direct shear",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji berat jenis tanah",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji kadar air tanah",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji hand bor",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji dutch cone",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji liquid limit",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji berat jenis agregat",
     "beli",
     98,
     "bisnis"
@@ -14,253 +194,2227 @@
    [
     "jual alat uji tanah",
     "beli",
-    96,
+    98,
     "bisnis"
    ],
    [
-    "alat uji proctor tanah",
-    "beli",
-    94,
-    "bisnis"
-   ],
-   [
-    "cara uji proctor standar",
-    "info",
-    92,
-    "definisi"
-   ],
-   [
-    "alat uji cbr laboratorium",
-    "beli",
-    93,
-    "bisnis"
-   ],
-   [
-    "sand cone test alat",
-    "beli",
-    91,
-    "bisnis"
-   ],
-   [
-    "alat uji triaxial tanah",
-    "beli",
-    90,
-    "bisnis"
-   ],
-   [
-    "uji atterberg batas cair",
-    "info",
-    86,
-    "definisi"
-   ],
-   [
-    "alat sondir hydraulic",
-    "beli",
-    84,
-    "bisnis"
-   ],
-   [
-    "kalibrasi alat uji tanah",
-    "info",
-    82,
-    "definisi"
-   ]
-  ],
-  "aspal": [
-   [
-    "alat uji aspal marshall",
+    "supplier alat uji proctor",
     "beli",
     97,
     "bisnis"
    ],
    [
-    "jual marshall test set",
+    "supplier alat uji cbr",
     "beli",
-    95,
+    97,
     "bisnis"
    ],
    [
-    "alat uji titik lembek aspal",
+    "supplier alat uji sand cone",
     "beli",
-    88,
+    97,
     "bisnis"
    ],
    [
-    "alat ekstraktor aspal",
+    "supplier alat uji triaxial",
     "beli",
-    87,
+    97,
     "bisnis"
    ],
    [
-    "uji penetrasi aspal standar",
+    "supplier alat uji atterberg",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji sondir",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji konsolidasi",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji unconfined compression",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji direct shear",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji berat jenis tanah",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji kadar air tanah",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji hand bor",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji dutch cone",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji liquid limit",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji berat jenis agregat",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji tanah",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "jual alat uji laboratorium tanah",
+    "beli",
+    94,
+    "bisnis"
+   ],
+   [
+    "cara uji proctor",
     "info",
-    85,
-    "definisi"
+    87,
+    "howto"
    ],
    [
-    "mix design aspal perkerasan",
+    "cara uji cbr",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji sand cone",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji triaxial",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji atterberg",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji sondir",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji konsolidasi",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji unconfined compression",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji direct shear",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji berat jenis tanah",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji kadar air tanah",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji hand bor",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji dutch cone",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji liquid limit",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji berat jenis agregat",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "alat proctor laboratorium",
     "info",
     83,
     "definisi"
    ],
    [
-    "alat uji viskositas aspal",
-    "beli",
+    "alat cbr laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat sand cone laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat triaxial laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat atterberg laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat sondir laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat konsolidasi laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat unconfined compression laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat direct shear laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat berat jenis tanah laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat kadar air tanah laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat hand bor laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat dutch cone laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat liquid limit laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat berat jenis agregat laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat uji proctor",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji cbr",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji sand cone",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji triaxial",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji atterberg",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji sondir",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji konsolidasi",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji unconfined compression",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji direct shear",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji berat jenis tanah",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji kadar air tanah",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji hand bor",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji dutch cone",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji liquid limit",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji berat jenis agregat",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji tanah",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji tanah laboratorium",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "paket alat uji tanah",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "standar uji proctor",
+    "info",
     80,
-    "bisnis"
+    "definisi"
+   ],
+   [
+    "standar uji cbr",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji sand cone",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji triaxial",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji atterberg",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji sondir",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji konsolidasi",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji unconfined compression",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji direct shear",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji berat jenis tanah",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji kadar air tanah",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji hand bor",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji dutch cone",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji liquid limit",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji berat jenis agregat",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji tanah digital",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji tanah kering",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji tanah portable",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji berat jenis agregat kasar",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji berat jenis agregat halus",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "uji proctor tanah",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "uji proctor adalah",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "uji proctor untuk apa",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "uji proctor lpa",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "uji proctor modifikasi",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "uji proctor tanah adalah",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "uji cbr tanah",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "uji cbr lapangan",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "uji cbr laboratorium",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "uji cbr adalah",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "uji cbr untuk apa",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "uji cbr jalan",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "uji cbr tanah adalah",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "uji cbr soaked",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "uji cbr di lapangan",
+    "info",
+    80,
+    "definisi"
    ]
   ],
-  "beton": [
+  "aspal": [
    [
-    "alat uji beton compression machine",
+    "harga alat uji marshall",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji ekstraktor aspal",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji penetrasi aspal",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji titik lembek aspal",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji viskositas aspal",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji saybolt",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji flash point aspal",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji aspal",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "jual alat uji marshall",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji ekstraktor aspal",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji penetrasi aspal",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji titik lembek aspal",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji viskositas aspal",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji saybolt",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji flash point aspal",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji aspal",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji marshall",
     "beli",
     97,
     "bisnis"
    ],
    [
+    "supplier alat uji ekstraktor aspal",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji penetrasi aspal",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji titik lembek aspal",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji viskositas aspal",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji saybolt",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji flash point aspal",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji aspal",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "cara uji marshall",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji ekstraktor aspal",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji penetrasi aspal",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji titik lembek aspal",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji viskositas aspal",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji saybolt",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji flash point aspal",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "alat marshall laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat ekstraktor aspal laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat penetrasi aspal laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat titik lembek aspal laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat viskositas aspal laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat saybolt laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat flash point aspal laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat uji marshall",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji ekstraktor aspal",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji penetrasi aspal",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji titik lembek aspal",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji viskositas aspal",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji saybolt",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji flash point aspal",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji aspal",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji aspal laboratorium",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "paket alat uji aspal",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "standar uji marshall",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji ekstraktor aspal",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji penetrasi aspal",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji titik lembek aspal",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji viskositas aspal",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji saybolt",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji flash point aspal",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji gmm aspal",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji kepadatan aspal",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji daktilitas aspal",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji ekstraksi aspal",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji kelarutan aspal",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji density aspal",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji kadar aspal",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "marshall test",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "marshall test aspal",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "marshall test adalah",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "marshall test set",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "marshall test untuk apa",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "marshall test aspal adalah",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "marshall testing machine",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "marshall test apparatus",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "marshall test asphalt",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "what is marshall testing",
+    "info",
+    80,
+    "definisi"
+   ]
+  ],
+  "beton": [
+   [
+    "harga alat uji compression machine",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji slump test",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji curing beton",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji kadar udara beton",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji uji lentur beton",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji beton",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "jual alat uji compression machine",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji slump test",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji curing beton",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji kadar udara beton",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji uji lentur beton",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji beton",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji compression machine",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji slump test",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji curing beton",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji kadar udara beton",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji uji lentur beton",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji beton",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "harga alat uji tekan beton",
+    "harga",
+    95,
+    "harga"
+   ],
+   [
+    "harga alat uji kuat tekan beton",
+    "harga",
+    95,
+    "harga"
+   ],
+   [
+    "jual alat uji tekan beton",
+    "beli",
+    94,
+    "bisnis"
+   ],
+   [
     "jual alat uji kuat tekan beton",
     "beli",
-    95,
+    94,
     "bisnis"
    ],
    [
-    "slump test beton alat",
-    "beli",
-    90,
-    "bisnis"
-   ],
-   [
-    "cara uji kuat tekan beton silinder",
+    "cara uji compression machine",
     "info",
-    89,
+    87,
+    "howto"
+   ],
+   [
+    "cara uji slump test",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji curing beton",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji kadar udara beton",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji uji lentur beton",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "alat compression machine laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat slump test laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat curing beton laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat kadar udara beton laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat uji lentur beton laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat uji compression machine",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji slump test",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji curing beton",
+    "info",
+    82,
     "definisi"
    ],
    [
     "alat uji kadar udara beton",
-    "beli",
+    "info",
     82,
-    "bisnis"
+    "definisi"
    ],
    [
-    "curing beton laboratorium",
+    "alat uji uji lentur beton",
     "info",
-    78,
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji beton",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji beton laboratorium",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "paket alat uji beton",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "standar uji compression machine",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji slump test",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji curing beton",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji kadar udara beton",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji uji lentur beton",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji beton digital",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji beton hammer test",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji beton silinder",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji tekan beton",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji tekan beton digital",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji kekuatan beton",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji lentur beton",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji mutu beton",
+    "info",
+    80,
     "definisi"
    ]
   ],
   "semen": [
    [
-    "alat uji semen vicat",
+    "harga alat uji vicat",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji mortar mixer",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji waktu ikat semen",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji konsistensi semen",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji semen",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "jual alat uji vicat",
     "beli",
-    92,
+    98,
     "bisnis"
    ],
    [
-    "uji waktu ikat semen",
+    "jual alat uji mortar mixer",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji waktu ikat semen",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji konsistensi semen",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji semen",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji vicat",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji mortar mixer",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji waktu ikat semen",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji konsistensi semen",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji semen",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "cara uji vicat",
     "info",
-    88,
+    87,
+    "howto"
+   ],
+   [
+    "cara uji mortar mixer",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji waktu ikat semen",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji konsistensi semen",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "alat vicat laboratorium",
+    "info",
+    83,
     "definisi"
    ],
    [
-    "alat uji konsistensi normal semen",
-    "beli",
-    84,
-    "bisnis"
+    "alat mortar mixer laboratorium",
+    "info",
+    83,
+    "definisi"
    ],
    [
-    "mortar mixer laboratorium",
-    "beli",
+    "alat waktu ikat semen laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat konsistensi semen laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat uji vicat",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji mortar mixer",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji waktu ikat semen",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji konsistensi semen",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji semen",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji semen laboratorium",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "paket alat uji semen",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "standar uji vicat",
+    "info",
     80,
-    "bisnis"
+    "definisi"
+   ],
+   [
+    "standar uji mortar mixer",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji waktu ikat semen",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji konsistensi semen",
+    "info",
+    80,
+    "definisi"
    ]
   ],
   "agregat": [
    [
-    "alat uji agregat sieve shaker",
+    "harga alat uji sieve shaker",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji ayakan agregat",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji los angeles",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji bulk density agregat",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji agregat",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "jual alat uji sieve shaker",
     "beli",
-    93,
+    98,
     "bisnis"
    ],
    [
-    "analisis gradasi agregat",
+    "jual alat uji ayakan agregat",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji los angeles",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji bulk density agregat",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji agregat",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji sieve shaker",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji ayakan agregat",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji los angeles",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji bulk density agregat",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji agregat",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "sieve shaker harga",
+    "harga",
+    95,
+    "harga"
+   ],
+   [
+    "cara uji sieve shaker",
     "info",
-    88,
+    87,
+    "howto"
+   ],
+   [
+    "cara uji ayakan agregat",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji los angeles",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji bulk density agregat",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "alat sieve shaker laboratorium",
+    "info",
+    83,
     "definisi"
    ],
    [
-    "ayakan agregat standar astm",
-    "beli",
-    86,
-    "bisnis"
+    "alat ayakan agregat laboratorium",
+    "info",
+    83,
+    "definisi"
    ],
    [
-    "uji bulk density agregat",
+    "alat los angeles laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat bulk density agregat laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat uji sieve shaker",
     "info",
     82,
+    "definisi"
+   ],
+   [
+    "alat uji ayakan agregat",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji los angeles",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji bulk density agregat",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji agregat",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji agregat laboratorium",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "paket alat uji agregat",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "standar uji sieve shaker",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji ayakan agregat",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji los angeles",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji bulk density agregat",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji kepipihan agregat",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "alat uji kepipihan dan kelonjongan agregat",
+    "info",
+    80,
     "definisi"
    ]
   ],
   "pertambangan": [
    [
-    "alat uji pertambangan ball mill",
+    "harga alat uji jaw crusher",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji ball mill",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji pulverizer",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji sample divider",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji rotary sample divider",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga alat uji pertambangan",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "jual alat uji jaw crusher",
     "beli",
-    90,
+    98,
     "bisnis"
    ],
    [
-    "jaw crusher laboratorium tambang",
+    "jual alat uji ball mill",
     "beli",
-    86,
+    98,
     "bisnis"
    ],
    [
-    "sample divider alat laboratorium",
+    "jual alat uji pulverizer",
     "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji sample divider",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji rotary sample divider",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji pertambangan",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji jaw crusher",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji ball mill",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji pulverizer",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji sample divider",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji rotary sample divider",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji pertambangan",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "cara uji jaw crusher",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji ball mill",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji pulverizer",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji sample divider",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "cara uji rotary sample divider",
+    "info",
+    87,
+    "howto"
+   ],
+   [
+    "alat jaw crusher laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat ball mill laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat pulverizer laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat sample divider laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat rotary sample divider laboratorium",
+    "info",
+    83,
+    "definisi"
+   ],
+   [
+    "alat uji jaw crusher",
+    "info",
     82,
-    "bisnis"
+    "definisi"
+   ],
+   [
+    "alat uji ball mill",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji pulverizer",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji sample divider",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji rotary sample divider",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji pertambangan",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "alat uji pertambangan laboratorium",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "paket alat uji pertambangan",
+    "info",
+    82,
+    "definisi"
+   ],
+   [
+    "standar uji jaw crusher",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji ball mill",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji pulverizer",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji sample divider",
+    "info",
+    80,
+    "definisi"
+   ],
+   [
+    "standar uji rotary sample divider",
+    "info",
+    80,
+    "definisi"
    ]
   ],
   "umum": [
    [
-    "setup laboratorium uji teknik sipil",
-    "info",
-    95,
-    "definisi"
-   ],
-   [
-    "daftar alat laboratorium teknik sipil",
-    "info",
-    94,
-    "definisi"
-   ],
-   [
-    "harga alat uji laboratorium",
+    "harga kalibrasi alat laboratorium",
     "harga",
-    96,
+    99,
+    "harga"
+   ],
+   [
+    "harga oven laboratorium",
+    "harga",
+    99,
+    "harga"
+   ],
+   [
+    "harga timbangan analitik",
+    "harga",
+    99,
     "harga"
    ],
    [
     "supplier alat uji teknik sipil",
     "beli",
-    93,
+    99,
     "bisnis"
    ],
    [
-    "kalibrasi alat laboratorium teknik sipil",
+    "jual kalibrasi alat laboratorium",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual oven laboratorium",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual timbangan analitik",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "jual alat uji teknik sipil",
+    "beli",
+    98,
+    "bisnis"
+   ],
+   [
+    "supplier kalibrasi alat laboratorium",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier oven laboratorium",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "supplier timbangan analitik",
+    "beli",
+    97,
+    "bisnis"
+   ],
+   [
+    "harga alat uji tarik besi",
+    "harga",
+    95,
+    "harga"
+   ],
+   [
+    "harga alat uji ph",
+    "harga",
+    95,
+    "harga"
+   ],
+   [
+    "harga alat uji kadar emas",
+    "harga",
+    95,
+    "harga"
+   ],
+   [
+    "harga alat uji elektrolit",
+    "harga",
+    95,
+    "harga"
+   ],
+   [
+    "harga alat uji emas",
+    "harga",
+    95,
+    "harga"
+   ],
+   [
+    "kalibrasi alat laboratorium berapa tahun sekali",
+    "harga",
+    95,
+    "harga"
+   ],
+   [
+    "kalibrasi alat laboratorium berapa kali",
+    "harga",
+    95,
+    "harga"
+   ],
+   [
+    "jual alat uji material konstruksi cimahi",
+    "beli",
+    94,
+    "bisnis"
+   ],
+   [
+    "jual alat uji emas",
+    "beli",
+    94,
+    "bisnis"
+   ],
+   [
+    "jual alat uji laboratorium teknik sipil",
+    "beli",
+    94,
+    "bisnis"
+   ],
+   [
+    "jual alat uji ndt di dki jakarta",
+    "beli",
+    94,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji bandung",
+    "beli",
+    92,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji jakarta",
+    "beli",
+    92,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji surabaya",
+    "beli",
+    92,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji cianjur",
+    "beli",
+    92,
+    "bisnis"
+   ],
+   [
+    "supplier alat uji malang",
+    "beli",
+    92,
+    "bisnis"
+   ],
+   [
+    "kalibrasi alat uji teknik sipil",
     "info",
-    88,
+    83,
     "definisi"
    ],
    [
-    "alat uji tanah aspal beton lengkap",
-    "beli",
-    91,
-    "bisnis"
+    "kalibrasi alat laboratorium",
+    "info",
+    82,
+    "definisi"
    ],
    [
-    "pengiriman alat laboratorium ke seluruh indonesia",
+    "oven laboratorium",
     "info",
-    84,
+    82,
+    "definisi"
+   ],
+   [
+    "timbangan analitik",
+    "info",
+    82,
     "definisi"
    ]
   ]
