@@ -36,7 +36,7 @@ for (const pillar of PILLARS) {
   const list = products.filter((p) => cats.includes(p.category));
   for (const p of list) {
     const id = `prod-${p.slug}`;
-    if (ids.has(id)) continue;
+    const existing = secs.find((x) => x.id === id);
 
     const c = copy[p.slug] || {};
     const name = p.name;
@@ -63,13 +63,21 @@ for (const pillar of PILLARS) {
         `Produk ini dikirim sesuai konfigurasi yang disepakati. Konfirmasi daftar kelengkapan dan aksesoris pendukung ke tim teknis sebelum memesan agar tidak ada komponen yang terlewat.`
       );
     }
+    paras.push(
+      `Sebelum meninggalkan workshop, unit ${name} diperiksa fungsi dan kelengkapannya. Pemeriksaan ini penting karena satu aksesoris yang kurang dapat membuat jadwal pengujian tertunda meski alat utama sudah tersedia di laboratorium.`
+    );
+    paras.push(
+      `Agar hasil pengujian konsisten, instrumen ukur pada set ini perlu dijadwalkan kalibrasi secara berkala. Simpan sertifikat kalibrasi bersama dokumen mutu laboratorium supaya siap saat audit atau verifikasi dari pemilik proyek.`
+    );
 
-    secs.push({
+    const section = {
       id,
       h2: `Kelengkapan dan data teknis ${name}`,
       tags: ['praktik', 'spesifikasi', 'katalog'],
       paras,
-    });
+    };
+    if (existing) Object.assign(existing, section);
+    else secs.push(section);
     ids.add(id);
   }
 
