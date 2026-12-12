@@ -198,6 +198,17 @@ if (!NO_SUGGEST) {
   }
 }
 
+/* Kota → locale + branches (biar compose menyisipkan fakta agen lokal) */
+const AGENT = { jakarta: ['jakarta'], cianjur: ['cianjur'], surabaya: ['surabaya'], bandung: [], malang: [] };
+const CITY_RE = new RegExp(`\\b(${CITY.join('|')})\\b`);
+for (const it of bank.values()) {
+  const m = it.keyword.match(CITY_RE);
+  if (!m) continue;
+  it.locale = m[1];
+  it.localeLabel = m[1].charAt(0).toUpperCase() + m[1].slice(1);
+  it.branches = AGENT[m[1]] || [];
+}
+
 const items = [...bank.values()].sort((a, b) => b.priority - a.priority).slice(0, MAX);
 writeFileSync(join(ROOT, 'seo/queue.seed.json'), JSON.stringify({ _meta: { version: 2, note: `Hasil mine-keywords (${items.length} keyword).` }, items }, null, 1));
 
