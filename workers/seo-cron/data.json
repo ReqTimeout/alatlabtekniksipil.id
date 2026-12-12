@@ -1,0 +1,878 @@
+{
+ "facts": {
+  "agregat": {
+   "money": "/kategori/agregat/",
+   "category": "Alat Uji Agregat",
+   "tags": [
+    "alat uji agregat",
+    "gradasi",
+    "sieve"
+   ],
+   "definition": "Alat uji agregat dipakai memeriksa sifat agregat halus dan kasar: distribusi ukuran butir, berat jenis dan penyerapan, berat isi, kadar air, serta ketahanan terhadap keausan. Data ini menentukan apakah agregat memenuhi spesifikasi campuran beton dan perkerasan.",
+   "sections": [
+    {
+     "h2": "Analisis gradasi dengan saringan",
+     "paras": [
+      "Analisis saringan (ASTM C136) memakai rangkaian ayakan standar dengan ukuran mesh tertentu. Hasilnya berupa kurva gradasi yang menunjukkan proporsi agregat pada tiap ukuran butir.",
+      "Ayakan harus dalam kondisi bersih dan tidak rusak. Ayakan kuningan atau stainless dengan ukuran yang tepat memengaruhi konsistensi hasil, terutama pada agregat halus.",
+      "Sieve shaker membantu pengayakan seragam dan menghemat waktu, terutama untuk sampel dalam jumlah banyak. Mesin ini dipakai bersama ayakan sesuai ukuran yang dibutuhkan."
+     ]
+    },
+    {
+     "h2": "Berat jenis, penyerapan, dan berat isi",
+     "paras": [
+      "Berat jenis dan penyerapan agregat diukur dengan metode ASTM C127 untuk agregat kasar dan C128 untuk agregat halus. Nilai ini dipakai dalam perhitungan volume campuran.",
+      "Berat isi (bulk density) diukur sesuai ASTM C29 untuk mengetahui kepadatan longgar dan padat agregat, penting untuk perencanaan penyimpanan serta proporsi campuran.",
+      "Kadar air agregat harus diperiksa karena agregat di lapangan tidak kering oven. Koreksi kadar air menentukan jumlah air yang ditambahkan ke campuran."
+     ]
+    },
+    {
+     "h2": "Ketahanan dan kebersihan agregat",
+     "paras": [
+      "Ketahanan agregat terhadap keausan diuji dengan Los Angeles abrasion (ASTM C131/C535) untuk memastikan agregat tidak mudah hancur saat pengolahan dan pemadatan.",
+      "Kadar lumpur dan bahan organik juga perlu diperiksa; agregat yang kotor dapat menurunkan kekuatan dan daya tahan campuran.",
+      "Semua pengujian membutuhkan penimbangan presisi dan pencatatan yang rapi. Untuk laboratorium dengan volume tinggi, penyimpanan ayakan yang terorganisir mempercepat alur kerja."
+     ]
+    }
+   ],
+   "checklist": [
+    "Set ayakan standar lengkap dengan nampan dan penutup",
+    "Sieve shaker untuk pengayakan konsisten",
+    "Timbangan presisi dan wadah penimbangan",
+    "Alat uji berat jenis dan penyerapan",
+    "Standar ASTM/AASHTO tercantum di spesifikasi"
+   ],
+   "faq": [
+    {
+     "q": "Apa fungsi sieve shaker?",
+     "a": "Mengayak agregat secara seragam dan efisien dengan rangkaian ayakan standar, sehingga analisis gradasi lebih konsisten dibanding pengayakan manual."
+    },
+    {
+     "q": "Standar apa untuk analisis saringan agregat?",
+     "a": "ASTM C136 adalah acuan umum. Spesifikasi proyek biasanya menambahkan persyaratan ukuran ayakan dan batas gradasi sesuai jenis pekerjaan."
+    },
+    {
+     "q": "Mengapa berat jenis agregat perlu diukur?",
+     "a": "Untuk perhitungan volume campuran dan penentuan proporsi bahan. Berat jenis juga membantu menilai kualitas agregat dan penyerapannya."
+    },
+    {
+     "q": "Apa itu bulk density agregat?",
+     "a": "Berat isi agregat pada kondisi tertentu (longgar atau padat), diukur sesuai ASTM C29, dipakai untuk perencanaan penyimpanan dan proporsi campuran."
+    },
+    {
+     "q": "Bagaimana memeriksa keausan agregat?",
+     "a": "Dengan mesin Los Angeles abrasion sesuai ASTM C131 atau C535, yang mengukur persentase kehilangan berat setelah agregat mengalami tumbukan dan gesekan."
+    },
+    {
+     "q": "Apakah ayakan perlu diganti berkala?",
+     "a": "Ayakan yang sobek atau mesh-nya melar harus diganti karena membuat hasil gradasi menyimpang. Periksa kondisi ayakan secara berkala."
+    }
+   ],
+   "closing": "Agregat yang memenuhi spesifikasi adalah fondasi campuran yang baik. Analisis gradasi, berat jenis, dan keausan yang akurat membuat campuran lebih mudah dikendalikan.",
+   "standards": [
+    "ASTM C136 (analisis saringan)",
+    "ASTM C127 (berat jenis agregat kasar)",
+    "ASTM C128 (berat jenis agregat halus)",
+    "ASTM C29 (berat isi)",
+    "ASTM C131 / C535 (Los Angeles abrasion)"
+   ],
+   "mistakes": [
+    "Memakai ayakan yang sobek atau mesh melar",
+    "Sampel tidak dikeringkan sebelum penimbangan",
+    "Timbangan tidak memiliki ketelitian memadai",
+    "Tidak mencuci agregat sebelum analisis gradasi"
+   ]
+  },
+  "aspal": {
+   "money": "/kategori/aspal/",
+   "category": "Alat Uji Aspal",
+   "tags": [
+    "alat uji aspal",
+    "marshall",
+    "perkerasan"
+   ],
+   "definition": "Alat uji aspal adalah perangkat laboratorium yang dipakai mengukur sifat campuran dan bahan bitumen: stabilitas dan kelelehan campuran, penetrasi, titik lembek, viskositas, titik nyala, sampai kadar aspal dalam campuran. Data ini menjadi dasar desain campuran (mix design) dan kontrol mutu perkerasan jalan.",
+   "sections": [
+    {
+     "h2": "Uji Marshall dan desain campuran",
+     "paras": [
+      "Uji Marshall mengukur stabilitas dan flow benda uji silinder campuran bitumin yang dibebani pada suhu standar 60 derajat Celsius. Prosedur pembuatan benda uji mengikuti ASTM D6926, sedangkan pengujian stabilitas dan flow mengikuti ASTM D6927 dengan padanan AASHTO T245.",
+      "Dari serangkaian kadar aspal yang berbeda, laboratorium menyusun kurva yang menunjukkan kadar aspal optimum untuk kepadatan, stabilitas, flow, rongga udara (VIM), dan rongga antar agregat (VMA) yang memenuhi spesifikasi.",
+      "Hasil uji Marshall dipakai untuk menyetujui job mix formula sebelum produksi. Karena itu konsistensi suhu, jumlah tumbukan pemadatan, dan kalibrasi proving ring pada alat Marshall sangat menentukan apakah hasil laboratorium bisa direproduksi di lapangan."
+     ]
+    },
+    {
+     "h2": "Uji sifat bitumen: penetrasi, titik lembek, viskositas",
+     "paras": [
+      "Penetrasi aspal (ASTM D5) mengukur kekerasan bitumen pada suhu dan beban tertentu. Angka penetrasi membantu mengklasifikasikan tingkat kekerasan aspal dan memprediksi perilakunya pada suhu layanan.",
+      "Titik lembek metode ring and ball (ASTM D36) menunjukkan suhu ketika bitumen mencapai tingkat kelembekan tertentu. Uji ini penting untuk material yang terpapar suhu tinggi, misalnya pada campuran panas dan iklim tropis.",
+      "Viskositas aspal diukur dengan viskometer standar, misalnya Saybolt (ASTM D88) atau metode lain sesuai spesifikasi. Untuk aspal yang dipanaskan, titik nyala dan titik bakar (ASTM D92, Cleveland open cup) diperiksa sebagai bagian dari keselamatan kerja dan kendali mutu."
+     ]
+    },
+    {
+     "h2": "Kontrol mutu harian di laboratorium aspal",
+     "paras": [
+      "Selain Marshall, laboratorium biasanya memeriksa kadar aspal campuran melalui ekstraksi (ASTM D2172) dan menganalisis gradasi agregat hasil ekstraksi untuk memastikan campuran sesuai resep.",
+      "Untuk pengujian yang reprodusibel, perhatikan rantai timbang dan suhu: timbangan dengan ketelitian memadai, oven yang stabil, water bath Marshall pada suhu 60 derajat, dan termometer terkalibrasi.",
+      "Alat bantu seperti mold, palu pemadat, extruder, flow meter, dan water bath termasuk kelengkapan wajib. Paket yang tidak lengkap sering membuat jadwal pengujian tertunda meski mesin utama sudah tersedia."
+     ]
+    }
+   ],
+   "checklist": [
+    "Mesin Marshall lengkap dengan proving ring dan flow meter",
+    "Mold, palu pemadat, dan extruder sesuai standar",
+    "Water bath stabil pada suhu uji 60 derajat Celsius",
+    "Alat penetrasi, ring and ball, dan viskometer tersedia",
+    "Nomor standar ASTM/AASHTO tercantum di spesifikasi"
+   ],
+   "faq": [
+    {
+     "q": "Apa fungsi alat Marshall test?",
+     "a": "Mengukur stabilitas dan flow campuran aspal pada suhu 60 derajat Celsius untuk menentukan kadar aspal optimum dan memverifikasi campuran memenuhi spesifikasi perkerasan."
+    },
+    {
+     "q": "Standar apa yang dipakai untuk uji Marshall?",
+     "a": "Pembuatan benda uji mengikuti ASTM D6926, pengujian stabilitas dan flow ASTM D6927, dengan padanan AASHTO T245. Spesifikasi proyek biasanya merujuk salah satunya."
+    },
+    {
+     "q": "Mengapa uji titik lembek penting untuk aspal?",
+     "a": "Titik lembek menunjukkan suhu saat bitumen mulai melunak. Di iklim panas, data ini membantu memilih aspal yang tidak mudah berubah bentuk saat terpapar suhu tinggi."
+    },
+    {
+     "q": "Apakah laboratorium aspal perlu water bath?",
+     "a": "Ya. Benda uji Marshall harus dikondisikan pada suhu 60 derajat Celsius sebelum diuji, sehingga water bath dengan kontrol suhu stabil termasuk kelengkapan wajib."
+    },
+    {
+     "q": "Bagaimana cara memeriksa kadar aspal dalam campuran?",
+     "a": "Kadar aspal diperiksa melalui proses ekstraksi sesuai ASTM D2172, lalu gradasi agregat hasil ekstraksi dianalisis untuk dibandingkan dengan job mix formula."
+    },
+    {
+     "q": "Apa yang harus dicek saat membeli set Marshall?",
+     "a": "Kelengkapan mesin, proving ring, flow meter, mold, palu pemadat, extruder, dan water bath. Pastikan juga standar acuan dan layanan kalibrasi tersedia."
+    }
+   ],
+   "closing": "Kualitas perkerasan dimulai dari data laboratorium yang konsisten. Set aspal yang lengkap dan terkalibrasi membuat job mix formula bisa dipertanggungjawabkan sampai tahap produksi.",
+   "standards": [
+    "ASTM D6926 (pembuatan benda uji Marshall)",
+    "ASTM D6927 / AASHTO T245 (stabilitas & flow)",
+    "ASTM D5 (penetrasi aspal)",
+    "ASTM D36 (titik lembek ring and ball)",
+    "ASTM D88 (viskositas Saybolt)",
+    "ASTM D92 (titik nyala Cleveland open cup)",
+    "ASTM D2172 (ekstraksi kadar aspal)"
+   ],
+   "mistakes": [
+    "Water bath tidak stabil pada suhu uji 60 derajat Celsius",
+    "Mold atau palu pemadat tidak sesuai standar",
+    "Tidak menyiapkan proving ring cadangan untuk verifikasi",
+    "Mengabaikan suhu pencampuran dan waktu pengujian"
+   ]
+  },
+  "beton": {
+   "money": "/kategori/beton/",
+   "category": "Alat Uji Beton",
+   "tags": [
+    "alat uji beton",
+    "kuat tekan",
+    "slump"
+   ],
+   "definition": "Alat uji beton adalah perangkat yang dipakai memeriksa sifat beton segar dan beton keras: kelecakan (slump), suhu, kadar udara, berat isi, sampai kuat tekan benda uji silinder. Hasil pengujian ini menjadi dasar penerimaan mutu beton di proyek.",
+   "sections": [
+    {
+     "h2": "Uji beton segar: slump, suhu, kadar udara",
+     "paras": [
+      "Slump test (ASTM C143) mengukur kelecakan campuran sebagai indikator konsistensi. Nilai slump harus dibaca dan dicatat dengan prosedur standar agar bisa dibandingkan antar pengiriman.",
+      "Suhu beton segar diperiksa dengan termometer yang sesuai. Suhu memengaruhi waktu pengikatan dan kekuatan akhir, sehingga banyak spesifikasi menetapkan batas suhu pada saat pengecoran.",
+      "Kadar udara campuran diukur dengan alat uji tekanan (ASTM C231) atau metode lain sesuai kebutuhan. Pada beton yang memakai aditif penarik udara, pemeriksaan ini penting untuk memastikan ketahanan terhadap siklus beku-cair sesuai rencana campuran."
+     ]
+    },
+    {
+     "h2": "Uji beton keras: kuat tekan dan perawatan benda uji",
+     "paras": [
+      "Kuat tekan beton diuji dengan compression machine sesuai ASTM C39. Benda uji silinder standar dibuat, dirawat (curing), lalu ditekan sampai runtuh pada umur yang ditentukan, umumnya 7 dan 28 hari.",
+      "Kualitas hasil sangat bergantung pada perawatan benda uji: cetakan yang rapi, permukaan rata (capping atau grinding), dan kondisi curing yang terjaga. Kesalahan kecil di tahap ini bisa membuat hasil uji menyimpang jauh dari mutu beton sebenarnya.",
+      "Mesin uji harus mampu menahan beban sampai kapasitas yang dibutuhkan dan memiliki kalibrasi yang berlaku. Untuk beton mutu tinggi, pastikan kapasitas mesin dan pelat tekan sesuai dimensi benda uji."
+     ]
+    },
+    {
+     "h2": "Kontrol mutu lapangan versus laboratorium",
+     "paras": [
+      "Di lapangan, pengendalian mutu menitikberatkan pada konsistensi pengiriman: slump, suhu, dan waktu tempuh. Di laboratorium, fokusnya pada pembuatan benda uji yang representatif dan pengujian sesuai umur rencana.",
+      "Alur yang rapi biasanya memakai formulir berisi identitas pengecoran, nomor benda uji, umur uji, dan hasil. Dokumentasi ini yang dipakai saat evaluasi mutu atau klaim pekerjaan.",
+      "Untuk pekerjaan besar, laboratorium membutuhkan curing tank, ruang perawatan dengan suhu terkendali, timbangan, dan set cetakan yang cukup. Kekurangan alat perawatan sering menjadi penyebab utama hasil uji tidak konsisten."
+     ]
+    }
+   ],
+   "checklist": [
+    "Compression machine dengan kapasitas dan kalibrasi sesuai",
+    "Cetakan silinder, capping/grinding, dan curing tank",
+    "Slump set, termometer beton, dan alat kadar udara",
+    "Formulir identitas benda uji dan jadwal umur uji",
+    "Ruang perawatan dengan suhu terjaga"
+   ],
+   "faq": [
+    {
+     "q": "Apa fungsi slump test pada beton?",
+     "a": "Mengukur kelecakan campuran beton segar sebagai indikator konsistensi sesuai ASTM C143, sehingga penyimpangan campuran bisa dideteksi sebelum pengecoran."
+    },
+    {
+     "q": "Berapa umur uji kuat tekan beton?",
+     "a": "Umumnya benda uji diuji pada 7 dan 28 hari. Umur 28 hari dipakai sebagai acuan kuat tekan rencana, sedangkan 7 hari memberi gambaran awal pertumbuhan kekuatan."
+    },
+    {
+     "q": "Mengapa benda uji beton perlu curing?",
+     "a": "Perawatan menjaga kelembapan dan suhu benda uji agar hidrasi semen berjalan normal. Tanpa curing yang benar, hasil kuat tekan bisa lebih rendah dari mutu beton sebenarnya."
+    },
+    {
+     "q": "Standar apa untuk uji kuat tekan beton?",
+     "a": "ASTM C39 adalah acuan umum untuk kuat tekan silinder. Spesifikasi proyek bisa menambahkan persyaratan pembuatan benda uji dan laju pembebanan."
+    },
+    {
+     "q": "Apa bedanya uji beton di lapangan dan laboratorium?",
+     "a": "Di lapangan diperiksa konsistensi pengiriman seperti slump, suhu, dan waktu. Di laboratorium dibuat dan dirawat benda uji, lalu diuji kuat tekan pada umur yang ditentukan."
+    },
+    {
+     "q": "Apa yang harus ada dalam set uji beton?",
+     "a": "Compression machine terkalibrasi, cetakan silinder, alat capping atau grinding, curing tank, slump set, termometer, dan alat uji kadar udara bila campuran memakai aditif."
+    }
+   ],
+   "closing": "Mutu beton tidak hanya ditentukan oleh resep campuran, tetapi juga oleh cara benda uji dibuat, dirawat, dan diuji. Alat yang tepat membuat angka kuat tekan bisa dipercaya.",
+   "standards": [
+    "ASTM C143 (slump)",
+    "ASTM C39 (kuat tekan silinder)",
+    "ASTM C231 (kadar udara metode tekanan)",
+    "ASTM C31 / C192 (pembuatan & perawatan benda uji)",
+    "ASTM C617 (capping benda uji)",
+    "ASTM C1064 (suhu beton segar)"
+   ],
+   "mistakes": [
+    "Cetakan silinder tidak rapat sehingga benda uji tidak silindris",
+    "Tidak tersedia curing tank atau ruang perawatan",
+    "Permukaan benda uji tidak rata karena capping/grinding seadanya",
+    "Compression machine tidak dikalibrasi sesuai jadwal"
+   ]
+  },
+  "pertambangan": {
+   "money": "/kategori/pertambangan/",
+   "category": "Alat Uji Pertambangan",
+   "tags": [
+    "alat uji tambang",
+    "crusher",
+    "sample preparation"
+   ],
+   "definition": "Alat uji pertambangan dipakai menyiapkan sampel bijih dan bahan galian sebelum analisis laboratorium: pengecilan ukuran (crushing dan grinding), pembagian sampel (sample dividing), serta pengayakan. Persiapan sampel yang benar menentukan apakah kadar yang dilaporkan mewakili seluruh lot material.",
+   "sections": [
+    {
+     "h2": "Pengecilan ukuran: jaw crusher dan roll crusher",
+     "paras": [
+      "Jaw crusher dipakai sebagai tahap pertama pengecilan ukuran batuan. Ukuran bukaan dan jenis jaw face memengaruhi ukuran produk yang dihasilkan serta laju pengolahan.",
+      "Roll crusher dan double roll crusher menghasilkan produk yang lebih halus dengan distribusi ukuran lebih seragam. Pemilihan tahap crushing harus mempertimbangkan ukuran umpan dan target ukuran sampel.",
+      "Keselamatan kerja menjadi perhatian utama: gunakan alat pelindung diri, pastikan mesin tidak beroperasi tanpa penutup, dan bersihkan ruang crushing sebelum mengganti sampel."
+     ]
+    },
+    {
+     "h2": "Grinding dan pulverizing sampel",
+     "paras": [
+      "Ball mill dan disc pulverizer dipakai untuk mengecilkan sampel hingga ukuran analisis. Lama penggilingan memengaruhi kehalusan dan homogenitas sampel.",
+      "Kontaminasi antar sampel harus dicegah: bersihkan wadah dan bola penggiling di antara sampel, dan pisahkan alat untuk material yang berbeda bila memungkinkan.",
+      "Untuk sampel kecil, lab pulverizer atau grinding mill laboratorium lebih sesuai daripada ball mill produksi."
+     ]
+    },
+    {
+     "h2": "Sample dividing dan pengayakan",
+     "paras": [
+      "Sample divider (riffle splitter atau rotary sample divider) membagi sampel menjadi porsi representatif. Alat ini penting agar sampel yang dianalisis benar-benar mewakili lot material.",
+      "Rotary sample divider memakai pembagian mekanis yang lebih konsisten untuk sampel dalam jumlah besar, sedangkan riffle splitter cocok untuk aliran material sederhana.",
+      "Sieve shaker dan ayakan standar dipakai untuk mengontrol ukuran butir hasil crushing maupun untuk analisis distribusi ukuran. Kombinasi preparasi yang benar membuat hasil laboratorium bisa dipercaya."
+     ]
+    }
+   ],
+   "checklist": [
+    "Jaw crusher dan roll crusher sesuai ukuran umpan",
+    "Ball mill atau disc pulverizer untuk kehalusan analisis",
+    "Sample divider (riffle atau rotary) untuk pembagian sampel",
+    "Sieve shaker dan set ayakan standar",
+    "Prosedur pembersihan untuk mencegah kontaminasi"
+   ],
+   "faq": [
+    {
+     "q": "Mengapa sampel tambang perlu di-crushing?",
+     "a": "Untuk mengecilkan ukuran batuan agar sampel homogen dan siap dianalisis. Tanpa pengecilan yang benar, hasil analisis bisa tidak mewakili seluruh lot."
+    },
+    {
+     "q": "Apa fungsi sample divider?",
+     "a": "Membagi sampel besar menjadi porsi yang representatif secara konsisten, sehingga sampel yang dianalisis mewakili keseluruhan material yang diuji."
+    },
+    {
+     "q": "Berapa ukuran sampel yang ideal untuk analisis?",
+     "a": "Bergantung metode analisis dan jenis material. Yang penting adalah sampel diambil dan dibagi dengan alat yang tepat agar benar-benar representatif."
+    },
+    {
+     "q": "Bagaimana mencegah kontaminasi antar sampel?",
+     "a": "Bersihkan alat crushing, grinding, dan wadah di antara sampel, serta simpan sampel dalam wadah tertutup berlabel lengkap."
+    },
+    {
+     "q": "Apa perbedaan jaw crusher dan roll crusher?",
+     "a": "Jaw crusher dipakai untuk pengecilan awal batuan berukuran besar, sedangkan roll crusher menghasilkan produk lebih halus dengan distribusi ukuran yang lebih seragam."
+    },
+    {
+     "q": "Apakah alat tambang tersedia dalam paket lengkap?",
+     "a": "Bisa. Rangkaian crushing, grinding, sample dividing, dan pengayakan dapat disusun sesuai kebutuhan laboratorium dan jenis material yang diuji."
+    }
+   ],
+   "closing": "Hasil analisis tambang hanya sebaik persiapan sampelnya. Rangkaian alat yang tepat membuat sampel representatif dan data laboratorium bisa dipercaya.",
+   "standards": [
+    "Prosedur preparasi sampel laboratorium (crushing, grinding, splitting)",
+    "Kontrol ukuran produk dengan ayakan standar",
+    "Pencatatan berat sampel sebelum dan sesudah tahap preparasi"
+   ],
+   "mistakes": [
+    "Kontaminasi antar sampel karena alat tidak dibersihkan",
+    "Bukaan crusher tidak sesuai ukuran umpan",
+    "Sampel tidak dibagi representatif sebelum analisis",
+    "Bekerja tanpa alat pelindung diri di area crushing"
+   ]
+  },
+  "semen": {
+   "money": "/kategori/semen/",
+   "category": "Alat Uji Semen",
+   "tags": [
+    "alat uji semen",
+    "vicat",
+    "mortar"
+   ],
+   "definition": "Alat uji semen dipakai menentukan sifat semen hidraulik: konsistensi normal, waktu ikat awal dan akhir, kekekalan volume, berat jenis, serta kekuatan mortar. Data ini menjadi dasar penerimaan semen di proyek dan pencampuran beton.",
+   "sections": [
+    {
+     "h2": "Konsistensi normal dan waktu ikat dengan Vicat",
+     "paras": [
+      "Konsistensi normal semen diuji dengan Vicat apparatus mengikuti ASTM C187. Pasta semen dengan kadar air tertentu diuji penetrasinya sampai diperoleh kondisi acuan untuk uji waktu ikat.",
+      "Waktu ikat awal dan akhir diukur dengan ASTM C191 memakai jarum Vicat. Batas waktu ikat penting agar beton punya waktu kerja yang cukup namun tetap mengeras sesuai jadwal pengecoran.",
+      "Suhu ruang dan kelembapan saat pengujian memengaruhi hasil. Karena itu ruang uji sebaiknya dikondisikan dan alat dibersihkan di antara pengujian."
+     ]
+    },
+    {
+     "h2": "Berat jenis dan kekekalan volume",
+     "paras": [
+      "Berat jenis semen diukur dengan Le Chatelier flask atau density bottle sesuai ASTM C188. Nilai ini dipakai dalam perhitungan komposisi campuran.",
+      "Kekekalan volume (soundness) diperiksa untuk memastikan semen tidak mengalami pengembangan berlebih setelah mengeras. Metode yang umum dipakai adalah uji autoclave atau Le Chatelier sesuai standar yang dirujuk.",
+      "Untuk pekerjaan yang membutuhkan data kekuatan, dibuat mortar sesuai ASTM C109 lalu diuji kuat tekannya pada umur tertentu. Hasilnya menjadi indikasi awal kualitas semen."
+     ]
+    },
+    {
+     "h2": "Peralatan pendukung uji semen",
+     "paras": [
+      "Selain Vicat, laboratorium membutuhkan mixer mortar, cetakan kubus, meja alir (flow table) bila diperlukan, timbangan presisi, dan oven. Kualitas pencampuran sangat memengaruhi hasil uji.",
+      "Air dan bahan harus ditimbang dengan teliti, karena penyimpangan kecil pada rasio air-semen dapat mengubah konsistensi dan waktu ikat secara signifikan.",
+      "Alat gelas seperti Le Chatelier flask mudah pecah; penyimpanan dan pengemasan yang benar diperlukan agar tidak sering diganti."
+     ]
+    }
+   ],
+   "checklist": [
+    "Vicat apparatus dengan jarum awal dan akhir",
+    "Le Chatelier flask atau density bottle",
+    "Mortar mixer dan cetakan kubus",
+    "Timbangan presisi dan oven stabil",
+    "Standar ASTM/AASHTO/SNI tercantum"
+   ],
+   "faq": [
+    {
+     "q": "Apa fungsi Vicat apparatus?",
+     "a": "Menentukan konsistensi normal dan waktu ikat semen hidraulik sesuai ASTM C187 dan C191, sehingga semen bisa dinilai kesesuaiannya sebelum dipakai di campuran."
+    },
+    {
+     "q": "Mengapa waktu ikat semen penting?",
+     "a": "Waktu ikat menentukan berapa lama beton bisa dikerjakan sebelum mengeras. Waktu ikat yang menyimpang dari spesifikasi dapat mengganggu jadwal pengecoran dan mutu beton."
+    },
+    {
+     "q": "Bagaimana berat jenis semen diukur?",
+     "a": "Memakai Le Chatelier flask atau density bottle sesuai ASTM C188. Hasilnya dipakai dalam perhitungan komposisi campuran dan kontrol konsistensi produk."
+    },
+    {
+     "q": "Apakah uji semen harus dilakukan di ruang khusus?",
+     "a": "Idealnya ya. Suhu dan kelembapan yang stabil membuat hasil Vicat lebih konsisten dan dapat dibandingkan antar pengujian."
+    },
+    {
+     "q": "Apa itu kekekalan volume semen?",
+     "a": "Sifat semen untuk tidak mengalami pengembangan berlebih setelah mengeras, diperiksa dengan uji soundness seperti autoclave atau Le Chatelier sesuai standar acuan."
+    },
+    {
+     "q": "Apa saja isi set uji semen?",
+     "a": "Vicat apparatus lengkap dengan jarum, cetakan, pelat kaca, Le Chatelier flask, mortar mixer, cetakan kubus, timbangan, dan oven."
+    }
+   ],
+   "closing": "Uji semen memastikan bahan dasar beton memenuhi syarat sebelum masuk campuran. Alat yang terkalibrasi dan prosedur yang konsisten membuat hasilnya bisa dipertanggungjawabkan.",
+   "standards": [
+    "ASTM C187 (konsistensi normal)",
+    "ASTM C191 (waktu ikat Vicat)",
+    "ASTM C188 (berat jenis semen)",
+    "ASTM C109 (kuat tekan mortar)",
+    "ASTM C151 (autoclave soundness)"
+   ],
+   "mistakes": [
+    "Jarum Vicat kotor atau bengkok sehingga penetrasi tidak akurat",
+    "Air dan bahan tidak ditimbang presisi",
+    "Suhu ruang uji tidak stabil",
+    "Flask Le Chatelier tidak diperiksa kondisinya"
+   ]
+  },
+  "tanah": {
+   "money": "/kategori/tanah/",
+   "category": "Alat Uji Tanah",
+   "tags": [
+    "alat uji tanah",
+    "mekanika tanah",
+    "laboratorium"
+   ],
+   "definition": "Alat uji tanah adalah perangkat laboratorium dan lapangan yang dipakai mengukur sifat fisik dan mekanik tanah, mulai dari kadar air, berat jenis, batas Atterberg, pemadatan, daya dukung, sampai kuat geser. Hasil pengujian inilah yang menjadi dasar desain pondasi, timbunan, dan perkerasan jalan.",
+   "sections": [
+    {
+     "h2": "Standar dan metode uji tanah yang umum dipakai",
+     "paras": [
+      "Metode paling sering diminta di proyek jalan adalah uji pemadatan Proctor: ASTM D698 untuk Standard Proctor dan ASTM D1557 untuk Modified Proctor, dengan padanan SNI. Hasilnya berupa kurva hubungan kadar air dan berat volume kering yang menentukan kadar air optimum untuk pemadatan lapangan.",
+      "Untuk daya dukung, laboratorium memakai uji CBR (ASTM D1883/AASHTO T193), sedangkan kepadatan lapangan diperiksa dengan sand cone (ASTM D1556/AASHTO T191) atau alat sejenis. Klasifikasi tanah memakai analisis saringan (ASTM C136), berat jenis (ASTM D854), dan batas Atterberg (ASTM D4318).",
+      "Bila pekerjaan menuntut parameter kekuatan dan deformasi, dipakai uji triaxial (ASTM D2850 untuk unconsolidated undrained dan ASTM D4767 untuk consolidated undrained) serta uji konsolidasi (ASTM D2435). Pemilihan metode harus mengikuti spesifikasi proyek, bukan sekadar kebiasaan laboratorium."
+     ]
+    },
+    {
+     "h2": "Dari sampel lapangan sampai parameter desain",
+     "paras": [
+      "Alur kerja dimulai dari pengambilan sampel yang mewakili: sampel terganggu untuk klasifikasi dan pemadatan, sampel tidak terganggu untuk uji kekuatan dan konsolidasi. Setiap sampel dicatat lokasi, kedalaman, dan kondisi saat diambil agar hasilnya bisa ditafsirkan benar.",
+      "Kadar air diukur dengan oven pada suhu standar (ASTM D2216) sebelum pengujian lain, karena hampir semua parameter tanah dinyatakan dalam kondisi kadar air tertentu. Pengeringan yang terlalu panas dapat merusak sifat tanah tertentu, sehingga suhu dan waktu harus mengikuti prosedur.",
+      "Setelah data terkumpul, hasil tiap uji dibandingkan dengan spesifikasi: kepadatan lapangan terhadap kepadatan laboratorium, CBR terhadap syarat perkerasan, dan kuat geser terhadap analisis stabilitas. Alat yang terkalibrasi dan prosedur yang konsisten membuat angka-angka ini bisa dipertanggungjawabkan saat audit mutu."
+     ]
+    },
+    {
+     "h2": "Memilih set alat tanah sesuai kebutuhan laboratorium",
+     "paras": [
+      "Laboratorium baru biasanya memulai dari paket dasar: oven, timbangan, saringan, alat Atterberg, Proctor set, dan CBR lab. Setelah volume pengujian naik, barulah ditambah triaxial, konsolidasi, dan alat lapangan seperti sand cone serta sondir.",
+      "Yang sering terlewat adalah aksesoris: cetakan (mold), palu pemadat, extruder, kertas saring, dan pelat alas. Ketiadaan satu aksesori bisa membuat set mahal tidak bisa dipakai, jadi daftar kelengkapan harus dicek terhadap metode yang akan dijalankan.",
+      "Kalibrasi dan perawatan juga menentukan: proving ring, dial indicator, dan timbangan perlu dikalibrasi berkala. Saat memilih supplier, pastikan standar acuan tercantum jelas, aksesoris lengkap, dan ada dukungan teknis saat alat pertama kali dipasang."
+     ]
+    }
+   ],
+   "checklist": [
+    "Standar acuan tertulis jelas (ASTM/AASHTO/SNI) di tiap unit",
+    "Set lengkap dengan mold, palu, extruder, dan aksesori",
+    "Kapasitas alat sesuai volume dan jenis sampel",
+    "Kalibrasi proving ring dan dial indicator tersedia",
+    "Packing khusus alat laboratorium untuk pengiriman"
+   ],
+   "faq": [
+    {
+     "q": "Apa saja alat uji tanah dasar untuk laboratorium baru?",
+     "a": "Biasanya dimulai dari oven, timbangan, saringan, alat batas Atterberg, set Proctor, dan CBR laboratorium. Setelah itu ditambah triaxial, konsolidasi, serta alat lapangan seperti sand cone."
+    },
+    {
+     "q": "Apa perbedaan Standard dan Modified Proctor?",
+     "a": "Keduanya mengukur hubungan kadar air dan berat volume kering. Standard Proctor (ASTM D698) memakai energi pemadatan lebih rendah; Modified Proctor (ASTM D1557) memakai energi lebih tinggi untuk kondisi beban yang lebih berat."
+    },
+    {
+     "q": "Apakah alat uji tanah harus dikalibrasi?",
+     "a": "Ya. Proving ring, dial indicator, timbangan, dan oven perlu dikalibrasi berkala agar hasil pengujian sah dan bisa dipertanggungjawabkan saat audit mutu atau verifikasi standar."
+    },
+    {
+     "q": "Berapa lama pengujian Proctor di laboratorium?",
+     "a": "Tergantung jumlah titik dan kondisi sampel. Umumnya satu set kurva pemadatan bisa diselesaikan dalam hitungan jam sampai satu hari kerja, termasuk pengeringan dan penimbangan bertahap."
+    },
+    {
+     "q": "Apakah CBR laboratorium bisa menggantikan CBR lapangan?",
+     "a": "Tidak sepenuhnya. CBR laboratorium mengukur daya dukung sampel yang dipadatkan di cetakan dengan kondisi terkontrol, sedangkan CBR lapangan mengukur kondisi aktual. Keduanya dipakai untuk keperluan berbeda."
+    },
+    {
+     "q": "Bagaimana cara memastikan alat uji tanah sesuai standar proyek?",
+     "a": "Minta halaman spesifikasi yang mencantumkan nomor standar, cek kelengkapan aksesori terhadap metode uji, dan verifikasi sertifikat kalibrasi untuk instrumen ukur seperti proving ring dan dial indicator."
+    }
+   ],
+   "closing": "Menentukan alat uji tanah bukan soal membeli sebanyak mungkin, tetapi memastikan setiap metode yang dipakai proyek punya set yang lengkap, terstandar, dan terkalibrasi.",
+   "standards": [
+    "ASTM D698 (Standard Proctor)",
+    "ASTM D1557 (Modified Proctor)",
+    "ASTM D1883 / AASHTO T193 (CBR laboratorium)",
+    "ASTM D1556 / AASHTO T191 (sand cone)",
+    "ASTM C136 (analisis saringan)",
+    "ASTM D4318 (batas Atterberg)",
+    "ASTM D854 (berat jenis)",
+    "ASTM D2216 (kadar air)",
+    "ASTM D2850 & D4767 (triaxial)",
+    "ASTM D2435 (konsolidasi)"
+   ],
+   "mistakes": [
+    "Membeli mesin utama tanpa mold, palu pemadat, dan extruder",
+    "Belum menyiapkan oven kadar air sebelum mengejar jadwal uji",
+    "Mengabaikan kalibrasi proving ring dan dial indicator",
+    "Memilih kapasitas alat tanpa mencocokkan dengan volume dan jenis sampel"
+   ]
+  },
+  "umum": {
+   "money": "/kontak/",
+   "category": "Alat Laboratorium",
+   "tags": [
+    "setup laboratorium",
+    "kalibrasi",
+    "supplier alat uji"
+   ],
+   "definition": "Menyiapkan laboratorium uji teknik sipil berarti menyusun daftar alat berdasarkan metode uji yang benar-benar dipakai proyek, memastikan setiap set lengkap dengan aksesoris, lalu merencanakan kalibrasi dan perawatan sejak awal. Laboratorium yang dirancang dari metode, bukan dari daftar belanja, biasanya lebih hemat dan lebih cepat beroperasi.",
+   "sections": [
+    {
+     "h2": "Mulai dari metode uji, bukan dari daftar alat",
+     "paras": [
+      "Langkah pertama adalah menuliskan metode uji yang akan dijalankan: pemadatan, CBR, Marshall, kuat tekan beton, waktu ikat semen, atau analisis gradasi. Setiap metode menuntut set alat, aksesoris, dan standar acuan tertentu yang tidak selalu bisa digantikan alat lain.",
+      "Dari daftar metode itu, susun kebutuhan minimum untuk beroperasi, lalu kebutuhan tahap kedua. Laboratorium baru tidak harus membeli semua sekaligus; yang penting setiap paket yang dibeli sudah lengkap untuk satu metode.",
+      "Sertakan juga alat penunjang yang sering terlupakan: oven, timbangan, desikator, water bath, dan peralatan gelas. Tanpa penunjang ini, set utama tidak bisa menghasilkan data yang sah."
+     ]
+    },
+    {
+     "h2": "Kalibrasi, perawatan, dan dokumentasi",
+     "paras": [
+      "Instrumen ukur seperti proving ring, dial indicator, timbangan, dan termometer perlu kalibrasi berkala. Jadwal kalibrasi sebaiknya ditetapkan sejak alat diterima, lengkap dengan penyimpanan sertifikat.",
+      "Perawatan sederhana memperpanjang umur alat: bersihkan cetakan setelah dipakai, simpan proving ring di tempat kering, dan hindari paparan panas langsung pada peralatan presisi.",
+      "Dokumentasi mutu laboratorium mencakup prosedur kerja, catatan kalibrasi, dan formulir hasil uji. Ketiganya yang diminta saat audit, akreditasi, atau verifikasi dari pemilik proyek."
+     ]
+    },
+    {
+     "h2": "Pengadaan, pengiriman, dan dukungan teknis",
+     "paras": [
+      "Saat memilih supplier, pastikan spesifikasi mencantumkan nomor standar, bahan, dan kelengkapan. Alat tanpa keterangan standar sulit dipertanggungjawabkan dalam dokumen pengujian.",
+      "Pengiriman alat laboratorium memerlukan pengemasan khusus: alat presisi, kaca, dan komponen berat dipisahkan, dengan penahan guncangan yang memadai. Ongkos kirim sebaiknya dikonfirmasi di awal bersama jadwal tiba.",
+      "Dukungan purna jual menentukan kecepatan operasional: ketersediaan aksesori pengganti, panduan pemakaian berbahasa Indonesia, dan tim teknis yang bisa dihubungi saat alat pertama kali dipasang."
+     ]
+    }
+   ],
+   "checklist": [
+    "Daftar metode uji dan standar acuan proyek",
+    "Kelengkapan aksesoris tiap set alat",
+    "Jadwal kalibrasi dan penyimpanan sertifikat",
+    "Rencana pengemasan dan pengiriman alat presisi",
+    "Dukungan teknis purna jual yang jelas"
+   ],
+   "faq": [
+    {
+     "q": "Bagaimana cara memulai setup laboratorium uji teknik sipil?",
+     "a": "Mulai dari daftar metode uji yang akan dijalankan, susun kebutuhan minimum per metode beserta aksesorisnya, lalu rencanakan tahap berikutnya sesuai volume pekerjaan dan anggaran."
+    },
+    {
+     "q": "Berapa biaya menyiapkan laboratorium uji tanah?",
+     "a": "Biaya bergantung pada jumlah metode dan kapasitas alat. Karena itu penawaran diberikan setelah daftar metode disepakati; konsultasi awal dan penawaran resmi tidak dikenakan biaya."
+    },
+    {
+     "q": "Apakah harga alat uji bisa dinegosiasi?",
+     "a": "Penawaran disusun berdasarkan tipe, kapasitas, dan kelengkapan set. Diskusikan kebutuhan dan anggaran dengan tim kami agar konfigurasi yang dipilih tetap memenuhi standar metode uji."
+    },
+    {
+     "q": "Apakah alat dikirim ke luar Jawa?",
+     "a": "Ya. Alat laboratorium dikemas khusus dan dikirim ke seluruh Indonesia. Ongkos kirim serta estimasi waktu tiba dikonfirmasi sebelum transaksi."
+    },
+    {
+     "q": "Seberapa sering alat laboratorium dikalibrasi?",
+     "a": "Interval kalibrasi mengikuti ketentuan internal laboratorium dan persyaratan standar mutu. Praktik umum adalah kalibrasi tahunan untuk instrumen ukur, dengan pemeriksaan antara bila ada kecurigaan penyimpangan."
+    },
+    {
+     "q": "Apa yang membedakan supplier alat uji yang baik?",
+     "a": "Spesifikasi yang mencantumkan standar, kelengkapan aksesoris, kalibrasi yang jelas, pengemasan aman, dan tim teknis yang bisa dihubungi setelah pembelian."
+    }
+   ],
+   "closing": "Laboratorium yang baik dibangun dari perencanaan metode, kelengkapan alat, dan disiplin kalibrasi. Ketiganya lebih menentukan daripada sekadar merek alat yang dibeli.",
+   "standards": [
+    "Daftar metode uji dan standar acuan proyek (ASTM/AASHTO/SNI)",
+    "Jadwal kalibrasi instrumen ukur",
+    "Formulir hasil uji dan catatan mutu laboratorium"
+   ],
+   "mistakes": [
+    "Menyusun daftar alat dari katalog, bukan dari metode uji",
+    "Menunda kalibrasi sampai alat dipakai rutin",
+    "Tidak menyiapkan alat penunjang seperti oven dan timbangan",
+    "Mengabaikan pengemasan khusus saat pengiriman alat presisi"
+   ]
+  }
+ },
+ "queue": [
+  {
+   "keyword": "alat uji tanah laboratorium",
+   "pillar": "tanah",
+   "intent": "beli",
+   "priority": 98,
+   "money": "/kategori/tanah/"
+  },
+  {
+   "keyword": "jual alat uji tanah",
+   "pillar": "tanah",
+   "intent": "beli",
+   "priority": 96,
+   "money": "/katalog/"
+  },
+  {
+   "keyword": "alat uji proctor tanah",
+   "pillar": "tanah",
+   "intent": "beli",
+   "priority": 94,
+   "money": "/produk/compaction-test-set/"
+  },
+  {
+   "keyword": "cara uji proctor standar",
+   "pillar": "tanah",
+   "intent": "info",
+   "priority": 92,
+   "money": "/produk/compaction-test-set/"
+  },
+  {
+   "keyword": "alat uji cbr laboratorium",
+   "pillar": "tanah",
+   "intent": "beli",
+   "priority": 93,
+   "money": "/produk/laboratory-cbr-test-set/"
+  },
+  {
+   "keyword": "sand cone test alat",
+   "pillar": "tanah",
+   "intent": "beli",
+   "priority": 91,
+   "money": "/produk/sand-cone-test-set/"
+  },
+  {
+   "keyword": "alat uji triaxial tanah",
+   "pillar": "tanah",
+   "intent": "beli",
+   "priority": 90,
+   "money": "/kategori/tanah/"
+  },
+  {
+   "keyword": "uji atterberg batas cair",
+   "pillar": "tanah",
+   "intent": "info",
+   "priority": 86,
+   "money": "/kategori/tanah/"
+  },
+  {
+   "keyword": "alat sondir hydraulic",
+   "pillar": "tanah",
+   "intent": "beli",
+   "priority": 84,
+   "money": "/produk/sondir-hydraulic-10-ton/"
+  },
+  {
+   "keyword": "kalibrasi alat uji tanah",
+   "pillar": "tanah",
+   "intent": "info",
+   "priority": 82,
+   "money": "/kontak/"
+  },
+  {
+   "keyword": "alat uji aspal marshall",
+   "pillar": "aspal",
+   "intent": "beli",
+   "priority": 97,
+   "money": "/produk/marshall-test-set/"
+  },
+  {
+   "keyword": "jual marshall test set",
+   "pillar": "aspal",
+   "intent": "beli",
+   "priority": 95,
+   "money": "/produk/marshall-test-set/"
+  },
+  {
+   "keyword": "alat uji titik lembek aspal",
+   "pillar": "aspal",
+   "intent": "beli",
+   "priority": 88,
+   "money": "/produk/softening-point-test-set/"
+  },
+  {
+   "keyword": "alat ekstraktor aspal",
+   "pillar": "aspal",
+   "intent": "beli",
+   "priority": 87,
+   "money": "/kategori/aspal/"
+  },
+  {
+   "keyword": "uji penetrasi aspal standar",
+   "pillar": "aspal",
+   "intent": "info",
+   "priority": 85,
+   "money": "/kategori/aspal/"
+  },
+  {
+   "keyword": "mix design aspal perkerasan",
+   "pillar": "aspal",
+   "intent": "info",
+   "priority": 83,
+   "money": "/kategori/aspal/"
+  },
+  {
+   "keyword": "alat uji viskositas aspal",
+   "pillar": "aspal",
+   "intent": "beli",
+   "priority": 80,
+   "money": "/kategori/aspal/"
+  },
+  {
+   "keyword": "alat uji beton compression machine",
+   "pillar": "beton",
+   "intent": "beli",
+   "priority": 97,
+   "money": "/kategori/beton/"
+  },
+  {
+   "keyword": "jual alat uji kuat tekan beton",
+   "pillar": "beton",
+   "intent": "beli",
+   "priority": 95,
+   "money": "/kategori/beton/"
+  },
+  {
+   "keyword": "slump test beton alat",
+   "pillar": "beton",
+   "intent": "beli",
+   "priority": 90,
+   "money": "/kategori/beton/"
+  },
+  {
+   "keyword": "cara uji kuat tekan beton silinder",
+   "pillar": "beton",
+   "intent": "info",
+   "priority": 89,
+   "money": "/kategori/beton/"
+  },
+  {
+   "keyword": "alat uji kadar udara beton",
+   "pillar": "beton",
+   "intent": "beli",
+   "priority": 82,
+   "money": "/kategori/beton/"
+  },
+  {
+   "keyword": "curing beton laboratorium",
+   "pillar": "beton",
+   "intent": "info",
+   "priority": 78,
+   "money": "/kategori/beton/"
+  },
+  {
+   "keyword": "alat uji semen vicat",
+   "pillar": "semen",
+   "intent": "beli",
+   "priority": 92,
+   "money": "/produk/time-of-setting-of-hydraulic-cement-by-vicat-needle/"
+  },
+  {
+   "keyword": "uji waktu ikat semen",
+   "pillar": "semen",
+   "intent": "info",
+   "priority": 88,
+   "money": "/kategori/semen/"
+  },
+  {
+   "keyword": "alat uji konsistensi normal semen",
+   "pillar": "semen",
+   "intent": "beli",
+   "priority": 84,
+   "money": "/kategori/semen/"
+  },
+  {
+   "keyword": "mortar mixer laboratorium",
+   "pillar": "semen",
+   "intent": "beli",
+   "priority": 80,
+   "money": "/kategori/semen/"
+  },
+  {
+   "keyword": "alat uji agregat sieve shaker",
+   "pillar": "agregat",
+   "intent": "beli",
+   "priority": 93,
+   "money": "/kategori/agregat/"
+  },
+  {
+   "keyword": "analisis gradasi agregat",
+   "pillar": "agregat",
+   "intent": "info",
+   "priority": 88,
+   "money": "/kategori/agregat/"
+  },
+  {
+   "keyword": "ayakan agregat standar astm",
+   "pillar": "agregat",
+   "intent": "beli",
+   "priority": 86,
+   "money": "/produk/brass-round-sieve/"
+  },
+  {
+   "keyword": "uji bulk density agregat",
+   "pillar": "agregat",
+   "intent": "info",
+   "priority": 82,
+   "money": "/kategori/agregat/"
+  },
+  {
+   "keyword": "alat uji pertambangan ball mill",
+   "pillar": "pertambangan",
+   "intent": "beli",
+   "priority": 90,
+   "money": "/kategori/pertambangan/"
+  },
+  {
+   "keyword": "jaw crusher laboratorium tambang",
+   "pillar": "pertambangan",
+   "intent": "beli",
+   "priority": 86,
+   "money": "/kategori/pertambangan/"
+  },
+  {
+   "keyword": "sample divider alat laboratorium",
+   "pillar": "pertambangan",
+   "intent": "beli",
+   "priority": 82,
+   "money": "/kategori/pertambangan/"
+  },
+  {
+   "keyword": "setup laboratorium uji teknik sipil",
+   "pillar": "umum",
+   "intent": "info",
+   "priority": 95,
+   "money": "/kontak/"
+  },
+  {
+   "keyword": "daftar alat laboratorium teknik sipil",
+   "pillar": "umum",
+   "intent": "info",
+   "priority": 94,
+   "money": "/katalog/"
+  },
+  {
+   "keyword": "harga alat uji laboratorium",
+   "pillar": "umum",
+   "intent": "harga",
+   "priority": 96,
+   "money": "/kontak/"
+  },
+  {
+   "keyword": "supplier alat uji teknik sipil",
+   "pillar": "umum",
+   "intent": "beli",
+   "priority": 93,
+   "money": "/profil/"
+  },
+  {
+   "keyword": "kalibrasi alat laboratorium teknik sipil",
+   "pillar": "umum",
+   "intent": "info",
+   "priority": 88,
+   "money": "/kontak/"
+  },
+  {
+   "keyword": "alat uji tanah aspal beton lengkap",
+   "pillar": "umum",
+   "intent": "beli",
+   "priority": 91,
+   "money": "/katalog/"
+  },
+  {
+   "keyword": "pengiriman alat laboratorium ke seluruh indonesia",
+   "pillar": "umum",
+   "intent": "info",
+   "priority": 84,
+   "money": "/kontak/"
+  }
+ ]
+}
