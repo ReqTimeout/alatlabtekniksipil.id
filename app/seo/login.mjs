@@ -24,7 +24,7 @@ export function renderLogin({ error = null } = {}) {
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
-<title>Masuk · Panel SEO SB Dental</title>
+<title>Masuk · Panel SEO Alat Lab Teknik Sipil</title>
 <link rel="icon" href="/assets/brand.svg">
 <link rel="stylesheet" href="/assets/dashboard.css">
 <script>
@@ -47,7 +47,7 @@ export function renderLogin({ error = null } = {}) {
       <img class="brand-mark" src="/assets/brand.svg" alt="Beriklan" width="62" height="62">
       <div>
         <div class="brand-title">beriklan<span class="accent">.seo</span></div>
-        <p class="brand-sub">Panel performa SEO untuk <strong>sbdental.co.id</strong><br>Khusus tim internal</p>
+        <p class="brand-sub">Panel performa SEO untuk <strong>alatlabtekniksipil.id</strong><br>Khusus tim internal</p>
       </div>
     </div>
 
@@ -92,7 +92,7 @@ export function renderLogin({ error = null } = {}) {
     </form>
 
     <p class="auth-hint">
-      Halaman ini khusus tim internal SB Dental.<br>
+      Halaman ini khusus tim internal Alat Lab Teknik Sipil.<br>
       Password diberikan oleh pengelola panel.
     </p>
   </div>

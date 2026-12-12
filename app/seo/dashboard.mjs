@@ -260,7 +260,7 @@ function shell({ active, title, subtitle, body, dataBlob, overallText, overall, 
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
-<title>${esc(title)} · Panel SEO SB Dental</title>
+<title>${esc(title)} · Panel SEO Alat Lab Teknik Sipil</title>
 <link rel="icon" href="/assets/brand.svg">
 <link rel="stylesheet" href="/assets/dashboard.css?v=${ASSET_V}">
     <link rel="stylesheet" href="/assets/islands.css?v=${ASSET_V}">
@@ -283,7 +283,7 @@ function shell({ active, title, subtitle, body, dataBlob, overallText, overall, 
       <span class="brand-mark">${icon("activity", 20)}</span>
       <div class="sidebar-brand-text">
         <strong>beriklan<span>.seo</span></strong>
-        <span>SB Dental · panel SEO</span>
+        <span>Alat Lab Teknik Sipil · panel SEO</span>
       </div>
     </div>
 
@@ -304,8 +304,8 @@ function shell({ active, title, subtitle, body, dataBlob, overallText, overall, 
       <div class="user-chip">
         <span class="avatar">SB</span>
         <span class="user-chip-text">
-          <strong>SB Dental</strong>
-          <span>Panel SEO SB Dental</span>
+          <strong>Alat Lab Teknik Sipil</strong>
+          <span>Panel SEO Alat Lab Teknik Sipil</span>
         </span>
       </div>
       <form method="POST" action="/logout">
@@ -320,7 +320,7 @@ function shell({ active, title, subtitle, body, dataBlob, overallText, overall, 
   <div class="main">
     <header class="topbar">
       <div class="topbar-crumb">
-        <span class="crumb-root">SB Dental</span>
+        <span class="crumb-root">Alat Lab Teknik Sipil</span>
         <span class="crumb-sep">${icon("chevron_right", 14)}</span>
         <span class="crumb-cur">${esc(title)}</span>
       </div>
@@ -340,7 +340,7 @@ function shell({ active, title, subtitle, body, dataBlob, overallText, overall, 
 ${body}
 
       <footer class="footer-note">
-        Panel performa SEO SB Dental · data diperbarui otomatis setiap jam · ${esc(CFG.siteHost)}
+        Panel performa SEO Alat Lab Teknik Sipil · data diperbarui otomatis setiap jam · ${esc(CFG.siteHost)}
       </footer>
     </main>
   </div>
@@ -564,7 +564,7 @@ function pageRingkasan(state, meta) {
     '<section class="hero">' +
     '<div class="hero-grid"><div class="hero-left">' +
     '<span class="hero-eyebrow"><span class="hdot"></span> Mesin SEO aktif · ' + esc(meta.overallText) + "</span>" +
-    '<h1 class="hero-title">SB Dental tumbuh di Google, otomatis.</h1>' +
+    '<h1 class="hero-title">Alat Lab Teknik Sipil tumbuh di Google, otomatis.</h1>' +
     '<p class="hero-sub">Sistem menulis, menjadwalkan, dan menerbitkan artikel setiap jam kerja — lalu melaporkan hasilnya ke Anda.</p>' +
     '<div class="hero-stats">' +
     '<div class="hero-stat"><b>' + fmtInt(stats.byStatus.published || 0) + "</b><span>artikel terbit</span></div>" +
@@ -582,7 +582,7 @@ function pageRingkasan(state, meta) {
   /* ---- KPI row ---- */
   const pipelineKpis =
     kpiCard({ label: "Dibuat hari ini", href: "/drafts", tip: "Artikel baru yang dibuat otomatis oleh sistem hari ini.", ico: "file", value: createdToday, color: "#0d9488", spark: genSeries, deltaHtml: `<span>kuota ${SLOTS_PER_DAY}/hari</span>` }) +
-    kpiCard({ label: "Terbit hari ini", href: "/konten", tip: "Artikel yang tayang di sbdental.co.id hari ini.", ico: "send", value: publishedToday, color: "#06b6d4", variant: "accent", spark: pubSeries, deltaHtml: `<span>dari ${sched.todayTotal} terjadwal</span>` }) +
+    kpiCard({ label: "Terbit hari ini", href: "/konten", tip: "Artikel yang tayang di alatlabtekniksipil.id hari ini.", ico: "send", value: publishedToday, color: "#06b6d4", variant: "accent", spark: pubSeries, deltaHtml: `<span>dari ${sched.todayTotal} terjadwal</span>` }) +
     kpiCard({ label: "Siap terbit", href: "/drafts?f=approved", tip: "Artikel yang sudah disetujui dan menunggu jadwal tayang.", ico: "check", value: ready, color: "#f59e0b", variant: "warn", deltaHtml: `<span>${stats.pending} menunggu · ${stats.published} tayang</span>` }) +
     kpiNote({ label: "Jadwal berikutnya", tip: "Artikel berikutnya yang akan terbit otomatis di jam ini.", ico: "clock", headline: nextAt ? hm(new Date(nextAt)) + " WIB" : "—", sub: sched.nextKeyword || (projected ? "jadwal kosong — tulis artikel dulu" : "antrian kosong"), foot: `<span>${projected && !sched.nextAt ? "diproyeksikan · " : ""}${sched.window}</span>`, variant: sched.inWindow ? "accent" : "" });
 
@@ -1235,7 +1235,7 @@ function pageKeywords(state, meta, ctx = {}) {
   return (
     pageHeader({
       title: "Rencana Kata Kunci",
-      subtitle: "Setiap kata di bawah = 1 artikel yang kami tulis agar SB Dental muncul saat orang mencarinya di Google.",
+      subtitle: "Setiap kata di bawah = 1 artikel yang kami tulis agar Alat Lab Teknik Sipil muncul saat orang mencarinya di Google.",
       status: fmtInt(stats.total) + " kata kunci",
       statusTone: "info",
       actions:
@@ -1254,13 +1254,13 @@ function pageKeywords(state, meta, ctx = {}) {
           ${arrow}
           ${step("book", "Kami menulis", "1 artikel yang menjawab tiap kata")}
           ${arrow}
-          ${step("trending_up", "SB Dental muncul", "di hasil pencarian Google")}
+          ${step("trending_up", "Alat Lab Teknik Sipil muncul", "di hasil pencarian Google")}
         </div>
         <div class="explain-gold">${icon("zap", 14)} <b>${fmtInt(ready)}</b>&nbsp;kata = orang <b>siap datang</b> ke klinik</div>
       </section>
 
       <section class="kpi-grid four">
-        ${statCard({ label: "Total kata kunci", ico: "search", value: stats.total, tone: "primary", hint: "kata yang dipantau", delay: 60, tip: "Seluruh kata pencarian yang dipetakan ke rencana artikel SB Dental." })}
+        ${statCard({ label: "Total kata kunci", ico: "search", value: stats.total, tone: "primary", hint: "kata yang dipantau", delay: 60, tip: "Seluruh kata pencarian yang dipetakan ke rencana artikel Alat Lab Teknik Sipil." })}
         ${statCard({ label: "Sudah terbit", ico: "check", value: stats.byStatus.published || 0, tone: "success", hint: "artikel tayang di Google", delay: 120, tip: "Artikel yang sudah tayang dan bisa ditemukan di Google." })}
         ${statCard({ label: "Diproses", ico: "eye", value: (stats.byStatus.draft || 0) + (stats.byStatus.approved || 0), tone: "warn", hint: "sedang ditulis & siap terbit", delay: 180, tip: "Artikel yang sedang ditulis atau sudah menunggu jadwal tayang." })}
         ${statCard({ label: "Belum dimulai", ico: "clock", value: (stats.byStatus.pending || 0) + (stats.byStatus.outline || 0), tone: "neutral", hint: "menunggu jadwal", delay: 240, tip: "Kata yang masih dalam antrean penulisan — dikerjakan bertahap." })}
@@ -1761,7 +1761,7 @@ export function renderPage(pathname, { state, filter, group, slug, msg } = {}) {
   return shell({
     active: page.active,
     title: page.title,
-    subtitle: "sbdental.co.id",
+    subtitle: "alatlabtekniksipil.id",
     body,
     dataBlob: dataBlob({ history: st.history || [], gsc: st.gsc || {}, checks: st.checks || {}, pipeline }),
     overallText: meta.overallText,
