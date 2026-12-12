@@ -76,7 +76,7 @@ async function ghPutFile(path, content, message) {
  * Publish semua item berstatus `approved`.
  * @param {{ count?: number, dryRun?: boolean }} opts
  */
-export async function publishBatch({ count = 10, dryRun = false, only = null, skipIndexNow = false } = {}) {
+export async function publishBatch({ count = 10, dryRun = false, only = null, skipIndexNow = true } = {}) {
   const q = readQueue();
   let targets = q.items
     .filter((i) => i.status === "approved")
@@ -186,8 +186,9 @@ export async function publishBatch({ count = 10, dryRun = false, only = null, sk
 const isMain = process.argv[1] && import.meta.url === new URL("file://" + process.argv[1]).href;
 if (isMain) {
   const dryRun = process.argv.includes("--dry-run");
+  const pingNow = process.argv.includes("--ping");
   const n = Number(process.argv.filter((a) => !a.startsWith("--"))[2]) || 10;
-  publishBatch({ count: n, dryRun })
+  publishBatch({ count: n, dryRun, skipIndexNow: !pingNow })
     .then((r) => {
       for (const x of r.results) {
         if (x.slug === "_indexnow") {
