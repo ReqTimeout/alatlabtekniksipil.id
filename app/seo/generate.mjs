@@ -347,14 +347,18 @@ export async function generateBatch({ count, force = false, only = null } = {}) 
     const pool = q.items.filter(
       (i) =>
         i.status === "pending" ||
-        (i.status === "outline" && (Boolean(seeds[i.keyword]) || Boolean(i.angle)))
+        (i.status === "outline" && (i.retries || 0) < 2 && (Boolean(seeds[i.keyword]) || Boolean(i.angle)))
     );
     // Urutan: PRIORITY dulu (local × layanan × long-tail sengaja di atas —
     // permintaan owner 2026-11-13), baru keberadaan content-seed sebagai
     // penentu seri, lalu keyword. Dulu urutan dibalik → keyword lokal (prio 96)
     // terus terlewati content-seed (prio 90-92).
     pool.sort((a, b) => {
-      // 0) pillars yang masih punya bahan section → dahulukan (anti buang kuota)
+      // 0) PENDING dulu, outline (retry) belakangan — supaya antrean maju
+      const stA = a.status === "pending" ? 0 : 1;
+      const stB = b.status === "pending" ? 0 : 1;
+      if (stA !== stB) return stA - stB;
+      // 1) pillars yang masih punya bahan section → dahulukan (anti buang kuota)
       if (pillarHasRoom) {
         const pa = pillarHasRoom(a.pillar) ? 0 : 1;
         const pb = pillarHasRoom(b.pillar) ? 0 : 1;
@@ -392,6 +396,7 @@ export async function generateBatch({ count, force = false, only = null } = {}) 
           keyword: item.keyword,
           slug: item.slug,
           status: "outline",
+          retries: (item.retries || 0) + 1,
           reason: (c.failures || []).join("; ") || "compose gagal",
           failures: c.failures || [],
         });
