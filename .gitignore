@@ -9,3 +9,12 @@ vision/
 
 # data runner lokal (state/queue/draft)
 app/data/
+
+# service account (jangan commit)
+*.json
+!package.json
+!tsconfig.json
+!src/**/*.json
+!app/src/**/*.json
+!app/seo/**/*.json
+!app/workers/**/*.json
