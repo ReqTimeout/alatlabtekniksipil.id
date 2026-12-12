@@ -15,7 +15,7 @@
  * Usage: node seo/seo-status.mjs [--json] [--quiet]
  */
 
-import { fetchGsc } from "../runner/lib/gsc.mjs";
+import { fetchGsc, getAccessToken } from "../runner/lib/gsc.mjs";
 import { CFG, hasGsc, hasIndexNow } from "../runner/lib/config.mjs";
 import { readState, writeState, pushHistory, summarizeChecks } from "../runner/lib/state.mjs";
 
@@ -54,6 +54,24 @@ async function head(url, { expect = 200 } = {}) {
 
 const CORE_PATHS = ["/", "/katalog/", "/kategori/tanah/", "/kategori/pertambangan/", "/agen/jakarta/", "/blog/"];
 
+/** Pastikan sitemap-index terdaftar di Google Search Console (idempotent). */
+async function submitSitemapToGsc() {
+  try {
+    if (!CFG.gscSaB64 || !CFG.gscSaEmail) return "skip";
+    const sa = JSON.parse(Buffer.from(CFG.gscSaB64, "base64").toString("utf8"));
+    const token = await getAccessToken(sa);
+    const site = encodeURIComponent(CFG.gscSiteUrl);
+    const feed = encodeURIComponent(`https://${CFG.siteHost}/sitemap-index.xml`);
+    const r = await fetch(`https://www.googleapis.com/webmasters/v3/sites/${site}/sitemaps/${feed}`, {
+      method: "PUT",
+      headers: { Authorization: "Bearer " + token },
+    });
+    return r.status === 204 || r.status === 200 ? "ok" : "HTTP " + r.status;
+  } catch (e) {
+    return "error: " + String(e).slice(0, 60);
+  }
+}
+
 async function runChecks() {
   const checks = {};
   const base = "https://" + CFG.siteHost;
@@ -62,13 +80,13 @@ async function runChecks() {
   checks.robots = {
     status: robots.ok ? "ok" : "fail",
     detail: robots.ok
-      ? robots.body.includes("Disallow: /")
+      ? /^Disallow:\s*\/\s*$/im.test(robots.body)
         ? "Akses mesin pencari dibatasi — perlu diperiksa"
         : "Mesin pencari diizinkan mengakses situs"
       : "Tidak bisa diakses",
     checkedAt: new Date().toISOString(),
   };
-  if (robots.ok && robots.body.includes("Disallow: /")) checks.robots.status = "warn";
+  if (robots.ok && /^Disallow:\s*\/\s*$/im.test(robots.body)) checks.robots.status = "warn";
 
   const sitemap = await head(base + "/sitemap-0.xml");
   let urlCount = (sitemap.body.match(/<url>/g) || []).length;
@@ -143,7 +161,13 @@ export async function runStatus({ write = true } = {}) {
   const gsc = await fetchGsc();
   if (gsc.ok) {
     state.gsc = gsc.data;
-    checks.gsc = {
+    checks.sitemapGsc = {
+    status: "ok",
+    detail: await submitSitemapToGsc(),
+    checkedAt: new Date().toISOString(),
+  };
+
+  checks.gsc = {
       status: "ok",
       detail:
         gsc.data.clicks +
