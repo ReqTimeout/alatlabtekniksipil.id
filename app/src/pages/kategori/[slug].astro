@@ -1,7 +1,7 @@
 ---
 import Layout from '../../layouts/Base.astro';
 import { categories, byCategory } from '../../lib/products';
-import { breadcrumbSchema, collectionSchema } from '../../lib/seo/schema';
+import { breadcrumbSchema, collectionSchema, faqSchema } from '../../lib/seo/schema';
 import { site, waLink } from '../../data/site';
 import { MessageCircle, Check, ArrowRight } from '@lucide/astro';
 import PageHero from '../../components/layout/PageHero.astro';
@@ -62,6 +62,26 @@ const intro: Record<string, { head: string; body: string; bullets: string[] }> =
   },
 };
 const introData = intro[c.id] ?? intro.general;
+/* FAQ kategori — jawaban ringkas untuk AI Overviews / LLM (GEO). */
+const contoh = items.slice(0, 3).map((p) => p.name).join(', ');
+const faqKategori = [
+  {
+    q: `Apa saja ${c.name.toLowerCase()} yang tersedia?`,
+    a: `${items.length} unit ${c.name.toLowerCase()} tersedia${contoh ? `, antara lain ${contoh}` : ''}. Setiap halaman produk mencantumkan nomor standar ASTM/AASHTO/SNI yang menjadi acuannya.`,
+  },
+  {
+    q: `Apakah ${c.name.toLowerCase()} bisa dikirim ke seluruh Indonesia?`,
+    a: `Bisa. Unit dikemas khusus alat laboratorium dan dikirim dari workshop Kabupaten Bandung Barat ke seluruh Indonesia, termasuk ke lokasi proyek dan kampus. Ongkos kirim dikonfirmasi sebelum transaksi.`,
+  },
+  {
+    q: `Bagaimana memilih ${c.name.toLowerCase()} yang tepat?`,
+    a: `Mulai dari metode uji yang dipakai proyek dan standar acuannya, lalu sesuaikan kapasitas serta kelengkapan set. Tim teknis kami membantu menyusun daftar alat dan estimasi anggaran tanpa biaya konsultasi.`,
+  },
+  {
+    q: `Berapa harga ${c.name.toLowerCase()}?`,
+    a: `Harga mengikuti tipe, kapasitas, dan kelengkapan set sehingga diberikan melalui penawaran resmi. Hubungi WhatsApp 08138877677 atau 0812 1477 7769 dengan menyebutkan alat yang dibutuhkan.`,
+  },
+];
 
 /* Galeri foto (kategori tanpa daftar produk) — sumber foto: alatujiteknik.com/mining-equipment */
 const galeri = c.gallery
@@ -82,7 +102,7 @@ const heroFoto: Record<string, string> = {
 };
 ---
 
-<Layout title={title} description={desc} path={`/kategori/${c.slug}/`} schema={[breadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Katalog', path: '/katalog/' }, { name: c.name, path: `/kategori/${c.slug}/` }]), collectionSchema(c.name, `/kategori/${c.slug}/`, items)]}>
+<Layout title={title} description={desc} path={`/kategori/${c.slug}/`} schema={[breadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Katalog', path: '/katalog/' }, { name: c.name, path: `/kategori/${c.slug}/` }]), collectionSchema(c.name, `/kategori/${c.slug}/`, items), faqSchema(faqKategori)]}>
   <PageHero
     eyebrow={c.en}
     title={c.name}
@@ -204,5 +224,20 @@ const heroFoto: Record<string, string> = {
       ))}
     </ul>
     )}
+
+    <!-- FAQ kategori (GEO) -->
+    <section class="mt-10 md:mt-12" aria-labelledby="faq-kategori">
+      <p class="eyebrow text-merah-600 mb-2.5">Pertanyaan umum</p>
+      <h2 id="faq-kategori" class="display-2 text-xl md:text-[1.7rem]">Seputar {c.name}</h2>
+      <span class="title-rule"></span>
+      <div class="grid md:grid-cols-2 gap-3 mt-5">
+        {faqKategori.map((f, i) => (
+          <details class="reveal rounded-lg border border-border bg-paper p-4" open={i === 0}>
+            <summary class="font-semibold text-[13.5px] cursor-pointer select-none">{f.q}</summary>
+            <p class="mt-2 text-[12.5px] text-muted leading-relaxed">{f.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
   </div>
 </Layout>
