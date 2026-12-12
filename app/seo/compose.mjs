@@ -425,6 +425,10 @@ export function composeSeed(item, { facts, blogSlugs = [] } = {}) {
             )
             .join(" "),
           `Alamat lengkap, nomor telepon, dan kanal WhatsApp masing-masing agen bisa dicek di halaman agen sehingga Anda bisa menghubungi titik terdekat lebih dulu sebelum memesan.`,
+          `Untuk pengiriman ke wilayah ini, unit tetap disiapkan dari workshop Kabupaten Bandung Barat. Waktu penyiapan bergantung pada ketersediaan stok dan kelengkapan aksesoris; jadwal kirim dikonfirmasi setelah pesanan dicatat, sehingga Anda bisa menyesuaikan dengan jadwal pengujian di laboratorium.`,
+          `Pengemasan dilakukan khusus untuk alat laboratorium: komponen presisi dan alat gelas dipisahkan, diberi penahan guncangan, dan dilabeli sesuai daftar kelengkapan. Jika diperlukan, tim dapat menyertakan panduan pemakaian berbahasa Indonesia agar teknisi di lokasi tidak perlu menebak prosedur awal.`,
+          `Konsultasi teknis sebelum pembelian tidak dikenakan biaya. Ceritakan metode uji, standar acuan, dan volume pengujian yang akan dijalankan; tim akan menyarankan konfigurasi alat yang paling sesuai dengan anggaran yang tersedia, termasuk opsi pengadaan bertahap bila seluruh kebutuhan belum bisa dipenuhi sekaligus.`,
+          `Setelah alat tiba, simpan dokumen pengiriman dan daftar kelengkapan sebagai bagian dari catatan laboratorium. Dokumen ini berguna saat audit mutu, verifikasi dari pemilik proyek, atau ketika ada komponen yang perlu dipesan ulang di kemudian hari.`,
         ],
       };    }
   }
