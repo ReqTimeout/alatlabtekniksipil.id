@@ -1,0 +1,63 @@
+name: SEO pipeline
+
+# Otomatis: tiap push ke main, tiap Senin 02:00 UTC, atau manual.
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 2 * * 1'
+  workflow_dispatch:
+
+jobs:
+  build-audit:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: app/pnpm-lock.yaml
+
+      - name: Install
+        run: pnpm install --frozen-lockfile
+
+      - name: Build + sitemap + llms + audit
+        run: pnpm build
+
+      - name: Upload artefak SEO
+        uses: actions/upload-artifact@v4
+        with:
+          name: seo-assets
+          if-no-files-found: ignore
+          path: |
+            app/dist/sitemap-0.xml
+            app/dist/sitemap-index.xml
+            app/dist/llms.txt
+            app/dist/llms-full.txt
+            app/dist/llms-keywords.txt
+            app/dist/robots.txt
+            app/dist/rss.xml
+
+  indexnow:
+    # Submit URL ke IndexNow (Bing/Yandex) — jalankan manual setelah deploy.
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Submit ke IndexNow
+        run: node scripts/indexnow.mjs
