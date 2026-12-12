@@ -553,7 +553,7 @@ function titleFor(item, pool) {
   const variants = [
     `${kw}${suffix}`,
     `${kw}: Panduan Lengkap`,
-    `${kw} — Penjelasan dari Klinik Gigi`,
+    `${kw} — Panduan Alat Uji`,
     `${cap(item.pillar)}: ${kw}`,
   ];
   const ok = variants.filter((v) => v.length <= GATES.titleMax);

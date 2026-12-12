@@ -72,7 +72,7 @@ export function buildMdx(item, seed) {
   const date = today();
   const title = seed.title || item.keyword;
   const description = seed.description || "";
-  const category = seed.category || "Perawatan Gigi";
+  const category = seed.category || "Alat Laboratorium Teknik Sipil";
   const tags = Array.isArray(seed.tags) ? seed.tags : [item.pillar];
   const related = Array.isArray(seed.related) ? seed.related : [];
   const faq = Array.isArray(seed.faq) ? seed.faq : [];
@@ -93,9 +93,9 @@ export function buildMdx(item, seed) {
     `description: "${esc(description)}"`,
     `pubDate: ${date}`,
     `updated: ${date}`,
-    'author: "Tim SB Dental"',
-    'authorRole: "Tim konten medis SB Dental"',
-    'reviewedBy: "Dokter Gigi SB Dental"',
+    'author: "Tim Teknis Alat Lab Teknik Sipil"',
+    'authorRole: "Tim teknis alat uji"',
+    'reviewedBy: "Tim Teknis Alat Lab Teknik Sipil"',
     `category: "${esc(category)}"`,
     "tags: [" + tags.map((t) => `"${esc(t)}"`).join(", ") + "]",
     "draft: true",
@@ -120,9 +120,9 @@ export function buildMdx(item, seed) {
   // artikel dalam satu pilar tidak identik paragraf pembukanya).
   const framing =
     (seed.framing || "").trim() ||
-    `Pertanyaan ini sering muncul di pencarian dan lebih sering dijawab dengan berita yang saling bertentangan. Halaman ini merangkumnya berdasarkan praktik klinis SB Dental — definisi, penjelasan, dan langkah yang bisa Anda lakukan sebelum memutuskan.
+    `Pertanyaan ini sering muncul di pencarian dan lebih sering dijawab dengan berita yang saling bertentangan. Halaman ini merangkumnya berdasarkan standar dan praktik laboratorium — definisi, penjelasan, dan langkah yang bisa Anda lakukan sebelum memutuskan.
 
-Yang perlu Anda bawa dari halaman ini adalah gambaran yang jujur: apa yang sebenarnya terjadi, apa yang masih bisa dilakukan di rumah, dan titik di mana Anda benar-benar perlu datang ke klinik. Tidak ada janji hasil dan tidak ada klaim berlebihan di sini — hanya penjelasan yang bisa dipertanggungjawabkan, supaya keputusan Anda untuk datang atau menunda dibuat dengan informasi yang cukup.`;
+Yang perlu Anda bawa dari halaman ini adalah gambaran yang jujur: apa yang sebenarnya diuji, apa yang bisa disiapkan sendiri, dan titik di mana Anda perlu melibatkan tim teknis. Tidak ada janji hasil dan tidak ada klaim berlebihan di sini — hanya penjelasan yang bisa dipertanggungjawabkan, supaya keputusan Anda untuk datang atau menunda dibuat dengan informasi yang cukup.`;
 
   // FAQ tampil di body (wajib untuk FAQ rich result) sekaligus di frontmatter.
   const faqBody = faq.length
@@ -131,7 +131,7 @@ Yang perlu Anda bawa dari halaman ini adalah gambaran yang jujur: apa yang seben
     : "";
 
   const checklistBlock = (seed.checklist || []).length
-    ? "\n\n**Sebelum datang ke klinik:**\n\n" +
+    ? "\n\n**Sebelum memesan alat:**\n\n" +
       seed.checklist.map((c) => "- " + String(c).trim()).join("\n")
     : "";
 
@@ -139,7 +139,7 @@ Yang perlu Anda bawa dari halaman ini adalah gambaran yang jujur: apa yang seben
     "## Kapan Harus Periksa Langsung\n\n" +
     (seed.whenToSee || "") +
     checklistBlock +
-    "\n\nArtikel ini informasi umum dan tidak menggantikan pemeriksaan dokter gigi. Kondisi setiap orang berbeda — diagnosis dan rencana perawatan yang tepat hanya bisa ditegakkan setelah gigi Anda diperiksa langsung.";
+    "\n\nArtikel ini informasi umum dan tidak menggantikan konsultasi dengan tim teknis. Kebutuhan setiap laboratorium berbeda — konfigurasi alat dan metode uji sebaiknya dikonfirmasi langsung sebelum pembelian.";
 
   const relatedLinks = related.length
     ? "Artikel terkait: " + related.map((slug) => `[${slug.replace(/-/g, " ")}](/blog/${slug}/)`).join(" · ")
@@ -165,7 +165,7 @@ Yang perlu Anda bawa dari halaman ini adalah gambaran yang jujur: apa yang seben
     faqBody ? "\n" + faqBody : "",
     "\n" + closing,
     "\n---\n",
-    `*Ditinjau tim konten medis SB Dental · terakhir diperbarui ${date}.*`,
+    `*Ditinjau tim teknis Alat Lab Teknik Sipil · terakhir diperbarui ${date}.*`,
     "",
     links,
     "",
