@@ -222,22 +222,15 @@ async function runSeo(env) {
 
 export default {
   async scheduled(event, env, ctx) {
-    if (event.cron === '0 3 * * 1') {
-      ctx.waitUntil(publishArticles(env, 1).then((r) => console.log('[seo-cron] publish ' + JSON.stringify(r))));
-    } else {
-      ctx.waitUntil(runSeo(env).then((r) => console.log('[seo-cron] seo ' + JSON.stringify(r))));
-    }
+    /* Publish artikel TIDAK dilakukan di Worker: Worker tidak punya jalur deploy
+       ke Cloudflare Pages. Generate+publish artikel ditangani VPS runner (tick). */
+    ctx.waitUntil(runSeo(env).then((r) => console.log('[seo-cron] seo ' + JSON.stringify(r))));
   },
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === '/health') return Response.json({ ok: true });
     if (url.searchParams.get('token') !== env.CRON_SECRET) return new Response('forbidden', { status: 403 });
 
-    const run = url.searchParams.get('run') ?? 'seo';
-    if (run === 'publish') {
-      const n = Math.max(1, Number(url.searchParams.get('n')) || 1);
-      return Response.json(await publishArticles(env, n));
-    }
     return Response.json(await runSeo(env));
   },
 };
