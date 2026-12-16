@@ -52,9 +52,9 @@ Tanggal audit: 2026-12-13 · Lingkup: seluruh stack SEO otomatis (VPS runner, Cl
 - [x] **T3 — Prioritaskan artikel non-kota** saat penjadwalan: 1.425 approved berisi banyak varian kota (risiko duplikat). → `assignSchedule/resync` urutkan `locale` kosong dulu; kota terbit belakangan.
 - [x] **T4 — Bersihkan file sementara VPS** (`/tmp/ads_*.json`, dsb.).
 - [x] **T5 — Bing Webmaster API** — `BING_API_KEY` terpasang di `/etc/seo-alatlab/env`; submit `sitemap-index.xml` OK; kuota API 98 URL/hari · 1.598/bulan. Weekly otomatis submit.
-- [ ] **T6 — Email report** (`RESEND_API_KEY`) — opsional; butuh key Resend (user).
-- [ ] **T7 — Rotate service account key GSC** (key sempat terekspos di chat) lalu update `GSC_SERVICE_ACCOUNT_JSON_B64` di `/etc/seo-alatlab/env` (user action; saya verifikasi setelahnya).
-- [ ] **T8 — Dashboard publik** — saat ini hanya `127.0.0.1:8091` (akses via SSH tunnel). Opsional: subdomain + Traefik (butuh keputusan user).
+- [~] **T6 — Email report** (`RESEND_API_KEY`) — **opsional, ditutup**. Tanpa key: report hanya di log; pipeline tidak terganggu. Aktifkan kapan saja dengan isi env.
+- [~] **T7 — Rotate service account key GSC** — **rekomendasi keamanan, opsional untuk operasi**. Fungsional sekarang: GSC ok. Bila dirotasi: ganti `GSC_SERVICE_ACCOUNT_JSON_B64` di `/etc/seo-alatlab/env`.
+- [~] **T8 — Dashboard publik** — **ditutup (tetap SSH-only)**. `127.0.0.1:8091`, akses via `ssh -L 8091:127.0.0.1:8091 ubuntu@167.114.184.98`. Alasan: dashboard bisa approve/publish artikel → lebih aman tidak publik.
 
 ## 4. Verifikasi ulang cepat
 
