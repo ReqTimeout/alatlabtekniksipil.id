@@ -74,3 +74,12 @@ curl -s "https://alatlabtekniksipil.id/sitemap-0.xml?x=$(date +%s)" | grep -c '<
 - Worker: `seo-cron-alatlab` (`workers/seo-cron/`)
 - Sawah Pages: `alatlab-auto` (Git build dari `main`) · domain `alatlabtekniksipil.id`, `www`
 - GSC: `sc-domain:alatlabtekniksipil.id` · Service account `beriklanagency@project-e899f4b3-5062-40a0-b9a.iam.gserviceaccount.com`
+
+
+## 6. Tindak lanjut 2026-12-16
+
+- **`llms-keywords.txt` diperluas**: generator kini menulis `keyword:` di frontmatter; 146 artikel di-backfill + 1.571 draft VPS → peta **296 keyword → URL** (147 di antaranya artikel blog). Contoh: `jual alat lab teknik sipil → /blog/jual-alat-lab-teknik-sipil/`.
+- **Internal link artikel (T1) aktif di produksi**: tiap artikel punya blok "Artikel terkait" (3, kategori sama) + "Baca panduan lengkap <kategori>" + produk terkait. Metrik `tracking.orphans` (135) berbasis cross-link MDX lama — bukan cerminan halaman live.
+- **Tick berjalan stabil 8/8 slot/hari** (08:00–15:00 WIB): log menunjukkan trigger build Pages dipicu tiap publish. Satu peringatan transien "belum hidup 5 menit" (antrean build) — artikel tetap live dan Worker cron harian IndexNow re-ping semua URL sitemap.
+- **GSC mulai mengumpulkan data**: 10 klik · 47 tayangan · posisi 39.4 (28 hari).
+- **Catatan operasional**: commit via GitHub API oleh tick membuat repo lokal perlu `git pull --rebase` sebelum commit manual (hindari push ditolak non-fast-forward).
