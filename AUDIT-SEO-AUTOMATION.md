@@ -35,7 +35,8 @@ Tanggal audit: 2026-12-13 · Lingkup: seluruh stack SEO otomatis (VPS runner, Cl
 9. **Arsitektur GSC** — belum ada submit sitemap otomatis & webmasters scope readonly. → Scope `webmasters`, submit `sitemap-index.xml` di status harian (HTTP 204), URL Inspection berjalan.
 10. **llms ilmu** — llms lama hanya daftar produk tanpa jawaban/kanonik. → Ditulis ulang: fakta kanonik, Q&A siap kutip, peta keyword→URL, link panduan.
 11. **Kategori tanpa FAQ/schema** — → 4 FAQ + `FAQPage` per kategori (8 halaman) + halaman `/panduan/<kategori>/` (knowledge hub).
-12. **Seed keyword terlalu sedikit** — → keyword miner konteks bisnis: **1.447 keyword** (jual 364, kota 926) → semua jadi draft (1.475) dengan gate 900–1600 kata.
+12. **Kategori artikel iklan "Perawatan Gigi"** — PILLAR_CATEGORY di compose masih peta dental (umum → "Perawatan Gigi"). → Dipetakan ke kategori katalog; 12 artikel live + draft VPS diperbaiki ke "Alat Umum Laboratorium".
+13. **Seed keyword terlalu sedikit** — → keyword miner konteks bisnis: **1.447 keyword** (jual 364, kota 926) → semua jadi draft (1.475) dengan gate 900–1600 kata.
 
 ## 3. TODO (dikerjakan 1-1)
 

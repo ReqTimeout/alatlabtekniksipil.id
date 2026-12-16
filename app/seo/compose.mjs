@@ -235,16 +235,13 @@ export function publishedIndex() {
 
 /** Kategori tampilan per pilar — dipakai frontmatter `category` + filter /blog. */
 const PILLAR_CATEGORY = {
-  umum: "Perawatan Gigi",
-  estetika: "Estetika Gigi",
-  behel: "Behel & Ortodonti",
-  anak: "Gigi Anak",
-  akar: "Perawatan Saluran Akar",
-  scaling: "Scaling & Karang Gigi",
-  protesis: "Gigi Palsu & Protesis",
-  darurat: "Gigi Darurat",
-  harga: "Biaya & Harga",
-  cabang: "Klinik & Lokasi",
+  tanah: "Alat Uji Tanah",
+  aspal: "Alat Uji Aspal",
+  beton: "Alat Uji Beton",
+  semen: "Alat Uji Semen",
+  agregat: "Alat Uji Agregat",
+  pertambangan: "Alat Uji Pertambangan",
+  umum: "Alat Umum Laboratorium",
 };
 
 /**
@@ -258,7 +255,7 @@ const PILLAR_CATEGORY = {
  * equity menyebar merata dan artikel baru langsung dapat tautan masuk.
  */
 export function pickRelated(item, index, limit = 3) {
-  const cat = PILLAR_CATEGORY[item.pillar] || "Perawatan Gigi";
+  const cat = PILLAR_CATEGORY[item.pillar] || "Alat Umum Laboratorium";
   const self = item.slug;
   const pool = index.filter((p) => p.slug !== self);
   const same = pool.filter((p) => p.category === cat);
@@ -480,7 +477,7 @@ export function composeSeed(item, { facts, blogSlugs = [] } = {}) {
   const base = {
     title: titleFor(item, pool),
     description: descriptionFor(item, pool),
-    category: PILLAR_CATEGORY[item.pillar] || pool.category || "Perawatan Gigi",
+    category: PILLAR_CATEGORY[item.pillar] || pool.category || "Alat Umum Laboratorium",
     tags: [...new Set([...(pool.tags || []), item.pillar, angle].filter(Boolean))].slice(0, 6),
     definition,
     framing,
