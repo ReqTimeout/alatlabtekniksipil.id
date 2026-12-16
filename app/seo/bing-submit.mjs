@@ -25,7 +25,7 @@ if (isMain) {
   }
 
   const target =
-    process.argv.slice(2).find((a) => !a.startsWith("--")) || "https://" + CFG.siteHost + "/sitemap.xml";
+    process.argv.slice(2).find((a) => !a.startsWith("--")) || "https://" + CFG.siteHost + "/sitemap-index.xml";
   const siteUrl = "https://" + CFG.siteHost;
 
   const url =
