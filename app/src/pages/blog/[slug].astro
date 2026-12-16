@@ -20,7 +20,16 @@ const fmt = (d: Date) =>
   new Intl.DateTimeFormat('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }).format(d);
 
 /* Kategori artikel (nama) → kategori katalog (id/slug) */
-const cat = categories.find((c) => c.name === category) ?? null;
+const cat =
+  categories.find((c) => c.name === category) ??
+  (category
+    ? categories.find(
+        (c) =>
+          c.name.toLowerCase().includes(String(category).toLowerCase()) ||
+          String(category).toLowerCase().includes(c.name.toLowerCase().replace(/^alat uji /, ''))
+      )
+    : null) ??
+  null;
 
 /* Produk terkait (maks 4) */
 const related = products.filter((p) => (cat ? p.category === cat.id : false)).slice(0, 4);

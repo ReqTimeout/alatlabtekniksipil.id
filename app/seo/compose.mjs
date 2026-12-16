@@ -241,7 +241,7 @@ const PILLAR_CATEGORY = {
   semen: "Alat Uji Semen",
   agregat: "Alat Uji Agregat",
   pertambangan: "Alat Uji Pertambangan",
-  umum: "Alat Umum Laboratorium",
+  umum: "Alat Uji Umum Laboratorium",
 };
 
 /**
@@ -255,7 +255,7 @@ const PILLAR_CATEGORY = {
  * equity menyebar merata dan artikel baru langsung dapat tautan masuk.
  */
 export function pickRelated(item, index, limit = 3) {
-  const cat = PILLAR_CATEGORY[item.pillar] || "Alat Umum Laboratorium";
+  const cat = PILLAR_CATEGORY[item.pillar] || "Alat Uji Umum Laboratorium";
   const self = item.slug;
   const pool = index.filter((p) => p.slug !== self);
   const same = pool.filter((p) => p.category === cat);
@@ -477,7 +477,7 @@ export function composeSeed(item, { facts, blogSlugs = [] } = {}) {
   const base = {
     title: titleFor(item, pool),
     description: descriptionFor(item, pool),
-    category: PILLAR_CATEGORY[item.pillar] || pool.category || "Alat Umum Laboratorium",
+    category: PILLAR_CATEGORY[item.pillar] || pool.category || "Alat Uji Umum Laboratorium",
     tags: [...new Set([...(pool.tags || []), item.pillar, angle].filter(Boolean))].slice(0, 6),
     definition,
     framing,
