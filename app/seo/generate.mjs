@@ -91,6 +91,7 @@ export function buildMdx(item, seed) {
     "---",
     `title: "${esc(title)}"`,
     `description: "${esc(description)}"`,
+    `keyword: "${esc(item.keyword)}"`,
     `pubDate: ${date}`,
     `updated: ${date}`,
     'author: "Tim Teknis Alat Lab Teknik Sipil"',
