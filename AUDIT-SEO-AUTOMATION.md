@@ -36,6 +36,7 @@ Tanggal audit: 2026-12-13 · Lingkup: seluruh stack SEO otomatis (VPS runner, Cl
 10. **llms ilmu** — llms lama hanya daftar produk tanpa jawaban/kanonik. → Ditulis ulang: fakta kanonik, Q&A siap kutip, peta keyword→URL, link panduan.
 11. **Kategori tanpa FAQ/schema** — → 4 FAQ + `FAQPage` per kategori (8 halaman) + halaman `/panduan/<kategori>/` (knowledge hub).
 12. **Kategori artikel iklan "Perawatan Gigi"** — PILLAR_CATEGORY di compose masih peta dental (umum → "Perawatan Gigi"). → Dipetakan ke kategori katalog; 12 artikel live + draft VPS diperbaiki ke "Alat Umum Laboratorium".
+14. **`keyword` frontmatter hilang di artikel** — generator (skema sbdental) tidak menulis field `keyword` sehingga `llms-keywords` hanya 179 entri (artikel tidak masuk). → Generator ditambah `keyword:`, 146 artikel di-backfill + 1.571 draft VPS → peta naik ke **296 keyword→URL (147 blog)**.
 13. **Seed keyword terlalu sedikit** — → keyword miner konteks bisnis: **1.447 keyword** (jual 364, kota 926) → semua jadi draft (1.475) dengan gate 900–1600 kata.
 
 ## 3. TODO (dikerjakan 1-1)
