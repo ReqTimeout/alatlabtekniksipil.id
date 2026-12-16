@@ -15,7 +15,7 @@ Tanggal audit: 2026-12-13 · Lingkup: seluruh stack SEO otomatis (VPS runner, Cl
 | Indexer IndexNow | ✅ | 120 URL artikel iklan diterima (240 hit: api.indexnow.org + yandex); tick ping hanya setelah halaman 200 |
 | Indexer Worker (Cloudflare cron) | ✅ | `seo-cron-alatlab` health ok, cron harian 02:00 UTC (health + IndexNow) |
 | Google Search Console | ✅ | Service account owner `sc-domain:alatlabtekniksipil.id`; sitemap submitted 0 error (downloaded 2026-12-15); URL Inspection: artikel iklan **PASS "Submitted and indexed"** |
-| Bing | ⚠️ | IndexNow = jalur utama Bing ✅. Bing Webmaster **API key belum diisi** (`BING_API_KEY` kosong → `bing-submit` skip exit 0) |
+| Bing | ✅ | IndexNow (jalur utama) + **Bing Webmaster API aktif** (`BING_API_KEY`; submit `sitemap-index.xml` OK, kuota 98/hari) |
 | Email report | ⚠️ | `RESEND_API_KEY` kosong → report hanya di log (tidak menggagalkan pipeline) |
 | Dashboard | ✅ | systemd `seo-alatlab-dashboard` aktif, `127.0.0.1:8091`, login admin (basic/session), branding Alat Lab |
 | Cron VPS | ✅ | `0 23 * * *` daily · `0 * * * *` tick · `0 2 * * 0` weekly (cron service active) |
@@ -51,7 +51,7 @@ Tanggal audit: 2026-12-13 · Lingkup: seluruh stack SEO otomatis (VPS runner, Cl
 - [x] **T2 — Worker publish tanpa deploy**: cron Senin `0 3 * * 1` di Worker commit artikel tanpa deploy (deploy token sudah dihapus). → Matikan jalur publish di Worker (cukup health + IndexNow harian).
 - [x] **T3 — Prioritaskan artikel non-kota** saat penjadwalan: 1.425 approved berisi banyak varian kota (risiko duplikat). → `assignSchedule/resync` urutkan `locale` kosong dulu; kota terbit belakangan.
 - [x] **T4 — Bersihkan file sementara VPS** (`/tmp/ads_*.json`, dsb.).
-- [ ] **T5 — Bing Webmaster API** (`BING_API_KEY`) — butuh key dari akun Bing Webmaster (user). Wiring sudah ada di `seo/bing-submit.mjs`.
+- [x] **T5 — Bing Webmaster API** — `BING_API_KEY` terpasang di `/etc/seo-alatlab/env`; submit `sitemap-index.xml` OK; kuota API 98 URL/hari · 1.598/bulan. Weekly otomatis submit.
 - [ ] **T6 — Email report** (`RESEND_API_KEY`) — opsional; butuh key Resend (user).
 - [ ] **T7 — Rotate service account key GSC** (key sempat terekspos di chat) lalu update `GSC_SERVICE_ACCOUNT_JSON_B64` di `/etc/seo-alatlab/env` (user action; saya verifikasi setelahnya).
 - [ ] **T8 — Dashboard publik** — saat ini hanya `127.0.0.1:8091` (akses via SSH tunnel). Opsional: subdomain + Traefik (butuh keputusan user).
@@ -83,4 +83,5 @@ curl -s "https://alatlabtekniksipil.id/sitemap-0.xml?x=$(date +%s)" | grep -c '<
 - **Internal link artikel (T1) aktif di produksi**: tiap artikel punya blok "Artikel terkait" (3, kategori sama) + "Baca panduan lengkap <kategori>" + produk terkait. Metrik `tracking.orphans` (135) berbasis cross-link MDX lama — bukan cerminan halaman live.
 - **Tick berjalan stabil 8/8 slot/hari** (08:00–15:00 WIB): log menunjukkan trigger build Pages dipicu tiap publish. Satu peringatan transien "belum hidup 5 menit" (antrean build) — artikel tetap live dan Worker cron harian IndexNow re-ping semua URL sitemap.
 - **GSC mulai mengumpulkan data**: 10 klik · 47 tayangan · posisi 39.4 (28 hari).
+- **T5 selesai (Bing)**: `BING_API_KEY` dipasang; default target `bing-submit.mjs` dibetulkan dari `sitemap.xml` (tidak ada) → `sitemap-index.xml`; submit OK, kuota 98/hari.
 - **Catatan operasional**: commit via GitHub API oleh tick membuat repo lokal perlu `git pull --rebase` sebelum commit manual (hindari push ditolak non-fast-forward).
