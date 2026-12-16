@@ -2,7 +2,7 @@
 import Layout from '../../layouts/Base.astro';
 import { getCollection, render, type CollectionEntry } from 'astro:content';
 import { site, waLink } from '../../data/site';
-import { products } from '../../lib/products';
+import { products, categories } from '../../lib/products';
 import { articleSchema, breadcrumbSchema, faqSchema } from '../../lib/seo/schema';
 import { MessageCircle, ArrowRight, CalendarDays, Tag } from '@lucide/astro';
 import PageHero from '../../components/layout/PageHero.astro';
@@ -19,9 +19,19 @@ const { title, description, pubDate, updated, category, faq = [], image } = post
 const fmt = (d: Date) =>
   new Intl.DateTimeFormat('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }).format(d);
 
-/* Produk terkait: cocokkan kategori artikel ke produk (maks 4). */
-const related = products.filter((p) => (category ? p.category === category : false)).slice(0, 4);
+/* Kategori artikel (nama) → kategori katalog (id/slug) */
+const cat = categories.find((c) => c.name === category) ?? null;
+
+/* Produk terkait (maks 4) */
+const related = products.filter((p) => (cat ? p.category === cat.id : false)).slice(0, 4);
 const fallbackRelated = related.length ? related : products.filter((p) => p.category === 'soil').slice(0, 4);
+
+/* Artikel terkait: same kategori, maks 3 — memperkuat internal link (mengurangi orphan) */
+const allPosts = await getCollection('blog', (p: CollectionEntry<'blog'>) => !p.data.draft);
+const relatedPosts = allPosts
+  .filter((p) => p.id !== post.id && p.data.category === category)
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+  .slice(0, 3);
 
 const crumbs = [
   { name: 'Home', path: '/' },
@@ -88,6 +98,28 @@ const crumbs = [
               ))}
             </ul>
           </div>
+        )}
+
+        {relatedPosts.length > 0 && (
+          <div class="rounded-xl border border-border p-5">
+            <p class="eyebrow text-merah-600 mb-2">Artikel terkait</p>
+            <ul class="space-y-2.5">
+              {relatedPosts.map((r) => (
+                <li>
+                  <a href={`/blog/${r.id}/`} class="group flex items-start justify-between gap-2 text-[13px] font-semibold leading-snug hover:text-merah-700 transition-colors">
+                    <span>{r.data.title}</span>
+                    <ArrowRight size={13} class="shrink-0 mt-0.5 opacity-50 group-hover:translate-x-0.5 transition-transform" />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        {cat && (
+          <a href={`/panduan/${cat.slug}/`} class="flex items-center justify-center gap-2 rounded-xl border border-border bg-paper px-4 py-3 text-[12.5px] font-bold hover:border-merah-600 hover:text-merah-700 transition-colors">
+            Baca panduan lengkap {cat.name} <ArrowRight size={13} />
+          </a>
         )}
       </aside>
     </div>

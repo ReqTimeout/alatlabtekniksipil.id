@@ -1,0 +1,75 @@
+# AUDIT — SEO Automation alatlabtekniksipil.id
+
+Tanggal audit: 2026-12-13 · Lingkup: seluruh stack SEO otomatis (VPS runner, Cloudflare, GSC, IndexNow, Bing, llms/GEO, artikel, build, sitemap, RSS, schema, dashboard).
+
+## 1. Ringkasan status
+
+| Komponen | Status | Bukti / angka |
+|---|---|---|
+| Build pipeline | ✅ | `astro build → seo/gen-llms → sitemap → rss → seo-audit`; **240 halaman, audit 0 temuan** |
+| Sitemap | ✅ | `sitemap-index.xml` + `sitemap-0.xml` **262 URL** (148 blog), `lastmod`, image sitemap 124 foto; 0 error di GSC |
+| llms (GEO) | ✅ | `llms.txt` (fakta kanonik, 6 Q&A, 8 panduan, 147 artikel), `llms-full.txt` (147 artikel + 88 produk), `llms-keywords.txt` (179 keyword→URL) |
+| Artikel | ✅ | **146 published live**, 1.425 approved antre, 0 outline, 0 pending |
+| Runner harian (daily) | ✅ | `ok:7 warn:0 fail:0`; 06:00 WIB; auto-approve ON; jadwal 8 slot/hari |
+| Tick publish | ✅ | Jendela **08:00–15:00 WIB** (8 slot); lint → push → trigger build API → poll 200 → IndexNow |
+| Indexer IndexNow | ✅ | 120 URL artikel iklan diterima (240 hit: api.indexnow.org + yandex); tick ping hanya setelah halaman 200 |
+| Indexer Worker (Cloudflare cron) | ✅ | `seo-cron-alatlab` health ok, cron harian 02:00 UTC (health + IndexNow) |
+| Google Search Console | ✅ | Service account owner `sc-domain:alatlabtekniksipil.id`; sitemap submitted 0 error (downloaded 2026-12-15); URL Inspection: artikel iklan **PASS "Submitted and indexed"** |
+| Bing | ⚠️ | IndexNow = jalur utama Bing ✅. Bing Webmaster **API key belum diisi** (`BING_API_KEY` kosong → `bing-submit` skip exit 0) |
+| Email report | ⚠️ | `RESEND_API_KEY` kosong → report hanya di log (tidak menggagalkan pipeline) |
+| Dashboard | ✅ | systemd `seo-alatlab-dashboard` aktif, `127.0.0.1:8091`, login admin (basic/session), branding Alat Lab |
+| Cron VPS | ✅ | `0 23 * * *` daily · `0 * * * *` tick · `0 2 * * 0` weekly (cron service active) |
+| Duplikasi konten | ✅ | Published 146: hanya 3 artikel kota, **introHash duplikat: 0** |
+| Keamanan | ⚠️ | Env 600. **Service account key GSC pernah tercetak di chat → ROTATE** (TODO) |
+
+## 2. Bug yang ditemukan & sudah diperbaiki (sesi ini)
+
+1. **Build gagal di Cloudflare** — `seo/gen-llms.mjs` dijalankan sebelum `astro build` (dist belum ada). → Urutan dipindah setelah `astro build`.
+2. **Tick tidak bisa deploy** — `CF_PAGES_PROJECT` masih `alatlabtekniksipil` (Direct Upload) → trigger build HTTP 400. → Diperbaiki ke `alatlab-auto` (Git build); tes trigger 200.
+3. **robots false warning** — cek `Disallow: /` mencocokkan `Disallow: /_astro/`. → Regex `^Disallow:\s*\/\s*$`.
+4. **Publish manual ping IndexNow sebelum live** — → default `skipIndexNow=true`; hanya `--ping` atau via tick setelah HTTP 200.
+5. **Generator macet di outline** — retry outline tanpa batas. → Prioritaskan pending, batas retry 2×.
+6. **Jadwal publish** — dari 09:00–16:00 → **08:00–15:00 WIB** (8 slot/hari sesuai permintaan).
+7. **Mapping fakta produk** — kategori produk (id EN) vs pilar (id ID) tidak cocok → 0 section. → Map `soil→tanah` dst.
+8. **Sisa konteks dental** di artikel (author "Tim SB Dental", banner dental, disclaimer dokter gigi, judul "Klinik Gigi"). → Semua diganti konteks alat uji; banner pakai gambar kategori.
+9. **Arsitektur GSC** — belum ada submit sitemap otomatis & webmasters scope readonly. → Scope `webmasters`, submit `sitemap-index.xml` di status harian (HTTP 204), URL Inspection berjalan.
+10. **llms ilmu** — llms lama hanya daftar produk tanpa jawaban/kanonik. → Ditulis ulang: fakta kanonik, Q&A siap kutip, peta keyword→URL, link panduan.
+11. **Kategori tanpa FAQ/schema** — → 4 FAQ + `FAQPage` per kategori (8 halaman) + halaman `/panduan/<kategori>/` (knowledge hub).
+12. **Seed keyword terlalu sedikit** — → keyword miner konteks bisnis: **1.447 keyword** (jual 364, kota 926) → semua jadi draft (1.475) dengan gate 900–1600 kata.
+
+## 3. TODO (dikerjakan 1-1)
+
+> **Status 2026-12-13:** T1–T4 selesai (lihat centang). T5–T8 butuh aksi pemilik (key/akun/keputusan).
+> T1: blok "Artikel terkait" (same kategori) + link "Baca panduan lengkap" di tiap artikel → kurangi orphan.
+> T2: Worker `seo-cron-alatlab` kini hanya cron harian `0 2 * * *` (health + IndexNow); jalur publish dihapus.
+> T3: penjadwalan mengutamakan `locale` kosong (non-kota) dulu; varian kota menyusul.
+> T4: file sementara VPS dibersihkan.
+
+- [x] **T1 — Orphans internal link** (`yatim=135`): artikel belum saling menautkan. → Tambah blok "Artikel terkait" (same kategori) + link panduan di halaman artikel.
+- [x] **T2 — Worker publish tanpa deploy**: cron Senin `0 3 * * 1` di Worker commit artikel tanpa deploy (deploy token sudah dihapus). → Matikan jalur publish di Worker (cukup health + IndexNow harian).
+- [x] **T3 — Prioritaskan artikel non-kota** saat penjadwalan: 1.425 approved berisi banyak varian kota (risiko duplikat). → `assignSchedule/resync` urutkan `locale` kosong dulu; kota terbit belakangan.
+- [x] **T4 — Bersihkan file sementara VPS** (`/tmp/ads_*.json`, dsb.).
+- [ ] **T5 — Bing Webmaster API** (`BING_API_KEY`) — butuh key dari akun Bing Webmaster (user). Wiring sudah ada di `seo/bing-submit.mjs`.
+- [ ] **T6 — Email report** (`RESEND_API_KEY`) — opsional; butuh key Resend (user).
+- [ ] **T7 — Rotate service account key GSC** (key sempat terekspos di chat) lalu update `GSC_SERVICE_ACCOUNT_JSON_B64` di `/etc/seo-alatlab/env` (user action; saya verifikasi setelahnya).
+- [ ] **T8 — Dashboard publik** — saat ini hanya `127.0.0.1:8091` (akses via SSH tunnel). Opsional: subdomain + Traefik (butuh keputusan user).
+
+## 4. Verifikasi ulang cepat
+
+```bash
+# VPS
+ssh ubuntu@167.114.184.98 'cd /opt/seo-alatlab/repo/app && set -a; . /etc/seo-alatlab/env; set +a; node seo/seo-status.mjs'
+# lokal
+cd app && npm run build   # astro build + gen-llms + sitemap + rss + audit
+# live
+curl -s https://alatlabtekniksipil.id/llms.txt | head
+curl -s "https://alatlabtekniksipil.id/sitemap-0.xml?x=$(date +%s)" | grep -c '<loc>'
+```
+
+## 5. Referensi cepat
+
+- VPS runner: `/opt/seo-alatlab/repo/app` · env `/etc/seo-alatlab/env` (600) · log `/opt/seo-alatlab/logs/` · cron `/etc/cron.d/seo-alatlab`
+- Dashboard: `http://127.0.0.1:8091` (systemd `seo-alatlab-dashboard`) — akses: `ssh -L 8091:127.0.0.1:8091 ubuntu@167.114.184.98`
+- Worker: `seo-cron-alatlab` (`workers/seo-cron/`)
+- Sawah Pages: `alatlab-auto` (Git build dari `main`) · domain `alatlabtekniksipil.id`, `www`
+- GSC: `sc-domain:alatlabtekniksipil.id` · Service account `beriklanagency@project-e899f4b3-5062-40a0-b9a.iam.gserviceaccount.com`

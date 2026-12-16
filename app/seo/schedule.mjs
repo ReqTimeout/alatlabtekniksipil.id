@@ -103,6 +103,11 @@ export function assignSchedule(items, { from = new Date(), limit = SLOTS_PER_DAY
     .sort((a, b) => {
       const w = { approved: 0, draft: 1 };
       if (w[a.status] !== w[b.status]) return w[a.status] - w[b.status];
+      /* Non-kota dulu: varian kota (locale terisi) menyusul supaya tidak mendominasi
+         antrean publish dan risiko konten mirip antar kota tertunda. */
+      const la = a.locale ? 1 : 0;
+      const lb = b.locale ? 1 : 0;
+      if (la !== lb) return la - lb;
       return (b.priority || 0) - (a.priority || 0) || String(a.keyword).localeCompare(String(b.keyword));
     });
 
@@ -174,6 +179,9 @@ export function slotItem(items, now = new Date()) {
       const pa = a.publishAt || "9999";
       const pb = b.publishAt || "9999";
       if (pa !== pb) return pa.localeCompare(pb);
+      const la = a.locale ? 1 : 0;
+      const lb = b.locale ? 1 : 0;
+      if (la !== lb) return la - lb;
       return (b.priority || 0) - (a.priority || 0) || String(a.keyword).localeCompare(String(b.keyword));
     });
 
@@ -216,6 +224,9 @@ export function resyncToday(items, { from = new Date() } = {}) {
       const pa = a.publishAt || "9999";
       const pb = b.publishAt || "9999";
       if (pa !== pb) return pa.localeCompare(pb);
+      const la = a.locale ? 1 : 0;
+      const lb = b.locale ? 1 : 0;
+      if (la !== lb) return la - lb;
       return (b.priority || 0) - (a.priority || 0) || String(a.keyword).localeCompare(String(b.keyword));
     });
 
